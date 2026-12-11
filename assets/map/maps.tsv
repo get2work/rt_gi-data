@@ -1,0 +1,9 @@
+map_id	name	size_w	size_h	origin_x	origin_y	map_version
+# zoom-0 pixels; built by features/world/world_map.em (tools/map_fetch.py format) from ys_obc map/info detail_v2
+2	Teyvat Interactive Map	36864	32768	24207	16411	bd70cde160dbd523926208d9fa8961a1
+7	Enkanomiya	4096	4096	1849	1779	2d0a83cf40ca8f5a2ef0b1a5199fc407
+9	The Chasm: Underground Mines	4096	4096	2016	1956	96733f1194aed673f3cdafee4f56b2d2
+34	Sea of Bygone Eras	4096	4096	2144	2140	9af6a4747bab91f96c598f8e8a9b7ce5
+36	Ancient Sacred Mountain	4096	4096	2200	1823	bb19ccbed47e8d9dca730050219d0b90
+37	Temple of Space	3072	3072	1515	1416	03b79379a7f32cee23e5fed9e6a41e38
+40	Frost Moon	10240	8192	2617	4155	ddd32df1233f47e4f6dd5bbf7294112f

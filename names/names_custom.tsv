@@ -1,0 +1,276 @@
+# Custom-name overlay (data/names.em loads it like names_table.tsv).
+# source: configs/names_learned.txt on this machine (dev-curated), exported 2026-12-05.
+# Columns identical to names_table.tsv: id key, GO key, display name, category, region, hint, GO-key prefix.
+# Deduped against names_table.tsv by id/GO key; a loader pass in data/names.em should overlay this file AFTER
+# names_table.tsv and BEFORE learned_go so a hand-curated name wins over an in-game-fetched one.
+g28010201		Lizard	learned	All		
+g28050101		Anemo Crystalfly	learned	All		
+g28050107		Hydro Crystalfly	learned	All		
+g28050108		Hydro Crystalfly	learned	All		
+g28051101		Etherwing Moth	learned	All		
+g28051301		Krystall Bug	learned	All		
+g28051302		Krystall Bug	learned	All		
+g45003201		Plume Moth	learned	All		
+g70120001		Domain	learned	All		
+g70120002		Dungeon Entry	learned	All		
+g70120004		Exit	learned	All		
+g70210105		Mora Box	learned	All		
+g70210106		Touch the Trounce Blossom	learned	All		
+g70210107		Geo Sigil	learned	All		
+g70210108		Geo Sigil	learned	All		
+g70210109		Touch the Ley Line Blossom	learned	All		
+g70210110		Touch the Ley Line Blossom	learned	All		
+g70211002		Common Chest	learned	All		
+g70211021		Hero's Wit	learned	All		
+g70211022		Precious Chest	learned	All		
+g70211102		Enhancement Ore	learned	All		
+g70211103		Silver Sword	learned	All		
+g70211122		Seasoned Hunter's Bow	learned	All		
+g70211195		Hero's Wit	learned	All		
+g70220001		Leaves	learned	All		
+g70220005		Bomb	learned	All		
+g70220008		Stone Puzzle	learned	All		
+g70220010		Water Stone	learned	All		
+g70220011		Wind Stone	learned	All		
+g70220021		Breakable Stone	learned	All		
+g70220024		Breakable Stone	learned	All		
+g70220032		Windmill	learned	All		
+g70220043		Bomb	learned	All		
+g70220045		Bomb	learned	All		
+g70220046		Ice	learned	All		
+g70220047		Ice	learned	All		
+g70220054		Sentry Turret	learned	All		
+g70220103		Grappling Hook	learned	All		
+g70290096		Electro Statue	learned	All		
+g70290116		Electric Power Collector	learned	All		
+g70290158		Electro Statue	learned	All		
+g70290325		Camera Activity	learned	All		
+g70291479		Antihydro Machine	learned	All		
+g70291485		Catapult Jellyfish	learned	All		
+g70291515		Cannon	learned	All		
+g70291561		Energy Stabilizer	learned	All		
+g70291631		Switch	learned	All		
+g70294014		Seed	learned	All		
+g70294026		Seed Base	learned	All		
+g70294028		Bad Flower	learned	All		
+g70300091		WatchTower	learned	All		
+g70300107		Ceremony Fire	learned	All		
+g70300110		Quest Letter	learned	All		
+g70310001		Fire Basin	learned	All		
+g70310003		Fire Basin	learned	All		
+g70310010		Stove	learned	All		
+g70310017		Heat Source	learned	All		
+g70310198		Dendrograna	learned	All		
+g70310200		Dendro Projector	learned	All		
+g70320088		Energy Caster	learned	All		
+g70320089		Energy Operator	learned	All		
+g70320091		Energy Cell	learned	All		
+g70320100		Research Console	learned	All		
+g70330019		Geo Lamp	learned	All		
+g70330022		Geograna Crystal	learned	All		
+g70330064		Electrogranum	learned	All		
+g70330075		Cube Puzzle	learned	All		
+g70330083		Cube Puzzle	learned	All		
+g70330084		Cube Puzzle	learned	All		
+g70330112		Electric Power Source	learned	All		
+g70330197		Jump Mushroom	learned	All		
+g70330265		Mirage Mural	learned	All		
+g70330266		Sandpile	learned	All		
+g70330315		Cell Module	learned	All		
+g70330331		Seelie Court	learned	All		
+g70330332		Pyro Totem	learned	All		
+g70330334		Challenge	learned	All		
+g70330343		Challenge	learned	All		
+g70330344		Challenge	learned	All		
+g70330411		Torch Puzzle	learned	All		
+g70330507		Bullet Spout	learned	All		
+g70330512		Cannon	learned	All		
+g70330516		Pneumousia Box	learned	All		
+g70330521		Stove	learned	All		
+g70330523		Pneumousia Lamp	learned	All		
+g70330524		Hydro Seed	learned	All		
+g70330540		Echoing Conch	learned	All		
+g70330549		Shrine of Depths	learned	All		
+g70330563		Hydro Detector	learned	All		
+g70330564		Hydro Detector	learned	All		
+g70330575		Energy Crystal	learned	All		
+g70330585		Stove	learned	All		
+g70330659		Challenge	learned	All		
+g70330660		Challenge	learned	All		
+g70330661		Hydro Core	learned	All		
+g70330676		Breakable Rock	learned	All		
+g70330681		Hydro Detector	learned	All		
+g70330719		Pneuma Collector	learned	All		
+g70330738		Pneuma Collector	learned	All		
+g70331090		Phlogiston Source	learned	All		
+g70331402		Tepetlisaurus Crack	learned	All		
+g70350081		Switch	learned	All		
+g70350082		Challenge	learned	All		
+g70350083		Challenge	learned	All		
+g70350084		Challenge	learned	All		
+g70350092		Challenge	learned	All		
+g70350093		Challenge	learned	All		
+g70350094		Challenge	learned	All		
+g70360005		Pressure Plate	learned	All		
+g70360006		Pressure Plate	learned	All		
+g70360007		Pressure Plate	learned	All		
+g70360008		Balloon Puzzle	learned	All		
+g70360028		Incomplete Writing	learned	All		
+g70360041		Shrine of Depths	learned	All		
+g70360068		Shrine of Depths	learned	All		
+g70360094		Orb	learned	All		
+g70360098		Ancient Carvings	learned	All		
+g70360099		Ice Totem	learned	All		
+g70360102		Snow Pile	learned	All		
+g70360130		Drifting Bottle	learned	All		
+g70360167		SeaGod Statue	learned	All		
+g70360184		Water Altar	learned	All		
+g70370273		Waverider	learned	All		
+g70380002		Slime Puzzle	learned	All		
+g70380326		Elevator	learned	All		
+g70510006		Flaming Flower	learned	All		
+g70510007		Mist Flower	learned	All		
+g70510013		Whopperflower	learned	All		
+g70510014		Whopperflower	learned	All		
+g70520006		Carrot	learned	All		
+g70520007		Radish	learned	All		
+g70520016		Raw Meat	learned	All		
+g70520017		Fowl	learned	All		
+g70520024		Mint	learned	All		
+g70540053		Marcotte	learned	All		
+g70590007		Butterfly	learned	All		
+g70590010		Wheat	learned	All		
+g70590026		Scarlet Quartz	learned	All		
+g70590058		Rune Key	learned	All		
+g70600023		Hero's Wit	learned	All		
+g70600031		Enhancement Ore	learned	All		
+g70710006		Seelie Court	learned	All		
+g70710091		Stone Board	learned	All		
+g70710111		Feed Dog	learned	All		
+g70710470		Quest Interaction	learned	All		
+g70711024		Quest Interaction	learned	All		
+g707111125		Quest Objective	learned	All		
+g70711196		Quest Lever	learned	All		
+g70711528		Quest Objective	learned	All		
+g70720215		Seelie Court	learned	All		
+g70801016		Tepetlisaurus	learned	All		
+g70900007		Pyro Totem	learned	All		
+g70900008		Electro Totem	learned	All		
+g70900009		Cryo Totem	learned	All		
+g70900039		Anemo Totem	learned	All		
+g70900049		Hydro Totem	learned	All		
+g70900051		Geo Totem	learned	All		
+g70900340		Anemograna	learned	All		
+g70900380		Electric Teleport	learned	All		
+g70900518		Xenochromatic Machine	learned	All		
+g70900519		Energy Wheel Node	learned	All		
+g70900526		Potential Energy Orb	learned	All		
+g70900537		Crystal Flower	learned	All		
+g70900576		Energy Receiver	learned	All		
+g70900579		Energy Adapter	learned	All		
+g70900580		Energy Receiver	learned	All		
+g70900591		Energy Wheel	learned	All		
+g70900593		Big Shell	learned	All		
+g70900594		Energy Shooter	learned	All		
+g70900611		Energy Slider	learned	All		
+g70900730		Energy Wheel	learned	All		
+g70900731		Energy Wheel	learned	All		
+g70950068		Electric Power Source	learned	All		
+g70950070		Electric Power Collector	learned	All		
+g70950085		Magnetic Puzzle	learned	All		
+g70950095		Teleport Highway	learned	All		
+g70950099		Fishing Spot	learned	All		
+g70950134		Quest Object	learned	All		
+g71700430		Stove	learned	All		
+g73094009		Springboard	learned	All		
+g73094015		Hook	learned	All		
+g73094020		Heat Source	learned	All		
+g73094026		Zipline	learned	All		
+g73094084		Kresnik Ore	learned	All		
+g73094098		Frozen Thunder	learned	All		
+g73094112		Starlight Prism	learned	All		
+g73094121		Kresnik Torch	learned	All		
+g73094164		Switch	learned	All		
+g73094165		Switch	learned	All		
+g73110038		Harpasta	learned	All		
+g73124014		Wind Slime	learned	All		
+g73144037		Bomb	learned	All		
+g73144062		Ammo Box	learned	All		
+g73144064		Ammo	learned	All		
+g73144086		Ammo Box	learned	All		
+g73151056		Zipline	learned	All		
+g73151085		Firearm Blueprint	learned	All		
+g73151086		Firearm Blueprint	learned	All		
+g73151087		Firearm Blueprint	learned	All		
+g73151107		Mark	learned	All		
+g73152009		Fly Balloon	learned	All		
+g73154011		Crystalfly	learned	All		
+g73154013		Machine Gun	learned	All		
+g73154047		Crystal Flower	learned	All		
+g73154103		Rune	learned	All		
+g73154104		Rune	learned	All		
+g73154105		Rune	learned	All		
+g73154106		Rune	learned	All		
+g73154107		Rune	learned	All		
+g73154108		Rune	learned	All		
+g73159003		Ice	learned	All		
+g73159005		Ice	learned	All		
+g73167043		Drawing	learned	All		
+g73172001		Snowball Launcher	learned	All		
+g73172047		Snowball Launcher	learned	All		
+g73174003		Mark	learned	All		
+g73174004		Mark	learned	All		
+g73174005		Cryo Totem	learned	All		
+g73174007		Storage Device	learned	All		
+g73174083		Firearm Blueprint	learned	All		
+g73174085		Firearm Blueprint	learned	All		
+g73176007		Frostfairy Flower	learned	All		
+g73176046		Cooking Pot	learned	All		
+g73190025		Health	learned	All		
+g74003011		Cooking Pot	learned	All		
+g74049029		Notes	learned	All		
+m20010301		Slime	learned	All		
+m20010401		Slime	learned	All		
+m20010501		Slime	learned	All		
+m20010701		Slime	learned	All		
+m20010801		Slime	learned	All		
+m20011001		Slime	learned	All		
+m20011401		Slime	learned	All		
+m20011501		Slime	learned	All		
+m20020101		Eye of the Storm	learned	All		
+m21010101		Hilichurl	learned	All		
+m21010201		Hilichurl	learned	All		
+m21010301		Hilichurl	learned	All		
+m21010401		Hilichurl	learned	All		
+m21010501		Hilichurl	learned	All		
+m21010601		Hilichurl	learned	All		
+m21010701		Hilichurl	learned	All		
+m21010901		Hilichurl	learned	All		
+m21011301		Hilichurl	learned	All		
+m21030101		Shaman	learned	All		
+m21030201		Shaman	learned	All		
+m23020101		Fatui	learned	All		
+m23030101		Fatui Summoner	learned	All		
+m26010101		Whopperflower	learned	All		
+m26010201		Whopperflower	learned	All		
+m28020102		Fox	learned	All		
+m28020201		Squirrel	learned	All		
+m28020301		Boar	learned	All		
+m28030101		Crane	learned	All		
+	Area_Common_Property_Ani_Prop_BGM	Radiant Spincrystal	learned	All		
+	Area_Common_Property_Ani_Prop_FireBasin	Fire Basin	learned	All		
+	Area_Common_Property_Ani_Prop_LeafBlanket	Leaf Blanket	learned	All		
+	Area_Common_Property_Ani_Prop_PumpkinBomb	Bomb	learned	All		
+	Area_Common_Property_Prop_AlchemyTable	Crafting Table	learned	All		
+	Area_Md_Property_Ani_Prop_NestNote	Nest Note	learned	All		
+	Dungeon_Exit	Exit	learned	All		
+	Gear_ElemTablet_Electric	Electro Totem	learned	All		
+	Gear_ElemTablet_Fire	Pyro Totem	learned	All		
+	Gear_ElemTablet_Ice	Cryo Totem	learned	All		
+	Gear_Property_Build_DungeonEntery	Domain	learned	All		
+	Gear_SeeliaLamp_Post	Seelie Court	learned	All		
+	Gear_Temple	Shrine of Depths	learned	All		
+	Hili_Fire	Hilichurl	learned	All		
+	Item_Plant_Fuchsia	Small Lamp Grass	learned	All		
+	Item_Property_Generalbox	Emergency Supply Point	learned	All		
+	Item_WindmilHunter	Philanemo Mushroom	learned	All		

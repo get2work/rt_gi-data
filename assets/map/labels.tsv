@@ -1,0 +1,63 @@
+label_id	category	name	icon
+# built by features/world/world_map.em (tools/map_fetch.py format) from the ys_obc label tree
+3	waypoint	Teleport Waypoint	assets/map/icons/3.png
+518	waypoint	Snezhnaya Meeting Point	assets/map/icons/518.png
+659	waypoint	Obsidian Totem Pole	assets/map/icons/659.png
+693	waypoint	Nod-Krai Meeting Point	assets/map/icons/693.png
+2	statue	Statue of The Seven	assets/map/icons/2.png
+154	domain	Domain	assets/map/icons/154.png
+5	oculus_anemo	Anemoculus	assets/map/icons/5.png
+6	oculus_geo	Geoculus	assets/map/icons/6.png
+194	oculus_electro	Electroculus	assets/map/icons/194.png
+403	oculus_dendro	Dendroculus	assets/map/icons/403.png
+508	oculus_hydro	Hydroculus	assets/map/icons/508.png
+626	oculus_pyro	Pyroculus	assets/map/icons/626.png
+833	oculus_cryo	Cryoculus	assets/map/icons/833.png
+694	oculus_luna	Lunoculus	assets/map/icons/694.png
+141	crimson_agate	Crimson Agate	assets/map/icons/141.png
+554	spirit_carp	Spirit Carp	assets/map/icons/554.png
+834	wingdrop	Shadow Wingdrop	assets/map/icons/834.png
+17	chest_common	Common Chest	assets/map/icons/17.png
+44	chest_exquisite	Exquisite Chest	assets/map/icons/44.png
+45	chest_precious	Precious Chest	assets/map/icons/45.png
+46	chest_luxurious	Luxurious Chest	assets/map/icons/46.png
+269	chest_remarkable	Remarkable Chest	assets/map/icons/269.png
+69	chest_other	Buried Chest	assets/map/icons/69.png
+75	chest_other	Sealed Chest	assets/map/icons/75.png
+599	chest_other	Buried	assets/map/icons/599.png
+724	chest_other	Hidden Troves	assets/map/icons/724.png
+839	chest_other	Shadow Realm Treasure Vault	assets/map/icons/839.png
+879	chest_other	Light-Revealed Chests	assets/map/icons/879.png
+8	shrine	Mondstadt	assets/map/icons/8.png
+9	shrine	Liyue	assets/map/icons/9.png
+212	shrine	Inazuma Shrine of Depths	assets/map/icons/212.png
+411	shrine	Sumeru Shrine of Depths	assets/map/icons/411.png
+509	shrine	Fontaine Shrine of Depths	assets/map/icons/509.png
+577	shrine	Natlan Shrines of Depths	assets/map/icons/577.png
+703	shrine	Borderland Shrine of Depths	assets/map/icons/703.png
+835	shrine	Snezhnaya Shrine of Depths	assets/map/icons/835.png
+18	seelie	Seelie	assets/map/icons/18.png
+148	seelie	Warming Seelie	assets/map/icons/148.png
+205	seelie	Electro Seelie	assets/map/icons/205.png
+147	seelie_court	Seelie Court	assets/map/icons/147.png
+129	mora_chest	Wooden Mora Chest	assets/map/icons/129.png
+329	mora_chest	Gravel Mora Chest	assets/map/icons/329.png
+359	mora_chest	Stone Pile Mora Chest	assets/map/icons/359.png
+366	mora_chest	Fontaine Mora Chest	assets/map/icons/366.png
+596	mora_chest	Natlan Mora Chest	assets/map/icons/596.png
+723	mora_chest	Nod-Krai Mora Chest	assets/map/icons/723.png
+819	mora_chest	Frost Moon Mora Chest	assets/map/icons/819.png
+838	mora_chest	Snezhnaya Mora Chest	assets/map/icons/838.png
+71	torch_puzzle	Torch Puzzle	assets/map/icons/71.png
+146	torch_puzzle	Ruin Brazier	assets/map/icons/146.png
+64	puzzle	Time Trial Challenge	assets/map/icons/64.png
+67	puzzle	Pressure Plate	assets/map/icons/67.png
+70	puzzle	Elemental Monument	assets/map/icons/70.png
+77	puzzle	Mini Puzzle	assets/map/icons/77.png
+156	puzzle	Eight Stone Tablets	assets/map/icons/156.png
+159	puzzle	Three Boxes	assets/map/icons/159.png
+216	puzzle	Cube Devices	assets/map/icons/216.png
+231	puzzle	Light-Up Tile Puzzle	assets/map/icons/231.png
+369	puzzle	Sumeru Puzzles	assets/map/icons/369.png
+600	puzzle	Warrior's Challenges	assets/map/icons/600.png
+885	puzzle	Light-Focusing Pedestal	assets/map/icons/885.png

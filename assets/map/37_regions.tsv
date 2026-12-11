@@ -1,0 +1,4 @@
+region_id	name	parent	area_id	pins	boxes
+# map 37; ys_obc map_anchor/list top-level areas; parent 0 = nation (10000 + area_id); boxes l,t,r,b in zoom-0 px; pins = kept pins filed there
+10014	Temple of Space	0	14	169	
+343	Temple of Space	10014	14	169	549,691,2645,2169;1352,697,1692,984;612,1504,1204,1948;2060,1024,2508,1540;1211,1076,1627,1566

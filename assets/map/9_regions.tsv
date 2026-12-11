@@ -1,0 +1,4 @@
+region_id	name	parent	area_id	pins	boxes
+# map 9; ys_obc map_anchor/list top-level areas; parent 0 = nation (10000 + area_id); boxes l,t,r,b in zoom-0 px; pins = kept pins filed there
+10006	Area 6	0	6	223	
+137	The Chasm: Underground Mines	10006	6	223	1016,1268,2640,2660;1662,2092,1976,2504;2074,2034,2284,2290;1932,1984,2120,2186;1870,1682,2170,1900;2094,1430,2454,1872;1404,1698,1786,1948;1588,1416,1902,1642

@@ -1,0 +1,174 @@
+# Entity name table (data/names.em loads it once). Columns: id key, GO key, display name, category, region, hint
+# (compacted substring of a GO key; empty = none), GO-key prefix. Order matters: lookups take the first match.
+	Item_Plant_Callas	Calla Lily	specialty	Mondstadt	callalily	
+		Cecilia	specialty	Mondstadt	cecilia	
+	Item_Plant_Dandelion	Dandelion Seed	specialty	Mondstadt	dandelion	
+	Item_Plant_Dandelion_Bundle	Dandelion Seed (bundle)	hidden	Mondstadt		
+		Etherwing Moth	specialty	Mondstadt	etherwing	
+		Philanemo Mushroom	specialty	Mondstadt	philanemo	
+		Small Lamp Grass	specialty	Mondstadt	lampgrass	
+	Item_DropingBerry_Gather	Valberry	specialty	Mondstadt	valberry	
+	Item_DropingBerry	Valberry Bush	gadget	Mondstadt		
+	Item_WindmilDaisy	Windwheel Aster	specialty	Mondstadt	windwheel	
+		Wolfhook	specialty	Mondstadt	wolfhook	
+		Clearwater Jade	specialty	Liyue	clearwaterjade	
+		Cor Lapis	specialty	Liyue	corlapis	
+		Glaze Lily	specialty	Liyue	glazelily	
+		Jueyun Chili	specialty	Liyue	jueyun	
+		Noctilucous Jade	specialty	Liyue	noctilucous	
+		Qingxin	specialty	Liyue	qingxin	
+		Silk Flower	specialty	Liyue	silkflower	
+		Starconch	specialty	Liyue	starconch	
+		Violetgrass	specialty	Liyue	violetgrass	
+		Amakumo Fruit	specialty	Inazuma	amakumo	
+		Crystal Marrow	specialty	Inazuma	crystalmarrow	
+		Dendrobium	specialty	Inazuma	dendrobium	
+		Fluorescent Fungus	specialty	Inazuma	fluorescent	
+		Naku Weed	specialty	Inazuma	nakuweed	
+		Onikabuto	specialty	Inazuma	onikabuto	
+		Sakura Bloom	specialty	Inazuma	sakurabloom	
+		Sango Pearl	specialty	Inazuma	sangopearl	
+		Sea Ganoderma	specialty	Inazuma	ganoderma	
+		Henna Berry	specialty	Sumeru	henna	
+		Kalpalata Lotus	specialty	Sumeru	kalpalata	
+		Mourning Flower	specialty	Sumeru	mourningflower	
+		Nilotpala Lotus	specialty	Sumeru	nilotpala	
+		Padisarah	specialty	Sumeru	padisarah	
+		Rukkhashava Mushrooms	specialty	Sumeru	rukkhashava	
+		Sand Grease Pupa	specialty	Sumeru	sandgrease	
+		Scarab	specialty	Sumeru	scarab	
+		Trishiraite	specialty	Sumeru	trishiraite	
+		Beryl Conch	specialty	Fontaine	berylconch	
+		Lakelight Lily	specialty	Fontaine	lakelight	
+		Lumidouce Bell	specialty	Fontaine	lumidouce	
+		Lumitoile	specialty	Fontaine	lumitoile	
+		Rainbow Rose	specialty	Fontaine	rainbowrose	
+		Romaritime Flower	specialty	Fontaine	romaritime	
+		Spring of the First Dewdrop	specialty	Fontaine	firstdewdrop	
+		Subdetection Unit	specialty	Fontaine	subdetection	
+		Brilliant Chrysanthemum	specialty	Natlan	chrysanthemum	
+		Dracolite	specialty	Natlan	dracolite	
+		Glowing Hornshroom	specialty	Natlan	hornshroom	
+		Quenepa Berry	specialty	Natlan	quenepa	
+		Saurian Claw Succulent	specialty	Natlan	saurianclaw	
+		Skysplit Gembloom	specialty	Natlan	gembloom	
+		Sprayfeather Gill	specialty	Natlan	sprayfeather	
+		Withering Purpurbloom	specialty	Natlan	purpurbloom	
+		Frostlamp Flower	specialty	Nod-Krai	frostlamp	
+		Moonfall Silver	specialty	Nod-Krai	moonfallsilver	
+		Pine Amber	specialty	Nod-Krai	pineamber	
+		Portable Bearing	specialty	Nod-Krai	portablebearing	
+		Winter Icelea	specialty	Nod-Krai	icelea	
+		Cor Lapis	specialty	Liyue	elementrock	
+		Glaze Lily	specialty	Liyue	glazedlily	
+		Jueyun Chili	specialty	Liyue	ultimatechilli	
+		Noctilucous Jade	specialty	Liyue	nightberth	
+		Silk Flower	specialty	Liyue	nichang	
+		Violetgrass	specialty	Liyue	glazedgrass	
+		Philanemo Mushroom	specialty	Mondstadt	windmilhunter	
+		Small Lamp Grass	specialty	Mondstadt	plantfuchsia	
+		Wolfhook	specialty	Mondstadt	gogofruit	
+		Amakumo Fruit	specialty	Inazuma	electroseed	
+		Amethyst Lump	specialty	Inazuma	thundercrystal	
+		Crystal Marrow	specialty	Inazuma	crystalizedmarrow	
+		Dendrobium	specialty	Inazuma	blooddendrobe	
+		Fluorescent Fungus	specialty	Inazuma	lampmushroom	
+		Naku Weed	specialty	Inazuma	howlgrass	
+		Onikabuto	specialty	Inazuma	electrohercules	
+		Sakura Bloom	specialty	Inazuma	cherrypetals	
+		Sango Pearl	specialty	Inazuma	coralpearl	
+		Sea Ganoderma	specialty	Inazuma	electroanemones	
+		Nilotpala Lotus	specialty	Sumeru	moonlotus	
+		Padisarah	specialty	Sumeru	pasusalan	
+		Rukkhashava Mushrooms	specialty	Sumeru	holymushroom	
+	Item_WindCrystalShell	Anemoculus	oculus	Mondstadt	windcrystalshell	
+		Geoculus	oculus	Liyue	rockcrystalshell	
+		Electroculus	oculus	Inazuma	electriccrystal	
+		Dendroculus	oculus	Sumeru	xumicrystal	
+g70590031		Crimson Agate	oculus	Mondstadt		
+g70590084		Spirit Carp	oculus	Liyue		
+		Oculus	oculus	All	crystalshell	
+		Oculus	oculus	All	culus	
+	Gear_Seelie	Seelie	seelie	All		
+		Seelie Court	gadget	All	seeliebase	
+		Seelie	seelie	All	seelie	
+g70520009	Item_Plant_Mint	Mint	material	All		
+g70540021	Item_SunsetFruit	Sunsettia	material	All		
+g70290002	Item_Plant_AppleTree	Fruit Tree	hidden	All		
+g70520013	Item_Food_Matsutake	Matsutake	material	All		
+g70540005	Item_Drop_Plant_Pine	Pinecone	material	All		
+	Item_Plant_Snapdragon	Snapdragon	ingredient	All		
+g70520004	Item_Plant_Mushroom	Mushroom	ingredient	All		
+g70540001	Item_Raspberry	Berry	ingredient	All		
+g70290001		Berry Bush	hidden	All		
+g70540004	Item_Food_BirdEgg	Bird Egg	ingredient	All		
+	Item_Drop_Plant_Apple	Apple	ingredient	All		
+g70520001	Area_Common_Property_Ani_Prop_OreStone	Iron Chunk	ore	All		
+	Ore_Drop_Metal	White Iron Chunk	ore	All		
+	Ore_Drop_Stone	Iron Chunk	ore	All		
+		Iron Chunk	ore	All	orestone	
+		White Iron Chunk	ore	All	oremetal	
+		Crystal Chunk	ore	All	orecrystal	
+		Crystal Chunk	ore	All	shiningcrystalore	
+		Electro Crystal	ore	All	oreelectricrock	
+		Magical Crystal Chunk	ore	All	oremagiccrystal	
+		Starsilver	ore	All	oremoonmeteor	
+		Archaic Stone	ore	All	ancientore	
+g70211001	Stages_Property_Ani_Prop_TreasureBox	Common Chest	chest	All		
+	Chest_TreasureBox02_Default	Exquisite Chest	chest	All		
+g70211012	Chest_TreasureBox02_Locked	Exquisite Chest	chest	All		
+g70110002	Gear_Property_Prop_Teleport	Teleport Waypoint	waypoint	All		
+g70110001	NPC_Goddess	Statue of The Seven	statue	All		
+g70800028		Viewpoint	viewpoint	All		
+g70290003	Item_Decoration_BirdNest	Egg Basket	hidden	All		
+	Area_Common_Property_Ani_Prop_Grassstacks	Grass Stacks	hidden	All		
+g70130001	Other_Property_Build_Windmill	Windmill	hidden	All		
+g70130002		Windmill	hidden	All		
+g70130003		Windmill	hidden	All		
+	Others_Readable_Invisible	Readable (invisible)	hidden	All		
+	Item_Mora	Mora	hidden	All		
+	Empty_Gadget	Empty Gadget	hidden	All		
+g70900019	Build_Ruin	Ruin	hidden	All		
+		Ruin	hidden	All		Build_Ruin
+g70310006	Area_Common_Property_Ani_Prop_Cooking	Cooking Pot	gadget	All		
+g70310009		Cooking Pot	gadget	All		
+g70210101	Item_SearchPoint	Investigate	gadget	All		
+g70520005	Item_Plant_Whiteballet	Sweet Flower	ingredient	All		
+g70310014		Cooking Pot	gadget	All		
+g70310015		Fire Basin	gadget	All		
+g70310013		Floating Stone Platform	gadget	All		
+g70310016		Windtrace Prop	gadget	All		
+g70310011		Torch Puzzle	puzzle	All		
+g70310012		Torch Puzzle	puzzle	All		
+g70310475		Torch Puzzle	puzzle	All		
+g70330335		Torch Puzzle	puzzle	All		
+g70330336		Torch Puzzle	puzzle	All		
+g70330334		Challenge	puzzle	All		
+g70330343		Challenge	puzzle	All		
+g70330344		Challenge	puzzle	All		
+g70330659		Challenge	puzzle	All		
+g70330660		Challenge	puzzle	All		
+g70350082		Challenge	puzzle	All		
+g70350083		Challenge	puzzle	All		
+g70350084		Challenge	puzzle	All		
+g70350092		Challenge	puzzle	All		
+g70350093		Challenge	puzzle	Sumeru		
+g70350094		Challenge	puzzle	All		
+g70330549		Shrine of Depths	puzzle	All		
+g70360041		Shrine of Depths	puzzle	All		
+g70360068		Shrine of Depths	puzzle	All		
+g70900383		Shrine of Depths	puzzle	All		
+g73176013		Snezhnaya Mora Chest	chest	All		
+g73138056		Frost Moon Mora Chest	chest	Nod-Krai		
+g73154141		Fairy Wormwood	specialty	Snezhnaya	fairywormwood	
+g73154140		Kristallfold	specialty	Snezhnaya	kristallfold	
+g73176007	Prop_Frostia_01	Frostfairy Flower	specialty	Snezhnaya	frostfairyflower	
+g73176010	Prop_VelvetGrass_01	Flockingweed	specialty	Snezhnaya	flockingweed	
+g73176009	Prop_Fern_01	Golden Fern	specialty	Snezhnaya	goldenfern	
+g73176008	Prop_Beet_01	Red Beet	specialty	Snezhnaya	redbeet	
+g73176005	Prop_Frostfruit_01	Glaciafruit	specialty	Snezhnaya	glaciafruit	
+g73176004	Prop_GuelderRose_01	Snowball Flower	specialty	Snezhnaya	snowballflower	
+g73176002	Prop_SeaBuckthorn_01	Rimecurrant	specialty	Snezhnaya	rimecurrant	
+g73176001	Prop_Onyx_01	Lumifluorite	specialty	Snezhnaya	lumifluorite	
+g70540118	Prop_Haworthia_01	Teardrop of the Moon	specialty	Nod-Krai	teardropofthemoon	
+g73151117	Prop_CrystalFruit_01	Lanternberry	specialty	Nod-Krai	lanternberry	

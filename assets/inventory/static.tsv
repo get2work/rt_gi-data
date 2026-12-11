@@ -1,0 +1,7276 @@
+A	10000001	4	Sword	Kate
+A	10000002	5	Sword	Kamisato Ayaka
+A	10000003	5	Sword	Jean
+A	10000005	5	Sword	Traveler
+A	10000006	4	Catalyst	Lisa
+A	10000007	5	Sword	Traveler
+A	10000014	4	Catalyst	Barbara
+A	10000015	4	Sword	Kaeya
+A	10000016	5	Claymore	Diluc
+A	10000020	4	Claymore	Razor
+A	10000021	4	Bow	Amber
+A	10000022	5	Bow	Venti
+A	10000023	4	Polearm	Xiangling
+A	10000024	4	Claymore	Beidou
+A	10000025	4	Sword	Xingqiu
+A	10000026	5	Polearm	Xiao
+A	10000027	4	Catalyst	Ningguang
+A	10000029	5	Catalyst	Klee
+A	10000030	5	Polearm	Zhongli
+A	10000031	4	Bow	Fischl
+A	10000032	4	Sword	Bennett
+A	10000033	5	Bow	Tartaglia
+A	10000034	4	Claymore	Noelle
+A	10000035	5	Sword	Qiqi
+A	10000036	4	Claymore	Chongyun
+A	10000037	5	Bow	Ganyu
+A	10000038	5	Sword	Albedo
+A	10000039	4	Bow	Diona
+A	10000041	5	Catalyst	Mona
+A	10000042	5	Sword	Keqing
+A	10000043	4	Catalyst	Sucrose
+A	10000044	4	Claymore	Xinyan
+A	10000045	4	Polearm	Rosaria
+A	10000046	5	Polearm	Hu Tao
+A	10000047	5	Sword	Kaedehara Kazuha
+A	10000048	4	Catalyst	Yanfei
+A	10000049	5	Bow	Yoimiya
+A	10000050	4	Polearm	Thoma
+A	10000051	5	Claymore	Eula
+A	10000052	5	Polearm	Raiden Shogun
+A	10000053	4	Claymore	Sayu
+A	10000054	5	Catalyst	Sangonomiya Kokomi
+A	10000055	4	Bow	Gorou
+A	10000056	4	Bow	Kujou Sara
+A	10000057	5	Claymore	Arataki Itto
+A	10000058	5	Catalyst	Yae Miko
+A	10000059	4	Catalyst	Shikanoin Heizou
+A	10000060	5	Bow	Yelan
+A	10000061	4	Sword	Kirara
+A	10000062	5	Bow	Aloy
+A	10000063	5	Polearm	Shenhe
+A	10000064	4	Polearm	Yun Jin
+A	10000065	4	Sword	Kuki Shinobu
+A	10000066	5	Sword	Kamisato Ayato
+A	10000067	4	Bow	Collei
+A	10000068	4	Claymore	Dori
+A	10000069	5	Bow	Tighnari
+A	10000070	5	Sword	Nilou
+A	10000071	5	Polearm	Cyno
+A	10000072	4	Polearm	Candace
+A	10000073	5	Catalyst	Nahida
+A	10000074	4	Sword	Layla
+A	10000075	5	Catalyst	Wanderer
+A	10000076	4	Bow	Faruzan
+A	10000077	4	Polearm	Yaoyao
+A	10000078	5	Sword	Alhaitham
+A	10000079	5	Claymore	Dehya
+A	10000080	4	Polearm	Mika
+A	10000081	4	Claymore	Kaveh
+A	10000082	5	Catalyst	Baizhu
+A	10000083	4	Sword	Lynette
+A	10000084	5	Bow	Lyney
+A	10000085	4	Claymore	Freminet
+A	10000086	5	Catalyst	Wriothesley
+A	10000087	5	Catalyst	Neuvillette
+A	10000088	4	Catalyst	Charlotte
+A	10000089	5	Sword	Furina
+A	10000090	4	Polearm	Chevreuse
+A	10000091	5	Claymore	Navia
+A	10000092	4	Claymore	Gaming
+A	10000093	5	Catalyst	Xianyun
+A	10000094	5	Sword	Chiori
+A	10000095	5	Bow	Sigewinne
+A	10000096	5	Polearm	Arlecchino
+A	10000097	4	Bow	Sethos
+A	10000098	5	Sword	Clorinde
+A	10000099	5	Polearm	Emilie
+A	10000100	4	Polearm	Kachina
+A	10000101	5	Claymore	Kinich
+A	10000102	5	Catalyst	Mualani
+A	10000103	5	Sword	Xilonen
+A	10000104	5	Bow	Chasca
+A	10000105	4	Bow	Ororon
+A	10000106	5	Claymore	Mavuika
+A	10000107	5	Catalyst	Citlali
+A	10000108	4	Catalyst	Lan Yan
+A	10000109	5	Catalyst	Yumemizuki Mizuki
+A	10000110	4	Polearm	Iansan
+A	10000111	5	Catalyst	Varesa
+A	10000112	5	Polearm	Escoffier
+A	10000113	4	Catalyst	Ifa
+A	10000114	5	Sword	Skirk
+A	10000115	4	Sword	Dahlia
+A	10000116	5	Polearm	Ineffa
+A	10000117	5	Sword	Manekin
+A	10000118	5	Sword	Manekina
+A	10000119	5	Catalyst	Lauma
+A	10000120	5	Polearm	Flins
+A	10000121	4	Claymore	Aino
+A	10000122	5	Catalyst	Nefer
+A	10000123	5	Sword	Durin
+A	10000124	4	Bow	Jahoda
+A	10000125	5	Catalyst	Columbina
+A	10000126	5	Sword	Zibai
+A	10000127	4	Polearm	Illuga
+A	10000128	5	Claymore	Varka
+A	10000129	5	Polearm	Lohen
+A	10000130	5	Bow	Linnea
+A	10000131	5	Catalyst	Nicole
+A	10000132	4	Catalyst	Prune
+A	10000133	5	Claymore	Sandrone
+A	10000134	5		Traveler
+A	10000135	5		Traveler
+A	10000136	5	Catalyst	Mitya
+A	10000137	4	Sword	Valeriy
+A	10000140	5	Catalyst	Vodyanitsa
+A	10000143	5	Sword	Vesna
+A	10000148	4	Polearm	Alyosha
+A	10000150	5	Sword	Odette
+A	10000901	5	Claymore	Mavuika (Trial)
+A	10000902	5	Polearm	Hu Tao (Trial)
+A	10000903	5	Polearm	Ineffa
+A	10000904	5	Catalyst	Columbina
+A	10000998	5	Sword	UGC (Official Male)
+A	10000999	5	Sword	UGC (Official Female)
+D	101	Electro	0	0	0
+D	201	Cryo	231	232	239
+D	301	Anemo	331	332	339
+D	502	Pyro	530	532	539
+D	503	Hydro	630	632	639
+D	504	Anemo	730	732	739
+D	505	Cryo	830	832	839
+D	506	Geo	730	932	939
+D	507	Electro	1030	1032	1039
+D	508	Dendro	1130	1132	1139
+D	601	Electro	431	432	439
+D	702	Pyro	531	532	539
+D	703	Hydro	631	632	639
+D	704	Anemo	731	732	739
+D	705	Cryo	831	832	839
+D	706	Geo	731	932	939
+D	707	Electro	1031	1032	1039
+D	708	Dendro	1131	1132	1139
+D	1401	Hydro	1431	1432	1439
+D	1501	Cryo	1531	1532	1539
+D	1601	Pyro	1631	1632	1639
+D	2001	Electro	2031	2032	2039
+D	2101	Pyro	2131	2132	2139
+D	2201	Anemo	2231	2232	2239
+D	2301	Pyro	2331	2332	2339
+D	2401	Electro	2431	2432	2439
+D	2501	Hydro	2531	2532	2539
+D	2601	Anemo	2631	2632	2639
+D	2701	Geo	2731	2732	2739
+D	2901	Pyro	2931	2932	2939
+D	3001	Geo	3031	3032	3039
+D	3101	Electro	3131	3132	3139
+D	3201	Pyro	3231	3232	3239
+D	3301	Hydro	3331	3332	3339
+D	3401	Geo	3431	3432	3439
+D	3501	Cryo	3531	3532	3539
+D	3601	Cryo	3631	3632	3639
+D	3701	Cryo	3731	3732	3739
+D	3801	Geo	3831	3832	3839
+D	3901	Cryo	3931	3932	3939
+D	4101	Hydro	4131	4132	4139
+D	4201	Electro	4231	4232	4239
+D	4301	Anemo	4331	4332	4339
+D	4401	Pyro	4431	4432	4439
+D	4501	Cryo	4531	4532	4539
+D	4601	Pyro	4631	4632	4639
+D	4701	Anemo	4731	4732	4739
+D	4801	Pyro	4831	4832	4839
+D	4901	Pyro	4931	4932	4939
+D	5001	Pyro	5031	5032	5039
+D	5101	Cryo	5131	5132	5139
+D	5201	Electro	5231	5232	5239
+D	5301	Anemo	5331	5332	5339
+D	5401	Hydro	5431	5432	5439
+D	5501	Geo	5531	5532	5539
+D	5601	Electro	5631	5632	5639
+D	5701	Geo	5731	5732	5739
+D	5801	Electro	5831	5832	5839
+D	5901	Anemo	5931	5932	5939
+D	6001	Hydro	6031	6032	6039
+D	6101	Dendro	6131	6132	6139
+D	6201	Cryo	6231	6232	6239
+D	6401	Geo	6431	6432	6439
+D	6301	Cryo	6331	6332	6339
+D	6501	Electro	6531	6532	6539
+D	6601	Hydro	6631	6632	6639
+D	6701	Dendro	6731	6732	6739
+D	6801	Electro	6831	6832	6839
+D	6901	Dendro	6931	6932	6939
+D	7001	Hydro	7031	7032	7039
+D	7101	Electro	7131	7132	7139
+D	7201	Hydro	7231	7232	7239
+D	7301	Dendro	7331	7332	7339
+D	7401	Cryo	7431	7432	7439
+D	7501	Anemo	7531	7532	7539
+D	7601	Anemo	7631	7632	7639
+D	7701	Dendro	7731	7732	7739
+D	7801	Dendro	7831	7832	7839
+D	7901	Pyro	7931	7932	7939
+D	8001	Cryo	8031	8032	8039
+D	8101	Dendro	8131	8132	8139
+D	8201	Dendro	8231	8232	8239
+D	8301	Anemo	8331	8332	8339
+D	8401	Pyro	8431	8432	8439
+D	8501	Cryo	8531	8532	8539
+D	8601	Cryo	8631	8632	8639
+D	8701	Hydro	8731	8732	8739
+D	8801	Cryo	8831	8832	8839
+D	8901	Hydro	8931	8932	8939
+D	9001	Pyro	9031	9032	9039
+D	9101	Geo	9131	9132	9139
+D	9201	Pyro	9231	9232	9239
+D	9301	Anemo	9331	9332	9339
+D	9401	Geo	9431	9432	9439
+D	9701	Electro	9731	9732	9739
+D	9501	Hydro	9531	9532	9539
+D	9601	Pyro	9631	9632	9639
+D	9801	Electro	9831	9832	9839
+D	9901	Dendro	9931	9932	9939
+D	10001	Geo	10031	10032	10039
+D	10101	Dendro	10131	10132	10139
+D	10201	Hydro	10231	10232	10239
+D	10401	Anemo	10431	10432	10439
+D	10301	Geo	10331	10332	10339
+D	10501	Electro	10531	10532	10539
+D	10601	Pyro	10631	10632	10639
+D	10701	Cryo	10731	10732	10739
+D	10801	Anemo	10831	10832	10839
+D	10901	Anemo	10931	10932	10939
+D	11001	Electro	11031	11032	11039
+D	11101	Electro	11131	11132	11139
+D	11201	Cryo	11231	11232	11239
+D	11301	Anemo	11331	11332	11339
+D	11401	Cryo	11431	11432	11439
+D	11501	Hydro	11531	11532	11539
+D	11601	Electro	11631	11632	11639
+D	11702	Pyro	11731	11732	11739
+D	11703	Hydro	11731	11732	11739
+D	11704	Electro	11731	11732	11739
+D	11705	Cryo	11731	11732	11739
+D	11706	Anemo	11731	11732	11739
+D	11707	Geo	11731	11732	11739
+D	11708	Dendro	11731	11732	11739
+D	11802	Pyro	11731	11732	11739
+D	11803	Hydro	11731	11732	11739
+D	11804	Electro	11731	11732	11739
+D	11805	Cryo	11731	11732	11739
+D	11806	Anemo	11731	11732	11739
+D	11807	Geo	11731	11732	11739
+D	11808	Dendro	11731	11732	11739
+D	11901	Dendro	11931	11932	11939
+D	12001	Electro	12031	12032	12039
+D	12101	Hydro	12131	12132	12139
+D	12201	Dendro	12231	12232	12239
+D	12301	Pyro	12331	12332	12339
+D	12401	Anemo	12431	12432	12439
+D	12501	Hydro	12531	12532	12539
+D	12601	Geo	12631	12632	12639
+D	12701	Geo	12731	12732	12739
+D	12801	Anemo	12831	12832	12839
+D	12901	Cryo	12931	12932	12939
+D	13001	Geo	13031	13032	13039
+D	13101	Pyro	13131	13132	13139
+D	13201	Anemo	13231	13232	13239
+D	13301	Cryo	13331	13332	13339
+D	13601	Electro	13631	13632	13639
+D	13701	Electro	13731	13732	13739
+D	14001	Hydro	14031	14032	14039
+D	14301	Anemo	14331	14332	14339
+D	14801	Electro	14831	14832	14839
+D	15001	Cryo	15031	15032	15039
+D	25011	Cryo	0	0	0
+D	28011	Pyro	0	0	0
+D	40001	Hydro	10231	10232	10239
+D	40002	Dendro	0	0	0
+D	40003	Geo	0	0	0
+D	37011	Cryo	0	0	0
+D	38001	Cryo	730	0	0
+D	46011	Pyro	4631	4632	4639
+W	11101	1	Sword	Dull Blade
+W	11201	2	Sword	Silver Sword
+W	11301	3	Sword	Cool Steel
+W	11302	3	Sword	Harbinger of Dawn
+W	11303	3	Sword	Traveler's Handy Sword
+W	11304	3	Sword	Dark Iron Sword
+W	11305	3	Sword	Fillet Blade
+W	11306	3	Sword	Skyrider Sword
+W	11401	4	Sword	Favonius Sword
+W	11402	4	Sword	The Flute
+W	11403	4	Sword	Sacrificial Sword
+W	11404	4	Sword	Royal Longsword
+W	11405	4	Sword	Lion's Roar
+W	11406	4	Sword	Prototype Rancour
+W	11407	4	Sword	Iron Sting
+W	11408	4	Sword	Blackcliff Longsword
+W	11409	4	Sword	The Black Sword
+W	11410	4	Sword	The Alley Flash
+W	11412	4	Sword	Sword of Descension
+W	11413	4	Sword	Festering Desire
+W	11414	4	Sword	Amenoma Kageuchi
+W	11415	4	Sword	Cinnabar Spindle
+W	11416	4	Sword	Kagotsurube Isshin
+W	11417	4	Sword	Sapwood Blade
+W	11418	4	Sword	Xiphos' Moonlight
+W	11419	4	Sword	Prized Isshin Blade
+W	11420	4	Sword	Prized Isshin Blade
+W	11421	4	Sword	Prized Isshin Blade
+W	11422	4	Sword	Toukabou Shigure
+W	11424	4	Sword	Wolf-Fang
+W	11425	4	Sword	Finale of the Deep
+W	11426	4	Sword	Fleuve Cendre Ferryman
+W	11427	4	Sword	The Dockhand's Assistant
+W	11428	4	Sword	Sword of Narzissenkreuz
+W	11429	4	Sword	Sword of Narzissenkreuz
+W	11430	4	Sword	Sturdy Bone
+W	11431	4	Sword	Flute of Ezpitzal
+W	11432	4	Sword	Calamity of Eshu
+W	11433	4	Sword	Serenity's Call
+W	11434	4	Sword	Moonweaver's Dawn
+W	11435	4	Sword	Heretic's Molten Blade
+W	11436	4	Sword	Emberwell
+W	11437	4	Sword	New Bough
+W	11438	4	Sword	Silver Light
+W	11501	5	Sword	Aquila Favonia
+W	11502	5	Sword	Skyward Blade
+W	11503	5	Sword	Freedom-Sworn
+W	11504	5	Sword	Summit Shaper
+W	11505	5	Sword	Primordial Jade Cutter
+W	11506	5	Sword	Primordial Jade Cutter
+W	11507	5	Sword	One Side
+W	11509	5	Sword	Mistsplitter Reforged
+W	11510	5	Sword	Haran Geppaku Futsu
+W	11511	5	Sword	Key of Khaj-Nisut
+W	11512	5	Sword	Light of Foliar Incision
+W	11513	5	Sword	Splendor of Tranquil Waters
+W	11514	5	Sword	Uraku Misugiri
+W	11515	5	Sword	Absolution
+W	11516	5	Sword	Peak Patrol Song
+W	11517	5	Sword	Azurelight
+W	11518	5	Sword	Athame Artis
+W	11519	5	Sword	Lightbearing Moonshard
+W	11520	5	Sword	Whitelake Frostfeather
+W	11521	5	Sword	Exaiphanes Blade
+W	11522	5	Sword	Beyond the Chrysalis
+W	12101	1	Claymore	Waster Greatsword
+W	12201	2	Claymore	Old Merc's Pal
+W	12301	3	Claymore	Ferrous Shadow
+W	12302	3	Claymore	Bloodtainted Greatsword
+W	12303	3	Claymore	White Iron Greatsword
+W	12304	3	Claymore	Quartz
+W	12305	3	Claymore	Debate Club
+W	12306	3	Claymore	Skyrider Greatsword
+W	12401	4	Claymore	Favonius Greatsword
+W	12402	4	Claymore	The Bell
+W	12403	4	Claymore	Sacrificial Greatsword
+W	12404	4	Claymore	Royal Greatsword
+W	12405	4	Claymore	Rainslasher
+W	12406	4	Claymore	Prototype Archaic
+W	12407	4	Claymore	Whiteblind
+W	12408	4	Claymore	Blackcliff Slasher
+W	12409	4	Claymore	Serpent Spine
+W	12410	4	Claymore	Lithic Blade
+W	12411	4	Claymore	Snow-Tombed Starsilver
+W	12412	4	Claymore	Luxurious Sea-Lord
+W	12414	4	Claymore	Katsuragikiri Nagamasa
+W	12415	4	Claymore	Makhaira Aquamarine
+W	12416	4	Claymore	Akuoumaru
+W	12417	4	Claymore	Forest Regalia
+W	12418	4	Claymore	Mailed Flower
+W	12424	4	Claymore	Talking Stick
+W	12425	4	Claymore	Tidal Shadow
+W	12426	4	Claymore	"Ultimate Overlord's Mega Magic Sword"
+W	12427	4	Claymore	Portable Power Saw
+W	12430	4	Claymore	Fruitful Hook
+W	12431	4	Claymore	Earth Shaker
+W	12432	4	Claymore	Flame-Forged Insight
+W	12433	4	Claymore	Master Key
+W	12435	4	Claymore	Forged by the Golden Melody
+W	12436	4	Claymore	Blade of Atonement
+W	12501	5	Claymore	Skyward Pride
+W	12502	5	Claymore	Wolf's Gravestone
+W	12503	5	Claymore	Song of Broken Pines
+W	12504	5	Claymore	The Unforged
+W	12505	5	Claymore	Primordial Jade Greatsword
+W	12506	5	Claymore	The Other Side
+W	12510	5	Claymore	Redhorn Stonethresher
+W	12511	5	Claymore	Beacon of the Reed Sea
+W	12512	5	Claymore	Verdict
+W	12513	5	Claymore	Fang of the Mountain King
+W	12514	5	Claymore	A Thousand Blazing Suns
+W	12515	5	Claymore	Gest of the Mighty Wolf
+W	12516	5	Claymore	A Teaspoon of Transcendence
+W	13101	1	Polearm	Beginner's Protector
+W	13201	2	Polearm	Iron Point
+W	13301	3	Polearm	White Tassel
+W	13302	3	Polearm	Halberd
+W	13303	3	Polearm	Black Tassel
+W	13304	3	Polearm	The Flagstaff
+W	13401	4	Polearm	Dragon's Bane
+W	13402	4	Polearm	Prototype Starglitter
+W	13403	4	Polearm	Crescent Pike
+W	13404	4	Polearm	Blackcliff Pole
+W	13405	4	Polearm	Deathmatch
+W	13406	4	Polearm	Lithic Spear
+W	13407	4	Polearm	Favonius Lance
+W	13408	4	Polearm	Royal Spear
+W	13409	4	Polearm	Dragonspine Spear
+W	13414	4	Polearm	Kitain Cross Spear
+W	13415	4	Polearm	"The Catch"
+W	13416	4	Polearm	Wavebreaker's Fin
+W	13417	4	Polearm	Moonpiercer
+W	13419	4	Polearm	Missive Windspear
+W	13424	4	Polearm	Ballad of the Fjords
+W	13425	4	Polearm	Rightful Reward
+W	13426	4	Polearm	Dialogues of the Desert Sages
+W	13427	4	Polearm	Prospector's Drill
+W	13430	4	Polearm	Mountain-Bracing Bolt
+W	13431	4	Polearm	Footprint of the Rainbow
+W	13432	4	Polearm	Tamayuratei no Ohanashi
+W	13433	4	Polearm	Prospector's Shovel
+W	13434	4	Polearm	Sacrificer's Staff
+W	13435	4	Polearm	Frostbreath
+W	13436	4	Polearm	Song of the Vigil
+W	13501	5	Polearm	Staff of Homa
+W	13502	5	Polearm	Skyward Spine
+W	13504	5	Polearm	Vortex Vanquisher
+W	13505	5	Polearm	Primordial Jade Winged-Spear
+W	13506	5	Polearm	Deicide
+W	13507	5	Polearm	Calamity Queller
+W	13509	5	Polearm	Engulfing Lightning
+W	13511	5	Polearm	Staff of the Scarlet Sands
+W	13512	5	Polearm	Crimson Moon's Semblance
+W	13513	5	Polearm	Lumidouce Elegy
+W	13514	5	Polearm	Symphonist of Scents
+W	13515	5	Polearm	Fractured Halo
+W	13516	5	Polearm	Bloodsoaked Ruins
+W	13517	5	Polearm	Disaster and Remorse
+W	14101	1	Catalyst	Apprentice's Notes
+W	14201	2	Catalyst	Pocket Grimoire
+W	14301	3	Catalyst	Magic Guide
+W	14302	3	Catalyst	Thrilling Tales of Dragon Slayers
+W	14303	3	Catalyst	Otherworldly Story
+W	14304	3	Catalyst	Emerald Orb
+W	14305	3	Catalyst	Twin Nephrite
+W	14306	3	Catalyst	Amber Bead
+W	14401	4	Catalyst	Favonius Codex
+W	14402	4	Catalyst	The Widsith
+W	14403	4	Catalyst	Sacrificial Fragments
+W	14404	4	Catalyst	Royal Grimoire
+W	14405	4	Catalyst	Solar Pearl
+W	14406	4	Catalyst	Prototype Amber
+W	14407	4	Catalyst	Mappa Mare
+W	14408	4	Catalyst	Blackcliff Agate
+W	14409	4	Catalyst	Eye of Perception
+W	14410	4	Catalyst	Wine and Song
+W	14412	4	Catalyst	Frostbearer
+W	14413	4	Catalyst	Dodoco Tales
+W	14414	4	Catalyst	Hakushin Ring
+W	14415	4	Catalyst	Oathsworn Eye
+W	14416	4	Catalyst	Wandering Evenstar
+W	14417	4	Catalyst	Fruit of Fulfillment
+W	14424	4	Catalyst	Sacrificial Jade
+W	14425	4	Catalyst	Flowing Purity
+W	14426	4	Catalyst	Ballad of the Boundless Blue
+W	14427	4	Catalyst	Ash-Graven Drinking Horn
+W	14430	4	Catalyst	Waveriding Whirl
+W	14431	4	Catalyst	Ring of Yaxche
+W	14432	4	Catalyst	Etherlight Spindlelute
+W	14433	4	Catalyst	Blackmarrow Lantern
+W	14434	4	Catalyst	Dawning Frost
+W	14435	4	Catalyst	Clash of Kings
+W	14436	4	Catalyst	Echoes of the Heart
+W	14437	4	Catalyst	Winter's Heavy Heart
+W	14501	5	Catalyst	Skyward Atlas
+W	14502	5	Catalyst	Lost Prayer to the Sacred Winds
+W	14503	5	Catalyst	Lost Ballade
+W	14504	5	Catalyst	Memory of Dust
+W	14505	5	Catalyst	Jadefall's Splendor
+W	14506	5	Catalyst	Everlasting Moonglow
+W	14509	5	Catalyst	Kagura's Verity
+W	14511	5	Catalyst	A Thousand Floating Dreams
+W	14512	5	Catalyst	Tulaytullah's Remembrance
+W	14513	5	Catalyst	Cashflow Supervision
+W	14514	5	Catalyst	Tome of the Eternal Flow
+W	14515	5	Catalyst	Crane's Echoing Call
+W	14516	5	Catalyst	Surf's Up
+W	14517	5	Catalyst	Starcaller's Watch
+W	14518	5	Catalyst	Sunny Morning Sleep-In
+W	14519	5	Catalyst	Vivid Notions
+W	14520	5	Catalyst	Nightweaver's Looking Glass
+W	14521	5	Catalyst	Reliquary of Truth
+W	14522	5	Catalyst	Nocturne's Curtain Call
+W	14523	5	Catalyst	Angelos' Heptades
+W	14524	5	Catalyst	Hymn of the Maelstrom
+W	14525	5	Catalyst	Starsealed Edict
+W	15101	1	Bow	Hunter's Bow
+W	15201	2	Bow	Seasoned Hunter's Bow
+W	15301	3	Bow	Raven Bow
+W	15302	3	Bow	Sharpshooter's Oath
+W	15303	3	Bow	Recurve Bow
+W	15304	3	Bow	Slingshot
+W	15305	3	Bow	Messenger
+W	15306	3	Bow	Ebony Bow
+W	15401	4	Bow	Favonius Warbow
+W	15402	4	Bow	The Stringless
+W	15403	4	Bow	Sacrificial Bow
+W	15404	4	Bow	Royal Bow
+W	15405	4	Bow	Rust
+W	15406	4	Bow	Prototype Crescent
+W	15407	4	Bow	Compound Bow
+W	15408	4	Bow	Blackcliff Warbow
+W	15409	4	Bow	The Viridescent Hunt
+W	15410	4	Bow	Alley Hunter
+W	15411	4	Bow	Fading Twilight
+W	15412	4	Bow	Mitternachts Waltz
+W	15413	4	Bow	Windblume Ode
+W	15414	4	Bow	Hamayumi
+W	15415	4	Bow	Predator
+W	15416	4	Bow	Mouun's Moon
+W	15417	4	Bow	King's Squire
+W	15418	4	Bow	End of the Line
+W	15419	4	Bow	Ibis Piercer
+W	15424	4	Bow	Scion of the Blazing Sun
+W	15425	4	Bow	Song of Stillness
+W	15426	4	Bow	Cloudforged
+W	15427	4	Bow	Range Gauge
+W	15430	4	Bow	Flower-Wreathed Feathers
+W	15431	4	Bow	Chain Breaker
+W	15432	4	Bow	Sequence of Solitude
+W	15433	4	Bow	Snare Hook
+W	15434	4	Bow	Rainbow Serpent's Rain Bow
+W	15435	4	Bow	Jade Vista
+W	15436	4	Bow	Covenant of Frost and Snow
+W	15437	4	Bow	Breezeborne Refrain
+W	15501	5	Bow	Skyward Harp
+W	15502	5	Bow	Amos' Bow
+W	15503	5	Bow	Elegy for the End
+W	15504	5	Bow	Kunwu's Wyrmbane
+W	15505	5	Bow	Primordial Jade Vista
+W	15506	5	Bow	Mirror Breaker
+W	15507	5	Bow	Polar Star
+W	15508	5	Bow	Aqua Simulacra
+W	15509	5	Bow	Thundering Pulse
+W	15511	5	Bow	Hunter's Path
+W	15512	5	Bow	The First Great Magic
+W	15513	5	Bow	Silvershower Heartstrings
+W	15514	5	Bow	Astral Vulture's Crimson Plumage
+W	15515	5	Bow	The Daybreak Chronicles
+W	15516	5	Bow	Golden Frostbound Oath
+R	20002	1	Plume	0
+R	20004	1	Flower	0
+R	23334	1	Sands	0
+R	51110	1	Goblet	10001
+R	51111	1	Goblet	10001
+R	51112	1	Goblet	10001
+R	51113	1	Goblet	10001
+R	51114	1	Goblet	10001
+R	51120	1	Plume	10001
+R	51121	1	Plume	10001
+R	51122	1	Plume	10001
+R	51123	1	Plume	10001
+R	51124	1	Plume	10001
+R	51130	1	Circlet	10001
+R	51131	1	Circlet	10001
+R	51132	1	Circlet	10001
+R	51133	1	Circlet	10001
+R	51134	1	Circlet	10001
+R	51140	1	Flower	10001
+R	51141	1	Flower	10001
+R	51142	1	Flower	10001
+R	51143	1	Flower	10001
+R	51144	1	Flower	10001
+R	51150	1	Sands	10001
+R	51151	1	Sands	10001
+R	51152	1	Sands	10001
+R	51153	1	Sands	10001
+R	51154	1	Sands	10001
+R	51210	2	Goblet	10001
+R	51211	2	Goblet	10001
+R	51212	2	Goblet	10001
+R	51213	2	Goblet	10001
+R	51214	2	Goblet	10001
+R	51220	2	Plume	10001
+R	51221	2	Plume	10001
+R	51222	2	Plume	10001
+R	51223	2	Plume	10001
+R	51224	2	Plume	10001
+R	51230	2	Circlet	10001
+R	51231	2	Circlet	10001
+R	51232	2	Circlet	10001
+R	51233	2	Circlet	10001
+R	51234	2	Circlet	10001
+R	51240	2	Flower	10001
+R	51241	2	Flower	10001
+R	51242	2	Flower	10001
+R	51243	2	Flower	10001
+R	51244	2	Flower	10001
+R	51250	2	Sands	10001
+R	51251	2	Sands	10001
+R	51252	2	Sands	10001
+R	51253	2	Sands	10001
+R	51254	2	Sands	10001
+R	51310	3	Goblet	10001
+R	51311	3	Goblet	10001
+R	51312	3	Goblet	10001
+R	51313	3	Goblet	10001
+R	51314	3	Goblet	10001
+R	51320	3	Plume	10001
+R	51321	3	Plume	10001
+R	51322	3	Plume	10001
+R	51323	3	Plume	10001
+R	51324	3	Plume	10001
+R	51330	3	Circlet	10001
+R	51331	3	Circlet	10001
+R	51332	3	Circlet	10001
+R	51333	3	Circlet	10001
+R	51334	3	Circlet	10001
+R	51340	3	Flower	10001
+R	51341	3	Flower	10001
+R	51342	3	Flower	10001
+R	51343	3	Flower	10001
+R	51344	3	Flower	10001
+R	51350	3	Sands	10001
+R	51351	3	Sands	10001
+R	51352	3	Sands	10001
+R	51353	3	Sands	10001
+R	51354	3	Sands	10001
+R	51410	4	Goblet	10001
+R	51411	4	Goblet	10001
+R	51412	4	Goblet	10001
+R	51413	4	Goblet	10001
+R	51414	4	Goblet	10001
+R	51420	4	Plume	10001
+R	51421	4	Plume	10001
+R	51422	4	Plume	10001
+R	51423	4	Plume	10001
+R	51424	4	Plume	10001
+R	51430	4	Circlet	10001
+R	51431	4	Circlet	10001
+R	51432	4	Circlet	10001
+R	51433	4	Circlet	10001
+R	51434	4	Circlet	10001
+R	51440	4	Flower	10001
+R	51441	4	Flower	10001
+R	51442	4	Flower	10001
+R	51443	4	Flower	10001
+R	51444	4	Flower	10001
+R	51450	4	Sands	10001
+R	51451	4	Sands	10001
+R	51452	4	Sands	10001
+R	51453	4	Sands	10001
+R	51454	4	Sands	10001
+R	51510	5	Goblet	10001
+R	51511	5	Goblet	10001
+R	51512	5	Goblet	10001
+R	51513	5	Goblet	10001
+R	51514	5	Goblet	10001
+R	51520	5	Plume	10001
+R	51521	5	Plume	10001
+R	51522	5	Plume	10001
+R	51523	5	Plume	10001
+R	51524	5	Plume	10001
+R	51530	5	Circlet	10001
+R	51531	5	Circlet	10001
+R	51532	5	Circlet	10001
+R	51533	5	Circlet	10001
+R	51534	5	Circlet	10001
+R	51540	5	Flower	10001
+R	51541	5	Flower	10001
+R	51542	5	Flower	10001
+R	51543	5	Flower	10001
+R	51544	5	Flower	10001
+R	51550	5	Sands	10001
+R	51551	5	Sands	10001
+R	51552	5	Sands	10001
+R	51553	5	Sands	10001
+R	51554	5	Sands	10001
+R	52110	1	Goblet	10002
+R	52111	1	Goblet	10002
+R	52112	1	Goblet	10002
+R	52113	1	Goblet	10002
+R	52114	1	Goblet	10002
+R	52120	1	Plume	10002
+R	52121	1	Plume	10002
+R	52122	1	Plume	10002
+R	52123	1	Plume	10002
+R	52124	1	Plume	10002
+R	52130	1	Circlet	10002
+R	52131	1	Circlet	10002
+R	52132	1	Circlet	10002
+R	52133	1	Circlet	10002
+R	52134	1	Circlet	10002
+R	52140	1	Flower	10002
+R	52141	1	Flower	10002
+R	52142	1	Flower	10002
+R	52143	1	Flower	10002
+R	52144	1	Flower	10002
+R	52150	1	Sands	10002
+R	52151	1	Sands	10002
+R	52152	1	Sands	10002
+R	52153	1	Sands	10002
+R	52154	1	Sands	10002
+R	52210	2	Goblet	10002
+R	52211	2	Goblet	10002
+R	52212	2	Goblet	10002
+R	52213	2	Goblet	10002
+R	52214	2	Goblet	10002
+R	52220	2	Plume	10002
+R	52221	2	Plume	10002
+R	52222	2	Plume	10002
+R	52223	2	Plume	10002
+R	52224	2	Plume	10002
+R	52230	2	Circlet	10002
+R	52231	2	Circlet	10002
+R	52232	2	Circlet	10002
+R	52233	2	Circlet	10002
+R	52234	2	Circlet	10002
+R	52240	2	Flower	10002
+R	52241	2	Flower	10002
+R	52242	2	Flower	10002
+R	52243	2	Flower	10002
+R	52244	2	Flower	10002
+R	52250	2	Sands	10002
+R	52251	2	Sands	10002
+R	52252	2	Sands	10002
+R	52253	2	Sands	10002
+R	52254	2	Sands	10002
+R	52310	3	Goblet	10002
+R	52311	3	Goblet	10002
+R	52312	3	Goblet	10002
+R	52313	3	Goblet	10002
+R	52314	3	Goblet	10002
+R	52320	3	Plume	10002
+R	52321	3	Plume	10002
+R	52322	3	Plume	10002
+R	52323	3	Plume	10002
+R	52324	3	Plume	10002
+R	52330	3	Circlet	10002
+R	52331	3	Circlet	10002
+R	52332	3	Circlet	10002
+R	52333	3	Circlet	10002
+R	52334	3	Circlet	10002
+R	52340	3	Flower	10002
+R	52341	3	Flower	10002
+R	52342	3	Flower	10002
+R	52343	3	Flower	10002
+R	52344	3	Flower	10002
+R	52350	3	Sands	10002
+R	52351	3	Sands	10002
+R	52352	3	Sands	10002
+R	52353	3	Sands	10002
+R	52354	3	Sands	10002
+R	52410	4	Goblet	10002
+R	52411	4	Goblet	10002
+R	52412	4	Goblet	10002
+R	52413	4	Goblet	10002
+R	52414	4	Goblet	10002
+R	52420	4	Plume	10002
+R	52421	4	Plume	10002
+R	52422	4	Plume	10002
+R	52423	4	Plume	10002
+R	52424	4	Plume	10002
+R	52430	4	Circlet	10002
+R	52431	4	Circlet	10002
+R	52432	4	Circlet	10002
+R	52433	4	Circlet	10002
+R	52434	4	Circlet	10002
+R	52440	4	Flower	10002
+R	52441	4	Flower	10002
+R	52442	4	Flower	10002
+R	52443	4	Flower	10002
+R	52444	4	Flower	10002
+R	52450	4	Sands	10002
+R	52451	4	Sands	10002
+R	52452	4	Sands	10002
+R	52453	4	Sands	10002
+R	52454	4	Sands	10002
+R	52510	5	Goblet	10002
+R	52511	5	Goblet	10002
+R	52512	5	Goblet	10002
+R	52513	5	Goblet	10002
+R	52514	5	Goblet	10002
+R	52520	5	Plume	10002
+R	52521	5	Plume	10002
+R	52522	5	Plume	10002
+R	52523	5	Plume	10002
+R	52524	5	Plume	10002
+R	52530	5	Circlet	10002
+R	52531	5	Circlet	10002
+R	52532	5	Circlet	10002
+R	52533	5	Circlet	10002
+R	52534	5	Circlet	10002
+R	52540	5	Flower	10002
+R	52541	5	Flower	10002
+R	52542	5	Flower	10002
+R	52543	5	Flower	10002
+R	52544	5	Flower	10002
+R	52550	5	Sands	10002
+R	52551	5	Sands	10002
+R	52552	5	Sands	10002
+R	52553	5	Sands	10002
+R	52554	5	Sands	10002
+R	53110	1	Goblet	10003
+R	53111	1	Goblet	10003
+R	53112	1	Goblet	10003
+R	53113	1	Goblet	10003
+R	53114	1	Goblet	10003
+R	53120	1	Plume	10003
+R	53121	1	Plume	10003
+R	53122	1	Plume	10003
+R	53123	1	Plume	10003
+R	53124	1	Plume	10003
+R	53130	1	Circlet	10003
+R	53131	1	Circlet	10003
+R	53132	1	Circlet	10003
+R	53133	1	Circlet	10003
+R	53134	1	Circlet	10003
+R	53140	1	Flower	10003
+R	53141	1	Flower	10003
+R	53142	1	Flower	10003
+R	53143	1	Flower	10003
+R	53144	1	Flower	10003
+R	53150	1	Sands	10003
+R	53151	1	Sands	10003
+R	53152	1	Sands	10003
+R	53153	1	Sands	10003
+R	53154	1	Sands	10003
+R	53210	2	Goblet	10003
+R	53211	2	Goblet	10003
+R	53212	2	Goblet	10003
+R	53213	2	Goblet	10003
+R	53214	2	Goblet	10003
+R	53220	2	Plume	10003
+R	53221	2	Plume	10003
+R	53222	2	Plume	10003
+R	53223	2	Plume	10003
+R	53224	2	Plume	10003
+R	53230	2	Circlet	10003
+R	53231	2	Circlet	10003
+R	53232	2	Circlet	10003
+R	53233	2	Circlet	10003
+R	53234	2	Circlet	10003
+R	53240	2	Flower	10003
+R	53241	2	Flower	10003
+R	53242	2	Flower	10003
+R	53243	2	Flower	10003
+R	53244	2	Flower	10003
+R	53250	2	Sands	10003
+R	53251	2	Sands	10003
+R	53252	2	Sands	10003
+R	53253	2	Sands	10003
+R	53254	2	Sands	10003
+R	53310	3	Goblet	10003
+R	53311	3	Goblet	10003
+R	53312	3	Goblet	10003
+R	53313	3	Goblet	10003
+R	53314	3	Goblet	10003
+R	53320	3	Plume	10003
+R	53321	3	Plume	10003
+R	53322	3	Plume	10003
+R	53323	3	Plume	10003
+R	53324	3	Plume	10003
+R	53330	3	Circlet	10003
+R	53331	3	Circlet	10003
+R	53332	3	Circlet	10003
+R	53333	3	Circlet	10003
+R	53334	3	Circlet	10003
+R	53340	3	Flower	10003
+R	53341	3	Flower	10003
+R	53342	3	Flower	10003
+R	53343	3	Flower	10003
+R	53344	3	Flower	10003
+R	53350	3	Sands	10003
+R	53351	3	Sands	10003
+R	53352	3	Sands	10003
+R	53353	3	Sands	10003
+R	53354	3	Sands	10003
+R	53410	4	Goblet	10003
+R	53411	4	Goblet	10003
+R	53412	4	Goblet	10003
+R	53413	4	Goblet	10003
+R	53414	4	Goblet	10003
+R	53420	4	Plume	10003
+R	53421	4	Plume	10003
+R	53422	4	Plume	10003
+R	53423	4	Plume	10003
+R	53424	4	Plume	10003
+R	53430	4	Circlet	10003
+R	53431	4	Circlet	10003
+R	53432	4	Circlet	10003
+R	53433	4	Circlet	10003
+R	53434	4	Circlet	10003
+R	53440	4	Flower	10003
+R	53441	4	Flower	10003
+R	53442	4	Flower	10003
+R	53443	4	Flower	10003
+R	53444	4	Flower	10003
+R	53450	4	Sands	10003
+R	53451	4	Sands	10003
+R	53452	4	Sands	10003
+R	53453	4	Sands	10003
+R	53454	4	Sands	10003
+R	53510	5	Goblet	10003
+R	53511	5	Goblet	10003
+R	53512	5	Goblet	10003
+R	53513	5	Goblet	10003
+R	53514	5	Goblet	10003
+R	53520	5	Plume	10003
+R	53521	5	Plume	10003
+R	53522	5	Plume	10003
+R	53523	5	Plume	10003
+R	53524	5	Plume	10003
+R	53530	5	Circlet	10003
+R	53531	5	Circlet	10003
+R	53532	5	Circlet	10003
+R	53533	5	Circlet	10003
+R	53534	5	Circlet	10003
+R	53540	5	Flower	10003
+R	53541	5	Flower	10003
+R	53542	5	Flower	10003
+R	53543	5	Flower	10003
+R	53544	5	Flower	10003
+R	53550	5	Sands	10003
+R	53551	5	Sands	10003
+R	53552	5	Sands	10003
+R	53553	5	Sands	10003
+R	53554	5	Sands	10003
+R	54110	1	Goblet	10004
+R	54111	1	Goblet	10004
+R	54112	1	Goblet	10004
+R	54113	1	Goblet	10004
+R	54114	1	Goblet	10004
+R	54120	1	Plume	10004
+R	54121	1	Plume	10004
+R	54122	1	Plume	10004
+R	54123	1	Plume	10004
+R	54124	1	Plume	10004
+R	54130	1	Circlet	10004
+R	54131	1	Circlet	10004
+R	54132	1	Circlet	10004
+R	54133	1	Circlet	10004
+R	54134	1	Circlet	10004
+R	54140	1	Flower	10004
+R	54141	1	Flower	10004
+R	54142	1	Flower	10004
+R	54143	1	Flower	10004
+R	54144	1	Flower	10004
+R	54150	1	Sands	10004
+R	54151	1	Sands	10004
+R	54152	1	Sands	10004
+R	54153	1	Sands	10004
+R	54154	1	Sands	10004
+R	54210	2	Goblet	10004
+R	54211	2	Goblet	10004
+R	54212	2	Goblet	10004
+R	54213	2	Goblet	10004
+R	54214	2	Goblet	10004
+R	54220	2	Plume	10004
+R	54221	2	Plume	10004
+R	54222	2	Plume	10004
+R	54223	2	Plume	10004
+R	54224	2	Plume	10004
+R	54230	2	Circlet	10004
+R	54231	2	Circlet	10004
+R	54232	2	Circlet	10004
+R	54233	2	Circlet	10004
+R	54234	2	Circlet	10004
+R	54240	2	Flower	10004
+R	54241	2	Flower	10004
+R	54242	2	Flower	10004
+R	54243	2	Flower	10004
+R	54244	2	Flower	10004
+R	54250	2	Sands	10004
+R	54251	2	Sands	10004
+R	54252	2	Sands	10004
+R	54253	2	Sands	10004
+R	54254	2	Sands	10004
+R	54310	3	Goblet	10004
+R	54311	3	Goblet	10004
+R	54312	3	Goblet	10004
+R	54313	3	Goblet	10004
+R	54314	3	Goblet	10004
+R	54320	3	Plume	10004
+R	54321	3	Plume	10004
+R	54322	3	Plume	10004
+R	54323	3	Plume	10004
+R	54324	3	Plume	10004
+R	54330	3	Circlet	10004
+R	54331	3	Circlet	10004
+R	54332	3	Circlet	10004
+R	54333	3	Circlet	10004
+R	54334	3	Circlet	10004
+R	54340	3	Flower	10004
+R	54341	3	Flower	10004
+R	54342	3	Flower	10004
+R	54343	3	Flower	10004
+R	54344	3	Flower	10004
+R	54350	3	Sands	10004
+R	54351	3	Sands	10004
+R	54352	3	Sands	10004
+R	54353	3	Sands	10004
+R	54354	3	Sands	10004
+R	54410	4	Goblet	10004
+R	54411	4	Goblet	10004
+R	54412	4	Goblet	10004
+R	54413	4	Goblet	10004
+R	54414	4	Goblet	10004
+R	54420	4	Plume	10004
+R	54421	4	Plume	10004
+R	54422	4	Plume	10004
+R	54423	4	Plume	10004
+R	54424	4	Plume	10004
+R	54430	4	Circlet	10004
+R	54431	4	Circlet	10004
+R	54432	4	Circlet	10004
+R	54433	4	Circlet	10004
+R	54434	4	Circlet	10004
+R	54440	4	Flower	10004
+R	54441	4	Flower	10004
+R	54442	4	Flower	10004
+R	54443	4	Flower	10004
+R	54444	4	Flower	10004
+R	54450	4	Sands	10004
+R	54451	4	Sands	10004
+R	54452	4	Sands	10004
+R	54453	4	Sands	10004
+R	54454	4	Sands	10004
+R	54510	5	Goblet	10004
+R	54511	5	Goblet	10004
+R	54512	5	Goblet	10004
+R	54513	5	Goblet	10004
+R	54514	5	Goblet	10004
+R	54520	5	Plume	10004
+R	54521	5	Plume	10004
+R	54522	5	Plume	10004
+R	54523	5	Plume	10004
+R	54524	5	Plume	10004
+R	54530	5	Circlet	10004
+R	54531	5	Circlet	10004
+R	54532	5	Circlet	10004
+R	54533	5	Circlet	10004
+R	54534	5	Circlet	10004
+R	54540	5	Flower	10004
+R	54541	5	Flower	10004
+R	54542	5	Flower	10004
+R	54543	5	Flower	10004
+R	54544	5	Flower	10004
+R	54550	5	Sands	10004
+R	54551	5	Sands	10004
+R	54552	5	Sands	10004
+R	54553	5	Sands	10004
+R	54554	5	Sands	10004
+R	55110	1	Goblet	10005
+R	55111	1	Goblet	10005
+R	55112	1	Goblet	10005
+R	55113	1	Goblet	10005
+R	55114	1	Goblet	10005
+R	55120	1	Plume	10005
+R	55121	1	Plume	10005
+R	55122	1	Plume	10005
+R	55123	1	Plume	10005
+R	55124	1	Plume	10005
+R	55130	1	Circlet	10005
+R	55131	1	Circlet	10005
+R	55132	1	Circlet	10005
+R	55133	1	Circlet	10005
+R	55134	1	Circlet	10005
+R	55140	1	Flower	10005
+R	55141	1	Flower	10005
+R	55142	1	Flower	10005
+R	55143	1	Flower	10005
+R	55144	1	Flower	10005
+R	55150	1	Sands	10005
+R	55151	1	Sands	10005
+R	55152	1	Sands	10005
+R	55153	1	Sands	10005
+R	55154	1	Sands	10005
+R	55210	2	Goblet	10005
+R	55211	2	Goblet	10005
+R	55212	2	Goblet	10005
+R	55213	2	Goblet	10005
+R	55214	2	Goblet	10005
+R	55220	2	Plume	10005
+R	55221	2	Plume	10005
+R	55222	2	Plume	10005
+R	55223	2	Plume	10005
+R	55224	2	Plume	10005
+R	55230	2	Circlet	10005
+R	55231	2	Circlet	10005
+R	55232	2	Circlet	10005
+R	55233	2	Circlet	10005
+R	55234	2	Circlet	10005
+R	55240	2	Flower	10005
+R	55241	2	Flower	10005
+R	55242	2	Flower	10005
+R	55243	2	Flower	10005
+R	55244	2	Flower	10005
+R	55250	2	Sands	10005
+R	55251	2	Sands	10005
+R	55252	2	Sands	10005
+R	55253	2	Sands	10005
+R	55254	2	Sands	10005
+R	55310	3	Goblet	10005
+R	55311	3	Goblet	10005
+R	55312	3	Goblet	10005
+R	55313	3	Goblet	10005
+R	55314	3	Goblet	10005
+R	55320	3	Plume	10005
+R	55321	3	Plume	10005
+R	55322	3	Plume	10005
+R	55323	3	Plume	10005
+R	55324	3	Plume	10005
+R	55330	3	Circlet	10005
+R	55331	3	Circlet	10005
+R	55332	3	Circlet	10005
+R	55333	3	Circlet	10005
+R	55334	3	Circlet	10005
+R	55340	3	Flower	10005
+R	55341	3	Flower	10005
+R	55342	3	Flower	10005
+R	55343	3	Flower	10005
+R	55344	3	Flower	10005
+R	55350	3	Sands	10005
+R	55351	3	Sands	10005
+R	55352	3	Sands	10005
+R	55353	3	Sands	10005
+R	55354	3	Sands	10005
+R	55410	4	Goblet	10005
+R	55411	4	Goblet	10005
+R	55412	4	Goblet	10005
+R	55413	4	Goblet	10005
+R	55414	4	Goblet	10005
+R	55420	4	Plume	10005
+R	55421	4	Plume	10005
+R	55422	4	Plume	10005
+R	55423	4	Plume	10005
+R	55424	4	Plume	10005
+R	55430	4	Circlet	10005
+R	55431	4	Circlet	10005
+R	55432	4	Circlet	10005
+R	55433	4	Circlet	10005
+R	55434	4	Circlet	10005
+R	55440	4	Flower	10005
+R	55441	4	Flower	10005
+R	55442	4	Flower	10005
+R	55443	4	Flower	10005
+R	55444	4	Flower	10005
+R	55450	4	Sands	10005
+R	55451	4	Sands	10005
+R	55452	4	Sands	10005
+R	55453	4	Sands	10005
+R	55454	4	Sands	10005
+R	55510	5	Goblet	10005
+R	55511	5	Goblet	10005
+R	55512	5	Goblet	10005
+R	55513	5	Goblet	10005
+R	55514	5	Goblet	10005
+R	55520	5	Plume	10005
+R	55521	5	Plume	10005
+R	55522	5	Plume	10005
+R	55523	5	Plume	10005
+R	55524	5	Plume	10005
+R	55530	5	Circlet	10005
+R	55531	5	Circlet	10005
+R	55532	5	Circlet	10005
+R	55533	5	Circlet	10005
+R	55534	5	Circlet	10005
+R	55540	5	Flower	10005
+R	55541	5	Flower	10005
+R	55542	5	Flower	10005
+R	55543	5	Flower	10005
+R	55544	5	Flower	10005
+R	55550	5	Sands	10005
+R	55551	5	Sands	10005
+R	55552	5	Sands	10005
+R	55553	5	Sands	10005
+R	55554	5	Sands	10005
+R	56110	1	Goblet	10006
+R	56111	1	Goblet	10006
+R	56112	1	Goblet	10006
+R	56113	1	Goblet	10006
+R	56114	1	Goblet	10006
+R	56120	1	Plume	10006
+R	56121	1	Plume	10006
+R	56122	1	Plume	10006
+R	56123	1	Plume	10006
+R	56124	1	Plume	10006
+R	56130	1	Circlet	10006
+R	56131	1	Circlet	10006
+R	56132	1	Circlet	10006
+R	56133	1	Circlet	10006
+R	56134	1	Circlet	10006
+R	56140	1	Flower	10006
+R	56141	1	Flower	10006
+R	56142	1	Flower	10006
+R	56143	1	Flower	10006
+R	56144	1	Flower	10006
+R	56150	1	Sands	10006
+R	56151	1	Sands	10006
+R	56152	1	Sands	10006
+R	56153	1	Sands	10006
+R	56154	1	Sands	10006
+R	56210	2	Goblet	10006
+R	56211	2	Goblet	10006
+R	56212	2	Goblet	10006
+R	56213	2	Goblet	10006
+R	56214	2	Goblet	10006
+R	56220	2	Plume	10006
+R	56221	2	Plume	10006
+R	56222	2	Plume	10006
+R	56223	2	Plume	10006
+R	56224	2	Plume	10006
+R	56230	2	Circlet	10006
+R	56231	2	Circlet	10006
+R	56232	2	Circlet	10006
+R	56233	2	Circlet	10006
+R	56234	2	Circlet	10006
+R	56240	2	Flower	10006
+R	56241	2	Flower	10006
+R	56242	2	Flower	10006
+R	56243	2	Flower	10006
+R	56244	2	Flower	10006
+R	56250	2	Sands	10006
+R	56251	2	Sands	10006
+R	56252	2	Sands	10006
+R	56253	2	Sands	10006
+R	56254	2	Sands	10006
+R	56310	3	Goblet	10006
+R	56311	3	Goblet	10006
+R	56312	3	Goblet	10006
+R	56313	3	Goblet	10006
+R	56314	3	Goblet	10006
+R	56320	3	Plume	10006
+R	56321	3	Plume	10006
+R	56322	3	Plume	10006
+R	56323	3	Plume	10006
+R	56324	3	Plume	10006
+R	56330	3	Circlet	10006
+R	56331	3	Circlet	10006
+R	56332	3	Circlet	10006
+R	56333	3	Circlet	10006
+R	56334	3	Circlet	10006
+R	56340	3	Flower	10006
+R	56341	3	Flower	10006
+R	56342	3	Flower	10006
+R	56343	3	Flower	10006
+R	56344	3	Flower	10006
+R	56350	3	Sands	10006
+R	56351	3	Sands	10006
+R	56352	3	Sands	10006
+R	56353	3	Sands	10006
+R	56354	3	Sands	10006
+R	56410	4	Goblet	10006
+R	56411	4	Goblet	10006
+R	56412	4	Goblet	10006
+R	56413	4	Goblet	10006
+R	56414	4	Goblet	10006
+R	56420	4	Plume	10006
+R	56421	4	Plume	10006
+R	56422	4	Plume	10006
+R	56423	4	Plume	10006
+R	56424	4	Plume	10006
+R	56430	4	Circlet	10006
+R	56431	4	Circlet	10006
+R	56432	4	Circlet	10006
+R	56433	4	Circlet	10006
+R	56434	4	Circlet	10006
+R	56440	4	Flower	10006
+R	56441	4	Flower	10006
+R	56442	4	Flower	10006
+R	56443	4	Flower	10006
+R	56444	4	Flower	10006
+R	56450	4	Sands	10006
+R	56451	4	Sands	10006
+R	56452	4	Sands	10006
+R	56453	4	Sands	10006
+R	56454	4	Sands	10006
+R	56510	5	Goblet	10006
+R	56511	5	Goblet	10006
+R	56512	5	Goblet	10006
+R	56513	5	Goblet	10006
+R	56514	5	Goblet	10006
+R	56520	5	Plume	10006
+R	56521	5	Plume	10006
+R	56522	5	Plume	10006
+R	56523	5	Plume	10006
+R	56524	5	Plume	10006
+R	56530	5	Circlet	10006
+R	56531	5	Circlet	10006
+R	56532	5	Circlet	10006
+R	56533	5	Circlet	10006
+R	56534	5	Circlet	10006
+R	56540	5	Flower	10006
+R	56541	5	Flower	10006
+R	56542	5	Flower	10006
+R	56543	5	Flower	10006
+R	56544	5	Flower	10006
+R	56550	5	Sands	10006
+R	56551	5	Sands	10006
+R	56552	5	Sands	10006
+R	56553	5	Sands	10006
+R	56554	5	Sands	10006
+R	57110	1	Goblet	10007
+R	57111	1	Goblet	10007
+R	57112	1	Goblet	10007
+R	57113	1	Goblet	10007
+R	57114	1	Goblet	10007
+R	57120	1	Plume	10007
+R	57121	1	Plume	10007
+R	57122	1	Plume	10007
+R	57123	1	Plume	10007
+R	57124	1	Plume	10007
+R	57130	1	Circlet	10007
+R	57131	1	Circlet	10007
+R	57132	1	Circlet	10007
+R	57133	1	Circlet	10007
+R	57134	1	Circlet	10007
+R	57140	1	Flower	10007
+R	57141	1	Flower	10007
+R	57142	1	Flower	10007
+R	57143	1	Flower	10007
+R	57144	1	Flower	10007
+R	57150	1	Sands	10007
+R	57151	1	Sands	10007
+R	57152	1	Sands	10007
+R	57153	1	Sands	10007
+R	57154	1	Sands	10007
+R	57210	2	Goblet	10007
+R	57211	2	Goblet	10007
+R	57212	2	Goblet	10007
+R	57213	2	Goblet	10007
+R	57214	2	Goblet	10007
+R	57220	2	Plume	10007
+R	57221	2	Plume	10007
+R	57222	2	Plume	10007
+R	57223	2	Plume	10007
+R	57224	2	Plume	10007
+R	57230	2	Circlet	10007
+R	57231	2	Circlet	10007
+R	57232	2	Circlet	10007
+R	57233	2	Circlet	10007
+R	57234	2	Circlet	10007
+R	57240	2	Flower	10007
+R	57241	2	Flower	10007
+R	57242	2	Flower	10007
+R	57243	2	Flower	10007
+R	57244	2	Flower	10007
+R	57250	2	Sands	10007
+R	57251	2	Sands	10007
+R	57252	2	Sands	10007
+R	57253	2	Sands	10007
+R	57254	2	Sands	10007
+R	57310	3	Goblet	10007
+R	57311	3	Goblet	10007
+R	57312	3	Goblet	10007
+R	57313	3	Goblet	10007
+R	57314	3	Goblet	10007
+R	57320	3	Plume	10007
+R	57321	3	Plume	10007
+R	57322	3	Plume	10007
+R	57323	3	Plume	10007
+R	57324	3	Plume	10007
+R	57330	3	Circlet	10007
+R	57331	3	Circlet	10007
+R	57332	3	Circlet	10007
+R	57333	3	Circlet	10007
+R	57334	3	Circlet	10007
+R	57340	3	Flower	10007
+R	57341	3	Flower	10007
+R	57342	3	Flower	10007
+R	57343	3	Flower	10007
+R	57344	3	Flower	10007
+R	57350	3	Sands	10007
+R	57351	3	Sands	10007
+R	57352	3	Sands	10007
+R	57353	3	Sands	10007
+R	57354	3	Sands	10007
+R	57410	4	Goblet	10007
+R	57411	4	Goblet	10007
+R	57412	4	Goblet	10007
+R	57413	4	Goblet	10007
+R	57414	4	Goblet	10007
+R	57420	4	Plume	10007
+R	57421	4	Plume	10007
+R	57422	4	Plume	10007
+R	57423	4	Plume	10007
+R	57424	4	Plume	10007
+R	57430	4	Circlet	10007
+R	57431	4	Circlet	10007
+R	57432	4	Circlet	10007
+R	57433	4	Circlet	10007
+R	57434	4	Circlet	10007
+R	57440	4	Flower	10007
+R	57441	4	Flower	10007
+R	57442	4	Flower	10007
+R	57443	4	Flower	10007
+R	57444	4	Flower	10007
+R	57450	4	Sands	10007
+R	57451	4	Sands	10007
+R	57452	4	Sands	10007
+R	57453	4	Sands	10007
+R	57454	4	Sands	10007
+R	57510	5	Goblet	10007
+R	57511	5	Goblet	10007
+R	57512	5	Goblet	10007
+R	57513	5	Goblet	10007
+R	57514	5	Goblet	10007
+R	57520	5	Plume	10007
+R	57521	5	Plume	10007
+R	57522	5	Plume	10007
+R	57523	5	Plume	10007
+R	57524	5	Plume	10007
+R	57530	5	Circlet	10007
+R	57531	5	Circlet	10007
+R	57532	5	Circlet	10007
+R	57533	5	Circlet	10007
+R	57534	5	Circlet	10007
+R	57540	5	Flower	10007
+R	57541	5	Flower	10007
+R	57542	5	Flower	10007
+R	57543	5	Flower	10007
+R	57544	5	Flower	10007
+R	57550	5	Sands	10007
+R	57551	5	Sands	10007
+R	57552	5	Sands	10007
+R	57553	5	Sands	10007
+R	57554	5	Sands	10007
+R	58210	2	Goblet	10008
+R	58211	2	Goblet	10008
+R	58212	2	Goblet	10008
+R	58213	2	Goblet	10008
+R	58214	2	Goblet	10008
+R	58220	2	Plume	10008
+R	58221	2	Plume	10008
+R	58222	2	Plume	10008
+R	58223	2	Plume	10008
+R	58224	2	Plume	10008
+R	58230	2	Circlet	10008
+R	58231	2	Circlet	10008
+R	58232	2	Circlet	10008
+R	58233	2	Circlet	10008
+R	58234	2	Circlet	10008
+R	58240	2	Flower	10008
+R	58241	2	Flower	10008
+R	58242	2	Flower	10008
+R	58243	2	Flower	10008
+R	58244	2	Flower	10008
+R	58250	2	Sands	10008
+R	58251	2	Sands	10008
+R	58252	2	Sands	10008
+R	58253	2	Sands	10008
+R	58254	2	Sands	10008
+R	58310	3	Goblet	10008
+R	58311	3	Goblet	10008
+R	58312	3	Goblet	10008
+R	58313	3	Goblet	10008
+R	58314	3	Goblet	10008
+R	58320	3	Plume	10008
+R	58321	3	Plume	10008
+R	58322	3	Plume	10008
+R	58323	3	Plume	10008
+R	58324	3	Plume	10008
+R	58330	3	Circlet	10008
+R	58331	3	Circlet	10008
+R	58332	3	Circlet	10008
+R	58333	3	Circlet	10008
+R	58334	3	Circlet	10008
+R	58340	3	Flower	10008
+R	58341	3	Flower	10008
+R	58342	3	Flower	10008
+R	58343	3	Flower	10008
+R	58344	3	Flower	10008
+R	58350	3	Sands	10008
+R	58351	3	Sands	10008
+R	58352	3	Sands	10008
+R	58353	3	Sands	10008
+R	58354	3	Sands	10008
+R	58410	4	Goblet	10008
+R	58411	4	Goblet	10008
+R	58412	4	Goblet	10008
+R	58413	4	Goblet	10008
+R	58414	4	Goblet	10008
+R	58420	4	Plume	10008
+R	58421	4	Plume	10008
+R	58422	4	Plume	10008
+R	58423	4	Plume	10008
+R	58424	4	Plume	10008
+R	58430	4	Circlet	10008
+R	58431	4	Circlet	10008
+R	58432	4	Circlet	10008
+R	58433	4	Circlet	10008
+R	58434	4	Circlet	10008
+R	58440	4	Flower	10008
+R	58441	4	Flower	10008
+R	58442	4	Flower	10008
+R	58443	4	Flower	10008
+R	58444	4	Flower	10008
+R	58450	4	Sands	10008
+R	58451	4	Sands	10008
+R	58452	4	Sands	10008
+R	58453	4	Sands	10008
+R	58454	4	Sands	10008
+R	58510	5	Goblet	10008
+R	58511	5	Goblet	10008
+R	58512	5	Goblet	10008
+R	58513	5	Goblet	10008
+R	58514	5	Goblet	10008
+R	58520	5	Plume	10008
+R	58521	5	Plume	10008
+R	58522	5	Plume	10008
+R	58523	5	Plume	10008
+R	58524	5	Plume	10008
+R	58530	5	Circlet	10008
+R	58531	5	Circlet	10008
+R	58532	5	Circlet	10008
+R	58533	5	Circlet	10008
+R	58534	5	Circlet	10008
+R	58540	5	Flower	10008
+R	58541	5	Flower	10008
+R	58542	5	Flower	10008
+R	58543	5	Flower	10008
+R	58544	5	Flower	10008
+R	58550	5	Sands	10008
+R	58551	5	Sands	10008
+R	58552	5	Sands	10008
+R	58553	5	Sands	10008
+R	58554	5	Sands	10008
+R	59110	1	Goblet	10009
+R	59111	1	Goblet	10009
+R	59112	1	Goblet	10009
+R	59113	1	Goblet	10009
+R	59114	1	Goblet	10009
+R	59120	1	Plume	10009
+R	59121	1	Plume	10009
+R	59122	1	Plume	10009
+R	59123	1	Plume	10009
+R	59124	1	Plume	10009
+R	59130	1	Circlet	10009
+R	59131	1	Circlet	10009
+R	59132	1	Circlet	10009
+R	59133	1	Circlet	10009
+R	59134	1	Circlet	10009
+R	59140	1	Flower	10009
+R	59141	1	Flower	10009
+R	59142	1	Flower	10009
+R	59143	1	Flower	10009
+R	59144	1	Flower	10009
+R	59150	1	Sands	10009
+R	59151	1	Sands	10009
+R	59152	1	Sands	10009
+R	59153	1	Sands	10009
+R	59154	1	Sands	10009
+R	59210	2	Goblet	10009
+R	59211	2	Goblet	10009
+R	59212	2	Goblet	10009
+R	59213	2	Goblet	10009
+R	59214	2	Goblet	10009
+R	59220	2	Plume	10009
+R	59221	2	Plume	10009
+R	59222	2	Plume	10009
+R	59223	2	Plume	10009
+R	59224	2	Plume	10009
+R	59230	2	Circlet	10009
+R	59231	2	Circlet	10009
+R	59232	2	Circlet	10009
+R	59233	2	Circlet	10009
+R	59234	2	Circlet	10009
+R	59240	2	Flower	10009
+R	59241	2	Flower	10009
+R	59242	2	Flower	10009
+R	59243	2	Flower	10009
+R	59244	2	Flower	10009
+R	59250	2	Sands	10009
+R	59251	2	Sands	10009
+R	59252	2	Sands	10009
+R	59253	2	Sands	10009
+R	59254	2	Sands	10009
+R	59310	3	Goblet	10009
+R	59311	3	Goblet	10009
+R	59312	3	Goblet	10009
+R	59313	3	Goblet	10009
+R	59314	3	Goblet	10009
+R	59320	3	Plume	10009
+R	59321	3	Plume	10009
+R	59322	3	Plume	10009
+R	59323	3	Plume	10009
+R	59324	3	Plume	10009
+R	59330	3	Circlet	10009
+R	59331	3	Circlet	10009
+R	59332	3	Circlet	10009
+R	59333	3	Circlet	10009
+R	59334	3	Circlet	10009
+R	59340	3	Flower	10009
+R	59341	3	Flower	10009
+R	59342	3	Flower	10009
+R	59343	3	Flower	10009
+R	59344	3	Flower	10009
+R	59350	3	Sands	10009
+R	59351	3	Sands	10009
+R	59352	3	Sands	10009
+R	59353	3	Sands	10009
+R	59354	3	Sands	10009
+R	59410	4	Goblet	10009
+R	59411	4	Goblet	10009
+R	59412	4	Goblet	10009
+R	59413	4	Goblet	10009
+R	59414	4	Goblet	10009
+R	59420	4	Plume	10009
+R	59421	4	Plume	10009
+R	59422	4	Plume	10009
+R	59423	4	Plume	10009
+R	59424	4	Plume	10009
+R	59430	4	Circlet	10009
+R	59431	4	Circlet	10009
+R	59432	4	Circlet	10009
+R	59433	4	Circlet	10009
+R	59434	4	Circlet	10009
+R	59440	4	Flower	10009
+R	59441	4	Flower	10009
+R	59442	4	Flower	10009
+R	59443	4	Flower	10009
+R	59444	4	Flower	10009
+R	59450	4	Sands	10009
+R	59451	4	Sands	10009
+R	59452	4	Sands	10009
+R	59453	4	Sands	10009
+R	59454	4	Sands	10009
+R	59510	5	Goblet	10009
+R	59511	5	Goblet	10009
+R	59512	5	Goblet	10009
+R	59513	5	Goblet	10009
+R	59514	5	Goblet	10009
+R	59520	5	Plume	10009
+R	59521	5	Plume	10009
+R	59522	5	Plume	10009
+R	59523	5	Plume	10009
+R	59524	5	Plume	10009
+R	59530	5	Circlet	10009
+R	59531	5	Circlet	10009
+R	59532	5	Circlet	10009
+R	59533	5	Circlet	10009
+R	59534	5	Circlet	10009
+R	59540	5	Flower	10009
+R	59541	5	Flower	10009
+R	59542	5	Flower	10009
+R	59543	5	Flower	10009
+R	59544	5	Flower	10009
+R	59550	5	Sands	10009
+R	59551	5	Sands	10009
+R	59552	5	Sands	10009
+R	59553	5	Sands	10009
+R	59554	5	Sands	10009
+R	60110	1	Goblet	10010
+R	60111	1	Goblet	10010
+R	60112	1	Goblet	10010
+R	60113	1	Goblet	10010
+R	60114	1	Goblet	10010
+R	60120	1	Plume	10010
+R	60121	1	Plume	10010
+R	60122	1	Plume	10010
+R	60123	1	Plume	10010
+R	60124	1	Plume	10010
+R	60130	1	Circlet	10010
+R	60131	1	Circlet	10010
+R	60132	1	Circlet	10010
+R	60133	1	Circlet	10010
+R	60134	1	Circlet	10010
+R	60140	1	Flower	10010
+R	60141	1	Flower	10010
+R	60142	1	Flower	10010
+R	60143	1	Flower	10010
+R	60144	1	Flower	10010
+R	60150	1	Sands	10010
+R	60151	1	Sands	10010
+R	60152	1	Sands	10010
+R	60153	1	Sands	10010
+R	60154	1	Sands	10010
+R	60210	2	Goblet	10010
+R	60211	2	Goblet	10010
+R	60212	2	Goblet	10010
+R	60213	2	Goblet	10010
+R	60214	2	Goblet	10010
+R	60220	2	Plume	10010
+R	60221	2	Plume	10010
+R	60222	2	Plume	10010
+R	60223	2	Plume	10010
+R	60224	2	Plume	10010
+R	60230	2	Circlet	10010
+R	60231	2	Circlet	10010
+R	60232	2	Circlet	10010
+R	60233	2	Circlet	10010
+R	60234	2	Circlet	10010
+R	60240	2	Flower	10010
+R	60241	2	Flower	10010
+R	60242	2	Flower	10010
+R	60243	2	Flower	10010
+R	60244	2	Flower	10010
+R	60250	2	Sands	10010
+R	60251	2	Sands	10010
+R	60252	2	Sands	10010
+R	60253	2	Sands	10010
+R	60254	2	Sands	10010
+R	60310	3	Goblet	10010
+R	60311	3	Goblet	10010
+R	60312	3	Goblet	10010
+R	60313	3	Goblet	10010
+R	60314	3	Goblet	10010
+R	60320	3	Plume	10010
+R	60321	3	Plume	10010
+R	60322	3	Plume	10010
+R	60323	3	Plume	10010
+R	60324	3	Plume	10010
+R	60330	3	Circlet	10010
+R	60331	3	Circlet	10010
+R	60332	3	Circlet	10010
+R	60333	3	Circlet	10010
+R	60334	3	Circlet	10010
+R	60340	3	Flower	10010
+R	60341	3	Flower	10010
+R	60342	3	Flower	10010
+R	60343	3	Flower	10010
+R	60344	3	Flower	10010
+R	60350	3	Sands	10010
+R	60351	3	Sands	10010
+R	60352	3	Sands	10010
+R	60353	3	Sands	10010
+R	60354	3	Sands	10010
+R	60410	4	Goblet	10010
+R	60411	4	Goblet	10010
+R	60412	4	Goblet	10010
+R	60413	4	Goblet	10010
+R	60414	4	Goblet	10010
+R	60420	4	Plume	10010
+R	60421	4	Plume	10010
+R	60422	4	Plume	10010
+R	60423	4	Plume	10010
+R	60424	4	Plume	10010
+R	60430	4	Circlet	10010
+R	60431	4	Circlet	10010
+R	60432	4	Circlet	10010
+R	60433	4	Circlet	10010
+R	60434	4	Circlet	10010
+R	60440	4	Flower	10010
+R	60441	4	Flower	10010
+R	60442	4	Flower	10010
+R	60443	4	Flower	10010
+R	60444	4	Flower	10010
+R	60450	4	Sands	10010
+R	60451	4	Sands	10010
+R	60452	4	Sands	10010
+R	60453	4	Sands	10010
+R	60454	4	Sands	10010
+R	61110	1	Goblet	10011
+R	61111	1	Goblet	10011
+R	61112	1	Goblet	10011
+R	61113	1	Goblet	10011
+R	61114	1	Goblet	10011
+R	61120	1	Plume	10011
+R	61121	1	Plume	10011
+R	61122	1	Plume	10011
+R	61123	1	Plume	10011
+R	61124	1	Plume	10011
+R	61130	1	Circlet	10011
+R	61131	1	Circlet	10011
+R	61132	1	Circlet	10011
+R	61133	1	Circlet	10011
+R	61134	1	Circlet	10011
+R	61140	1	Flower	10011
+R	61141	1	Flower	10011
+R	61142	1	Flower	10011
+R	61143	1	Flower	10011
+R	61144	1	Flower	10011
+R	61150	1	Sands	10011
+R	61151	1	Sands	10011
+R	61152	1	Sands	10011
+R	61153	1	Sands	10011
+R	61154	1	Sands	10011
+R	61210	2	Goblet	10011
+R	61211	2	Goblet	10011
+R	61212	2	Goblet	10011
+R	61213	2	Goblet	10011
+R	61214	2	Goblet	10011
+R	61220	2	Plume	10011
+R	61221	2	Plume	10011
+R	61222	2	Plume	10011
+R	61223	2	Plume	10011
+R	61224	2	Plume	10011
+R	61230	2	Circlet	10011
+R	61231	2	Circlet	10011
+R	61232	2	Circlet	10011
+R	61233	2	Circlet	10011
+R	61234	2	Circlet	10011
+R	61240	2	Flower	10011
+R	61241	2	Flower	10011
+R	61242	2	Flower	10011
+R	61243	2	Flower	10011
+R	61244	2	Flower	10011
+R	61250	2	Sands	10011
+R	61251	2	Sands	10011
+R	61252	2	Sands	10011
+R	61253	2	Sands	10011
+R	61254	2	Sands	10011
+R	61310	3	Goblet	10011
+R	61311	3	Goblet	10011
+R	61312	3	Goblet	10011
+R	61313	3	Goblet	10011
+R	61314	3	Goblet	10011
+R	61320	3	Plume	10011
+R	61321	3	Plume	10011
+R	61322	3	Plume	10011
+R	61323	3	Plume	10011
+R	61324	3	Plume	10011
+R	61330	3	Circlet	10011
+R	61331	3	Circlet	10011
+R	61332	3	Circlet	10011
+R	61333	3	Circlet	10011
+R	61334	3	Circlet	10011
+R	61340	3	Flower	10011
+R	61341	3	Flower	10011
+R	61342	3	Flower	10011
+R	61343	3	Flower	10011
+R	61344	3	Flower	10011
+R	61350	3	Sands	10011
+R	61351	3	Sands	10011
+R	61352	3	Sands	10011
+R	61353	3	Sands	10011
+R	61354	3	Sands	10011
+R	61410	4	Goblet	10011
+R	61411	4	Goblet	10011
+R	61412	4	Goblet	10011
+R	61413	4	Goblet	10011
+R	61414	4	Goblet	10011
+R	61420	4	Plume	10011
+R	61421	4	Plume	10011
+R	61422	4	Plume	10011
+R	61423	4	Plume	10011
+R	61424	4	Plume	10011
+R	61430	4	Circlet	10011
+R	61431	4	Circlet	10011
+R	61432	4	Circlet	10011
+R	61433	4	Circlet	10011
+R	61434	4	Circlet	10011
+R	61440	4	Flower	10011
+R	61441	4	Flower	10011
+R	61442	4	Flower	10011
+R	61443	4	Flower	10011
+R	61444	4	Flower	10011
+R	61450	4	Sands	10011
+R	61451	4	Sands	10011
+R	61452	4	Sands	10011
+R	61453	4	Sands	10011
+R	61454	4	Sands	10011
+R	62110	1	Goblet	10012
+R	62111	1	Goblet	10012
+R	62112	1	Goblet	10012
+R	62113	1	Goblet	10012
+R	62114	1	Goblet	10012
+R	62120	1	Plume	10012
+R	62121	1	Plume	10012
+R	62122	1	Plume	10012
+R	62123	1	Plume	10012
+R	62124	1	Plume	10012
+R	62130	1	Circlet	10012
+R	62131	1	Circlet	10012
+R	62132	1	Circlet	10012
+R	62133	1	Circlet	10012
+R	62134	1	Circlet	10012
+R	62140	1	Flower	10012
+R	62141	1	Flower	10012
+R	62142	1	Flower	10012
+R	62143	1	Flower	10012
+R	62144	1	Flower	10012
+R	62150	1	Sands	10012
+R	62151	1	Sands	10012
+R	62152	1	Sands	10012
+R	62153	1	Sands	10012
+R	62154	1	Sands	10012
+R	62210	2	Goblet	10012
+R	62211	2	Goblet	10012
+R	62212	2	Goblet	10012
+R	62213	2	Goblet	10012
+R	62214	2	Goblet	10012
+R	62220	2	Plume	10012
+R	62221	2	Plume	10012
+R	62222	2	Plume	10012
+R	62223	2	Plume	10012
+R	62224	2	Plume	10012
+R	62230	2	Circlet	10012
+R	62231	2	Circlet	10012
+R	62232	2	Circlet	10012
+R	62233	2	Circlet	10012
+R	62234	2	Circlet	10012
+R	62240	2	Flower	10012
+R	62241	2	Flower	10012
+R	62242	2	Flower	10012
+R	62243	2	Flower	10012
+R	62244	2	Flower	10012
+R	62250	2	Sands	10012
+R	62251	2	Sands	10012
+R	62252	2	Sands	10012
+R	62253	2	Sands	10012
+R	62254	2	Sands	10012
+R	62310	3	Goblet	10012
+R	62311	3	Goblet	10012
+R	62312	3	Goblet	10012
+R	62313	3	Goblet	10012
+R	62314	3	Goblet	10012
+R	62320	3	Plume	10012
+R	62321	3	Plume	10012
+R	62322	3	Plume	10012
+R	62323	3	Plume	10012
+R	62324	3	Plume	10012
+R	62330	3	Circlet	10012
+R	62331	3	Circlet	10012
+R	62332	3	Circlet	10012
+R	62333	3	Circlet	10012
+R	62334	3	Circlet	10012
+R	62340	3	Flower	10012
+R	62341	3	Flower	10012
+R	62342	3	Flower	10012
+R	62343	3	Flower	10012
+R	62344	3	Flower	10012
+R	62350	3	Sands	10012
+R	62351	3	Sands	10012
+R	62352	3	Sands	10012
+R	62353	3	Sands	10012
+R	62354	3	Sands	10012
+R	62410	4	Goblet	10012
+R	62411	4	Goblet	10012
+R	62412	4	Goblet	10012
+R	62413	4	Goblet	10012
+R	62414	4	Goblet	10012
+R	62420	4	Plume	10012
+R	62421	4	Plume	10012
+R	62422	4	Plume	10012
+R	62423	4	Plume	10012
+R	62424	4	Plume	10012
+R	62430	4	Circlet	10012
+R	62431	4	Circlet	10012
+R	62432	4	Circlet	10012
+R	62433	4	Circlet	10012
+R	62434	4	Circlet	10012
+R	62440	4	Flower	10012
+R	62441	4	Flower	10012
+R	62442	4	Flower	10012
+R	62443	4	Flower	10012
+R	62444	4	Flower	10012
+R	62450	4	Sands	10012
+R	62451	4	Sands	10012
+R	62452	4	Sands	10012
+R	62453	4	Sands	10012
+R	62454	4	Sands	10012
+R	62510	5	Goblet	10012
+R	62511	5	Goblet	10012
+R	62512	5	Goblet	10012
+R	62513	5	Goblet	10012
+R	62514	5	Goblet	10012
+R	62520	5	Plume	10012
+R	62521	5	Plume	10012
+R	62522	5	Plume	10012
+R	62523	5	Plume	10012
+R	62524	5	Plume	10012
+R	62530	5	Circlet	10012
+R	62531	5	Circlet	10012
+R	62532	5	Circlet	10012
+R	62533	5	Circlet	10012
+R	62534	5	Circlet	10012
+R	62540	5	Flower	10012
+R	62541	5	Flower	10012
+R	62542	5	Flower	10012
+R	62543	5	Flower	10012
+R	62544	5	Flower	10012
+R	62550	5	Sands	10012
+R	62551	5	Sands	10012
+R	62552	5	Sands	10012
+R	62553	5	Sands	10012
+R	62554	5	Sands	10012
+R	63110	1	Goblet	10013
+R	63111	1	Goblet	10013
+R	63112	1	Goblet	10013
+R	63113	1	Goblet	10013
+R	63114	1	Goblet	10013
+R	63120	1	Plume	10013
+R	63121	1	Plume	10013
+R	63122	1	Plume	10013
+R	63123	1	Plume	10013
+R	63124	1	Plume	10013
+R	63130	1	Circlet	10013
+R	63131	1	Circlet	10013
+R	63132	1	Circlet	10013
+R	63133	1	Circlet	10013
+R	63134	1	Circlet	10013
+R	63140	1	Flower	10013
+R	63141	1	Flower	10013
+R	63142	1	Flower	10013
+R	63143	1	Flower	10013
+R	63144	1	Flower	10013
+R	63150	1	Sands	10013
+R	63151	1	Sands	10013
+R	63152	1	Sands	10013
+R	63153	1	Sands	10013
+R	63154	1	Sands	10013
+R	63210	2	Goblet	10013
+R	63211	2	Goblet	10013
+R	63212	2	Goblet	10013
+R	63213	2	Goblet	10013
+R	63214	2	Goblet	10013
+R	63220	2	Plume	10013
+R	63221	2	Plume	10013
+R	63222	2	Plume	10013
+R	63223	2	Plume	10013
+R	63224	2	Plume	10013
+R	63230	2	Circlet	10013
+R	63231	2	Circlet	10013
+R	63232	2	Circlet	10013
+R	63233	2	Circlet	10013
+R	63234	2	Circlet	10013
+R	63240	2	Flower	10013
+R	63241	2	Flower	10013
+R	63242	2	Flower	10013
+R	63243	2	Flower	10013
+R	63244	2	Flower	10013
+R	63250	2	Sands	10013
+R	63251	2	Sands	10013
+R	63252	2	Sands	10013
+R	63253	2	Sands	10013
+R	63254	2	Sands	10013
+R	63310	3	Goblet	10013
+R	63311	3	Goblet	10013
+R	63312	3	Goblet	10013
+R	63313	3	Goblet	10013
+R	63314	3	Goblet	10013
+R	63320	3	Plume	10013
+R	63321	3	Plume	10013
+R	63322	3	Plume	10013
+R	63323	3	Plume	10013
+R	63324	3	Plume	10013
+R	63330	3	Circlet	10013
+R	63331	3	Circlet	10013
+R	63332	3	Circlet	10013
+R	63333	3	Circlet	10013
+R	63334	3	Circlet	10013
+R	63340	3	Flower	10013
+R	63341	3	Flower	10013
+R	63342	3	Flower	10013
+R	63343	3	Flower	10013
+R	63344	3	Flower	10013
+R	63350	3	Sands	10013
+R	63351	3	Sands	10013
+R	63352	3	Sands	10013
+R	63353	3	Sands	10013
+R	63354	3	Sands	10013
+R	63410	4	Goblet	10013
+R	63411	4	Goblet	10013
+R	63412	4	Goblet	10013
+R	63413	4	Goblet	10013
+R	63414	4	Goblet	10013
+R	63420	4	Plume	10013
+R	63421	4	Plume	10013
+R	63422	4	Plume	10013
+R	63423	4	Plume	10013
+R	63424	4	Plume	10013
+R	63430	4	Circlet	10013
+R	63431	4	Circlet	10013
+R	63432	4	Circlet	10013
+R	63433	4	Circlet	10013
+R	63434	4	Circlet	10013
+R	63440	4	Flower	10013
+R	63441	4	Flower	10013
+R	63442	4	Flower	10013
+R	63443	4	Flower	10013
+R	63444	4	Flower	10013
+R	63450	4	Sands	10013
+R	63451	4	Sands	10013
+R	63452	4	Sands	10013
+R	63453	4	Sands	10013
+R	63454	4	Sands	10013
+R	71310	3	Goblet	14001
+R	71311	3	Goblet	14001
+R	71312	3	Goblet	14001
+R	71313	3	Goblet	14001
+R	71314	3	Goblet	14001
+R	71320	3	Plume	14001
+R	71321	3	Plume	14001
+R	71322	3	Plume	14001
+R	71323	3	Plume	14001
+R	71324	3	Plume	14001
+R	71330	3	Circlet	14001
+R	71331	3	Circlet	14001
+R	71332	3	Circlet	14001
+R	71333	3	Circlet	14001
+R	71334	3	Circlet	14001
+R	71340	3	Flower	14001
+R	71341	3	Flower	14001
+R	71342	3	Flower	14001
+R	71343	3	Flower	14001
+R	71344	3	Flower	14001
+R	71350	3	Sands	14001
+R	71351	3	Sands	14001
+R	71352	3	Sands	14001
+R	71353	3	Sands	14001
+R	71354	3	Sands	14001
+R	71410	4	Goblet	14001
+R	71411	4	Goblet	14001
+R	71412	4	Goblet	14001
+R	71413	4	Goblet	14001
+R	71414	4	Goblet	14001
+R	71420	4	Plume	14001
+R	71421	4	Plume	14001
+R	71422	4	Plume	14001
+R	71423	4	Plume	14001
+R	71424	4	Plume	14001
+R	71430	4	Circlet	14001
+R	71431	4	Circlet	14001
+R	71432	4	Circlet	14001
+R	71433	4	Circlet	14001
+R	71434	4	Circlet	14001
+R	71440	4	Flower	14001
+R	71441	4	Flower	14001
+R	71442	4	Flower	14001
+R	71443	4	Flower	14001
+R	71444	4	Flower	14001
+R	71450	4	Sands	14001
+R	71451	4	Sands	14001
+R	71452	4	Sands	14001
+R	71453	4	Sands	14001
+R	71454	4	Sands	14001
+R	71510	5	Goblet	14001
+R	71511	5	Goblet	14001
+R	71512	5	Goblet	14001
+R	71513	5	Goblet	14001
+R	71514	5	Goblet	14001
+R	71520	5	Plume	14001
+R	71521	5	Plume	14001
+R	71522	5	Plume	14001
+R	71523	5	Plume	14001
+R	71524	5	Plume	14001
+R	71530	5	Circlet	14001
+R	71531	5	Circlet	14001
+R	71532	5	Circlet	14001
+R	71533	5	Circlet	14001
+R	71534	5	Circlet	14001
+R	71540	5	Flower	14001
+R	71541	5	Flower	14001
+R	71542	5	Flower	14001
+R	71543	5	Flower	14001
+R	71544	5	Flower	14001
+R	71550	5	Sands	14001
+R	71551	5	Sands	14001
+R	71552	5	Sands	14001
+R	71553	5	Sands	14001
+R	71554	5	Sands	14001
+R	72310	3	Goblet	14002
+R	72311	3	Goblet	14002
+R	72312	3	Goblet	14002
+R	72313	3	Goblet	14002
+R	72314	3	Goblet	14002
+R	72320	3	Plume	14002
+R	72321	3	Plume	14002
+R	72322	3	Plume	14002
+R	72323	3	Plume	14002
+R	72324	3	Plume	14002
+R	72330	3	Circlet	14002
+R	72331	3	Circlet	14002
+R	72332	3	Circlet	14002
+R	72333	3	Circlet	14002
+R	72334	3	Circlet	14002
+R	72340	3	Flower	14002
+R	72341	3	Flower	14002
+R	72342	3	Flower	14002
+R	72343	3	Flower	14002
+R	72344	3	Flower	14002
+R	72350	3	Sands	14002
+R	72351	3	Sands	14002
+R	72352	3	Sands	14002
+R	72353	3	Sands	14002
+R	72354	3	Sands	14002
+R	72410	4	Goblet	14002
+R	72411	4	Goblet	14002
+R	72412	4	Goblet	14002
+R	72413	4	Goblet	14002
+R	72414	4	Goblet	14002
+R	72420	4	Plume	14002
+R	72421	4	Plume	14002
+R	72422	4	Plume	14002
+R	72423	4	Plume	14002
+R	72424	4	Plume	14002
+R	72430	4	Circlet	14002
+R	72431	4	Circlet	14002
+R	72432	4	Circlet	14002
+R	72433	4	Circlet	14002
+R	72434	4	Circlet	14002
+R	72440	4	Flower	14002
+R	72441	4	Flower	14002
+R	72442	4	Flower	14002
+R	72443	4	Flower	14002
+R	72444	4	Flower	14002
+R	72450	4	Sands	14002
+R	72451	4	Sands	14002
+R	72452	4	Sands	14002
+R	72453	4	Sands	14002
+R	72454	4	Sands	14002
+R	72510	5	Goblet	14002
+R	72511	5	Goblet	14002
+R	72512	5	Goblet	14002
+R	72513	5	Goblet	14002
+R	72514	5	Goblet	14002
+R	72520	5	Plume	14002
+R	72521	5	Plume	14002
+R	72522	5	Plume	14002
+R	72523	5	Plume	14002
+R	72524	5	Plume	14002
+R	72530	5	Circlet	14002
+R	72531	5	Circlet	14002
+R	72532	5	Circlet	14002
+R	72533	5	Circlet	14002
+R	72534	5	Circlet	14002
+R	72540	5	Flower	14002
+R	72541	5	Flower	14002
+R	72542	5	Flower	14002
+R	72543	5	Flower	14002
+R	72544	5	Flower	14002
+R	72550	5	Sands	14002
+R	72551	5	Sands	14002
+R	72552	5	Sands	14002
+R	72553	5	Sands	14002
+R	72554	5	Sands	14002
+R	73310	3	Goblet	14003
+R	73311	3	Goblet	14003
+R	73312	3	Goblet	14003
+R	73313	3	Goblet	14003
+R	73314	3	Goblet	14003
+R	73320	3	Plume	14003
+R	73321	3	Plume	14003
+R	73322	3	Plume	14003
+R	73323	3	Plume	14003
+R	73324	3	Plume	14003
+R	73330	3	Circlet	14003
+R	73331	3	Circlet	14003
+R	73332	3	Circlet	14003
+R	73333	3	Circlet	14003
+R	73334	3	Circlet	14003
+R	73340	3	Flower	14003
+R	73341	3	Flower	14003
+R	73342	3	Flower	14003
+R	73343	3	Flower	14003
+R	73344	3	Flower	14003
+R	73350	3	Sands	14003
+R	73351	3	Sands	14003
+R	73352	3	Sands	14003
+R	73353	3	Sands	14003
+R	73354	3	Sands	14003
+R	73410	4	Goblet	14003
+R	73411	4	Goblet	14003
+R	73412	4	Goblet	14003
+R	73413	4	Goblet	14003
+R	73414	4	Goblet	14003
+R	73420	4	Plume	14003
+R	73421	4	Plume	14003
+R	73422	4	Plume	14003
+R	73423	4	Plume	14003
+R	73424	4	Plume	14003
+R	73430	4	Circlet	14003
+R	73431	4	Circlet	14003
+R	73432	4	Circlet	14003
+R	73433	4	Circlet	14003
+R	73434	4	Circlet	14003
+R	73440	4	Flower	14003
+R	73441	4	Flower	14003
+R	73442	4	Flower	14003
+R	73443	4	Flower	14003
+R	73444	4	Flower	14003
+R	73450	4	Sands	14003
+R	73451	4	Sands	14003
+R	73452	4	Sands	14003
+R	73453	4	Sands	14003
+R	73454	4	Sands	14003
+R	73510	5	Goblet	14003
+R	73511	5	Goblet	14003
+R	73512	5	Goblet	14003
+R	73513	5	Goblet	14003
+R	73514	5	Goblet	14003
+R	73520	5	Plume	14003
+R	73521	5	Plume	14003
+R	73522	5	Plume	14003
+R	73523	5	Plume	14003
+R	73524	5	Plume	14003
+R	73530	5	Circlet	14003
+R	73531	5	Circlet	14003
+R	73532	5	Circlet	14003
+R	73533	5	Circlet	14003
+R	73534	5	Circlet	14003
+R	73540	5	Flower	14003
+R	73541	5	Flower	14003
+R	73542	5	Flower	14003
+R	73543	5	Flower	14003
+R	73544	5	Flower	14003
+R	73550	5	Sands	14003
+R	73551	5	Sands	14003
+R	73552	5	Sands	14003
+R	73553	5	Sands	14003
+R	73554	5	Sands	14003
+R	74310	3	Goblet	14004
+R	74311	3	Goblet	14004
+R	74312	3	Goblet	14004
+R	74313	3	Goblet	14004
+R	74314	3	Goblet	14004
+R	74320	3	Plume	14004
+R	74321	3	Plume	14004
+R	74322	3	Plume	14004
+R	74323	3	Plume	14004
+R	74324	3	Plume	14004
+R	74330	3	Circlet	14004
+R	74331	3	Circlet	14004
+R	74332	3	Circlet	14004
+R	74333	3	Circlet	14004
+R	74334	3	Circlet	14004
+R	74340	3	Flower	14004
+R	74341	3	Flower	14004
+R	74342	3	Flower	14004
+R	74343	3	Flower	14004
+R	74344	3	Flower	14004
+R	74350	3	Sands	14004
+R	74351	3	Sands	14004
+R	74352	3	Sands	14004
+R	74353	3	Sands	14004
+R	74354	3	Sands	14004
+R	74410	4	Goblet	14004
+R	74411	4	Goblet	14004
+R	74412	4	Goblet	14004
+R	74413	4	Goblet	14004
+R	74414	4	Goblet	14004
+R	74420	4	Plume	14004
+R	74421	4	Plume	14004
+R	74422	4	Plume	14004
+R	74423	4	Plume	14004
+R	74424	4	Plume	14004
+R	74430	4	Circlet	14004
+R	74431	4	Circlet	14004
+R	74432	4	Circlet	14004
+R	74433	4	Circlet	14004
+R	74434	4	Circlet	14004
+R	74440	4	Flower	14004
+R	74441	4	Flower	14004
+R	74442	4	Flower	14004
+R	74443	4	Flower	14004
+R	74444	4	Flower	14004
+R	74450	4	Sands	14004
+R	74451	4	Sands	14004
+R	74452	4	Sands	14004
+R	74453	4	Sands	14004
+R	74454	4	Sands	14004
+R	74510	5	Goblet	14004
+R	74511	5	Goblet	14004
+R	74512	5	Goblet	14004
+R	74513	5	Goblet	14004
+R	74514	5	Goblet	14004
+R	74520	5	Plume	14004
+R	74521	5	Plume	14004
+R	74522	5	Plume	14004
+R	74523	5	Plume	14004
+R	74524	5	Plume	14004
+R	74530	5	Circlet	14004
+R	74531	5	Circlet	14004
+R	74532	5	Circlet	14004
+R	74533	5	Circlet	14004
+R	74534	5	Circlet	14004
+R	74540	5	Flower	14004
+R	74541	5	Flower	14004
+R	74542	5	Flower	14004
+R	74543	5	Flower	14004
+R	74544	5	Flower	14004
+R	74550	5	Sands	14004
+R	74551	5	Sands	14004
+R	74552	5	Sands	14004
+R	74553	5	Sands	14004
+R	74554	5	Sands	14004
+R	75310	3	Goblet	15001
+R	75311	3	Goblet	15001
+R	75312	3	Goblet	15001
+R	75313	3	Goblet	15001
+R	75314	3	Goblet	15001
+R	75320	3	Plume	15001
+R	75321	3	Plume	15001
+R	75322	3	Plume	15001
+R	75323	3	Plume	15001
+R	75324	3	Plume	15001
+R	75330	3	Circlet	15001
+R	75331	3	Circlet	15001
+R	75332	3	Circlet	15001
+R	75333	3	Circlet	15001
+R	75334	3	Circlet	15001
+R	75340	3	Flower	15001
+R	75341	3	Flower	15001
+R	75342	3	Flower	15001
+R	75343	3	Flower	15001
+R	75344	3	Flower	15001
+R	75350	3	Sands	15001
+R	75351	3	Sands	15001
+R	75352	3	Sands	15001
+R	75353	3	Sands	15001
+R	75354	3	Sands	15001
+R	75410	4	Goblet	15001
+R	75411	4	Goblet	15001
+R	75412	4	Goblet	15001
+R	75413	4	Goblet	15001
+R	75414	4	Goblet	15001
+R	75420	4	Plume	15001
+R	75421	4	Plume	15001
+R	75422	4	Plume	15001
+R	75423	4	Plume	15001
+R	75424	4	Plume	15001
+R	75430	4	Circlet	15001
+R	75431	4	Circlet	15001
+R	75432	4	Circlet	15001
+R	75433	4	Circlet	15001
+R	75434	4	Circlet	15001
+R	75440	4	Flower	15001
+R	75441	4	Flower	15001
+R	75442	4	Flower	15001
+R	75443	4	Flower	15001
+R	75444	4	Flower	15001
+R	75450	4	Sands	15001
+R	75451	4	Sands	15001
+R	75452	4	Sands	15001
+R	75453	4	Sands	15001
+R	75454	4	Sands	15001
+R	75510	5	Goblet	15001
+R	75511	5	Goblet	15001
+R	75512	5	Goblet	15001
+R	75513	5	Goblet	15001
+R	75514	5	Goblet	15001
+R	75520	5	Plume	15001
+R	75521	5	Plume	15001
+R	75522	5	Plume	15001
+R	75523	5	Plume	15001
+R	75524	5	Plume	15001
+R	75530	5	Circlet	15001
+R	75531	5	Circlet	15001
+R	75532	5	Circlet	15001
+R	75533	5	Circlet	15001
+R	75534	5	Circlet	15001
+R	75540	5	Flower	15001
+R	75541	5	Flower	15001
+R	75542	5	Flower	15001
+R	75543	5	Flower	15001
+R	75544	5	Flower	15001
+R	75550	5	Sands	15001
+R	75551	5	Sands	15001
+R	75552	5	Sands	15001
+R	75553	5	Sands	15001
+R	75554	5	Sands	15001
+R	76310	3	Goblet	15002
+R	76311	3	Goblet	15002
+R	76312	3	Goblet	15002
+R	76313	3	Goblet	15002
+R	76314	3	Goblet	15002
+R	76320	3	Plume	15002
+R	76321	3	Plume	15002
+R	76322	3	Plume	15002
+R	76323	3	Plume	15002
+R	76324	3	Plume	15002
+R	76330	3	Circlet	15002
+R	76331	3	Circlet	15002
+R	76332	3	Circlet	15002
+R	76333	3	Circlet	15002
+R	76334	3	Circlet	15002
+R	76340	3	Flower	15002
+R	76341	3	Flower	15002
+R	76342	3	Flower	15002
+R	76343	3	Flower	15002
+R	76344	3	Flower	15002
+R	76350	3	Sands	15002
+R	76351	3	Sands	15002
+R	76352	3	Sands	15002
+R	76353	3	Sands	15002
+R	76354	3	Sands	15002
+R	76410	4	Goblet	15002
+R	76411	4	Goblet	15002
+R	76412	4	Goblet	15002
+R	76413	4	Goblet	15002
+R	76414	4	Goblet	15002
+R	76420	4	Plume	15002
+R	76421	4	Plume	15002
+R	76422	4	Plume	15002
+R	76423	4	Plume	15002
+R	76424	4	Plume	15002
+R	76430	4	Circlet	15002
+R	76431	4	Circlet	15002
+R	76432	4	Circlet	15002
+R	76433	4	Circlet	15002
+R	76434	4	Circlet	15002
+R	76440	4	Flower	15002
+R	76441	4	Flower	15002
+R	76442	4	Flower	15002
+R	76443	4	Flower	15002
+R	76444	4	Flower	15002
+R	76450	4	Sands	15002
+R	76451	4	Sands	15002
+R	76452	4	Sands	15002
+R	76453	4	Sands	15002
+R	76454	4	Sands	15002
+R	76510	5	Goblet	15002
+R	76511	5	Goblet	15002
+R	76512	5	Goblet	15002
+R	76513	5	Goblet	15002
+R	76514	5	Goblet	15002
+R	76520	5	Plume	15002
+R	76521	5	Plume	15002
+R	76522	5	Plume	15002
+R	76523	5	Plume	15002
+R	76524	5	Plume	15002
+R	76530	5	Circlet	15002
+R	76531	5	Circlet	15002
+R	76532	5	Circlet	15002
+R	76533	5	Circlet	15002
+R	76534	5	Circlet	15002
+R	76540	5	Flower	15002
+R	76541	5	Flower	15002
+R	76542	5	Flower	15002
+R	76543	5	Flower	15002
+R	76544	5	Flower	15002
+R	76550	5	Sands	15002
+R	76551	5	Sands	15002
+R	76552	5	Sands	15002
+R	76553	5	Sands	15002
+R	76554	5	Sands	15002
+R	77310	3	Goblet	15003
+R	77311	3	Goblet	15003
+R	77312	3	Goblet	15003
+R	77313	3	Goblet	15003
+R	77314	3	Goblet	15003
+R	77320	3	Plume	15003
+R	77321	3	Plume	15003
+R	77322	3	Plume	15003
+R	77323	3	Plume	15003
+R	77324	3	Plume	15003
+R	77330	3	Circlet	15003
+R	77331	3	Circlet	15003
+R	77332	3	Circlet	15003
+R	77333	3	Circlet	15003
+R	77334	3	Circlet	15003
+R	77340	3	Flower	15003
+R	77341	3	Flower	15003
+R	77342	3	Flower	15003
+R	77343	3	Flower	15003
+R	77344	3	Flower	15003
+R	77350	3	Sands	15003
+R	77351	3	Sands	15003
+R	77352	3	Sands	15003
+R	77353	3	Sands	15003
+R	77354	3	Sands	15003
+R	77410	4	Goblet	15003
+R	77411	4	Goblet	15003
+R	77412	4	Goblet	15003
+R	77413	4	Goblet	15003
+R	77414	4	Goblet	15003
+R	77420	4	Plume	15003
+R	77421	4	Plume	15003
+R	77422	4	Plume	15003
+R	77423	4	Plume	15003
+R	77424	4	Plume	15003
+R	77430	4	Circlet	15003
+R	77431	4	Circlet	15003
+R	77432	4	Circlet	15003
+R	77433	4	Circlet	15003
+R	77434	4	Circlet	15003
+R	77440	4	Flower	15003
+R	77441	4	Flower	15003
+R	77442	4	Flower	15003
+R	77443	4	Flower	15003
+R	77444	4	Flower	15003
+R	77450	4	Sands	15003
+R	77451	4	Sands	15003
+R	77452	4	Sands	15003
+R	77453	4	Sands	15003
+R	77454	4	Sands	15003
+R	77510	5	Goblet	15003
+R	77511	5	Goblet	15003
+R	77512	5	Goblet	15003
+R	77513	5	Goblet	15003
+R	77514	5	Goblet	15003
+R	77520	5	Plume	15003
+R	77521	5	Plume	15003
+R	77522	5	Plume	15003
+R	77523	5	Plume	15003
+R	77524	5	Plume	15003
+R	77530	5	Circlet	15003
+R	77531	5	Circlet	15003
+R	77532	5	Circlet	15003
+R	77533	5	Circlet	15003
+R	77534	5	Circlet	15003
+R	77540	5	Flower	15003
+R	77541	5	Flower	15003
+R	77542	5	Flower	15003
+R	77543	5	Flower	15003
+R	77544	5	Flower	15003
+R	77550	5	Sands	15003
+R	77551	5	Sands	15003
+R	77552	5	Sands	15003
+R	77553	5	Sands	15003
+R	77554	5	Sands	15003
+R	78310	3	Goblet	15004
+R	78311	3	Goblet	15004
+R	78312	3	Goblet	15004
+R	78313	3	Goblet	15004
+R	78314	3	Goblet	15004
+R	78320	3	Plume	15004
+R	78321	3	Plume	15004
+R	78322	3	Plume	15004
+R	78323	3	Plume	15004
+R	78324	3	Plume	15004
+R	78330	3	Circlet	15004
+R	78331	3	Circlet	15004
+R	78332	3	Circlet	15004
+R	78333	3	Circlet	15004
+R	78334	3	Circlet	15004
+R	78340	3	Flower	15004
+R	78341	3	Flower	15004
+R	78342	3	Flower	15004
+R	78343	3	Flower	15004
+R	78344	3	Flower	15004
+R	78350	3	Sands	15004
+R	78351	3	Sands	15004
+R	78352	3	Sands	15004
+R	78353	3	Sands	15004
+R	78354	3	Sands	15004
+R	78410	4	Goblet	15004
+R	78411	4	Goblet	15004
+R	78412	4	Goblet	15004
+R	78413	4	Goblet	15004
+R	78414	4	Goblet	15004
+R	78420	4	Plume	15004
+R	78421	4	Plume	15004
+R	78422	4	Plume	15004
+R	78423	4	Plume	15004
+R	78424	4	Plume	15004
+R	78430	4	Circlet	15004
+R	78431	4	Circlet	15004
+R	78432	4	Circlet	15004
+R	78433	4	Circlet	15004
+R	78434	4	Circlet	15004
+R	78440	4	Flower	15004
+R	78441	4	Flower	15004
+R	78442	4	Flower	15004
+R	78443	4	Flower	15004
+R	78444	4	Flower	15004
+R	78450	4	Sands	15004
+R	78451	4	Sands	15004
+R	78452	4	Sands	15004
+R	78453	4	Sands	15004
+R	78454	4	Sands	15004
+R	78510	5	Goblet	15004
+R	78511	5	Goblet	15004
+R	78512	5	Goblet	15004
+R	78513	5	Goblet	15004
+R	78514	5	Goblet	15004
+R	78520	5	Plume	15004
+R	78521	5	Plume	15004
+R	78522	5	Plume	15004
+R	78523	5	Plume	15004
+R	78524	5	Plume	15004
+R	78530	5	Circlet	15004
+R	78531	5	Circlet	15004
+R	78532	5	Circlet	15004
+R	78533	5	Circlet	15004
+R	78534	5	Circlet	15004
+R	78540	5	Flower	15004
+R	78541	5	Flower	15004
+R	78542	5	Flower	15004
+R	78543	5	Flower	15004
+R	78544	5	Flower	15004
+R	78550	5	Sands	15004
+R	78551	5	Sands	15004
+R	78552	5	Sands	15004
+R	78553	5	Sands	15004
+R	78554	5	Sands	15004
+R	79310	3	Goblet	15005
+R	79311	3	Goblet	15005
+R	79312	3	Goblet	15005
+R	79313	3	Goblet	15005
+R	79314	3	Goblet	15005
+R	79320	3	Plume	15005
+R	79321	3	Plume	15005
+R	79322	3	Plume	15005
+R	79323	3	Plume	15005
+R	79324	3	Plume	15005
+R	79330	3	Circlet	15005
+R	79331	3	Circlet	15005
+R	79332	3	Circlet	15005
+R	79333	3	Circlet	15005
+R	79334	3	Circlet	15005
+R	79340	3	Flower	15005
+R	79341	3	Flower	15005
+R	79342	3	Flower	15005
+R	79343	3	Flower	15005
+R	79344	3	Flower	15005
+R	79350	3	Sands	15005
+R	79351	3	Sands	15005
+R	79352	3	Sands	15005
+R	79353	3	Sands	15005
+R	79354	3	Sands	15005
+R	79410	4	Goblet	15005
+R	79411	4	Goblet	15005
+R	79412	4	Goblet	15005
+R	79413	4	Goblet	15005
+R	79414	4	Goblet	15005
+R	79420	4	Plume	15005
+R	79421	4	Plume	15005
+R	79422	4	Plume	15005
+R	79423	4	Plume	15005
+R	79424	4	Plume	15005
+R	79430	4	Circlet	15005
+R	79431	4	Circlet	15005
+R	79432	4	Circlet	15005
+R	79433	4	Circlet	15005
+R	79434	4	Circlet	15005
+R	79440	4	Flower	15005
+R	79441	4	Flower	15005
+R	79442	4	Flower	15005
+R	79443	4	Flower	15005
+R	79444	4	Flower	15005
+R	79450	4	Sands	15005
+R	79451	4	Sands	15005
+R	79452	4	Sands	15005
+R	79453	4	Sands	15005
+R	79454	4	Sands	15005
+R	79510	5	Goblet	15005
+R	79511	5	Goblet	15005
+R	79512	5	Goblet	15005
+R	79513	5	Goblet	15005
+R	79514	5	Goblet	15005
+R	79520	5	Plume	15005
+R	79521	5	Plume	15005
+R	79522	5	Plume	15005
+R	79523	5	Plume	15005
+R	79524	5	Plume	15005
+R	79530	5	Circlet	15005
+R	79531	5	Circlet	15005
+R	79532	5	Circlet	15005
+R	79533	5	Circlet	15005
+R	79534	5	Circlet	15005
+R	79540	5	Flower	15005
+R	79541	5	Flower	15005
+R	79542	5	Flower	15005
+R	79543	5	Flower	15005
+R	79544	5	Flower	15005
+R	79550	5	Sands	15005
+R	79551	5	Sands	15005
+R	79552	5	Sands	15005
+R	79553	5	Sands	15005
+R	79554	5	Sands	15005
+R	80310	3	Goblet	15006
+R	80311	3	Goblet	15006
+R	80312	3	Goblet	15006
+R	80313	3	Goblet	15006
+R	80314	3	Goblet	15006
+R	80320	3	Plume	15006
+R	80321	3	Plume	15006
+R	80322	3	Plume	15006
+R	80323	3	Plume	15006
+R	80324	3	Plume	15006
+R	80330	3	Circlet	15006
+R	80331	3	Circlet	15006
+R	80332	3	Circlet	15006
+R	80333	3	Circlet	15006
+R	80334	3	Circlet	15006
+R	80340	3	Flower	15006
+R	80341	3	Flower	15006
+R	80342	3	Flower	15006
+R	80343	3	Flower	15006
+R	80344	3	Flower	15006
+R	80350	3	Sands	15006
+R	80351	3	Sands	15006
+R	80352	3	Sands	15006
+R	80353	3	Sands	15006
+R	80354	3	Sands	15006
+R	80410	4	Goblet	15006
+R	80411	4	Goblet	15006
+R	80412	4	Goblet	15006
+R	80413	4	Goblet	15006
+R	80414	4	Goblet	15006
+R	80420	4	Plume	15006
+R	80421	4	Plume	15006
+R	80422	4	Plume	15006
+R	80423	4	Plume	15006
+R	80424	4	Plume	15006
+R	80430	4	Circlet	15006
+R	80431	4	Circlet	15006
+R	80432	4	Circlet	15006
+R	80433	4	Circlet	15006
+R	80434	4	Circlet	15006
+R	80440	4	Flower	15006
+R	80441	4	Flower	15006
+R	80442	4	Flower	15006
+R	80443	4	Flower	15006
+R	80444	4	Flower	15006
+R	80450	4	Sands	15006
+R	80451	4	Sands	15006
+R	80452	4	Sands	15006
+R	80453	4	Sands	15006
+R	80454	4	Sands	15006
+R	80510	5	Goblet	15006
+R	80511	5	Goblet	15006
+R	80512	5	Goblet	15006
+R	80513	5	Goblet	15006
+R	80514	5	Goblet	15006
+R	80520	5	Plume	15006
+R	80521	5	Plume	15006
+R	80522	5	Plume	15006
+R	80523	5	Plume	15006
+R	80524	5	Plume	15006
+R	80530	5	Circlet	15006
+R	80531	5	Circlet	15006
+R	80532	5	Circlet	15006
+R	80533	5	Circlet	15006
+R	80534	5	Circlet	15006
+R	80540	5	Flower	15006
+R	80541	5	Flower	15006
+R	80542	5	Flower	15006
+R	80543	5	Flower	15006
+R	80544	5	Flower	15006
+R	80550	5	Sands	15006
+R	80551	5	Sands	15006
+R	80552	5	Sands	15006
+R	80553	5	Sands	15006
+R	80554	5	Sands	15006
+R	81310	3	Goblet	15007
+R	81311	3	Goblet	15007
+R	81312	3	Goblet	15007
+R	81313	3	Goblet	15007
+R	81314	3	Goblet	15007
+R	81320	3	Plume	15007
+R	81321	3	Plume	15007
+R	81322	3	Plume	15007
+R	81323	3	Plume	15007
+R	81324	3	Plume	15007
+R	81330	3	Circlet	15007
+R	81331	3	Circlet	15007
+R	81332	3	Circlet	15007
+R	81333	3	Circlet	15007
+R	81334	3	Circlet	15007
+R	81340	3	Flower	15007
+R	81341	3	Flower	15007
+R	81342	3	Flower	15007
+R	81343	3	Flower	15007
+R	81344	3	Flower	15007
+R	81350	3	Sands	15007
+R	81351	3	Sands	15007
+R	81352	3	Sands	15007
+R	81353	3	Sands	15007
+R	81354	3	Sands	15007
+R	81410	4	Goblet	15007
+R	81411	4	Goblet	15007
+R	81412	4	Goblet	15007
+R	81413	4	Goblet	15007
+R	81414	4	Goblet	15007
+R	81420	4	Plume	15007
+R	81421	4	Plume	15007
+R	81422	4	Plume	15007
+R	81423	4	Plume	15007
+R	81424	4	Plume	15007
+R	81430	4	Circlet	15007
+R	81431	4	Circlet	15007
+R	81432	4	Circlet	15007
+R	81433	4	Circlet	15007
+R	81434	4	Circlet	15007
+R	81440	4	Flower	15007
+R	81441	4	Flower	15007
+R	81442	4	Flower	15007
+R	81443	4	Flower	15007
+R	81444	4	Flower	15007
+R	81450	4	Sands	15007
+R	81451	4	Sands	15007
+R	81452	4	Sands	15007
+R	81453	4	Sands	15007
+R	81454	4	Sands	15007
+R	81510	5	Goblet	15007
+R	81511	5	Goblet	15007
+R	81512	5	Goblet	15007
+R	81513	5	Goblet	15007
+R	81514	5	Goblet	15007
+R	81520	5	Plume	15007
+R	81521	5	Plume	15007
+R	81522	5	Plume	15007
+R	81523	5	Plume	15007
+R	81524	5	Plume	15007
+R	81530	5	Circlet	15007
+R	81531	5	Circlet	15007
+R	81532	5	Circlet	15007
+R	81533	5	Circlet	15007
+R	81534	5	Circlet	15007
+R	81540	5	Flower	15007
+R	81541	5	Flower	15007
+R	81542	5	Flower	15007
+R	81543	5	Flower	15007
+R	81544	5	Flower	15007
+R	81550	5	Sands	15007
+R	81551	5	Sands	15007
+R	81552	5	Sands	15007
+R	81553	5	Sands	15007
+R	81554	5	Sands	15007
+R	82310	3	Goblet	15008
+R	82311	3	Goblet	15008
+R	82312	3	Goblet	15008
+R	82313	3	Goblet	15008
+R	82314	3	Goblet	15008
+R	82320	3	Plume	15008
+R	82321	3	Plume	15008
+R	82322	3	Plume	15008
+R	82323	3	Plume	15008
+R	82324	3	Plume	15008
+R	82330	3	Circlet	15008
+R	82331	3	Circlet	15008
+R	82332	3	Circlet	15008
+R	82333	3	Circlet	15008
+R	82334	3	Circlet	15008
+R	82340	3	Flower	15008
+R	82341	3	Flower	15008
+R	82342	3	Flower	15008
+R	82343	3	Flower	15008
+R	82344	3	Flower	15008
+R	82350	3	Sands	15008
+R	82351	3	Sands	15008
+R	82352	3	Sands	15008
+R	82353	3	Sands	15008
+R	82354	3	Sands	15008
+R	82410	4	Goblet	15008
+R	82411	4	Goblet	15008
+R	82412	4	Goblet	15008
+R	82413	4	Goblet	15008
+R	82414	4	Goblet	15008
+R	82420	4	Plume	15008
+R	82421	4	Plume	15008
+R	82422	4	Plume	15008
+R	82423	4	Plume	15008
+R	82424	4	Plume	15008
+R	82430	4	Circlet	15008
+R	82431	4	Circlet	15008
+R	82432	4	Circlet	15008
+R	82433	4	Circlet	15008
+R	82434	4	Circlet	15008
+R	82440	4	Flower	15008
+R	82441	4	Flower	15008
+R	82442	4	Flower	15008
+R	82443	4	Flower	15008
+R	82444	4	Flower	15008
+R	82450	4	Sands	15008
+R	82451	4	Sands	15008
+R	82452	4	Sands	15008
+R	82453	4	Sands	15008
+R	82454	4	Sands	15008
+R	82510	5	Goblet	15008
+R	82511	5	Goblet	15008
+R	82512	5	Goblet	15008
+R	82513	5	Goblet	15008
+R	82514	5	Goblet	15008
+R	82520	5	Plume	15008
+R	82521	5	Plume	15008
+R	82522	5	Plume	15008
+R	82523	5	Plume	15008
+R	82524	5	Plume	15008
+R	82530	5	Circlet	15008
+R	82531	5	Circlet	15008
+R	82532	5	Circlet	15008
+R	82533	5	Circlet	15008
+R	82534	5	Circlet	15008
+R	82540	5	Flower	15008
+R	82541	5	Flower	15008
+R	82542	5	Flower	15008
+R	82543	5	Flower	15008
+R	82544	5	Flower	15008
+R	82550	5	Sands	15008
+R	82551	5	Sands	15008
+R	82552	5	Sands	15008
+R	82553	5	Sands	15008
+R	82554	5	Sands	15008
+R	83330	3	Circlet	15009
+R	83331	3	Circlet	15009
+R	83332	3	Circlet	15009
+R	83333	3	Circlet	15009
+R	83334	3	Circlet	15009
+R	83430	4	Circlet	15009
+R	83431	4	Circlet	15009
+R	83432	4	Circlet	15009
+R	83433	4	Circlet	15009
+R	83434	4	Circlet	15009
+R	83530	5	Circlet	15009
+R	83531	5	Circlet	15009
+R	83532	5	Circlet	15009
+R	83533	5	Circlet	15009
+R	83534	5	Circlet	15009
+R	84330	3	Circlet	15010
+R	84331	3	Circlet	15010
+R	84332	3	Circlet	15010
+R	84333	3	Circlet	15010
+R	84334	3	Circlet	15010
+R	84430	4	Circlet	15010
+R	84431	4	Circlet	15010
+R	84432	4	Circlet	15010
+R	84433	4	Circlet	15010
+R	84434	4	Circlet	15010
+R	84530	5	Circlet	15010
+R	84531	5	Circlet	15010
+R	84532	5	Circlet	15010
+R	84533	5	Circlet	15010
+R	84534	5	Circlet	15010
+R	85330	3	Circlet	15011
+R	85331	3	Circlet	15011
+R	85332	3	Circlet	15011
+R	85333	3	Circlet	15011
+R	85334	3	Circlet	15011
+R	85430	4	Circlet	15011
+R	85431	4	Circlet	15011
+R	85432	4	Circlet	15011
+R	85433	4	Circlet	15011
+R	85434	4	Circlet	15011
+R	85530	5	Circlet	15011
+R	85531	5	Circlet	15011
+R	85532	5	Circlet	15011
+R	85533	5	Circlet	15011
+R	85534	5	Circlet	15011
+R	86330	3	Circlet	15012
+R	86331	3	Circlet	15012
+R	86332	3	Circlet	15012
+R	86333	3	Circlet	15012
+R	86334	3	Circlet	15012
+R	86430	4	Circlet	15012
+R	86431	4	Circlet	15012
+R	86432	4	Circlet	15012
+R	86433	4	Circlet	15012
+R	86434	4	Circlet	15012
+R	86530	5	Circlet	15012
+R	86531	5	Circlet	15012
+R	86532	5	Circlet	15012
+R	86533	5	Circlet	15012
+R	86534	5	Circlet	15012
+R	87330	3	Circlet	15013
+R	87331	3	Circlet	15013
+R	87332	3	Circlet	15013
+R	87333	3	Circlet	15013
+R	87334	3	Circlet	15013
+R	87430	4	Circlet	15013
+R	87431	4	Circlet	15013
+R	87432	4	Circlet	15013
+R	87433	4	Circlet	15013
+R	87434	4	Circlet	15013
+R	87530	5	Circlet	15013
+R	87531	5	Circlet	15013
+R	87532	5	Circlet	15013
+R	87533	5	Circlet	15013
+R	87534	5	Circlet	15013
+R	88310	3	Goblet	15014
+R	88311	3	Goblet	15014
+R	88312	3	Goblet	15014
+R	88313	3	Goblet	15014
+R	88314	3	Goblet	15014
+R	88320	3	Plume	15014
+R	88321	3	Plume	15014
+R	88322	3	Plume	15014
+R	88323	3	Plume	15014
+R	88324	3	Plume	15014
+R	88330	3	Circlet	15014
+R	88331	3	Circlet	15014
+R	88332	3	Circlet	15014
+R	88333	3	Circlet	15014
+R	88334	3	Circlet	15014
+R	88340	3	Flower	15014
+R	88341	3	Flower	15014
+R	88342	3	Flower	15014
+R	88343	3	Flower	15014
+R	88344	3	Flower	15014
+R	88350	3	Sands	15014
+R	88351	3	Sands	15014
+R	88352	3	Sands	15014
+R	88353	3	Sands	15014
+R	88354	3	Sands	15014
+R	88410	4	Goblet	15014
+R	88411	4	Goblet	15014
+R	88412	4	Goblet	15014
+R	88413	4	Goblet	15014
+R	88414	4	Goblet	15014
+R	88420	4	Plume	15014
+R	88421	4	Plume	15014
+R	88422	4	Plume	15014
+R	88423	4	Plume	15014
+R	88424	4	Plume	15014
+R	88430	4	Circlet	15014
+R	88431	4	Circlet	15014
+R	88432	4	Circlet	15014
+R	88433	4	Circlet	15014
+R	88434	4	Circlet	15014
+R	88440	4	Flower	15014
+R	88441	4	Flower	15014
+R	88442	4	Flower	15014
+R	88443	4	Flower	15014
+R	88444	4	Flower	15014
+R	88450	4	Sands	15014
+R	88451	4	Sands	15014
+R	88452	4	Sands	15014
+R	88453	4	Sands	15014
+R	88454	4	Sands	15014
+R	88510	5	Goblet	15014
+R	88511	5	Goblet	15014
+R	88512	5	Goblet	15014
+R	88513	5	Goblet	15014
+R	88514	5	Goblet	15014
+R	88520	5	Plume	15014
+R	88521	5	Plume	15014
+R	88522	5	Plume	15014
+R	88523	5	Plume	15014
+R	88524	5	Plume	15014
+R	88530	5	Circlet	15014
+R	88531	5	Circlet	15014
+R	88532	5	Circlet	15014
+R	88533	5	Circlet	15014
+R	88534	5	Circlet	15014
+R	88540	5	Flower	15014
+R	88541	5	Flower	15014
+R	88542	5	Flower	15014
+R	88543	5	Flower	15014
+R	88544	5	Flower	15014
+R	88550	5	Sands	15014
+R	88551	5	Sands	15014
+R	88552	5	Sands	15014
+R	88553	5	Sands	15014
+R	88554	5	Sands	15014
+R	89310	3	Goblet	15015
+R	89311	3	Goblet	15015
+R	89312	3	Goblet	15015
+R	89313	3	Goblet	15015
+R	89314	3	Goblet	15015
+R	89320	3	Plume	15015
+R	89321	3	Plume	15015
+R	89322	3	Plume	15015
+R	89323	3	Plume	15015
+R	89324	3	Plume	15015
+R	89330	3	Circlet	15015
+R	89331	3	Circlet	15015
+R	89332	3	Circlet	15015
+R	89333	3	Circlet	15015
+R	89334	3	Circlet	15015
+R	89340	3	Flower	15015
+R	89341	3	Flower	15015
+R	89342	3	Flower	15015
+R	89343	3	Flower	15015
+R	89344	3	Flower	15015
+R	89350	3	Sands	15015
+R	89351	3	Sands	15015
+R	89352	3	Sands	15015
+R	89353	3	Sands	15015
+R	89354	3	Sands	15015
+R	89410	4	Goblet	15015
+R	89411	4	Goblet	15015
+R	89412	4	Goblet	15015
+R	89413	4	Goblet	15015
+R	89414	4	Goblet	15015
+R	89420	4	Plume	15015
+R	89421	4	Plume	15015
+R	89422	4	Plume	15015
+R	89423	4	Plume	15015
+R	89424	4	Plume	15015
+R	89430	4	Circlet	15015
+R	89431	4	Circlet	15015
+R	89432	4	Circlet	15015
+R	89433	4	Circlet	15015
+R	89434	4	Circlet	15015
+R	89440	4	Flower	15015
+R	89441	4	Flower	15015
+R	89442	4	Flower	15015
+R	89443	4	Flower	15015
+R	89444	4	Flower	15015
+R	89450	4	Sands	15015
+R	89451	4	Sands	15015
+R	89452	4	Sands	15015
+R	89453	4	Sands	15015
+R	89454	4	Sands	15015
+R	89510	5	Goblet	15015
+R	89511	5	Goblet	15015
+R	89512	5	Goblet	15015
+R	89513	5	Goblet	15015
+R	89514	5	Goblet	15015
+R	89520	5	Plume	15015
+R	89521	5	Plume	15015
+R	89522	5	Plume	15015
+R	89523	5	Plume	15015
+R	89524	5	Plume	15015
+R	89530	5	Circlet	15015
+R	89531	5	Circlet	15015
+R	89532	5	Circlet	15015
+R	89533	5	Circlet	15015
+R	89534	5	Circlet	15015
+R	89540	5	Flower	15015
+R	89541	5	Flower	15015
+R	89542	5	Flower	15015
+R	89543	5	Flower	15015
+R	89544	5	Flower	15015
+R	89550	5	Sands	15015
+R	89551	5	Sands	15015
+R	89552	5	Sands	15015
+R	89553	5	Sands	15015
+R	89554	5	Sands	15015
+R	90310	3	Goblet	15016
+R	90311	3	Goblet	15016
+R	90312	3	Goblet	15016
+R	90313	3	Goblet	15016
+R	90314	3	Goblet	15016
+R	90320	3	Plume	15016
+R	90321	3	Plume	15016
+R	90322	3	Plume	15016
+R	90323	3	Plume	15016
+R	90324	3	Plume	15016
+R	90330	3	Circlet	15016
+R	90331	3	Circlet	15016
+R	90332	3	Circlet	15016
+R	90333	3	Circlet	15016
+R	90334	3	Circlet	15016
+R	90340	3	Flower	15016
+R	90341	3	Flower	15016
+R	90342	3	Flower	15016
+R	90343	3	Flower	15016
+R	90344	3	Flower	15016
+R	90350	3	Sands	15016
+R	90351	3	Sands	15016
+R	90352	3	Sands	15016
+R	90353	3	Sands	15016
+R	90354	3	Sands	15016
+R	90410	4	Goblet	15016
+R	90411	4	Goblet	15016
+R	90412	4	Goblet	15016
+R	90413	4	Goblet	15016
+R	90414	4	Goblet	15016
+R	90420	4	Plume	15016
+R	90421	4	Plume	15016
+R	90422	4	Plume	15016
+R	90423	4	Plume	15016
+R	90424	4	Plume	15016
+R	90430	4	Circlet	15016
+R	90431	4	Circlet	15016
+R	90432	4	Circlet	15016
+R	90433	4	Circlet	15016
+R	90434	4	Circlet	15016
+R	90440	4	Flower	15016
+R	90441	4	Flower	15016
+R	90442	4	Flower	15016
+R	90443	4	Flower	15016
+R	90444	4	Flower	15016
+R	90450	4	Sands	15016
+R	90451	4	Sands	15016
+R	90452	4	Sands	15016
+R	90453	4	Sands	15016
+R	90454	4	Sands	15016
+R	90510	5	Goblet	15016
+R	90511	5	Goblet	15016
+R	90512	5	Goblet	15016
+R	90513	5	Goblet	15016
+R	90514	5	Goblet	15016
+R	90520	5	Plume	15016
+R	90521	5	Plume	15016
+R	90522	5	Plume	15016
+R	90523	5	Plume	15016
+R	90524	5	Plume	15016
+R	90530	5	Circlet	15016
+R	90531	5	Circlet	15016
+R	90532	5	Circlet	15016
+R	90533	5	Circlet	15016
+R	90534	5	Circlet	15016
+R	90540	5	Flower	15016
+R	90541	5	Flower	15016
+R	90542	5	Flower	15016
+R	90543	5	Flower	15016
+R	90544	5	Flower	15016
+R	90550	5	Sands	15016
+R	90551	5	Sands	15016
+R	90552	5	Sands	15016
+R	90553	5	Sands	15016
+R	90554	5	Sands	15016
+R	91310	3	Goblet	15017
+R	91311	3	Goblet	15017
+R	91312	3	Goblet	15017
+R	91313	3	Goblet	15017
+R	91314	3	Goblet	15017
+R	91320	3	Plume	15017
+R	91321	3	Plume	15017
+R	91322	3	Plume	15017
+R	91323	3	Plume	15017
+R	91324	3	Plume	15017
+R	91330	3	Circlet	15017
+R	91331	3	Circlet	15017
+R	91332	3	Circlet	15017
+R	91333	3	Circlet	15017
+R	91334	3	Circlet	15017
+R	91340	3	Flower	15017
+R	91341	3	Flower	15017
+R	91342	3	Flower	15017
+R	91343	3	Flower	15017
+R	91344	3	Flower	15017
+R	91350	3	Sands	15017
+R	91351	3	Sands	15017
+R	91352	3	Sands	15017
+R	91353	3	Sands	15017
+R	91354	3	Sands	15017
+R	91410	4	Goblet	15017
+R	91411	4	Goblet	15017
+R	91412	4	Goblet	15017
+R	91413	4	Goblet	15017
+R	91414	4	Goblet	15017
+R	91420	4	Plume	15017
+R	91421	4	Plume	15017
+R	91422	4	Plume	15017
+R	91423	4	Plume	15017
+R	91424	4	Plume	15017
+R	91430	4	Circlet	15017
+R	91431	4	Circlet	15017
+R	91432	4	Circlet	15017
+R	91433	4	Circlet	15017
+R	91434	4	Circlet	15017
+R	91440	4	Flower	15017
+R	91441	4	Flower	15017
+R	91442	4	Flower	15017
+R	91443	4	Flower	15017
+R	91444	4	Flower	15017
+R	91450	4	Sands	15017
+R	91451	4	Sands	15017
+R	91452	4	Sands	15017
+R	91453	4	Sands	15017
+R	91454	4	Sands	15017
+R	91510	5	Goblet	15017
+R	91511	5	Goblet	15017
+R	91512	5	Goblet	15017
+R	91513	5	Goblet	15017
+R	91514	5	Goblet	15017
+R	91520	5	Plume	15017
+R	91521	5	Plume	15017
+R	91522	5	Plume	15017
+R	91523	5	Plume	15017
+R	91524	5	Plume	15017
+R	91530	5	Circlet	15017
+R	91531	5	Circlet	15017
+R	91532	5	Circlet	15017
+R	91533	5	Circlet	15017
+R	91534	5	Circlet	15017
+R	91540	5	Flower	15017
+R	91541	5	Flower	15017
+R	91542	5	Flower	15017
+R	91543	5	Flower	15017
+R	91544	5	Flower	15017
+R	91550	5	Sands	15017
+R	91551	5	Sands	15017
+R	91552	5	Sands	15017
+R	91553	5	Sands	15017
+R	91554	5	Sands	15017
+R	92310	3	Goblet	15018
+R	92311	3	Goblet	15018
+R	92312	3	Goblet	15018
+R	92313	3	Goblet	15018
+R	92314	3	Goblet	15018
+R	92320	3	Plume	15018
+R	92321	3	Plume	15018
+R	92322	3	Plume	15018
+R	92323	3	Plume	15018
+R	92324	3	Plume	15018
+R	92330	3	Circlet	15018
+R	92331	3	Circlet	15018
+R	92332	3	Circlet	15018
+R	92333	3	Circlet	15018
+R	92334	3	Circlet	15018
+R	92340	3	Flower	15018
+R	92341	3	Flower	15018
+R	92342	3	Flower	15018
+R	92343	3	Flower	15018
+R	92344	3	Flower	15018
+R	92350	3	Sands	15018
+R	92351	3	Sands	15018
+R	92352	3	Sands	15018
+R	92353	3	Sands	15018
+R	92354	3	Sands	15018
+R	92410	4	Goblet	15018
+R	92411	4	Goblet	15018
+R	92412	4	Goblet	15018
+R	92413	4	Goblet	15018
+R	92414	4	Goblet	15018
+R	92420	4	Plume	15018
+R	92421	4	Plume	15018
+R	92422	4	Plume	15018
+R	92423	4	Plume	15018
+R	92424	4	Plume	15018
+R	92430	4	Circlet	15018
+R	92431	4	Circlet	15018
+R	92432	4	Circlet	15018
+R	92433	4	Circlet	15018
+R	92434	4	Circlet	15018
+R	92440	4	Flower	15018
+R	92441	4	Flower	15018
+R	92442	4	Flower	15018
+R	92443	4	Flower	15018
+R	92444	4	Flower	15018
+R	92450	4	Sands	15018
+R	92451	4	Sands	15018
+R	92452	4	Sands	15018
+R	92453	4	Sands	15018
+R	92454	4	Sands	15018
+R	92510	5	Goblet	15018
+R	92511	5	Goblet	15018
+R	92512	5	Goblet	15018
+R	92513	5	Goblet	15018
+R	92514	5	Goblet	15018
+R	92520	5	Plume	15018
+R	92521	5	Plume	15018
+R	92522	5	Plume	15018
+R	92523	5	Plume	15018
+R	92524	5	Plume	15018
+R	92530	5	Circlet	15018
+R	92531	5	Circlet	15018
+R	92532	5	Circlet	15018
+R	92533	5	Circlet	15018
+R	92534	5	Circlet	15018
+R	92540	5	Flower	15018
+R	92541	5	Flower	15018
+R	92542	5	Flower	15018
+R	92543	5	Flower	15018
+R	92544	5	Flower	15018
+R	92550	5	Sands	15018
+R	92551	5	Sands	15018
+R	92552	5	Sands	15018
+R	92553	5	Sands	15018
+R	92554	5	Sands	15018
+R	93412	4	Goblet	15019
+R	93413	4	Goblet	15019
+R	93422	4	Plume	15019
+R	93423	4	Plume	15019
+R	93432	4	Circlet	15019
+R	93433	4	Circlet	15019
+R	93442	4	Flower	15019
+R	93443	4	Flower	15019
+R	93452	4	Sands	15019
+R	93453	4	Sands	15019
+R	93513	5	Goblet	15019
+R	93514	5	Goblet	15019
+R	93523	5	Plume	15019
+R	93524	5	Plume	15019
+R	93533	5	Circlet	15019
+R	93534	5	Circlet	15019
+R	93543	5	Flower	15019
+R	93544	5	Flower	15019
+R	93553	5	Sands	15019
+R	93554	5	Sands	15019
+R	94412	4	Goblet	15020
+R	94413	4	Goblet	15020
+R	94422	4	Plume	15020
+R	94423	4	Plume	15020
+R	94432	4	Circlet	15020
+R	94433	4	Circlet	15020
+R	94442	4	Flower	15020
+R	94443	4	Flower	15020
+R	94452	4	Sands	15020
+R	94453	4	Sands	15020
+R	94513	5	Goblet	15020
+R	94514	5	Goblet	15020
+R	94523	5	Plume	15020
+R	94524	5	Plume	15020
+R	94533	5	Circlet	15020
+R	94534	5	Circlet	15020
+R	94543	5	Flower	15020
+R	94544	5	Flower	15020
+R	94553	5	Sands	15020
+R	94554	5	Sands	15020
+R	95412	4	Goblet	15021
+R	95413	4	Goblet	15021
+R	95422	4	Plume	15021
+R	95423	4	Plume	15021
+R	95432	4	Circlet	15021
+R	95433	4	Circlet	15021
+R	95442	4	Flower	15021
+R	95443	4	Flower	15021
+R	95452	4	Sands	15021
+R	95453	4	Sands	15021
+R	95513	5	Goblet	15021
+R	95514	5	Goblet	15021
+R	95523	5	Plume	15021
+R	95524	5	Plume	15021
+R	95533	5	Circlet	15021
+R	95534	5	Circlet	15021
+R	95543	5	Flower	15021
+R	95544	5	Flower	15021
+R	95553	5	Sands	15021
+R	95554	5	Sands	15021
+R	96412	4	Goblet	15022
+R	96413	4	Goblet	15022
+R	96422	4	Plume	15022
+R	96423	4	Plume	15022
+R	96432	4	Circlet	15022
+R	96433	4	Circlet	15022
+R	96442	4	Flower	15022
+R	96443	4	Flower	15022
+R	96452	4	Sands	15022
+R	96453	4	Sands	15022
+R	96513	5	Goblet	15022
+R	96514	5	Goblet	15022
+R	96523	5	Plume	15022
+R	96524	5	Plume	15022
+R	96533	5	Circlet	15022
+R	96534	5	Circlet	15022
+R	96543	5	Flower	15022
+R	96544	5	Flower	15022
+R	96553	5	Sands	15022
+R	96554	5	Sands	15022
+R	97412	4	Goblet	15023
+R	97413	4	Goblet	15023
+R	97422	4	Plume	15023
+R	97423	4	Plume	15023
+R	97432	4	Circlet	15023
+R	97433	4	Circlet	15023
+R	97442	4	Flower	15023
+R	97443	4	Flower	15023
+R	97452	4	Sands	15023
+R	97453	4	Sands	15023
+R	97513	5	Goblet	15023
+R	97514	5	Goblet	15023
+R	97523	5	Plume	15023
+R	97524	5	Plume	15023
+R	97533	5	Circlet	15023
+R	97534	5	Circlet	15023
+R	97543	5	Flower	15023
+R	97544	5	Flower	15023
+R	97553	5	Sands	15023
+R	97554	5	Sands	15023
+R	98412	4	Goblet	15024
+R	98413	4	Goblet	15024
+R	98422	4	Plume	15024
+R	98423	4	Plume	15024
+R	98432	4	Circlet	15024
+R	98433	4	Circlet	15024
+R	98442	4	Flower	15024
+R	98443	4	Flower	15024
+R	98452	4	Sands	15024
+R	98453	4	Sands	15024
+R	98513	5	Goblet	15024
+R	98514	5	Goblet	15024
+R	98523	5	Plume	15024
+R	98524	5	Plume	15024
+R	98533	5	Circlet	15024
+R	98534	5	Circlet	15024
+R	98543	5	Flower	15024
+R	98544	5	Flower	15024
+R	98553	5	Sands	15024
+R	98554	5	Sands	15024
+R	99310	3	Goblet	15000
+R	99311	3	Goblet	15000
+R	99312	3	Goblet	15000
+R	99313	3	Goblet	15000
+R	99314	3	Goblet	15000
+R	99320	3	Plume	15000
+R	99321	3	Plume	15000
+R	99322	3	Plume	15000
+R	99323	3	Plume	15000
+R	99324	3	Plume	15000
+R	99330	3	Circlet	15000
+R	99331	3	Circlet	15000
+R	99332	3	Circlet	15000
+R	99333	3	Circlet	15000
+R	99334	3	Circlet	15000
+R	99340	3	Flower	15000
+R	99341	3	Flower	15000
+R	99342	3	Flower	15000
+R	99343	3	Flower	15000
+R	99344	3	Flower	15000
+R	99350	3	Sands	15000
+R	99351	3	Sands	15000
+R	99352	3	Sands	15000
+R	99353	3	Sands	15000
+R	99354	3	Sands	15000
+R	99410	4	Goblet	15000
+R	99411	4	Goblet	15000
+R	99412	4	Goblet	15000
+R	99413	4	Goblet	15000
+R	99414	4	Goblet	15000
+R	99420	4	Plume	15000
+R	99421	4	Plume	15000
+R	99422	4	Plume	15000
+R	99423	4	Plume	15000
+R	99424	4	Plume	15000
+R	99430	4	Circlet	15000
+R	99431	4	Circlet	15000
+R	99432	4	Circlet	15000
+R	99433	4	Circlet	15000
+R	99434	4	Circlet	15000
+R	99440	4	Flower	15000
+R	99441	4	Flower	15000
+R	99442	4	Flower	15000
+R	99443	4	Flower	15000
+R	99444	4	Flower	15000
+R	99450	4	Sands	15000
+R	99451	4	Sands	15000
+R	99452	4	Sands	15000
+R	99453	4	Sands	15000
+R	99454	4	Sands	15000
+R	99510	5	Goblet	15000
+R	99511	5	Goblet	15000
+R	99512	5	Goblet	15000
+R	99513	5	Goblet	15000
+R	99514	5	Goblet	15000
+R	99520	5	Plume	15000
+R	99521	5	Plume	15000
+R	99522	5	Plume	15000
+R	99523	5	Plume	15000
+R	99524	5	Plume	15000
+R	99530	5	Circlet	15000
+R	99531	5	Circlet	15000
+R	99532	5	Circlet	15000
+R	99533	5	Circlet	15000
+R	99534	5	Circlet	15000
+R	99540	5	Flower	15000
+R	99541	5	Flower	15000
+R	99542	5	Flower	15000
+R	99543	5	Flower	15000
+R	99544	5	Flower	15000
+R	99550	5	Sands	15000
+R	99551	5	Sands	15000
+R	99552	5	Sands	15000
+R	99553	5	Sands	15000
+R	99554	5	Sands	15000
+R	20412	4	Goblet	15025
+R	20413	4	Goblet	15025
+R	20422	4	Plume	15025
+R	20423	4	Plume	15025
+R	20432	4	Circlet	15025
+R	20433	4	Circlet	15025
+R	20442	4	Flower	15025
+R	20443	4	Flower	15025
+R	20452	4	Sands	15025
+R	20453	4	Sands	15025
+R	20513	5	Goblet	15025
+R	20514	5	Goblet	15025
+R	20523	5	Plume	15025
+R	20524	5	Plume	15025
+R	20533	5	Circlet	15025
+R	20534	5	Circlet	15025
+R	20543	5	Flower	15025
+R	20544	5	Flower	15025
+R	20553	5	Sands	15025
+R	20554	5	Sands	15025
+R	21412	4	Goblet	15026
+R	21413	4	Goblet	15026
+R	21422	4	Plume	15026
+R	21423	4	Plume	15026
+R	21432	4	Circlet	15026
+R	21433	4	Circlet	15026
+R	21442	4	Flower	15026
+R	21443	4	Flower	15026
+R	21452	4	Sands	15026
+R	21453	4	Sands	15026
+R	21513	5	Goblet	15026
+R	21514	5	Goblet	15026
+R	21523	5	Plume	15026
+R	21524	5	Plume	15026
+R	21533	5	Circlet	15026
+R	21534	5	Circlet	15026
+R	21543	5	Flower	15026
+R	21544	5	Flower	15026
+R	21553	5	Sands	15026
+R	21554	5	Sands	15026
+R	27412	4	Goblet	15027
+R	27413	4	Goblet	15027
+R	27422	4	Plume	15027
+R	27423	4	Plume	15027
+R	27432	4	Circlet	15027
+R	27433	4	Circlet	15027
+R	27442	4	Flower	15027
+R	27443	4	Flower	15027
+R	27452	4	Sands	15027
+R	27453	4	Sands	15027
+R	27513	5	Goblet	15027
+R	27514	5	Goblet	15027
+R	27523	5	Plume	15027
+R	27524	5	Plume	15027
+R	27533	5	Circlet	15027
+R	27534	5	Circlet	15027
+R	27543	5	Flower	15027
+R	27544	5	Flower	15027
+R	27553	5	Sands	15027
+R	27554	5	Sands	15027
+R	28412	4	Goblet	15028
+R	28413	4	Goblet	15028
+R	28422	4	Plume	15028
+R	28423	4	Plume	15028
+R	28432	4	Circlet	15028
+R	28433	4	Circlet	15028
+R	28442	4	Flower	15028
+R	28443	4	Flower	15028
+R	28452	4	Sands	15028
+R	28453	4	Sands	15028
+R	28513	5	Goblet	15028
+R	28514	5	Goblet	15028
+R	28523	5	Plume	15028
+R	28524	5	Plume	15028
+R	28533	5	Circlet	15028
+R	28534	5	Circlet	15028
+R	28543	5	Flower	15028
+R	28544	5	Flower	15028
+R	28553	5	Sands	15028
+R	28554	5	Sands	15028
+R	29412	4	Goblet	15029
+R	29413	4	Goblet	15029
+R	29422	4	Plume	15029
+R	29423	4	Plume	15029
+R	29432	4	Circlet	15029
+R	29433	4	Circlet	15029
+R	29442	4	Flower	15029
+R	29443	4	Flower	15029
+R	29452	4	Sands	15029
+R	29453	4	Sands	15029
+R	29513	5	Goblet	15029
+R	29514	5	Goblet	15029
+R	29523	5	Plume	15029
+R	29524	5	Plume	15029
+R	29533	5	Circlet	15029
+R	29534	5	Circlet	15029
+R	29543	5	Flower	15029
+R	29544	5	Flower	15029
+R	29553	5	Sands	15029
+R	29554	5	Sands	15029
+R	30412	4	Goblet	15030
+R	30413	4	Goblet	15030
+R	30422	4	Plume	15030
+R	30423	4	Plume	15030
+R	30432	4	Circlet	15030
+R	30433	4	Circlet	15030
+R	30442	4	Flower	15030
+R	30443	4	Flower	15030
+R	30452	4	Sands	15030
+R	30453	4	Sands	15030
+R	30513	5	Goblet	15030
+R	30514	5	Goblet	15030
+R	30523	5	Plume	15030
+R	30524	5	Plume	15030
+R	30533	5	Circlet	15030
+R	30534	5	Circlet	15030
+R	30543	5	Flower	15030
+R	30544	5	Flower	15030
+R	30553	5	Sands	15030
+R	30554	5	Sands	15030
+R	31412	4	Goblet	15031
+R	31413	4	Goblet	15031
+R	31422	4	Plume	15031
+R	31423	4	Plume	15031
+R	31432	4	Circlet	15031
+R	31433	4	Circlet	15031
+R	31442	4	Flower	15031
+R	31443	4	Flower	15031
+R	31452	4	Sands	15031
+R	31453	4	Sands	15031
+R	31513	5	Goblet	15031
+R	31514	5	Goblet	15031
+R	31523	5	Plume	15031
+R	31524	5	Plume	15031
+R	31533	5	Circlet	15031
+R	31534	5	Circlet	15031
+R	31543	5	Flower	15031
+R	31544	5	Flower	15031
+R	31553	5	Sands	15031
+R	31554	5	Sands	15031
+R	32412	4	Goblet	15032
+R	32413	4	Goblet	15032
+R	32422	4	Plume	15032
+R	32423	4	Plume	15032
+R	32432	4	Circlet	15032
+R	32433	4	Circlet	15032
+R	32442	4	Flower	15032
+R	32443	4	Flower	15032
+R	32452	4	Sands	15032
+R	32453	4	Sands	15032
+R	32513	5	Goblet	15032
+R	32514	5	Goblet	15032
+R	32523	5	Plume	15032
+R	32524	5	Plume	15032
+R	32533	5	Circlet	15032
+R	32534	5	Circlet	15032
+R	32543	5	Flower	15032
+R	32544	5	Flower	15032
+R	32553	5	Sands	15032
+R	32554	5	Sands	15032
+R	33412	4	Goblet	15033
+R	33413	4	Goblet	15033
+R	33422	4	Plume	15033
+R	33423	4	Plume	15033
+R	33432	4	Circlet	15033
+R	33433	4	Circlet	15033
+R	33442	4	Flower	15033
+R	33443	4	Flower	15033
+R	33452	4	Sands	15033
+R	33453	4	Sands	15033
+R	33513	5	Goblet	15033
+R	33514	5	Goblet	15033
+R	33523	5	Plume	15033
+R	33524	5	Plume	15033
+R	33533	5	Circlet	15033
+R	33534	5	Circlet	15033
+R	33543	5	Flower	15033
+R	33544	5	Flower	15033
+R	33553	5	Sands	15033
+R	33554	5	Sands	15033
+R	34412	4	Goblet	15034
+R	34413	4	Goblet	15034
+R	34422	4	Plume	15034
+R	34423	4	Plume	15034
+R	34432	4	Circlet	15034
+R	34433	4	Circlet	15034
+R	34442	4	Flower	15034
+R	34443	4	Flower	15034
+R	34452	4	Sands	15034
+R	34453	4	Sands	15034
+R	34513	5	Goblet	15034
+R	34514	5	Goblet	15034
+R	34523	5	Plume	15034
+R	34524	5	Plume	15034
+R	34533	5	Circlet	15034
+R	34534	5	Circlet	15034
+R	34543	5	Flower	15034
+R	34544	5	Flower	15034
+R	34553	5	Sands	15034
+R	34554	5	Sands	15034
+R	35412	4	Goblet	15035
+R	35413	4	Goblet	15035
+R	35422	4	Plume	15035
+R	35423	4	Plume	15035
+R	35432	4	Circlet	15035
+R	35433	4	Circlet	15035
+R	35442	4	Flower	15035
+R	35443	4	Flower	15035
+R	35452	4	Sands	15035
+R	35453	4	Sands	15035
+R	35513	5	Goblet	15035
+R	35514	5	Goblet	15035
+R	35523	5	Plume	15035
+R	35524	5	Plume	15035
+R	35533	5	Circlet	15035
+R	35534	5	Circlet	15035
+R	35543	5	Flower	15035
+R	35544	5	Flower	15035
+R	35553	5	Sands	15035
+R	35554	5	Sands	15035
+R	36412	4	Goblet	15036
+R	36413	4	Goblet	15036
+R	36422	4	Plume	15036
+R	36423	4	Plume	15036
+R	36432	4	Circlet	15036
+R	36433	4	Circlet	15036
+R	36442	4	Flower	15036
+R	36443	4	Flower	15036
+R	36452	4	Sands	15036
+R	36453	4	Sands	15036
+R	36513	5	Goblet	15036
+R	36514	5	Goblet	15036
+R	36523	5	Plume	15036
+R	36524	5	Plume	15036
+R	36533	5	Circlet	15036
+R	36534	5	Circlet	15036
+R	36543	5	Flower	15036
+R	36544	5	Flower	15036
+R	36553	5	Sands	15036
+R	36554	5	Sands	15036
+R	37412	4	Goblet	15037
+R	37413	4	Goblet	15037
+R	37422	4	Plume	15037
+R	37423	4	Plume	15037
+R	37432	4	Circlet	15037
+R	37433	4	Circlet	15037
+R	37442	4	Flower	15037
+R	37443	4	Flower	15037
+R	37452	4	Sands	15037
+R	37453	4	Sands	15037
+R	37513	5	Goblet	15037
+R	37514	5	Goblet	15037
+R	37523	5	Plume	15037
+R	37524	5	Plume	15037
+R	37533	5	Circlet	15037
+R	37534	5	Circlet	15037
+R	37543	5	Flower	15037
+R	37544	5	Flower	15037
+R	37553	5	Sands	15037
+R	37554	5	Sands	15037
+R	38412	4	Goblet	15038
+R	38413	4	Goblet	15038
+R	38422	4	Plume	15038
+R	38423	4	Plume	15038
+R	38432	4	Circlet	15038
+R	38433	4	Circlet	15038
+R	38442	4	Flower	15038
+R	38443	4	Flower	15038
+R	38452	4	Sands	15038
+R	38453	4	Sands	15038
+R	38513	5	Goblet	15038
+R	38514	5	Goblet	15038
+R	38523	5	Plume	15038
+R	38524	5	Plume	15038
+R	38533	5	Circlet	15038
+R	38534	5	Circlet	15038
+R	38543	5	Flower	15038
+R	38544	5	Flower	15038
+R	38553	5	Sands	15038
+R	38554	5	Sands	15038
+R	39412	4	Goblet	15039
+R	39413	4	Goblet	15039
+R	39422	4	Plume	15039
+R	39423	4	Plume	15039
+R	39432	4	Circlet	15039
+R	39433	4	Circlet	15039
+R	39442	4	Flower	15039
+R	39443	4	Flower	15039
+R	39452	4	Sands	15039
+R	39453	4	Sands	15039
+R	39513	5	Goblet	15039
+R	39514	5	Goblet	15039
+R	39523	5	Plume	15039
+R	39524	5	Plume	15039
+R	39533	5	Circlet	15039
+R	39534	5	Circlet	15039
+R	39543	5	Flower	15039
+R	39544	5	Flower	15039
+R	39553	5	Sands	15039
+R	39554	5	Sands	15039
+R	40412	4	Goblet	15040
+R	40413	4	Goblet	15040
+R	40422	4	Plume	15040
+R	40423	4	Plume	15040
+R	40432	4	Circlet	15040
+R	40433	4	Circlet	15040
+R	40442	4	Flower	15040
+R	40443	4	Flower	15040
+R	40452	4	Sands	15040
+R	40453	4	Sands	15040
+R	40513	5	Goblet	15040
+R	40514	5	Goblet	15040
+R	40523	5	Plume	15040
+R	40524	5	Plume	15040
+R	40533	5	Circlet	15040
+R	40534	5	Circlet	15040
+R	40543	5	Flower	15040
+R	40544	5	Flower	15040
+R	40553	5	Sands	15040
+R	40554	5	Sands	15040
+R	41412	4	Goblet	15041
+R	41413	4	Goblet	15041
+R	41422	4	Plume	15041
+R	41423	4	Plume	15041
+R	41432	4	Circlet	15041
+R	41433	4	Circlet	15041
+R	41442	4	Flower	15041
+R	41443	4	Flower	15041
+R	41452	4	Sands	15041
+R	41453	4	Sands	15041
+R	41513	5	Goblet	15041
+R	41514	5	Goblet	15041
+R	41523	5	Plume	15041
+R	41524	5	Plume	15041
+R	41533	5	Circlet	15041
+R	41534	5	Circlet	15041
+R	41543	5	Flower	15041
+R	41544	5	Flower	15041
+R	41553	5	Sands	15041
+R	41554	5	Sands	15041
+R	42412	4	Goblet	15042
+R	42413	4	Goblet	15042
+R	42422	4	Plume	15042
+R	42423	4	Plume	15042
+R	42432	4	Circlet	15042
+R	42433	4	Circlet	15042
+R	42442	4	Flower	15042
+R	42443	4	Flower	15042
+R	42452	4	Sands	15042
+R	42453	4	Sands	15042
+R	42513	5	Goblet	15042
+R	42514	5	Goblet	15042
+R	42523	5	Plume	15042
+R	42524	5	Plume	15042
+R	42533	5	Circlet	15042
+R	42534	5	Circlet	15042
+R	42543	5	Flower	15042
+R	42544	5	Flower	15042
+R	42553	5	Sands	15042
+R	42554	5	Sands	15042
+R	43412	4	Goblet	15043
+R	43413	4	Goblet	15043
+R	43422	4	Plume	15043
+R	43423	4	Plume	15043
+R	43432	4	Circlet	15043
+R	43433	4	Circlet	15043
+R	43442	4	Flower	15043
+R	43443	4	Flower	15043
+R	43452	4	Sands	15043
+R	43453	4	Sands	15043
+R	43513	5	Goblet	15043
+R	43514	5	Goblet	15043
+R	43523	5	Plume	15043
+R	43524	5	Plume	15043
+R	43533	5	Circlet	15043
+R	43534	5	Circlet	15043
+R	43543	5	Flower	15043
+R	43544	5	Flower	15043
+R	43553	5	Sands	15043
+R	43554	5	Sands	15043
+R	44412	4	Goblet	15044
+R	44413	4	Goblet	15044
+R	44422	4	Plume	15044
+R	44423	4	Plume	15044
+R	44432	4	Circlet	15044
+R	44433	4	Circlet	15044
+R	44442	4	Flower	15044
+R	44443	4	Flower	15044
+R	44452	4	Sands	15044
+R	44453	4	Sands	15044
+R	44513	5	Goblet	15044
+R	44514	5	Goblet	15044
+R	44523	5	Plume	15044
+R	44524	5	Plume	15044
+R	44533	5	Circlet	15044
+R	44534	5	Circlet	15044
+R	44543	5	Flower	15044
+R	44544	5	Flower	15044
+R	44553	5	Sands	15044
+R	44554	5	Sands	15044
+R	45412	4	Goblet	15045
+R	45413	4	Goblet	15045
+R	45422	4	Plume	15045
+R	45423	4	Plume	15045
+R	45432	4	Circlet	15045
+R	45433	4	Circlet	15045
+R	45442	4	Flower	15045
+R	45443	4	Flower	15045
+R	45452	4	Sands	15045
+R	45453	4	Sands	15045
+R	45513	5	Goblet	15045
+R	45514	5	Goblet	15045
+R	45523	5	Plume	15045
+R	45524	5	Plume	15045
+R	45533	5	Circlet	15045
+R	45534	5	Circlet	15045
+R	45543	5	Flower	15045
+R	45544	5	Flower	15045
+R	45553	5	Sands	15045
+R	45554	5	Sands	15045
+R	46412	4	Goblet	15046
+R	46413	4	Goblet	15046
+R	46422	4	Plume	15046
+R	46423	4	Plume	15046
+R	46432	4	Circlet	15046
+R	46433	4	Circlet	15046
+R	46442	4	Flower	15046
+R	46443	4	Flower	15046
+R	46452	4	Sands	15046
+R	46453	4	Sands	15046
+R	46513	5	Goblet	15046
+R	46514	5	Goblet	15046
+R	46523	5	Plume	15046
+R	46524	5	Plume	15046
+R	46533	5	Circlet	15046
+R	46534	5	Circlet	15046
+R	46543	5	Flower	15046
+R	46544	5	Flower	15046
+R	46553	5	Sands	15046
+R	46554	5	Sands	15046
+R	47412	4	Goblet	15047
+R	47413	4	Goblet	15047
+R	47422	4	Plume	15047
+R	47423	4	Plume	15047
+R	47432	4	Circlet	15047
+R	47433	4	Circlet	15047
+R	47442	4	Flower	15047
+R	47443	4	Flower	15047
+R	47452	4	Sands	15047
+R	47453	4	Sands	15047
+R	47513	5	Goblet	15047
+R	47514	5	Goblet	15047
+R	47523	5	Plume	15047
+R	47524	5	Plume	15047
+R	47533	5	Circlet	15047
+R	47534	5	Circlet	15047
+R	47543	5	Flower	15047
+R	47544	5	Flower	15047
+R	47553	5	Sands	15047
+R	47554	5	Sands	15047
+R	48412	4	Goblet	15048
+R	48413	4	Goblet	15048
+R	48422	4	Plume	15048
+R	48423	4	Plume	15048
+R	48432	4	Circlet	15048
+R	48433	4	Circlet	15048
+R	48442	4	Flower	15048
+R	48443	4	Flower	15048
+R	48452	4	Sands	15048
+R	48453	4	Sands	15048
+R	48513	5	Goblet	15048
+R	48514	5	Goblet	15048
+R	48523	5	Plume	15048
+R	48524	5	Plume	15048
+R	48533	5	Circlet	15048
+R	48534	5	Circlet	15048
+R	48543	5	Flower	15048
+R	48544	5	Flower	15048
+R	48553	5	Sands	15048
+R	48554	5	Sands	15048
+R	23300	1	Goblet	0
+R	23301	1	Sands	0
+R	23302	1	Sands	0
+R	23303	1	Sands	0
+R	23304	1	Sands	0
+R	23305	1	Sands	0
+R	23306	1	Sands	0
+R	23307	1	Sands	0
+R	23308	1	Sands	0
+R	23309	1	Plume	0
+R	23310	1	Plume	0
+R	23311	1	Plume	0
+R	23312	1	Plume	0
+R	23313	1	Plume	0
+R	23314	1	Plume	0
+R	23315	1	Plume	0
+R	23316	1	Plume	0
+R	23317	1	Sands	0
+R	23318	1	Goblet	0
+R	23329	1	Goblet	0
+R	23330	1	Plume	0
+R	23331	1	Sands	0
+R	23332	1	Goblet	0
+R	23335	1	Goblet	0
+R	23336	1	Plume	0
+R	23337	1	Circlet	0
+R	23338	1	Flower	0
+R	23339	1	Sands	0
+R	23340	1	Sands	0
+R	23341	5	Goblet	15008
+R	23342	5	Plume	15008
+R	23343	5	Circlet	15008
+R	23344	5	Flower	15008
+R	23345	5	Sands	15008
+R	23346	4	Goblet	15008
+R	23347	4	Plume	15008
+R	23348	5	Circlet	15008
+R	23349	4	Flower	15008
+R	23350	5	Sands	15008
+R	23351	5	Goblet	15007
+R	23352	5	Plume	15007
+R	23353	5	Circlet	15007
+R	23354	5	Flower	15007
+R	23355	5	Sands	15007
+R	23356	5	Goblet	15007
+R	23357	4	Plume	15007
+R	23358	5	Circlet	15007
+R	23359	4	Flower	15007
+R	23360	5	Sands	15007
+R	23361	5	Goblet	15006
+R	23362	5	Plume	15006
+R	23363	5	Circlet	15006
+R	23364	5	Flower	15006
+R	23365	5	Sands	15006
+R	23366	4	Goblet	15006
+R	23367	4	Plume	15006
+R	23368	5	Circlet	15006
+R	23369	4	Flower	15006
+R	23370	5	Sands	15006
+R	23371	5	Goblet	15005
+R	23372	5	Plume	15005
+R	23373	5	Circlet	15005
+R	23374	5	Flower	15005
+R	23375	5	Sands	15005
+R	23376	4	Goblet	15005
+R	23377	4	Plume	15005
+R	23378	4	Circlet	15005
+R	23379	4	Flower	15005
+R	23380	4	Sands	15005
+R	23381	5	Goblet	15004
+R	23382	5	Plume	15004
+R	23383	5	Circlet	15004
+R	23384	5	Flower	15004
+R	23385	5	Sands	15004
+R	23386	4	Goblet	15004
+R	23387	4	Plume	15004
+R	23388	4	Circlet	15004
+R	23389	4	Flower	15004
+R	23390	4	Sands	15004
+R	23391	5	Goblet	15003
+R	23392	5	Plume	15003
+R	23393	5	Circlet	15003
+R	23394	5	Flower	15003
+R	23395	5	Sands	15003
+R	23396	5	Goblet	15003
+R	23397	4	Plume	15003
+R	23398	4	Circlet	15003
+R	23399	4	Flower	15003
+R	23400	5	Sands	15003
+R	23401	5	Goblet	15002
+R	23402	5	Plume	15002
+R	23403	5	Circlet	15002
+R	23404	5	Flower	15002
+R	23405	5	Sands	15002
+R	23406	5	Goblet	15002
+R	23407	5	Circlet	15002
+R	23408	5	Circlet	15002
+R	23409	5	Sands	15002
+R	23410	5	Sands	15002
+R	23411	5	Goblet	15001
+R	23412	5	Plume	15001
+R	23413	5	Circlet	15001
+R	23414	5	Flower	15001
+R	23415	5	Sands	15001
+R	23416	5	Goblet	15001
+R	23417	4	Plume	15001
+R	23418	5	Circlet	15001
+R	23419	4	Flower	15001
+R	23420	4	Sands	15001
+R	23421	5	Goblet	14004
+R	23422	5	Plume	14004
+R	23423	5	Circlet	14004
+R	23424	5	Flower	14004
+R	23425	5	Sands	14004
+R	23426	5	Goblet	14004
+R	23427	4	Plume	14004
+R	23428	4	Circlet	14004
+R	23429	4	Flower	14004
+R	23430	5	Sands	14004
+R	23431	5	Goblet	14003
+R	23432	5	Plume	14003
+R	23433	5	Circlet	14003
+R	23434	5	Flower	14003
+R	23435	5	Sands	14003
+R	23436	4	Goblet	14003
+R	23437	4	Plume	14003
+R	23438	4	Circlet	14003
+R	23439	4	Flower	14003
+R	23440	4	Sands	14003
+R	23441	5	Goblet	14002
+R	23442	5	Plume	14002
+R	23443	5	Circlet	14002
+R	23444	5	Flower	14002
+R	23445	5	Sands	14002
+R	23446	4	Goblet	14002
+R	23447	4	Plume	14002
+R	23448	4	Circlet	14002
+R	23449	4	Flower	14002
+R	23450	4	Sands	14002
+R	23451	5	Goblet	14001
+R	23452	5	Plume	14001
+R	23453	5	Circlet	14001
+R	23454	5	Flower	14001
+R	23455	5	Sands	14001
+R	23456	4	Goblet	14001
+R	23457	4	Plume	14001
+R	23458	5	Circlet	14001
+R	23459	4	Flower	14001
+R	23460	4	Sands	14001
+R	23461	5	Goblet	14004
+R	23462	5	Plume	14004
+R	23463	5	Circlet	14004
+R	23464	5	Flower	14004
+R	23465	5	Sands	14004
+R	23466	4	Goblet	14004
+R	23467	4	Plume	14004
+R	23468	4	Circlet	14004
+R	23469	4	Flower	14004
+R	23470	4	Sands	14004
+R	23471	5	Goblet	14004
+R	23472	5	Plume	14004
+R	23473	5	Circlet	14004
+R	23474	5	Flower	14004
+R	23475	5	Sands	14004
+R	23476	4	Goblet	14004
+R	23477	4	Plume	14004
+R	23478	4	Circlet	14004
+R	23479	4	Flower	14004
+R	23480	4	Sands	14004
+R	23481	5	Goblet	10003
+R	23482	5	Plume	10003
+R	23483	5	Circlet	10003
+R	23484	5	Flower	10003
+R	23485	5	Sands	10003
+R	23486	4	Goblet	10003
+R	23487	4	Plume	10003
+R	23488	4	Circlet	10003
+R	23489	4	Flower	10003
+R	23490	4	Sands	10003
+R	23491	5	Goblet	15014
+R	23492	5	Plume	15014
+R	23493	5	Circlet	15014
+R	23494	5	Flower	15014
+R	23495	5	Sands	15014
+R	23496	4	Goblet	15014
+R	23497	4	Plume	15014
+R	23498	4	Circlet	15014
+R	23499	4	Flower	15014
+R	23500	4	Sands	15014
+R	23501	5	Goblet	15015
+R	23502	5	Plume	15015
+R	23503	5	Circlet	15015
+R	23504	5	Flower	15015
+R	23505	5	Sands	15015
+R	23506	5	Goblet	15015
+R	23507	4	Plume	15015
+R	23508	4	Circlet	15015
+R	23509	4	Flower	15015
+R	23510	5	Sands	15015
+R	23511	5	Goblet	10007
+R	23512	5	Plume	10007
+R	23513	5	Circlet	10007
+R	23514	5	Flower	10007
+R	23515	5	Sands	10007
+R	23516	4	Goblet	10007
+R	23517	4	Plume	10007
+R	23518	4	Circlet	10007
+R	23519	4	Flower	10007
+R	23520	4	Sands	10007
+R	23521	5	Goblet	10005
+R	23522	5	Plume	10005
+R	23523	5	Circlet	10005
+R	23524	5	Flower	10005
+R	23525	5	Sands	10005
+R	23526	4	Goblet	10005
+R	23527	4	Plume	10005
+R	23528	4	Circlet	10005
+R	23529	4	Flower	10005
+R	23530	4	Sands	10005
+R	23531	5	Goblet	15016
+R	23532	5	Plume	15016
+R	23533	5	Circlet	15016
+R	23534	5	Flower	15016
+R	23535	5	Sands	15016
+R	23536	4	Goblet	15016
+R	23537	5	Circlet	15016
+R	23538	5	Circlet	15016
+R	23539	4	Flower	15016
+R	23540	5	Sands	15016
+R	23541	5	Goblet	15017
+R	23542	5	Plume	15017
+R	23543	5	Circlet	15017
+R	23544	5	Flower	15017
+R	23545	5	Sands	15017
+R	23546	5	Goblet	15017
+R	23547	5	Goblet	15017
+R	23548	5	Circlet	15017
+R	23549	4	Flower	15017
+R	23550	5	Sands	15017
+R	23551	5	Goblet	15018
+R	23552	5	Plume	15018
+R	23553	5	Circlet	15018
+R	23554	5	Flower	15018
+R	23555	5	Sands	15018
+R	23556	4	Goblet	15018
+R	23557	4	Plume	15018
+R	23558	5	Circlet	15018
+R	23559	4	Flower	15018
+R	23560	4	Sands	15018
+R	23561	5	Goblet	15019
+R	23562	5	Plume	15019
+R	23563	5	Circlet	15019
+R	23564	5	Flower	15019
+R	23565	5	Sands	15019
+R	23566	4	Goblet	15019
+R	23567	4	Plume	15019
+R	23568	4	Circlet	15019
+R	23569	4	Flower	15019
+R	23570	4	Sands	15019
+R	23571	5	Goblet	15020
+R	23572	5	Plume	15020
+R	23573	5	Circlet	15020
+R	23574	5	Flower	15020
+R	23575	5	Sands	15020
+R	23576	5	Goblet	15020
+R	23577	4	Plume	15020
+R	23578	5	Circlet	15020
+R	23579	4	Flower	15020
+R	23580	5	Sands	15020
+R	23581	5	Goblet	15021
+R	23582	5	Plume	15021
+R	23583	5	Circlet	15021
+R	23584	5	Flower	15021
+R	23585	5	Sands	15021
+R	23586	5	Goblet	15021
+R	23587	4	Plume	15021
+R	23588	5	Circlet	15021
+R	23589	4	Flower	15021
+R	23590	4	Sands	15021
+R	23591	5	Goblet	15022
+R	23592	5	Plume	15022
+R	23593	5	Circlet	15022
+R	23594	5	Flower	15022
+R	23595	5	Sands	15022
+R	23596	4	Goblet	15022
+R	23597	4	Plume	15022
+R	23598	4	Circlet	15022
+R	23599	4	Flower	15022
+R	23600	5	Sands	15022
+R	23601	5	Goblet	15023
+R	23602	5	Plume	15023
+R	23603	5	Circlet	15023
+R	23604	5	Flower	15023
+R	23605	5	Sands	15023
+R	23606	4	Goblet	15023
+R	23607	4	Plume	15023
+R	23608	4	Circlet	15023
+R	23609	4	Flower	15023
+R	23610	4	Sands	15023
+R	23611	5	Goblet	15024
+R	23612	5	Plume	15024
+R	23613	5	Circlet	15024
+R	23614	5	Flower	15024
+R	23615	5	Sands	15024
+R	23616	4	Goblet	15024
+R	23617	4	Plume	15024
+R	23618	4	Circlet	15024
+R	23619	4	Flower	15024
+R	23620	4	Sands	15024
+R	23621	5	Goblet	15025
+R	23622	5	Plume	15025
+R	23623	5	Circlet	15025
+R	23624	5	Flower	15025
+R	23625	5	Sands	15025
+R	23626	5	Goblet	15025
+R	23627	4	Plume	15025
+R	23628	4	Circlet	15025
+R	23629	4	Flower	15025
+R	23630	4	Sands	15025
+R	23631	5	Goblet	15026
+R	23632	5	Plume	15026
+R	23633	5	Circlet	15026
+R	23634	5	Flower	15026
+R	23635	5	Sands	15026
+R	23636	4	Goblet	15026
+R	23637	4	Plume	15026
+R	23638	5	Circlet	15026
+R	23639	4	Flower	15026
+R	23640	4	Sands	15026
+R	23641	5	Goblet	15027
+R	23642	5	Plume	15027
+R	23643	5	Circlet	15027
+R	23644	5	Flower	15027
+R	23645	5	Sands	15027
+R	23646	4	Goblet	15027
+R	23647	4	Plume	15027
+R	23648	4	Circlet	15027
+R	23649	4	Flower	15027
+R	23650	4	Sands	15027
+R	23651	5	Goblet	15028
+R	23652	5	Plume	15028
+R	23653	5	Circlet	15028
+R	23654	5	Flower	15028
+R	23655	5	Sands	15028
+R	23656	4	Goblet	15028
+R	23657	4	Plume	15028
+R	23658	4	Circlet	15028
+R	23659	4	Flower	15028
+R	23660	4	Sands	15028
+R	23661	5	Goblet	15029
+R	23662	5	Plume	15029
+R	23663	5	Circlet	15029
+R	23664	5	Flower	15029
+R	23665	5	Sands	15029
+R	23666	4	Goblet	15029
+R	23667	4	Plume	15029
+R	23668	5	Circlet	15029
+R	23669	4	Flower	15029
+R	23670	5	Sands	15029
+R	23671	5	Goblet	15030
+R	23672	5	Plume	15030
+R	23673	5	Circlet	15030
+R	23674	5	Flower	15030
+R	23675	5	Sands	15030
+R	23676	4	Goblet	15030
+R	23677	4	Plume	15030
+R	23678	5	Circlet	15030
+R	23679	4	Flower	15030
+R	23680	5	Sands	15030
+R	23681	5	Goblet	15031
+R	23682	5	Plume	15031
+R	23683	5	Circlet	15031
+R	23684	5	Flower	15031
+R	23685	5	Sands	15031
+R	23686	4	Goblet	15031
+R	23687	4	Plume	15031
+R	23688	5	Circlet	15031
+R	23689	4	Flower	15031
+R	23690	5	Sands	15031
+R	23691	5	Goblet	15032
+R	23692	5	Plume	15032
+R	23693	5	Circlet	15032
+R	23694	5	Flower	15032
+R	23695	5	Sands	15032
+R	23696	5	Goblet	15032
+R	23697	4	Plume	15032
+R	23698	4	Circlet	15032
+R	23699	5	Sands	15032
+R	23700	5	Sands	15032
+R	23701	5	Goblet	15033
+R	23702	5	Plume	15033
+R	23703	5	Circlet	15033
+R	23704	5	Flower	15033
+R	23705	5	Sands	15033
+R	23706	5	Goblet	15033
+R	23707	4	Plume	15033
+R	23708	5	Circlet	15033
+R	23709	4	Flower	15033
+R	23710	5	Sands	15033
+R	23711	5	Goblet	15034
+R	23712	5	Plume	15034
+R	23713	5	Circlet	15034
+R	23714	5	Flower	15034
+R	23715	5	Sands	15034
+R	23716	4	Goblet	15034
+R	23717	4	Plume	15034
+R	23718	5	Circlet	15034
+R	23719	4	Flower	15034
+R	23720	4	Sands	15034
+R	23721	5	Goblet	15035
+R	23722	5	Plume	15035
+R	23723	5	Circlet	15035
+R	23724	5	Flower	15035
+R	23725	5	Sands	15035
+R	23726	5	Goblet	15035
+R	23727	4	Plume	15035
+R	23728	4	Circlet	15035
+R	23729	4	Flower	15035
+R	23730	4	Sands	15035
+R	23731	5	Goblet	15036
+R	23732	5	Plume	15036
+R	23733	5	Circlet	15036
+R	23734	5	Flower	15036
+R	23735	5	Sands	15036
+R	23736	5	Goblet	15036
+R	23737	4	Plume	15036
+R	23738	4	Circlet	15036
+R	23739	4	Flower	15036
+R	23740	4	Sands	15036
+R	23741	5	Goblet	15037
+R	23742	5	Plume	15037
+R	23743	5	Circlet	15037
+R	23744	5	Flower	15037
+R	23745	5	Sands	15037
+R	23746	5	Goblet	15037
+R	23747	5	Goblet	15037
+R	23748	5	Circlet	15037
+R	23749	4	Flower	15037
+R	23750	4	Sands	15037
+R	23751	5	Goblet	15038
+R	23752	5	Plume	15038
+R	23753	5	Circlet	15038
+R	23754	5	Flower	15038
+R	23755	5	Sands	15038
+R	23756	4	Goblet	15038
+R	23757	4	Plume	15038
+R	23758	4	Circlet	15038
+R	23759	4	Flower	15038
+R	23760	5	Sands	15038
+R	23761	5	Goblet	15039
+R	23762	5	Plume	15039
+R	23763	5	Circlet	15039
+R	23764	5	Flower	15039
+R	23765	5	Sands	15039
+R	23766	4	Goblet	15039
+R	23767	4	Plume	15039
+R	23768	5	Circlet	15039
+R	23769	4	Flower	15039
+R	23770	4	Sands	15039
+R	23771	5	Goblet	15040
+R	23772	5	Plume	15040
+R	23773	5	Circlet	15040
+R	23774	5	Flower	15040
+R	23775	5	Sands	15040
+R	23776	4	Goblet	15040
+R	23777	4	Plume	15040
+R	23778	4	Circlet	15040
+R	23779	4	Flower	15040
+R	23780	4	Sands	15040
+R	23781	5	Goblet	15041
+R	23782	5	Plume	15041
+R	23783	5	Circlet	15041
+R	23784	5	Flower	15041
+R	23785	5	Sands	15041
+R	23786	5	Goblet	15041
+R	23787	5	Goblet	15041
+R	23788	5	Circlet	15041
+R	23789	5	Goblet	15041
+R	23790	5	Sands	15041
+R	23791	5	Goblet	15042
+R	23792	5	Plume	15042
+R	23793	5	Circlet	15042
+R	23794	5	Flower	15042
+R	23795	5	Sands	15042
+R	23796	4	Goblet	15042
+R	23797	4	Plume	15042
+R	23798	4	Circlet	15042
+R	23799	4	Flower	15042
+R	23800	5	Sands	15042
+R	23801	5	Goblet	15043
+R	23802	5	Plume	15043
+R	23803	5	Circlet	15043
+R	23804	5	Flower	15043
+R	23805	5	Sands	15043
+R	23806	5	Goblet	15043
+R	23807	5	Goblet	15043
+R	23808	5	Circlet	15043
+R	23809	5	Sands	15043
+R	23810	5	Sands	15043
+R	23811	5	Goblet	15044
+R	23812	5	Plume	15044
+R	23813	5	Circlet	15044
+R	23814	5	Flower	15044
+R	23815	5	Sands	15044
+R	23816	5	Goblet	15044
+R	23817	5	Goblet	15044
+R	23818	5	Goblet	15044
+R	23819	5	Circlet	15044
+R	23820	4	Sands	15044
+R	23821	5	Goblet	15045
+R	23822	5	Plume	15045
+R	23823	5	Circlet	15045
+R	23824	5	Flower	15045
+R	23825	5	Sands	15045
+R	23826	4	Goblet	15045
+R	23827	4	Plume	15045
+R	23828	4	Circlet	15045
+R	23829	4	Flower	15045
+R	23830	4	Sands	15045
+R	23831	5	Goblet	15046
+R	23832	5	Plume	15046
+R	23833	5	Circlet	15046
+R	23834	5	Flower	15046
+R	23835	5	Sands	15046
+R	23836	5	Goblet	15046
+R	23837	4	Plume	15046
+R	23838	5	Circlet	15046
+R	23839	4	Flower	15046
+R	23840	5	Sands	15046
+R	23841	5	Goblet	15047
+R	23842	5	Plume	15047
+R	23843	5	Circlet	15047
+R	23844	5	Flower	15047
+R	23845	5	Sands	15047
+R	23846	5	Goblet	15047
+R	23847	4	Plume	15047
+R	23848	5	Circlet	15047
+R	23849	4	Flower	15047
+R	23850	5	Sands	15047
+R	23851	5	Goblet	15048
+R	23852	5	Plume	15048
+R	23853	5	Circlet	15048
+R	23854	5	Flower	15048
+R	23855	5	Sands	15048
+R	23856	4	Goblet	15048
+R	23857	4	Plume	15048
+R	23858	5	Circlet	15048
+R	23859	5	Circlet	15048
+R	23860	5	Sands	15048
+R	24101	5	Goblet	15001
+R	24102	5	Plume	15001
+R	24103	5	Circlet	15020
+R	24104	5	Flower	15020
+R	24105	5	Sands	15020
+R	24111	5	Goblet	15006
+R	24112	5	Plume	15006
+R	24113	5	Circlet	15006
+R	24114	5	Flower	15006
+R	24115	5	Sands	15006
+R	24121	5	Goblet	15002
+R	24122	5	Plume	15002
+R	24123	5	Circlet	15001
+R	24124	5	Flower	15001
+R	24125	5	Sands	15001
+R	24131	5	Goblet	14001
+R	24132	5	Plume	14001
+R	24133	5	Circlet	14001
+R	24134	5	Flower	14001
+R	24135	5	Sands	14001
+R	24141	5	Goblet	15002
+R	24142	5	Plume	15002
+R	24143	5	Circlet	15002
+R	24144	5	Flower	15002
+R	24145	5	Sands	15002
+R	24151	5	Goblet	15018
+R	24152	5	Plume	15018
+R	24153	5	Circlet	15018
+R	24154	5	Flower	15018
+R	24155	5	Sands	15018
+R	24161	5	Goblet	15016
+R	24162	5	Plume	15016
+R	24163	5	Circlet	15016
+R	24164	5	Flower	15016
+R	24165	5	Sands	15016
+R	24171	5	Goblet	15002
+R	24172	5	Plume	15002
+R	24173	5	Circlet	15002
+R	24174	5	Flower	15002
+R	24175	5	Sands	15002
+R	24181	5	Goblet	14001
+R	24182	5	Plume	14001
+R	24183	5	Circlet	14001
+R	24184	5	Flower	14001
+R	24185	5	Sands	14001
+R	24191	5	Goblet	15019
+R	24192	5	Plume	15019
+R	24193	5	Circlet	15019
+R	24194	5	Flower	15019
+R	24195	5	Sands	15019
+R	24201	5	Goblet	15020
+R	24202	5	Plume	15020
+R	24203	5	Circlet	15020
+R	24204	5	Flower	15020
+R	24205	5	Sands	15020
+R	24211	5	Goblet	15016
+R	24212	5	Plume	15016
+R	24213	5	Circlet	15016
+R	24214	5	Flower	15016
+R	24215	5	Sands	15016
+R	24221	5	Goblet	15017
+R	24222	5	Plume	15017
+R	24223	5	Circlet	15017
+R	24224	5	Flower	15017
+R	24225	5	Sands	15017
+R	24231	5	Goblet	15006
+R	24232	5	Plume	15006
+R	24233	5	Circlet	15006
+R	24234	5	Flower	15006
+R	24235	5	Sands	15006
+R	24241	5	Goblet	15005
+R	24242	5	Plume	15005
+R	24243	5	Circlet	15001
+R	24244	5	Flower	15001
+R	24245	5	Sands	15001
+R	24251	5	Goblet	15006
+R	24252	5	Plume	15006
+R	24253	5	Circlet	15006
+R	24254	5	Flower	15006
+R	24255	5	Sands	15006
+R	24261	5	Goblet	15007
+R	24262	5	Plume	15007
+R	24263	5	Circlet	15007
+R	24264	5	Flower	15007
+R	24265	5	Sands	15007
+R	24271	5	Goblet	15002
+R	24272	5	Plume	15002
+R	24273	5	Circlet	15002
+R	24274	5	Flower	15002
+R	24275	5	Sands	15002
+R	24281	5	Goblet	14004
+R	24282	5	Plume	14004
+R	24283	5	Circlet	14004
+R	24284	5	Flower	14004
+R	24285	5	Sands	14004
+R	24291	5	Goblet	15021
+R	24292	5	Plume	15021
+R	24293	5	Circlet	15021
+R	24294	5	Flower	15021
+R	24295	5	Sands	15021
+R	24301	5	Goblet	15021
+R	24302	5	Plume	15021
+R	24303	5	Circlet	15021
+R	24304	5	Flower	15021
+R	24305	5	Sands	15021
+R	24311	5	Goblet	15020
+R	24312	5	Plume	15020
+R	24313	5	Circlet	15020
+R	24314	5	Flower	15020
+R	24315	5	Sands	15020
+R	24321	5	Goblet	15001
+R	24322	5	Plume	15001
+R	24323	5	Circlet	15001
+R	24324	5	Flower	15005
+R	24325	5	Sands	15005
+R	24331	5	Goblet	15001
+R	24332	5	Plume	15001
+R	24333	5	Circlet	15001
+R	24334	5	Flower	15001
+R	24335	5	Sands	15001
+R	24341	5	Goblet	15001
+R	24342	5	Plume	15001
+R	24343	5	Circlet	15001
+R	24344	5	Flower	15001
+R	24345	5	Sands	15001
+R	24351	5	Goblet	15001
+R	24352	5	Plume	15001
+R	24353	5	Circlet	15001
+R	24354	5	Flower	15001
+R	24355	5	Sands	15001
+R	24361	5	Goblet	15001
+R	24362	5	Plume	15001
+R	24363	5	Circlet	15001
+R	24364	5	Flower	15001
+R	24365	5	Sands	15001
+R	24601	5	Goblet	15020
+R	24602	5	Plume	15020
+R	24603	5	Circlet	15020
+R	24604	5	Flower	15020
+R	24605	5	Sands	15020
+R	24611	5	Goblet	15020
+R	24612	5	Plume	15020
+R	24613	5	Circlet	15020
+R	24614	5	Flower	15020
+R	24615	5	Sands	15020
+R	24621	5	Goblet	15020
+R	24622	5	Plume	15020
+R	24623	5	Circlet	15020
+R	24624	5	Flower	15020
+R	24625	5	Sands	15020
+R	24631	5	Goblet	15007
+R	24632	5	Plume	15007
+R	24633	5	Circlet	15007
+R	24634	5	Flower	15007
+R	24635	5	Sands	15007
+R	24641	5	Goblet	15007
+R	24642	5	Plume	15007
+R	24643	5	Circlet	15007
+R	24644	5	Flower	15007
+R	24645	5	Sands	15007
+R	24651	5	Goblet	15002
+R	24652	5	Plume	15002
+R	24653	5	Circlet	15002
+R	24654	5	Flower	15002
+R	24655	5	Sands	15002
+R	24661	5	Goblet	15018
+R	24662	5	Plume	15018
+R	24663	5	Circlet	15018
+R	24664	5	Flower	15018
+R	24665	5	Sands	15018
+R	24671	5	Goblet	15007
+R	24672	5	Plume	15007
+R	24673	5	Circlet	15007
+R	24674	5	Flower	15007
+R	24675	5	Sands	15007
+R	24681	5	Goblet	15006
+R	24682	5	Plume	15006
+R	24683	5	Circlet	15006
+R	24684	5	Flower	15006
+R	24685	5	Sands	15006
+R	24691	5	Goblet	15002
+R	24692	5	Plume	15002
+R	24693	5	Circlet	15002
+R	24694	5	Flower	15002
+R	24695	5	Sands	15002
+R	24701	5	Goblet	15017
+R	24702	5	Plume	15017
+R	24703	5	Circlet	15017
+R	24704	5	Flower	15017
+R	24705	5	Sands	15017
+R	24711	5	Goblet	15008
+R	24712	5	Plume	15008
+R	24713	5	Circlet	15008
+R	24714	5	Flower	15008
+R	24715	5	Sands	15008
+R	24721	5	Goblet	15005
+R	24722	5	Plume	15005
+R	24723	5	Circlet	15005
+R	24724	5	Flower	15005
+R	24725	5	Sands	15005
+R	24731	5	Goblet	15020
+R	24732	5	Plume	15020
+R	24733	5	Circlet	15020
+R	24734	5	Flower	15020
+R	24735	5	Sands	15020
+R	24741	5	Goblet	15001
+R	24742	5	Plume	15001
+R	24743	5	Circlet	15014
+R	24744	5	Flower	15014
+R	24745	5	Sands	15014
+R	24751	5	Goblet	15001
+R	24752	5	Plume	15001
+R	24753	5	Circlet	15005
+R	24754	5	Flower	15005
+R	24755	5	Sands	15005
+R	24761	5	Goblet	15001
+R	24762	5	Plume	15001
+R	24763	5	Circlet	15001
+R	24764	5	Flower	15001
+R	24765	5	Sands	15001
+R	24771	5	Goblet	15020
+R	24772	5	Plume	15020
+R	24773	5	Circlet	15020
+R	24774	5	Flower	15020
+R	24775	5	Sands	15020
+R	24781	5	Goblet	15015
+R	24782	5	Plume	15015
+R	24783	5	Circlet	15015
+R	24784	5	Flower	15015
+R	24785	5	Sands	15015
+R	24791	5	Goblet	14004
+R	24792	5	Plume	14004
+R	24793	5	Circlet	14004
+R	24794	5	Flower	14004
+R	24795	5	Sands	14004
+R	24801	5	Goblet	15020
+R	24802	5	Plume	15020
+R	24803	5	Circlet	15020
+R	24804	5	Flower	15020
+R	24805	5	Sands	15020
+R	24811	5	Goblet	15021
+R	24812	5	Plume	15021
+R	24813	5	Circlet	15021
+R	24814	5	Flower	15021
+R	24815	5	Sands	15021
+R	24821	5	Goblet	15021
+R	24822	5	Plume	15021
+R	24823	5	Circlet	15021
+R	24824	5	Flower	15021
+R	24825	5	Sands	15021
+S	10001	Resolution of Sojourner
+S	10002	Brave Heart
+S	10003	Defender's Will
+S	10004	Tiny Miracle
+S	10005	Berserker
+S	10006	Martial Artist
+S	10007	Instructor
+S	10008	Gambler
+S	10009	The Exile
+S	10010	Adventurer
+S	10011	Lucky Dog
+S	10012	Scholar
+S	10013	Traveling Doctor
+S	14001	Blizzard Strayer
+S	14002	Thundersoother
+S	14003	Lavawalker
+S	14004	Maiden Beloved
+S	15001	Gladiator's Finale
+S	15002	Viridescent Venerer
+S	15003	Wanderer's Troupe
+S	15004	Glacier and Snowfield
+S	15005	Thundering Fury
+S	15006	Crimson Witch of Flames
+S	15007	Noblesse Oblige
+S	15008	Bloodstained Chivalry
+S	15009	Prayers for Illumination
+S	15010	Prayers for Destiny
+S	15011	Prayers for Wisdom
+S	15012	Prayers to the Firmament
+S	15013	Prayers to Springtime
+S	15014	Archaic Petra
+S	15015	Retracing Bolide
+S	15016	Heart of Depth
+S	15017	Tenacity of the Millelith
+S	15018	Pale Flame
+S	15019	Shimenawa's Reminiscence
+S	15020	Emblem of Severed Fate
+S	15021	Husk of Opulent Dreams
+S	15022	Ocean-Hued Clam
+S	15023	Vermillion Hereafter
+S	15024	Echoes of an Offering
+S	15025	Deepwood Memories
+S	15026	Gilded Dreams
+S	15027	Desert Pavilion Chronicle
+S	15028	Flower of Paradise Lost
+S	15029	Nymph's Dream
+S	15030	Vourukasha's Glow
+S	15031	Marechaussee Hunter
+S	15032	Golden Troupe
+S	15033	Song of Days Past
+S	15034	Nighttime Whispers in the Echoing Woods
+S	15035	Fragment of Harmonic Whimsy
+S	15036	Unfinished Reverie
+S	15037	Scroll of the Hero of Cinder City
+S	15038	Obsidian Codex
+S	15039	Long Night's Oath
+S	15040	Finale of the Deep Galleries
+S	15041	Night of the Sky's Unveiling
+S	15042	Silken Moon's Serenade
+S	15043	Aubade of Morningstar and Moon
+S	15044	A Day Carved From Rising Winds
+S	15045	Celestial Gift
+S	15046	Disenchantment in Deep Shadow
+S	15047	Scarlet Proof
+S	15048	Heart of the Furnace
+M	10001	HP
+M	10002	HP%
+M	10003	ATK
+M	10004	ATK%
+M	10005	DEF
+M	10006	DEF%
+M	10007	ER%
+M	10008	EM
+M	12001	ATK
+M	13001	HP
+M	13002	HP%
+M	13003	ATK
+M	13004	ATK%
+M	13005	DEF
+M	13006	DEF%
+M	13007	CRIT Rate%
+M	13008	CRIT DMG%
+M	13009	Healing Bonus%
+M	13010	EM
+M	14001	HP
+M	15001	HP
+M	15002	HP%
+M	15003	ATK
+M	15004	ATK%
+M	15005	DEF
+M	15006	DEF%
+M	15007	EM
+M	15008	Pyro DMG%
+M	15009	Electro DMG%
+M	15010	Cryo DMG%
+M	15011	Hydro DMG%
+M	15012	Anemo DMG%
+M	15013	Geo DMG%
+M	15014	Dendro DMG%
+M	15015	Physical DMG%
+M	10990	ATK%
+M	10980	HP%
+M	10970	DEF%
+M	10960	ER%
+M	10950	EM
+M	30990	ATK%
+M	30980	HP%
+M	30970	DEF%
+M	30960	CRIT Rate%
+M	30950	CRIT DMG%
+M	30940	Healing Bonus%
+M	30930	EM
+M	50990	ATK%
+M	50980	HP%
+M	50970	DEF%
+M	50960	Pyro DMG%
+M	50950	Electro DMG%
+M	50940	Cryo DMG%
+M	50930	Hydro DMG%
+M	50920	Anemo DMG%
+M	50910	Geo DMG%
+M	50900	Dendro DMG%
+M	50890	Physical DMG%
+M	50880	EM
+L	1	1	HP	129.0
+L	1	1	HP%	0.031
+L	1	1	ATK	8.0
+L	1	1	ATK%	0.031
+L	1	1	DEF	20.0
+L	1	1	DEF%	0.039
+L	1	1	CRIT Rate%	0.021
+L	1	1	CRIT DMG%	0.042
+L	1	1	ER%	0.035
+L	1	1	Healing Bonus%	0.024
+L	1	1	EM	12.6
+L	1	1	Pyro DMG%	0.031
+L	1	1	Electro DMG%	0.031
+L	1	1	Hydro DMG%	0.031
+L	1	1	Anemo DMG%	0.031
+L	1	1	Geo DMG%	0.031
+L	1	1	Dendro DMG%	0.031
+L	1	1	Cryo DMG%	0.031
+L	1	1	Physical DMG%	0.039
+L	1	2	HP	178.0
+L	1	2	HP%	0.043
+L	1	2	ATK	12.0
+L	1	2	ATK%	0.043
+L	1	2	DEF	28.0
+L	1	2	DEF%	0.054
+L	1	2	CRIT Rate%	0.029
+L	1	2	CRIT DMG%	0.058
+L	1	2	ER%	0.048
+L	1	2	Healing Bonus%	0.033
+L	1	2	EM	17.3
+L	1	2	Pyro DMG%	0.043
+L	1	2	Electro DMG%	0.043
+L	1	2	Hydro DMG%	0.043
+L	1	2	Anemo DMG%	0.043
+L	1	2	Geo DMG%	0.043
+L	1	2	Dendro DMG%	0.043
+L	1	2	Cryo DMG%	0.043
+L	1	2	Physical DMG%	0.054
+L	1	3	HP	227.0
+L	1	3	HP%	0.055
+L	1	3	ATK	15.0
+L	1	3	ATK%	0.055
+L	1	3	DEF	35.0
+L	1	3	DEF%	0.069
+L	1	3	CRIT Rate%	0.037
+L	1	3	CRIT DMG%	0.074
+L	1	3	ER%	0.061
+L	1	3	Healing Bonus%	0.043
+L	1	3	EM	22.1
+L	1	3	Pyro DMG%	0.055
+L	1	3	Electro DMG%	0.055
+L	1	3	Hydro DMG%	0.055
+L	1	3	Anemo DMG%	0.055
+L	1	3	Geo DMG%	0.055
+L	1	3	Dendro DMG%	0.055
+L	1	3	Cryo DMG%	0.055
+L	1	3	Physical DMG%	0.069
+L	1	4	HP	275.0
+L	1	4	HP%	0.067
+L	1	4	ATK	18.0
+L	1	4	ATK%	0.067
+L	1	4	DEF	43.0
+L	1	4	DEF%	0.084
+L	1	4	CRIT Rate%	0.045
+L	1	4	CRIT DMG%	0.09
+L	1	4	ER%	0.075
+L	1	4	Healing Bonus%	0.052
+L	1	4	EM	26.9
+L	1	4	Pyro DMG%	0.067
+L	1	4	Electro DMG%	0.067
+L	1	4	Hydro DMG%	0.067
+L	1	4	Anemo DMG%	0.067
+L	1	4	Geo DMG%	0.067
+L	1	4	Dendro DMG%	0.067
+L	1	4	Cryo DMG%	0.067
+L	1	4	Physical DMG%	0.084
+L	1	5	HP	324.0
+L	1	5	HP%	0.079
+L	1	5	ATK	21.0
+L	1	5	ATK%	0.079
+L	1	5	DEF	50.0
+L	1	5	DEF%	0.099
+L	1	5	CRIT Rate%	0.053
+L	1	5	CRIT DMG%	0.105
+L	1	5	ER%	0.088
+L	1	5	Healing Bonus%	0.061
+L	1	5	EM	31.6
+L	1	5	Pyro DMG%	0.079
+L	1	5	Electro DMG%	0.079
+L	1	5	Hydro DMG%	0.079
+L	1	5	Anemo DMG%	0.079
+L	1	5	Geo DMG%	0.079
+L	1	5	Dendro DMG%	0.079
+L	1	5	Cryo DMG%	0.079
+L	1	5	Physical DMG%	0.099
+L	1	6	HP	373.0
+L	1	6	HP%	0.091
+L	1	6	ATK	24.0
+L	1	6	ATK%	0.091
+L	1	6	DEF	58.0
+L	1	6	DEF%	0.114
+L	1	6	CRIT Rate%	0.061
+L	1	6	CRIT DMG%	0.121
+L	1	6	ER%	0.101
+L	1	6	Healing Bonus%	0.07
+L	1	6	EM	36.4
+L	1	6	Pyro DMG%	0.091
+L	1	6	Electro DMG%	0.091
+L	1	6	Hydro DMG%	0.091
+L	1	6	Anemo DMG%	0.091
+L	1	6	Geo DMG%	0.091
+L	1	6	Dendro DMG%	0.091
+L	1	6	Cryo DMG%	0.091
+L	1	6	Physical DMG%	0.114
+L	1	7	HP	422.0
+L	1	7	HP%	0.103
+L	1	7	ATK	27.0
+L	1	7	ATK%	0.103
+L	1	7	DEF	65.0
+L	1	7	DEF%	0.129
+L	1	7	CRIT Rate%	0.069
+L	1	7	CRIT DMG%	0.137
+L	1	7	ER%	0.114
+L	1	7	Healing Bonus%	0.079
+L	1	7	EM	41.1
+L	1	7	Pyro DMG%	0.103
+L	1	7	Electro DMG%	0.103
+L	1	7	Hydro DMG%	0.103
+L	1	7	Anemo DMG%	0.103
+L	1	7	Geo DMG%	0.103
+L	1	7	Dendro DMG%	0.103
+L	1	7	Cryo DMG%	0.103
+L	1	7	Physical DMG%	0.129
+L	1	8	HP	470.0
+L	1	8	HP%	0.115
+L	1	8	ATK	31.0
+L	1	8	ATK%	0.115
+L	1	8	DEF	73.0
+L	1	8	DEF%	0.143
+L	1	8	CRIT Rate%	0.076
+L	1	8	CRIT DMG%	0.153
+L	1	8	ER%	0.127
+L	1	8	Healing Bonus%	0.088
+L	1	8	EM	45.9
+L	1	8	Pyro DMG%	0.115
+L	1	8	Electro DMG%	0.115
+L	1	8	Hydro DMG%	0.115
+L	1	8	Anemo DMG%	0.115
+L	1	8	Geo DMG%	0.115
+L	1	8	Dendro DMG%	0.115
+L	1	8	Cryo DMG%	0.115
+L	1	8	Physical DMG%	0.143
+L	1	9	HP	519.0
+L	1	9	HP%	0.127
+L	1	9	ATK	34.0
+L	1	9	ATK%	0.127
+L	1	9	DEF	80.0
+L	1	9	DEF%	0.158
+L	1	9	CRIT Rate%	0.084
+L	1	9	CRIT DMG%	0.169
+L	1	9	ER%	0.141
+L	1	9	Healing Bonus%	0.097
+L	1	9	EM	50.6
+L	1	9	Pyro DMG%	0.127
+L	1	9	Electro DMG%	0.127
+L	1	9	Hydro DMG%	0.127
+L	1	9	Anemo DMG%	0.127
+L	1	9	Geo DMG%	0.127
+L	1	9	Dendro DMG%	0.127
+L	1	9	Cryo DMG%	0.127
+L	1	9	Physical DMG%	0.158
+L	1	10	HP	568.0
+L	1	10	HP%	0.138
+L	1	10	ATK	37.0
+L	1	10	ATK%	0.138
+L	1	10	DEF	88.0
+L	1	10	DEF%	0.173
+L	1	10	CRIT Rate%	0.092
+L	1	10	CRIT DMG%	0.185
+L	1	10	ER%	0.154
+L	1	10	Healing Bonus%	0.107
+L	1	10	EM	55.4
+L	1	10	Pyro DMG%	0.138
+L	1	10	Electro DMG%	0.138
+L	1	10	Hydro DMG%	0.138
+L	1	10	Anemo DMG%	0.138
+L	1	10	Geo DMG%	0.138
+L	1	10	Dendro DMG%	0.138
+L	1	10	Cryo DMG%	0.138
+L	1	10	Physical DMG%	0.173
+L	1	11	HP	617.0
+L	1	11	HP%	0.15
+L	1	11	ATK	40.0
+L	1	11	ATK%	0.15
+L	1	11	DEF	96.0
+L	1	11	DEF%	0.188
+L	1	11	CRIT Rate%	0.1
+L	1	11	CRIT DMG%	0.201
+L	1	11	ER%	0.167
+L	1	11	Healing Bonus%	0.116
+L	1	11	EM	60.1
+L	1	11	Pyro DMG%	0.15
+L	1	11	Electro DMG%	0.15
+L	1	11	Hydro DMG%	0.15
+L	1	11	Anemo DMG%	0.15
+L	1	11	Geo DMG%	0.15
+L	1	11	Dendro DMG%	0.15
+L	1	11	Cryo DMG%	0.15
+L	1	11	Physical DMG%	0.188
+L	1	12	HP	665.0
+L	1	12	HP%	0.162
+L	1	12	ATK	43.0
+L	1	12	ATK%	0.162
+L	1	12	DEF	103.0
+L	1	12	DEF%	0.203
+L	1	12	CRIT Rate%	0.108
+L	1	12	CRIT DMG%	0.216
+L	1	12	ER%	0.18
+L	1	12	Healing Bonus%	0.125
+L	1	12	EM	64.9
+L	1	12	Pyro DMG%	0.162
+L	1	12	Electro DMG%	0.162
+L	1	12	Hydro DMG%	0.162
+L	1	12	Anemo DMG%	0.162
+L	1	12	Geo DMG%	0.162
+L	1	12	Dendro DMG%	0.162
+L	1	12	Cryo DMG%	0.162
+L	1	12	Physical DMG%	0.203
+L	1	13	HP	714.0
+L	1	13	HP%	0.174
+L	1	13	ATK	46.0
+L	1	13	ATK%	0.174
+L	1	13	DEF	111.0
+L	1	13	DEF%	0.218
+L	1	13	CRIT Rate%	0.116
+L	1	13	CRIT DMG%	0.232
+L	1	13	ER%	0.193
+L	1	13	Healing Bonus%	0.134
+L	1	13	EM	69.7
+L	1	13	Pyro DMG%	0.174
+L	1	13	Electro DMG%	0.174
+L	1	13	Hydro DMG%	0.174
+L	1	13	Anemo DMG%	0.174
+L	1	13	Geo DMG%	0.174
+L	1	13	Dendro DMG%	0.174
+L	1	13	Cryo DMG%	0.174
+L	1	13	Physical DMG%	0.218
+L	1	14	HP	763.0
+L	1	14	HP%	0.186
+L	1	14	ATK	50.0
+L	1	14	ATK%	0.186
+L	1	14	DEF	118.0
+L	1	14	DEF%	0.233
+L	1	14	CRIT Rate%	0.124
+L	1	14	CRIT DMG%	0.248
+L	1	14	ER%	0.207
+L	1	14	Healing Bonus%	0.143
+L	1	14	EM	74.4
+L	1	14	Pyro DMG%	0.186
+L	1	14	Electro DMG%	0.186
+L	1	14	Hydro DMG%	0.186
+L	1	14	Anemo DMG%	0.186
+L	1	14	Geo DMG%	0.186
+L	1	14	Dendro DMG%	0.186
+L	1	14	Cryo DMG%	0.186
+L	1	14	Physical DMG%	0.233
+L	1	15	HP	812.0
+L	1	15	HP%	0.198
+L	1	15	ATK	53.0
+L	1	15	ATK%	0.198
+L	1	15	DEF	126.0
+L	1	15	DEF%	0.247
+L	1	15	CRIT Rate%	0.132
+L	1	15	CRIT DMG%	0.264
+L	1	15	ER%	0.22
+L	1	15	Healing Bonus%	0.152
+L	1	15	EM	79.2
+L	1	15	Pyro DMG%	0.198
+L	1	15	Electro DMG%	0.198
+L	1	15	Hydro DMG%	0.198
+L	1	15	Anemo DMG%	0.198
+L	1	15	Geo DMG%	0.198
+L	1	15	Dendro DMG%	0.198
+L	1	15	Cryo DMG%	0.198
+L	1	15	Physical DMG%	0.247
+L	1	16	HP	860.0
+L	1	16	HP%	0.21
+L	1	16	ATK	56.0
+L	1	16	ATK%	0.21
+L	1	16	DEF	133.0
+L	1	16	DEF%	0.262
+L	1	16	CRIT Rate%	0.14
+L	1	16	CRIT DMG%	0.28
+L	1	16	ER%	0.233
+L	1	16	Healing Bonus%	0.161
+L	1	16	EM	83.9
+L	1	16	Pyro DMG%	0.21
+L	1	16	Electro DMG%	0.21
+L	1	16	Hydro DMG%	0.21
+L	1	16	Anemo DMG%	0.21
+L	1	16	Geo DMG%	0.21
+L	1	16	Dendro DMG%	0.21
+L	1	16	Cryo DMG%	0.21
+L	1	16	Physical DMG%	0.262
+L	2	1	HP	258.0
+L	2	1	HP%	0.042
+L	2	1	ATK	17.0
+L	2	1	ATK%	0.042
+L	2	1	DEF	40.0
+L	2	1	DEF%	0.052
+L	2	1	CRIT Rate%	0.028
+L	2	1	CRIT DMG%	0.056
+L	2	1	ER%	0.047
+L	2	1	Healing Bonus%	0.032
+L	2	1	EM	16.8
+L	2	1	Pyro DMG%	0.042
+L	2	1	Electro DMG%	0.042
+L	2	1	Hydro DMG%	0.042
+L	2	1	Anemo DMG%	0.042
+L	2	1	Geo DMG%	0.042
+L	2	1	Dendro DMG%	0.042
+L	2	1	Cryo DMG%	0.042
+L	2	1	Physical DMG%	0.052
+L	2	2	HP	331.0
+L	2	2	HP%	0.054
+L	2	2	ATK	22.0
+L	2	2	ATK%	0.054
+L	2	2	DEF	51.0
+L	2	2	DEF%	0.067
+L	2	2	CRIT Rate%	0.036
+L	2	2	CRIT DMG%	0.072
+L	2	2	ER%	0.06
+L	2	2	Healing Bonus%	0.041
+L	2	2	EM	21.5
+L	2	2	Pyro DMG%	0.054
+L	2	2	Electro DMG%	0.054
+L	2	2	Hydro DMG%	0.054
+L	2	2	Anemo DMG%	0.054
+L	2	2	Geo DMG%	0.054
+L	2	2	Dendro DMG%	0.054
+L	2	2	Cryo DMG%	0.054
+L	2	2	Physical DMG%	0.067
+L	2	3	HP	404.0
+L	2	3	HP%	0.066
+L	2	3	ATK	26.0
+L	2	3	ATK%	0.066
+L	2	3	DEF	63.0
+L	2	3	DEF%	0.082
+L	2	3	CRIT Rate%	0.044
+L	2	3	CRIT DMG%	0.088
+L	2	3	ER%	0.073
+L	2	3	Healing Bonus%	0.051
+L	2	3	EM	26.3
+L	2	3	Pyro DMG%	0.066
+L	2	3	Electro DMG%	0.066
+L	2	3	Hydro DMG%	0.066
+L	2	3	Anemo DMG%	0.066
+L	2	3	Geo DMG%	0.066
+L	2	3	Dendro DMG%	0.066
+L	2	3	Cryo DMG%	0.066
+L	2	3	Physical DMG%	0.082
+L	2	4	HP	478.0
+L	2	4	HP%	0.078
+L	2	4	ATK	31.0
+L	2	4	ATK%	0.078
+L	2	4	DEF	74.0
+L	2	4	DEF%	0.097
+L	2	4	CRIT Rate%	0.052
+L	2	4	CRIT DMG%	0.104
+L	2	4	ER%	0.086
+L	2	4	Healing Bonus%	0.06
+L	2	4	EM	31.1
+L	2	4	Pyro DMG%	0.078
+L	2	4	Electro DMG%	0.078
+L	2	4	Hydro DMG%	0.078
+L	2	4	Anemo DMG%	0.078
+L	2	4	Geo DMG%	0.078
+L	2	4	Dendro DMG%	0.078
+L	2	4	Cryo DMG%	0.078
+L	2	4	Physical DMG%	0.097
+L	2	5	HP	551.0
+L	2	5	HP%	0.09
+L	2	5	ATK	36.0
+L	2	5	ATK%	0.09
+L	2	5	DEF	85.0
+L	2	5	DEF%	0.112
+L	2	5	CRIT Rate%	0.06
+L	2	5	CRIT DMG%	0.119
+L	2	5	ER%	0.099
+L	2	5	Healing Bonus%	0.069
+L	2	5	EM	35.8
+L	2	5	Pyro DMG%	0.09
+L	2	5	Electro DMG%	0.09
+L	2	5	Hydro DMG%	0.09
+L	2	5	Anemo DMG%	0.09
+L	2	5	Geo DMG%	0.09
+L	2	5	Dendro DMG%	0.09
+L	2	5	Cryo DMG%	0.09
+L	2	5	Physical DMG%	0.112
+L	2	6	HP	624.0
+L	2	6	HP%	0.101
+L	2	6	ATK	41.0
+L	2	6	ATK%	0.101
+L	2	6	DEF	97.0
+L	2	6	DEF%	0.127
+L	2	6	CRIT Rate%	0.068
+L	2	6	CRIT DMG%	0.135
+L	2	6	ER%	0.113
+L	2	6	Healing Bonus%	0.078
+L	2	6	EM	40.6
+L	2	6	Pyro DMG%	0.101
+L	2	6	Electro DMG%	0.101
+L	2	6	Hydro DMG%	0.101
+L	2	6	Anemo DMG%	0.101
+L	2	6	Geo DMG%	0.101
+L	2	6	Dendro DMG%	0.101
+L	2	6	Cryo DMG%	0.101
+L	2	6	Physical DMG%	0.127
+L	2	7	HP	697.0
+L	2	7	HP%	0.113
+L	2	7	ATK	45.0
+L	2	7	ATK%	0.113
+L	2	7	DEF	108.0
+L	2	7	DEF%	0.142
+L	2	7	CRIT Rate%	0.076
+L	2	7	CRIT DMG%	0.151
+L	2	7	ER%	0.126
+L	2	7	Healing Bonus%	0.087
+L	2	7	EM	45.3
+L	2	7	Pyro DMG%	0.113
+L	2	7	Electro DMG%	0.113
+L	2	7	Hydro DMG%	0.113
+L	2	7	Anemo DMG%	0.113
+L	2	7	Geo DMG%	0.113
+L	2	7	Dendro DMG%	0.113
+L	2	7	Cryo DMG%	0.113
+L	2	7	Physical DMG%	0.142
+L	2	8	HP	770.0
+L	2	8	HP%	0.125
+L	2	8	ATK	50.0
+L	2	8	ATK%	0.125
+L	2	8	DEF	119.0
+L	2	8	DEF%	0.156
+L	2	8	CRIT Rate%	0.083
+L	2	8	CRIT DMG%	0.167
+L	2	8	ER%	0.139
+L	2	8	Healing Bonus%	0.096
+L	2	8	EM	50.1
+L	2	8	Pyro DMG%	0.125
+L	2	8	Electro DMG%	0.125
+L	2	8	Hydro DMG%	0.125
+L	2	8	Anemo DMG%	0.125
+L	2	8	Geo DMG%	0.125
+L	2	8	Dendro DMG%	0.125
+L	2	8	Cryo DMG%	0.125
+L	2	8	Physical DMG%	0.156
+L	2	9	HP	843.0
+L	2	9	HP%	0.137
+L	2	9	ATK	55.0
+L	2	9	ATK%	0.137
+L	2	9	DEF	131.0
+L	2	9	DEF%	0.171
+L	2	9	CRIT Rate%	0.091
+L	2	9	CRIT DMG%	0.183
+L	2	9	ER%	0.152
+L	2	9	Healing Bonus%	0.105
+L	2	9	EM	54.8
+L	2	9	Pyro DMG%	0.137
+L	2	9	Electro DMG%	0.137
+L	2	9	Hydro DMG%	0.137
+L	2	9	Anemo DMG%	0.137
+L	2	9	Geo DMG%	0.137
+L	2	9	Dendro DMG%	0.137
+L	2	9	Cryo DMG%	0.137
+L	2	9	Physical DMG%	0.171
+L	2	10	HP	916.0
+L	2	10	HP%	0.149
+L	2	10	ATK	60.0
+L	2	10	ATK%	0.149
+L	2	10	DEF	142.0
+L	2	10	DEF%	0.186
+L	2	10	CRIT Rate%	0.099
+L	2	10	CRIT DMG%	0.199
+L	2	10	ER%	0.166
+L	2	10	Healing Bonus%	0.115
+L	2	10	EM	59.6
+L	2	10	Pyro DMG%	0.149
+L	2	10	Electro DMG%	0.149
+L	2	10	Hydro DMG%	0.149
+L	2	10	Anemo DMG%	0.149
+L	2	10	Geo DMG%	0.149
+L	2	10	Dendro DMG%	0.149
+L	2	10	Cryo DMG%	0.149
+L	2	10	Physical DMG%	0.186
+L	2	11	HP	989.0
+L	2	11	HP%	0.161
+L	2	11	ATK	64.0
+L	2	11	ATK%	0.161
+L	2	11	DEF	153.0
+L	2	11	DEF%	0.201
+L	2	11	CRIT Rate%	0.107
+L	2	11	CRIT DMG%	0.214
+L	2	11	ER%	0.179
+L	2	11	Healing Bonus%	0.124
+L	2	11	EM	64.3
+L	2	11	Pyro DMG%	0.161
+L	2	11	Electro DMG%	0.161
+L	2	11	Hydro DMG%	0.161
+L	2	11	Anemo DMG%	0.161
+L	2	11	Geo DMG%	0.161
+L	2	11	Dendro DMG%	0.161
+L	2	11	Cryo DMG%	0.161
+L	2	11	Physical DMG%	0.201
+L	2	12	HP	1063.0
+L	2	12	HP%	0.173
+L	2	12	ATK	69.0
+L	2	12	ATK%	0.173
+L	2	12	DEF	165.0
+L	2	12	DEF%	0.216
+L	2	12	CRIT Rate%	0.115
+L	2	12	CRIT DMG%	0.23
+L	2	12	ER%	0.192
+L	2	12	Healing Bonus%	0.133
+L	2	12	EM	69.1
+L	2	12	Pyro DMG%	0.173
+L	2	12	Electro DMG%	0.173
+L	2	12	Hydro DMG%	0.173
+L	2	12	Anemo DMG%	0.173
+L	2	12	Geo DMG%	0.173
+L	2	12	Dendro DMG%	0.173
+L	2	12	Cryo DMG%	0.173
+L	2	12	Physical DMG%	0.216
+L	2	13	HP	1136.0
+L	2	13	HP%	0.185
+L	2	13	ATK	74.0
+L	2	13	ATK%	0.185
+L	2	13	DEF	176.0
+L	2	13	DEF%	0.231
+L	2	13	CRIT Rate%	0.123
+L	2	13	CRIT DMG%	0.246
+L	2	13	ER%	0.205
+L	2	13	Healing Bonus%	0.142
+L	2	13	EM	73.9
+L	2	13	Pyro DMG%	0.185
+L	2	13	Electro DMG%	0.185
+L	2	13	Hydro DMG%	0.185
+L	2	13	Anemo DMG%	0.185
+L	2	13	Geo DMG%	0.185
+L	2	13	Dendro DMG%	0.185
+L	2	13	Cryo DMG%	0.185
+L	2	13	Physical DMG%	0.231
+L	2	14	HP	1209.0
+L	2	14	HP%	0.197
+L	2	14	ATK	79.0
+L	2	14	ATK%	0.197
+L	2	14	DEF	187.0
+L	2	14	DEF%	0.246
+L	2	14	CRIT Rate%	0.131
+L	2	14	CRIT DMG%	0.262
+L	2	14	ER%	0.218
+L	2	14	Healing Bonus%	0.151
+L	2	14	EM	78.6
+L	2	14	Pyro DMG%	0.197
+L	2	14	Electro DMG%	0.197
+L	2	14	Hydro DMG%	0.197
+L	2	14	Anemo DMG%	0.197
+L	2	14	Geo DMG%	0.197
+L	2	14	Dendro DMG%	0.197
+L	2	14	Cryo DMG%	0.197
+L	2	14	Physical DMG%	0.246
+L	2	15	HP	1282.0
+L	2	15	HP%	0.208
+L	2	15	ATK	83.0
+L	2	15	ATK%	0.208
+L	2	15	DEF	199.0
+L	2	15	DEF%	0.261
+L	2	15	CRIT Rate%	0.139
+L	2	15	CRIT DMG%	0.278
+L	2	15	ER%	0.232
+L	2	15	Healing Bonus%	0.16
+L	2	15	EM	83.4
+L	2	15	Pyro DMG%	0.208
+L	2	15	Electro DMG%	0.208
+L	2	15	Hydro DMG%	0.208
+L	2	15	Anemo DMG%	0.208
+L	2	15	Geo DMG%	0.208
+L	2	15	Dendro DMG%	0.208
+L	2	15	Cryo DMG%	0.208
+L	2	15	Physical DMG%	0.261
+L	2	16	HP	1355.0
+L	2	16	HP%	0.22
+L	2	16	ATK	88.0
+L	2	16	ATK%	0.22
+L	2	16	DEF	210.0
+L	2	16	DEF%	0.275
+L	2	16	CRIT Rate%	0.147
+L	2	16	CRIT DMG%	0.294
+L	2	16	ER%	0.245
+L	2	16	Healing Bonus%	0.169
+L	2	16	EM	88.1
+L	2	16	Pyro DMG%	0.22
+L	2	16	Electro DMG%	0.22
+L	2	16	Hydro DMG%	0.22
+L	2	16	Anemo DMG%	0.22
+L	2	16	Geo DMG%	0.22
+L	2	16	Dendro DMG%	0.22
+L	2	16	Cryo DMG%	0.22
+L	2	16	Physical DMG%	0.275
+L	2	17	HP	1428.0
+L	2	17	HP%	0.232
+L	2	17	ATK	93.0
+L	2	17	ATK%	0.232
+L	2	17	DEF	221.0
+L	2	17	DEF%	0.29
+L	2	17	CRIT Rate%	0.155
+L	2	17	CRIT DMG%	0.31
+L	2	17	ER%	0.258
+L	2	17	Healing Bonus%	0.179
+L	2	17	EM	92.9
+L	2	17	Pyro DMG%	0.232
+L	2	17	Electro DMG%	0.232
+L	2	17	Hydro DMG%	0.232
+L	2	17	Anemo DMG%	0.232
+L	2	17	Geo DMG%	0.232
+L	2	17	Dendro DMG%	0.232
+L	2	17	Cryo DMG%	0.232
+L	2	17	Physical DMG%	0.29
+L	2	18	HP	1501.0
+L	2	18	HP%	0.244
+L	2	18	ATK	98.0
+L	2	18	ATK%	0.244
+L	2	18	DEF	233.0
+L	2	18	DEF%	0.305
+L	2	18	CRIT Rate%	0.163
+L	2	18	CRIT DMG%	0.325
+L	2	18	ER%	0.271
+L	2	18	Healing Bonus%	0.188
+L	2	18	EM	97.6
+L	2	18	Pyro DMG%	0.244
+L	2	18	Electro DMG%	0.244
+L	2	18	Hydro DMG%	0.244
+L	2	18	Anemo DMG%	0.244
+L	2	18	Geo DMG%	0.244
+L	2	18	Dendro DMG%	0.244
+L	2	18	Cryo DMG%	0.244
+L	2	18	Physical DMG%	0.305
+L	2	19	HP	1575.0
+L	2	19	HP%	0.256
+L	2	19	ATK	103.0
+L	2	19	ATK%	0.256
+L	2	19	DEF	244.0
+L	2	19	DEF%	0.32
+L	2	19	CRIT Rate%	0.171
+L	2	19	CRIT DMG%	0.341
+L	2	19	ER%	0.284
+L	2	19	Healing Bonus%	0.197
+L	2	19	EM	102.4
+L	2	19	Pyro DMG%	0.256
+L	2	19	Electro DMG%	0.256
+L	2	19	Hydro DMG%	0.256
+L	2	19	Anemo DMG%	0.256
+L	2	19	Geo DMG%	0.256
+L	2	19	Dendro DMG%	0.256
+L	2	19	Cryo DMG%	0.256
+L	2	19	Physical DMG%	0.32
+L	2	20	HP	1648.0
+L	2	20	HP%	0.268
+L	2	20	ATK	107.0
+L	2	20	ATK%	0.268
+L	2	20	DEF	255.0
+L	2	20	DEF%	0.335
+L	2	20	CRIT Rate%	0.179
+L	2	20	CRIT DMG%	0.357
+L	2	20	ER%	0.298
+L	2	20	Healing Bonus%	0.206
+L	2	20	EM	107.1
+L	2	20	Pyro DMG%	0.268
+L	2	20	Electro DMG%	0.268
+L	2	20	Hydro DMG%	0.268
+L	2	20	Anemo DMG%	0.268
+L	2	20	Geo DMG%	0.268
+L	2	20	Dendro DMG%	0.268
+L	2	20	Cryo DMG%	0.268
+L	2	20	Physical DMG%	0.335
+L	2	21	HP	1721.0
+L	2	21	HP%	0.28
+L	2	21	ATK	112.0
+L	2	21	ATK%	0.28
+L	2	21	DEF	267.0
+L	2	21	DEF%	0.35
+L	2	21	CRIT Rate%	0.187
+L	2	21	CRIT DMG%	0.373
+L	2	21	ER%	0.311
+L	2	21	Healing Bonus%	0.215
+L	2	21	EM	111.9
+L	2	21	Pyro DMG%	0.28
+L	2	21	Electro DMG%	0.28
+L	2	21	Hydro DMG%	0.28
+L	2	21	Anemo DMG%	0.28
+L	2	21	Geo DMG%	0.28
+L	2	21	Dendro DMG%	0.28
+L	2	21	Cryo DMG%	0.28
+L	2	21	Physical DMG%	0.35
+L	3	1	HP	430.0
+L	3	1	HP%	0.052
+L	3	1	ATK	28.0
+L	3	1	ATK%	0.052
+L	3	1	DEF	67.0
+L	3	1	DEF%	0.066
+L	3	1	CRIT Rate%	0.035
+L	3	1	CRIT DMG%	0.07
+L	3	1	ER%	0.058
+L	3	1	Healing Bonus%	0.04
+L	3	1	EM	21.0
+L	3	1	Pyro DMG%	0.052
+L	3	1	Electro DMG%	0.052
+L	3	1	Hydro DMG%	0.052
+L	3	1	Anemo DMG%	0.052
+L	3	1	Geo DMG%	0.052
+L	3	1	Dendro DMG%	0.052
+L	3	1	Cryo DMG%	0.052
+L	3	1	Physical DMG%	0.066
+L	3	2	HP	552.0
+L	3	2	HP%	0.067
+L	3	2	ATK	36.0
+L	3	2	ATK%	0.067
+L	3	2	DEF	86.0
+L	3	2	DEF%	0.084
+L	3	2	CRIT Rate%	0.045
+L	3	2	CRIT DMG%	0.09
+L	3	2	ER%	0.075
+L	3	2	Healing Bonus%	0.052
+L	3	2	EM	26.9
+L	3	2	Pyro DMG%	0.067
+L	3	2	Electro DMG%	0.067
+L	3	2	Hydro DMG%	0.067
+L	3	2	Anemo DMG%	0.067
+L	3	2	Geo DMG%	0.067
+L	3	2	Dendro DMG%	0.067
+L	3	2	Cryo DMG%	0.067
+L	3	2	Physical DMG%	0.084
+L	3	3	HP	674.0
+L	3	3	HP%	0.082
+L	3	3	ATK	44.0
+L	3	3	ATK%	0.082
+L	3	3	DEF	104.0
+L	3	3	DEF%	0.103
+L	3	3	CRIT Rate%	0.055
+L	3	3	CRIT DMG%	0.11
+L	3	3	ER%	0.091
+L	3	3	Healing Bonus%	0.063
+L	3	3	EM	32.9
+L	3	3	Pyro DMG%	0.082
+L	3	3	Electro DMG%	0.082
+L	3	3	Hydro DMG%	0.082
+L	3	3	Anemo DMG%	0.082
+L	3	3	Geo DMG%	0.082
+L	3	3	Dendro DMG%	0.082
+L	3	3	Cryo DMG%	0.082
+L	3	3	Physical DMG%	0.103
+L	3	4	HP	796.0
+L	3	4	HP%	0.097
+L	3	4	ATK	52.0
+L	3	4	ATK%	0.097
+L	3	4	DEF	123.0
+L	3	4	DEF%	0.121
+L	3	4	CRIT Rate%	0.065
+L	3	4	CRIT DMG%	0.129
+L	3	4	ER%	0.108
+L	3	4	Healing Bonus%	0.075
+L	3	4	EM	38.8
+L	3	4	Pyro DMG%	0.097
+L	3	4	Electro DMG%	0.097
+L	3	4	Hydro DMG%	0.097
+L	3	4	Anemo DMG%	0.097
+L	3	4	Geo DMG%	0.097
+L	3	4	Dendro DMG%	0.097
+L	3	4	Cryo DMG%	0.097
+L	3	4	Physical DMG%	0.121
+L	3	5	HP	918.0
+L	3	5	HP%	0.112
+L	3	5	ATK	60.0
+L	3	5	ATK%	0.112
+L	3	5	DEF	142.0
+L	3	5	DEF%	0.14
+L	3	5	CRIT Rate%	0.075
+L	3	5	CRIT DMG%	0.149
+L	3	5	ER%	0.124
+L	3	5	Healing Bonus%	0.086
+L	3	5	EM	44.8
+L	3	5	Pyro DMG%	0.112
+L	3	5	Electro DMG%	0.112
+L	3	5	Hydro DMG%	0.112
+L	3	5	Anemo DMG%	0.112
+L	3	5	Geo DMG%	0.112
+L	3	5	Dendro DMG%	0.112
+L	3	5	Cryo DMG%	0.112
+L	3	5	Physical DMG%	0.14
+L	3	6	HP	1040.0
+L	3	6	HP%	0.127
+L	3	6	ATK	68.0
+L	3	6	ATK%	0.127
+L	3	6	DEF	161.0
+L	3	6	DEF%	0.158
+L	3	6	CRIT Rate%	0.084
+L	3	6	CRIT DMG%	0.169
+L	3	6	ER%	0.141
+L	3	6	Healing Bonus%	0.098
+L	3	6	EM	50.7
+L	3	6	Pyro DMG%	0.127
+L	3	6	Electro DMG%	0.127
+L	3	6	Hydro DMG%	0.127
+L	3	6	Anemo DMG%	0.127
+L	3	6	Geo DMG%	0.127
+L	3	6	Dendro DMG%	0.127
+L	3	6	Cryo DMG%	0.127
+L	3	6	Physical DMG%	0.158
+L	3	7	HP	1162.0
+L	3	7	HP%	0.142
+L	3	7	ATK	76.0
+L	3	7	ATK%	0.142
+L	3	7	DEF	180.0
+L	3	7	DEF%	0.177
+L	3	7	CRIT Rate%	0.094
+L	3	7	CRIT DMG%	0.189
+L	3	7	ER%	0.157
+L	3	7	Healing Bonus%	0.109
+L	3	7	EM	56.7
+L	3	7	Pyro DMG%	0.142
+L	3	7	Electro DMG%	0.142
+L	3	7	Hydro DMG%	0.142
+L	3	7	Anemo DMG%	0.142
+L	3	7	Geo DMG%	0.142
+L	3	7	Dendro DMG%	0.142
+L	3	7	Cryo DMG%	0.142
+L	3	7	Physical DMG%	0.177
+L	3	8	HP	1283.0
+L	3	8	HP%	0.156
+L	3	8	ATK	84.0
+L	3	8	ATK%	0.156
+L	3	8	DEF	199.0
+L	3	8	DEF%	0.196
+L	3	8	CRIT Rate%	0.104
+L	3	8	CRIT DMG%	0.209
+L	3	8	ER%	0.174
+L	3	8	Healing Bonus%	0.12
+L	3	8	EM	62.6
+L	3	8	Pyro DMG%	0.156
+L	3	8	Electro DMG%	0.156
+L	3	8	Hydro DMG%	0.156
+L	3	8	Anemo DMG%	0.156
+L	3	8	Geo DMG%	0.156
+L	3	8	Dendro DMG%	0.156
+L	3	8	Cryo DMG%	0.156
+L	3	8	Physical DMG%	0.196
+L	3	9	HP	1405.0
+L	3	9	HP%	0.171
+L	3	9	ATK	91.0
+L	3	9	ATK%	0.171
+L	3	9	DEF	218.0
+L	3	9	DEF%	0.214
+L	3	9	CRIT Rate%	0.114
+L	3	9	CRIT DMG%	0.228
+L	3	9	ER%	0.19
+L	3	9	Healing Bonus%	0.132
+L	3	9	EM	68.5
+L	3	9	Pyro DMG%	0.171
+L	3	9	Electro DMG%	0.171
+L	3	9	Hydro DMG%	0.171
+L	3	9	Anemo DMG%	0.171
+L	3	9	Geo DMG%	0.171
+L	3	9	Dendro DMG%	0.171
+L	3	9	Cryo DMG%	0.171
+L	3	9	Physical DMG%	0.214
+L	3	10	HP	1527.0
+L	3	10	HP%	0.186
+L	3	10	ATK	99.0
+L	3	10	ATK%	0.186
+L	3	10	DEF	237.0
+L	3	10	DEF%	0.233
+L	3	10	CRIT Rate%	0.124
+L	3	10	CRIT DMG%	0.248
+L	3	10	ER%	0.207
+L	3	10	Healing Bonus%	0.143
+L	3	10	EM	74.5
+L	3	10	Pyro DMG%	0.186
+L	3	10	Electro DMG%	0.186
+L	3	10	Hydro DMG%	0.186
+L	3	10	Anemo DMG%	0.186
+L	3	10	Geo DMG%	0.186
+L	3	10	Dendro DMG%	0.186
+L	3	10	Cryo DMG%	0.186
+L	3	10	Physical DMG%	0.233
+L	3	11	HP	1649.0
+L	3	11	HP%	0.201
+L	3	11	ATK	107.0
+L	3	11	ATK%	0.201
+L	3	11	DEF	256.0
+L	3	11	DEF%	0.251
+L	3	11	CRIT Rate%	0.134
+L	3	11	CRIT DMG%	0.268
+L	3	11	ER%	0.223
+L	3	11	Healing Bonus%	0.155
+L	3	11	EM	80.4
+L	3	11	Pyro DMG%	0.201
+L	3	11	Electro DMG%	0.201
+L	3	11	Hydro DMG%	0.201
+L	3	11	Anemo DMG%	0.201
+L	3	11	Geo DMG%	0.201
+L	3	11	Dendro DMG%	0.201
+L	3	11	Cryo DMG%	0.201
+L	3	11	Physical DMG%	0.251
+L	3	12	HP	1771.0
+L	3	12	HP%	0.216
+L	3	12	ATK	115.0
+L	3	12	ATK%	0.216
+L	3	12	DEF	274.0
+L	3	12	DEF%	0.27
+L	3	12	CRIT Rate%	0.144
+L	3	12	CRIT DMG%	0.288
+L	3	12	ER%	0.24
+L	3	12	Healing Bonus%	0.166
+L	3	12	EM	86.4
+L	3	12	Pyro DMG%	0.216
+L	3	12	Electro DMG%	0.216
+L	3	12	Hydro DMG%	0.216
+L	3	12	Anemo DMG%	0.216
+L	3	12	Geo DMG%	0.216
+L	3	12	Dendro DMG%	0.216
+L	3	12	Cryo DMG%	0.216
+L	3	12	Physical DMG%	0.27
+L	3	13	HP	1893.0
+L	3	13	HP%	0.231
+L	3	13	ATK	123.0
+L	3	13	ATK%	0.231
+L	3	13	DEF	293.0
+L	3	13	DEF%	0.288
+L	3	13	CRIT Rate%	0.154
+L	3	13	CRIT DMG%	0.308
+L	3	13	ER%	0.256
+L	3	13	Healing Bonus%	0.178
+L	3	13	EM	92.3
+L	3	13	Pyro DMG%	0.231
+L	3	13	Electro DMG%	0.231
+L	3	13	Hydro DMG%	0.231
+L	3	13	Anemo DMG%	0.231
+L	3	13	Geo DMG%	0.231
+L	3	13	Dendro DMG%	0.231
+L	3	13	Cryo DMG%	0.231
+L	3	13	Physical DMG%	0.288
+L	3	14	HP	2015.0
+L	3	14	HP%	0.246
+L	3	14	ATK	131.0
+L	3	14	ATK%	0.246
+L	3	14	DEF	312.0
+L	3	14	DEF%	0.307
+L	3	14	CRIT Rate%	0.164
+L	3	14	CRIT DMG%	0.328
+L	3	14	ER%	0.273
+L	3	14	Healing Bonus%	0.189
+L	3	14	EM	98.3
+L	3	14	Pyro DMG%	0.246
+L	3	14	Electro DMG%	0.246
+L	3	14	Hydro DMG%	0.246
+L	3	14	Anemo DMG%	0.246
+L	3	14	Geo DMG%	0.246
+L	3	14	Dendro DMG%	0.246
+L	3	14	Cryo DMG%	0.246
+L	3	14	Physical DMG%	0.307
+L	3	15	HP	2137.0
+L	3	15	HP%	0.261
+L	3	15	ATK	139.0
+L	3	15	ATK%	0.261
+L	3	15	DEF	331.0
+L	3	15	DEF%	0.326
+L	3	15	CRIT Rate%	0.174
+L	3	15	CRIT DMG%	0.347
+L	3	15	ER%	0.289
+L	3	15	Healing Bonus%	0.2
+L	3	15	EM	104.2
+L	3	15	Pyro DMG%	0.261
+L	3	15	Electro DMG%	0.261
+L	3	15	Hydro DMG%	0.261
+L	3	15	Anemo DMG%	0.261
+L	3	15	Geo DMG%	0.261
+L	3	15	Dendro DMG%	0.261
+L	3	15	Cryo DMG%	0.261
+L	3	15	Physical DMG%	0.326
+L	3	16	HP	2259.0
+L	3	16	HP%	0.275
+L	3	16	ATK	147.0
+L	3	16	ATK%	0.275
+L	3	16	DEF	350.0
+L	3	16	DEF%	0.344
+L	3	16	CRIT Rate%	0.184
+L	3	16	CRIT DMG%	0.367
+L	3	16	ER%	0.306
+L	3	16	Healing Bonus%	0.212
+L	3	16	EM	110.2
+L	3	16	Pyro DMG%	0.275
+L	3	16	Electro DMG%	0.275
+L	3	16	Hydro DMG%	0.275
+L	3	16	Anemo DMG%	0.275
+L	3	16	Geo DMG%	0.275
+L	3	16	Dendro DMG%	0.275
+L	3	16	Cryo DMG%	0.275
+L	3	16	Physical DMG%	0.344
+L	3	17	HP	2380.0
+L	3	17	HP%	0.29
+L	3	17	ATK	155.0
+L	3	17	ATK%	0.29
+L	3	17	DEF	369.0
+L	3	17	DEF%	0.363
+L	3	17	CRIT Rate%	0.193
+L	3	17	CRIT DMG%	0.387
+L	3	17	ER%	0.322
+L	3	17	Healing Bonus%	0.223
+L	3	17	EM	116.1
+L	3	17	Pyro DMG%	0.29
+L	3	17	Electro DMG%	0.29
+L	3	17	Hydro DMG%	0.29
+L	3	17	Anemo DMG%	0.29
+L	3	17	Geo DMG%	0.29
+L	3	17	Dendro DMG%	0.29
+L	3	17	Cryo DMG%	0.29
+L	3	17	Physical DMG%	0.363
+L	3	18	HP	2502.0
+L	3	18	HP%	0.305
+L	3	18	ATK	163.0
+L	3	18	ATK%	0.305
+L	3	18	DEF	388.0
+L	3	18	DEF%	0.381
+L	3	18	CRIT Rate%	0.203
+L	3	18	CRIT DMG%	0.407
+L	3	18	ER%	0.339
+L	3	18	Healing Bonus%	0.235
+L	3	18	EM	122.0
+L	3	18	Pyro DMG%	0.305
+L	3	18	Electro DMG%	0.305
+L	3	18	Hydro DMG%	0.305
+L	3	18	Anemo DMG%	0.305
+L	3	18	Geo DMG%	0.305
+L	3	18	Dendro DMG%	0.305
+L	3	18	Cryo DMG%	0.305
+L	3	18	Physical DMG%	0.381
+L	3	19	HP	2624.0
+L	3	19	HP%	0.32
+L	3	19	ATK	171.0
+L	3	19	ATK%	0.32
+L	3	19	DEF	407.0
+L	3	19	DEF%	0.4
+L	3	19	CRIT Rate%	0.213
+L	3	19	CRIT DMG%	0.427
+L	3	19	ER%	0.355
+L	3	19	Healing Bonus%	0.246
+L	3	19	EM	128.0
+L	3	19	Pyro DMG%	0.32
+L	3	19	Electro DMG%	0.32
+L	3	19	Hydro DMG%	0.32
+L	3	19	Anemo DMG%	0.32
+L	3	19	Geo DMG%	0.32
+L	3	19	Dendro DMG%	0.32
+L	3	19	Cryo DMG%	0.32
+L	3	19	Physical DMG%	0.4
+L	3	20	HP	2746.0
+L	3	20	HP%	0.335
+L	3	20	ATK	179.0
+L	3	20	ATK%	0.335
+L	3	20	DEF	426.0
+L	3	20	DEF%	0.419
+L	3	20	CRIT Rate%	0.223
+L	3	20	CRIT DMG%	0.446
+L	3	20	ER%	0.372
+L	3	20	Healing Bonus%	0.258
+L	3	20	EM	133.9
+L	3	20	Pyro DMG%	0.335
+L	3	20	Electro DMG%	0.335
+L	3	20	Hydro DMG%	0.335
+L	3	20	Anemo DMG%	0.335
+L	3	20	Geo DMG%	0.335
+L	3	20	Dendro DMG%	0.335
+L	3	20	Cryo DMG%	0.335
+L	3	20	Physical DMG%	0.419
+L	3	21	HP	2868.0
+L	3	21	HP%	0.35
+L	3	21	ATK	187.0
+L	3	21	ATK%	0.35
+L	3	21	DEF	444.0
+L	3	21	DEF%	0.437
+L	3	21	CRIT Rate%	0.233
+L	3	21	CRIT DMG%	0.466
+L	3	21	ER%	0.389
+L	3	21	Healing Bonus%	0.269
+L	3	21	EM	139.9
+L	3	21	Pyro DMG%	0.35
+L	3	21	Electro DMG%	0.35
+L	3	21	Hydro DMG%	0.35
+L	3	21	Anemo DMG%	0.35
+L	3	21	Geo DMG%	0.35
+L	3	21	Dendro DMG%	0.35
+L	3	21	Cryo DMG%	0.35
+L	3	21	Physical DMG%	0.437
+L	4	1	HP	645.0
+L	4	1	HP%	0.063
+L	4	1	ATK	42.0
+L	4	1	ATK%	0.063
+L	4	1	DEF	100.0
+L	4	1	DEF%	0.079
+L	4	1	CRIT Rate%	0.042
+L	4	1	CRIT DMG%	0.084
+L	4	1	ER%	0.07
+L	4	1	Healing Bonus%	0.048
+L	4	1	EM	25.2
+L	4	1	Pyro DMG%	0.063
+L	4	1	Electro DMG%	0.063
+L	4	1	Hydro DMG%	0.063
+L	4	1	Anemo DMG%	0.063
+L	4	1	Geo DMG%	0.063
+L	4	1	Dendro DMG%	0.063
+L	4	1	Cryo DMG%	0.063
+L	4	1	Physical DMG%	0.079
+L	4	2	HP	828.0
+L	4	2	HP%	0.081
+L	4	2	ATK	54.0
+L	4	2	ATK%	0.081
+L	4	2	DEF	128.0
+L	4	2	DEF%	0.101
+L	4	2	CRIT Rate%	0.054
+L	4	2	CRIT DMG%	0.108
+L	4	2	ER%	0.09
+L	4	2	Healing Bonus%	0.062
+L	4	2	EM	32.3
+L	4	2	Pyro DMG%	0.081
+L	4	2	Electro DMG%	0.081
+L	4	2	Hydro DMG%	0.081
+L	4	2	Anemo DMG%	0.081
+L	4	2	Geo DMG%	0.081
+L	4	2	Dendro DMG%	0.081
+L	4	2	Cryo DMG%	0.081
+L	4	2	Physical DMG%	0.101
+L	4	3	HP	1011.0
+L	4	3	HP%	0.099
+L	4	3	ATK	66.0
+L	4	3	ATK%	0.099
+L	4	3	DEF	157.0
+L	4	3	DEF%	0.123
+L	4	3	CRIT Rate%	0.066
+L	4	3	CRIT DMG%	0.131
+L	4	3	ER%	0.11
+L	4	3	Healing Bonus%	0.076
+L	4	3	EM	39.4
+L	4	3	Pyro DMG%	0.099
+L	4	3	Electro DMG%	0.099
+L	4	3	Hydro DMG%	0.099
+L	4	3	Anemo DMG%	0.099
+L	4	3	Geo DMG%	0.099
+L	4	3	Dendro DMG%	0.099
+L	4	3	Cryo DMG%	0.099
+L	4	3	Physical DMG%	0.123
+L	4	4	HP	1194.0
+L	4	4	HP%	0.116
+L	4	4	ATK	78.0
+L	4	4	ATK%	0.116
+L	4	4	DEF	185.0
+L	4	4	DEF%	0.146
+L	4	4	CRIT Rate%	0.078
+L	4	4	CRIT DMG%	0.155
+L	4	4	ER%	0.129
+L	4	4	Healing Bonus%	0.09
+L	4	4	EM	46.6
+L	4	4	Pyro DMG%	0.116
+L	4	4	Electro DMG%	0.116
+L	4	4	Hydro DMG%	0.116
+L	4	4	Anemo DMG%	0.116
+L	4	4	Geo DMG%	0.116
+L	4	4	Dendro DMG%	0.116
+L	4	4	Cryo DMG%	0.116
+L	4	4	Physical DMG%	0.146
+L	4	5	HP	1377.0
+L	4	5	HP%	0.134
+L	4	5	ATK	90.0
+L	4	5	ATK%	0.134
+L	4	5	DEF	213.0
+L	4	5	DEF%	0.168
+L	4	5	CRIT Rate%	0.09
+L	4	5	CRIT DMG%	0.179
+L	4	5	ER%	0.149
+L	4	5	Healing Bonus%	0.103
+L	4	5	EM	53.7
+L	4	5	Pyro DMG%	0.134
+L	4	5	Electro DMG%	0.134
+L	4	5	Hydro DMG%	0.134
+L	4	5	Anemo DMG%	0.134
+L	4	5	Geo DMG%	0.134
+L	4	5	Dendro DMG%	0.134
+L	4	5	Cryo DMG%	0.134
+L	4	5	Physical DMG%	0.168
+L	4	6	HP	1559.0
+L	4	6	HP%	0.152
+L	4	6	ATK	102.0
+L	4	6	ATK%	0.152
+L	4	6	DEF	242.0
+L	4	6	DEF%	0.19
+L	4	6	CRIT Rate%	0.101
+L	4	6	CRIT DMG%	0.203
+L	4	6	ER%	0.169
+L	4	6	Healing Bonus%	0.117
+L	4	6	EM	60.8
+L	4	6	Pyro DMG%	0.152
+L	4	6	Electro DMG%	0.152
+L	4	6	Hydro DMG%	0.152
+L	4	6	Anemo DMG%	0.152
+L	4	6	Geo DMG%	0.152
+L	4	6	Dendro DMG%	0.152
+L	4	6	Cryo DMG%	0.152
+L	4	6	Physical DMG%	0.19
+L	4	7	HP	1742.0
+L	4	7	HP%	0.17
+L	4	7	ATK	113.0
+L	4	7	ATK%	0.17
+L	4	7	DEF	270.0
+L	4	7	DEF%	0.212
+L	4	7	CRIT Rate%	0.113
+L	4	7	CRIT DMG%	0.227
+L	4	7	ER%	0.189
+L	4	7	Healing Bonus%	0.131
+L	4	7	EM	68.0
+L	4	7	Pyro DMG%	0.17
+L	4	7	Electro DMG%	0.17
+L	4	7	Hydro DMG%	0.17
+L	4	7	Anemo DMG%	0.17
+L	4	7	Geo DMG%	0.17
+L	4	7	Dendro DMG%	0.17
+L	4	7	Cryo DMG%	0.17
+L	4	7	Physical DMG%	0.212
+L	4	8	HP	1925.0
+L	4	8	HP%	0.188
+L	4	8	ATK	125.0
+L	4	8	ATK%	0.188
+L	4	8	DEF	298.0
+L	4	8	DEF%	0.235
+L	4	8	CRIT Rate%	0.125
+L	4	8	CRIT DMG%	0.25
+L	4	8	ER%	0.209
+L	4	8	Healing Bonus%	0.144
+L	4	8	EM	75.1
+L	4	8	Pyro DMG%	0.188
+L	4	8	Electro DMG%	0.188
+L	4	8	Hydro DMG%	0.188
+L	4	8	Anemo DMG%	0.188
+L	4	8	Geo DMG%	0.188
+L	4	8	Dendro DMG%	0.188
+L	4	8	Cryo DMG%	0.188
+L	4	8	Physical DMG%	0.235
+L	4	9	HP	2108.0
+L	4	9	HP%	0.206
+L	4	9	ATK	137.0
+L	4	9	ATK%	0.206
+L	4	9	DEF	327.0
+L	4	9	DEF%	0.257
+L	4	9	CRIT Rate%	0.137
+L	4	9	CRIT DMG%	0.274
+L	4	9	ER%	0.228
+L	4	9	Healing Bonus%	0.158
+L	4	9	EM	82.2
+L	4	9	Pyro DMG%	0.206
+L	4	9	Electro DMG%	0.206
+L	4	9	Hydro DMG%	0.206
+L	4	9	Anemo DMG%	0.206
+L	4	9	Geo DMG%	0.206
+L	4	9	Dendro DMG%	0.206
+L	4	9	Cryo DMG%	0.206
+L	4	9	Physical DMG%	0.257
+L	4	10	HP	2291.0
+L	4	10	HP%	0.223
+L	4	10	ATK	149.0
+L	4	10	ATK%	0.223
+L	4	10	DEF	355.0
+L	4	10	DEF%	0.279
+L	4	10	CRIT Rate%	0.149
+L	4	10	CRIT DMG%	0.298
+L	4	10	ER%	0.248
+L	4	10	Healing Bonus%	0.172
+L	4	10	EM	89.4
+L	4	10	Pyro DMG%	0.223
+L	4	10	Electro DMG%	0.223
+L	4	10	Hydro DMG%	0.223
+L	4	10	Anemo DMG%	0.223
+L	4	10	Geo DMG%	0.223
+L	4	10	Dendro DMG%	0.223
+L	4	10	Cryo DMG%	0.223
+L	4	10	Physical DMG%	0.279
+L	4	11	HP	2474.0
+L	4	11	HP%	0.241
+L	4	11	ATK	161.0
+L	4	11	ATK%	0.241
+L	4	11	DEF	383.0
+L	4	11	DEF%	0.302
+L	4	11	CRIT Rate%	0.161
+L	4	11	CRIT DMG%	0.322
+L	4	11	ER%	0.268
+L	4	11	Healing Bonus%	0.186
+L	4	11	EM	96.5
+L	4	11	Pyro DMG%	0.241
+L	4	11	Electro DMG%	0.241
+L	4	11	Hydro DMG%	0.241
+L	4	11	Anemo DMG%	0.241
+L	4	11	Geo DMG%	0.241
+L	4	11	Dendro DMG%	0.241
+L	4	11	Cryo DMG%	0.241
+L	4	11	Physical DMG%	0.302
+L	4	12	HP	2657.0
+L	4	12	HP%	0.259
+L	4	12	ATK	173.0
+L	4	12	ATK%	0.259
+L	4	12	DEF	412.0
+L	4	12	DEF%	0.324
+L	4	12	CRIT Rate%	0.173
+L	4	12	CRIT DMG%	0.345
+L	4	12	ER%	0.288
+L	4	12	Healing Bonus%	0.199
+L	4	12	EM	103.6
+L	4	12	Pyro DMG%	0.259
+L	4	12	Electro DMG%	0.259
+L	4	12	Hydro DMG%	0.259
+L	4	12	Anemo DMG%	0.259
+L	4	12	Geo DMG%	0.259
+L	4	12	Dendro DMG%	0.259
+L	4	12	Cryo DMG%	0.259
+L	4	12	Physical DMG%	0.324
+L	4	13	HP	2839.0
+L	4	13	HP%	0.277
+L	4	13	ATK	185.0
+L	4	13	ATK%	0.277
+L	4	13	DEF	440.0
+L	4	13	DEF%	0.346
+L	4	13	CRIT Rate%	0.185
+L	4	13	CRIT DMG%	0.369
+L	4	13	ER%	0.308
+L	4	13	Healing Bonus%	0.213
+L	4	13	EM	110.8
+L	4	13	Pyro DMG%	0.277
+L	4	13	Electro DMG%	0.277
+L	4	13	Hydro DMG%	0.277
+L	4	13	Anemo DMG%	0.277
+L	4	13	Geo DMG%	0.277
+L	4	13	Dendro DMG%	0.277
+L	4	13	Cryo DMG%	0.277
+L	4	13	Physical DMG%	0.346
+L	4	14	HP	3022.0
+L	4	14	HP%	0.295
+L	4	14	ATK	197.0
+L	4	14	ATK%	0.295
+L	4	14	DEF	468.0
+L	4	14	DEF%	0.368
+L	4	14	CRIT Rate%	0.197
+L	4	14	CRIT DMG%	0.393
+L	4	14	ER%	0.328
+L	4	14	Healing Bonus%	0.227
+L	4	14	EM	117.9
+L	4	14	Pyro DMG%	0.295
+L	4	14	Electro DMG%	0.295
+L	4	14	Hydro DMG%	0.295
+L	4	14	Anemo DMG%	0.295
+L	4	14	Geo DMG%	0.295
+L	4	14	Dendro DMG%	0.295
+L	4	14	Cryo DMG%	0.295
+L	4	14	Physical DMG%	0.368
+L	4	15	HP	3205.0
+L	4	15	HP%	0.313
+L	4	15	ATK	209.0
+L	4	15	ATK%	0.313
+L	4	15	DEF	497.0
+L	4	15	DEF%	0.391
+L	4	15	CRIT Rate%	0.208
+L	4	15	CRIT DMG%	0.417
+L	4	15	ER%	0.347
+L	4	15	Healing Bonus%	0.24
+L	4	15	EM	125.0
+L	4	15	Pyro DMG%	0.313
+L	4	15	Electro DMG%	0.313
+L	4	15	Hydro DMG%	0.313
+L	4	15	Anemo DMG%	0.313
+L	4	15	Geo DMG%	0.313
+L	4	15	Dendro DMG%	0.313
+L	4	15	Cryo DMG%	0.313
+L	4	15	Physical DMG%	0.391
+L	4	16	HP	3388.0
+L	4	16	HP%	0.33
+L	4	16	ATK	221.0
+L	4	16	ATK%	0.33
+L	4	16	DEF	525.0
+L	4	16	DEF%	0.413
+L	4	16	CRIT Rate%	0.22
+L	4	16	CRIT DMG%	0.441
+L	4	16	ER%	0.367
+L	4	16	Healing Bonus%	0.254
+L	4	16	EM	132.2
+L	4	16	Pyro DMG%	0.33
+L	4	16	Electro DMG%	0.33
+L	4	16	Hydro DMG%	0.33
+L	4	16	Anemo DMG%	0.33
+L	4	16	Geo DMG%	0.33
+L	4	16	Dendro DMG%	0.33
+L	4	16	Cryo DMG%	0.33
+L	4	16	Physical DMG%	0.413
+L	4	17	HP	3571.0
+L	4	17	HP%	0.348
+L	4	17	ATK	232.0
+L	4	17	ATK%	0.348
+L	4	17	DEF	553.0
+L	4	17	DEF%	0.435
+L	4	17	CRIT Rate%	0.232
+L	4	17	CRIT DMG%	0.464
+L	4	17	ER%	0.387
+L	4	17	Healing Bonus%	0.268
+L	4	17	EM	139.3
+L	4	17	Pyro DMG%	0.348
+L	4	17	Electro DMG%	0.348
+L	4	17	Hydro DMG%	0.348
+L	4	17	Anemo DMG%	0.348
+L	4	17	Geo DMG%	0.348
+L	4	17	Dendro DMG%	0.348
+L	4	17	Cryo DMG%	0.348
+L	4	17	Physical DMG%	0.435
+L	4	18	HP	3754.0
+L	4	18	HP%	0.366
+L	4	18	ATK	244.0
+L	4	18	ATK%	0.366
+L	4	18	DEF	582.0
+L	4	18	DEF%	0.458
+L	4	18	CRIT Rate%	0.244
+L	4	18	CRIT DMG%	0.488
+L	4	18	ER%	0.407
+L	4	18	Healing Bonus%	0.282
+L	4	18	EM	146.4
+L	4	18	Pyro DMG%	0.366
+L	4	18	Electro DMG%	0.366
+L	4	18	Hydro DMG%	0.366
+L	4	18	Anemo DMG%	0.366
+L	4	18	Geo DMG%	0.366
+L	4	18	Dendro DMG%	0.366
+L	4	18	Cryo DMG%	0.366
+L	4	18	Physical DMG%	0.458
+L	4	19	HP	3936.0
+L	4	19	HP%	0.384
+L	4	19	ATK	256.0
+L	4	19	ATK%	0.384
+L	4	19	DEF	610.0
+L	4	19	DEF%	0.48
+L	4	19	CRIT Rate%	0.256
+L	4	19	CRIT DMG%	0.512
+L	4	19	ER%	0.427
+L	4	19	Healing Bonus%	0.295
+L	4	19	EM	153.6
+L	4	19	Pyro DMG%	0.384
+L	4	19	Electro DMG%	0.384
+L	4	19	Hydro DMG%	0.384
+L	4	19	Anemo DMG%	0.384
+L	4	19	Geo DMG%	0.384
+L	4	19	Dendro DMG%	0.384
+L	4	19	Cryo DMG%	0.384
+L	4	19	Physical DMG%	0.48
+L	4	20	HP	4119.0
+L	4	20	HP%	0.402
+L	4	20	ATK	268.0
+L	4	20	ATK%	0.402
+L	4	20	DEF	638.0
+L	4	20	DEF%	0.502
+L	4	20	CRIT Rate%	0.268
+L	4	20	CRIT DMG%	0.536
+L	4	20	ER%	0.446
+L	4	20	Healing Bonus%	0.309
+L	4	20	EM	160.7
+L	4	20	Pyro DMG%	0.402
+L	4	20	Electro DMG%	0.402
+L	4	20	Hydro DMG%	0.402
+L	4	20	Anemo DMG%	0.402
+L	4	20	Geo DMG%	0.402
+L	4	20	Dendro DMG%	0.402
+L	4	20	Cryo DMG%	0.402
+L	4	20	Physical DMG%	0.502
+L	4	21	HP	4302.0
+L	4	21	HP%	0.42
+L	4	21	ATK	280.0
+L	4	21	ATK%	0.42
+L	4	21	DEF	667.0
+L	4	21	DEF%	0.525
+L	4	21	CRIT Rate%	0.28
+L	4	21	CRIT DMG%	0.56
+L	4	21	ER%	0.466
+L	4	21	Healing Bonus%	0.323
+L	4	21	EM	167.9
+L	4	21	Pyro DMG%	0.42
+L	4	21	Electro DMG%	0.42
+L	4	21	Hydro DMG%	0.42
+L	4	21	Anemo DMG%	0.42
+L	4	21	Geo DMG%	0.42
+L	4	21	Dendro DMG%	0.42
+L	4	21	Cryo DMG%	0.42
+L	4	21	Physical DMG%	0.525
+L	5	1	HP	717.0
+L	5	1	HP%	0.07
+L	5	1	ATK	47.0
+L	5	1	ATK%	0.07
+L	5	1	DEF	111.0
+L	5	1	DEF%	0.087
+L	5	1	CRIT Rate%	0.047
+L	5	1	CRIT DMG%	0.093
+L	5	1	ER%	0.078
+L	5	1	Healing Bonus%	0.054
+L	5	1	EM	28.0
+L	5	1	Pyro DMG%	0.07
+L	5	1	Electro DMG%	0.07
+L	5	1	Hydro DMG%	0.07
+L	5	1	Anemo DMG%	0.07
+L	5	1	Geo DMG%	0.07
+L	5	1	Dendro DMG%	0.07
+L	5	1	Cryo DMG%	0.07
+L	5	1	Physical DMG%	0.087
+L	5	2	HP	920.0
+L	5	2	HP%	0.09
+L	5	2	ATK	60.0
+L	5	2	ATK%	0.09
+L	5	2	DEF	143.0
+L	5	2	DEF%	0.112
+L	5	2	CRIT Rate%	0.06
+L	5	2	CRIT DMG%	0.12
+L	5	2	ER%	0.1
+L	5	2	Healing Bonus%	0.069
+L	5	2	EM	35.9
+L	5	2	Pyro DMG%	0.09
+L	5	2	Electro DMG%	0.09
+L	5	2	Hydro DMG%	0.09
+L	5	2	Anemo DMG%	0.09
+L	5	2	Geo DMG%	0.09
+L	5	2	Dendro DMG%	0.09
+L	5	2	Cryo DMG%	0.09
+L	5	2	Physical DMG%	0.112
+L	5	3	HP	1123.0
+L	5	3	HP%	0.11
+L	5	3	ATK	73.0
+L	5	3	ATK%	0.11
+L	5	3	DEF	174.0
+L	5	3	DEF%	0.137
+L	5	3	CRIT Rate%	0.073
+L	5	3	CRIT DMG%	0.146
+L	5	3	ER%	0.122
+L	5	3	Healing Bonus%	0.084
+L	5	3	EM	43.8
+L	5	3	Pyro DMG%	0.11
+L	5	3	Electro DMG%	0.11
+L	5	3	Hydro DMG%	0.11
+L	5	3	Anemo DMG%	0.11
+L	5	3	Geo DMG%	0.11
+L	5	3	Dendro DMG%	0.11
+L	5	3	Cryo DMG%	0.11
+L	5	3	Physical DMG%	0.137
+L	5	4	HP	1326.0
+L	5	4	HP%	0.129
+L	5	4	ATK	86.0
+L	5	4	ATK%	0.129
+L	5	4	DEF	206.0
+L	5	4	DEF%	0.162
+L	5	4	CRIT Rate%	0.086
+L	5	4	CRIT DMG%	0.173
+L	5	4	ER%	0.144
+L	5	4	Healing Bonus%	0.1
+L	5	4	EM	51.8
+L	5	4	Pyro DMG%	0.129
+L	5	4	Electro DMG%	0.129
+L	5	4	Hydro DMG%	0.129
+L	5	4	Anemo DMG%	0.129
+L	5	4	Geo DMG%	0.129
+L	5	4	Dendro DMG%	0.129
+L	5	4	Cryo DMG%	0.129
+L	5	4	Physical DMG%	0.162
+L	5	5	HP	1530.0
+L	5	5	HP%	0.149
+L	5	5	ATK	100.0
+L	5	5	ATK%	0.149
+L	5	5	DEF	237.0
+L	5	5	DEF%	0.186
+L	5	5	CRIT Rate%	0.099
+L	5	5	CRIT DMG%	0.199
+L	5	5	ER%	0.166
+L	5	5	Healing Bonus%	0.115
+L	5	5	EM	59.7
+L	5	5	Pyro DMG%	0.149
+L	5	5	Electro DMG%	0.149
+L	5	5	Hydro DMG%	0.149
+L	5	5	Anemo DMG%	0.149
+L	5	5	Geo DMG%	0.149
+L	5	5	Dendro DMG%	0.149
+L	5	5	Cryo DMG%	0.149
+L	5	5	Physical DMG%	0.186
+L	5	6	HP	1733.0
+L	5	6	HP%	0.169
+L	5	6	ATK	113.0
+L	5	6	ATK%	0.169
+L	5	6	DEF	269.0
+L	5	6	DEF%	0.211
+L	5	6	CRIT Rate%	0.113
+L	5	6	CRIT DMG%	0.225
+L	5	6	ER%	0.188
+L	5	6	Healing Bonus%	0.13
+L	5	6	EM	67.6
+L	5	6	Pyro DMG%	0.169
+L	5	6	Electro DMG%	0.169
+L	5	6	Hydro DMG%	0.169
+L	5	6	Anemo DMG%	0.169
+L	5	6	Geo DMG%	0.169
+L	5	6	Dendro DMG%	0.169
+L	5	6	Cryo DMG%	0.169
+L	5	6	Physical DMG%	0.211
+L	5	7	HP	1936.0
+L	5	7	HP%	0.189
+L	5	7	ATK	126.0
+L	5	7	ATK%	0.189
+L	5	7	DEF	300.0
+L	5	7	DEF%	0.236
+L	5	7	CRIT Rate%	0.126
+L	5	7	CRIT DMG%	0.252
+L	5	7	ER%	0.21
+L	5	7	Healing Bonus%	0.145
+L	5	7	EM	75.5
+L	5	7	Pyro DMG%	0.189
+L	5	7	Electro DMG%	0.189
+L	5	7	Hydro DMG%	0.189
+L	5	7	Anemo DMG%	0.189
+L	5	7	Geo DMG%	0.189
+L	5	7	Dendro DMG%	0.189
+L	5	7	Cryo DMG%	0.189
+L	5	7	Physical DMG%	0.236
+L	5	8	HP	2139.0
+L	5	8	HP%	0.209
+L	5	8	ATK	139.0
+L	5	8	ATK%	0.209
+L	5	8	DEF	331.0
+L	5	8	DEF%	0.261
+L	5	8	CRIT Rate%	0.139
+L	5	8	CRIT DMG%	0.278
+L	5	8	ER%	0.232
+L	5	8	Healing Bonus%	0.161
+L	5	8	EM	83.5
+L	5	8	Pyro DMG%	0.209
+L	5	8	Electro DMG%	0.209
+L	5	8	Hydro DMG%	0.209
+L	5	8	Anemo DMG%	0.209
+L	5	8	Geo DMG%	0.209
+L	5	8	Dendro DMG%	0.209
+L	5	8	Cryo DMG%	0.209
+L	5	8	Physical DMG%	0.261
+L	5	9	HP	2342.0
+L	5	9	HP%	0.228
+L	5	9	ATK	152.0
+L	5	9	ATK%	0.228
+L	5	9	DEF	363.0
+L	5	9	DEF%	0.286
+L	5	9	CRIT Rate%	0.152
+L	5	9	CRIT DMG%	0.305
+L	5	9	ER%	0.254
+L	5	9	Healing Bonus%	0.176
+L	5	9	EM	91.4
+L	5	9	Pyro DMG%	0.228
+L	5	9	Electro DMG%	0.228
+L	5	9	Hydro DMG%	0.228
+L	5	9	Anemo DMG%	0.228
+L	5	9	Geo DMG%	0.228
+L	5	9	Dendro DMG%	0.228
+L	5	9	Cryo DMG%	0.228
+L	5	9	Physical DMG%	0.286
+L	5	10	HP	2545.0
+L	5	10	HP%	0.248
+L	5	10	ATK	166.0
+L	5	10	ATK%	0.248
+L	5	10	DEF	394.0
+L	5	10	DEF%	0.31
+L	5	10	CRIT Rate%	0.166
+L	5	10	CRIT DMG%	0.331
+L	5	10	ER%	0.276
+L	5	10	Healing Bonus%	0.191
+L	5	10	EM	99.3
+L	5	10	Pyro DMG%	0.248
+L	5	10	Electro DMG%	0.248
+L	5	10	Hydro DMG%	0.248
+L	5	10	Anemo DMG%	0.248
+L	5	10	Geo DMG%	0.248
+L	5	10	Dendro DMG%	0.248
+L	5	10	Cryo DMG%	0.248
+L	5	10	Physical DMG%	0.31
+L	5	11	HP	2749.0
+L	5	11	HP%	0.268
+L	5	11	ATK	179.0
+L	5	11	ATK%	0.268
+L	5	11	DEF	426.0
+L	5	11	DEF%	0.335
+L	5	11	CRIT Rate%	0.179
+L	5	11	CRIT DMG%	0.357
+L	5	11	ER%	0.298
+L	5	11	Healing Bonus%	0.206
+L	5	11	EM	107.2
+L	5	11	Pyro DMG%	0.268
+L	5	11	Electro DMG%	0.268
+L	5	11	Hydro DMG%	0.268
+L	5	11	Anemo DMG%	0.268
+L	5	11	Geo DMG%	0.268
+L	5	11	Dendro DMG%	0.268
+L	5	11	Cryo DMG%	0.268
+L	5	11	Physical DMG%	0.335
+L	5	12	HP	2952.0
+L	5	12	HP%	0.288
+L	5	12	ATK	192.0
+L	5	12	ATK%	0.288
+L	5	12	DEF	457.0
+L	5	12	DEF%	0.36
+L	5	12	CRIT Rate%	0.192
+L	5	12	CRIT DMG%	0.384
+L	5	12	ER%	0.32
+L	5	12	Healing Bonus%	0.221
+L	5	12	EM	115.2
+L	5	12	Pyro DMG%	0.288
+L	5	12	Electro DMG%	0.288
+L	5	12	Hydro DMG%	0.288
+L	5	12	Anemo DMG%	0.288
+L	5	12	Geo DMG%	0.288
+L	5	12	Dendro DMG%	0.288
+L	5	12	Cryo DMG%	0.288
+L	5	12	Physical DMG%	0.36
+L	5	13	HP	3155.0
+L	5	13	HP%	0.308
+L	5	13	ATK	205.0
+L	5	13	ATK%	0.308
+L	5	13	DEF	489.0
+L	5	13	DEF%	0.385
+L	5	13	CRIT Rate%	0.205
+L	5	13	CRIT DMG%	0.41
+L	5	13	ER%	0.342
+L	5	13	Healing Bonus%	0.237
+L	5	13	EM	123.1
+L	5	13	Pyro DMG%	0.308
+L	5	13	Electro DMG%	0.308
+L	5	13	Hydro DMG%	0.308
+L	5	13	Anemo DMG%	0.308
+L	5	13	Geo DMG%	0.308
+L	5	13	Dendro DMG%	0.308
+L	5	13	Cryo DMG%	0.308
+L	5	13	Physical DMG%	0.385
+L	5	14	HP	3358.0
+L	5	14	HP%	0.328
+L	5	14	ATK	219.0
+L	5	14	ATK%	0.328
+L	5	14	DEF	520.0
+L	5	14	DEF%	0.409
+L	5	14	CRIT Rate%	0.218
+L	5	14	CRIT DMG%	0.437
+L	5	14	ER%	0.364
+L	5	14	Healing Bonus%	0.252
+L	5	14	EM	131.0
+L	5	14	Pyro DMG%	0.328
+L	5	14	Electro DMG%	0.328
+L	5	14	Hydro DMG%	0.328
+L	5	14	Anemo DMG%	0.328
+L	5	14	Geo DMG%	0.328
+L	5	14	Dendro DMG%	0.328
+L	5	14	Cryo DMG%	0.328
+L	5	14	Physical DMG%	0.409
+L	5	15	HP	3561.0
+L	5	15	HP%	0.347
+L	5	15	ATK	232.0
+L	5	15	ATK%	0.347
+L	5	15	DEF	552.0
+L	5	15	DEF%	0.434
+L	5	15	CRIT Rate%	0.232
+L	5	15	CRIT DMG%	0.463
+L	5	15	ER%	0.386
+L	5	15	Healing Bonus%	0.267
+L	5	15	EM	138.9
+L	5	15	Pyro DMG%	0.347
+L	5	15	Electro DMG%	0.347
+L	5	15	Hydro DMG%	0.347
+L	5	15	Anemo DMG%	0.347
+L	5	15	Geo DMG%	0.347
+L	5	15	Dendro DMG%	0.347
+L	5	15	Cryo DMG%	0.347
+L	5	15	Physical DMG%	0.434
+L	5	16	HP	3764.0
+L	5	16	HP%	0.367
+L	5	16	ATK	245.0
+L	5	16	ATK%	0.367
+L	5	16	DEF	583.0
+L	5	16	DEF%	0.459
+L	5	16	CRIT Rate%	0.245
+L	5	16	CRIT DMG%	0.49
+L	5	16	ER%	0.408
+L	5	16	Healing Bonus%	0.282
+L	5	16	EM	146.9
+L	5	16	Pyro DMG%	0.367
+L	5	16	Electro DMG%	0.367
+L	5	16	Hydro DMG%	0.367
+L	5	16	Anemo DMG%	0.367
+L	5	16	Geo DMG%	0.367
+L	5	16	Dendro DMG%	0.367
+L	5	16	Cryo DMG%	0.367
+L	5	16	Physical DMG%	0.459
+L	5	17	HP	3967.0
+L	5	17	HP%	0.387
+L	5	17	ATK	258.0
+L	5	17	ATK%	0.387
+L	5	17	DEF	615.0
+L	5	17	DEF%	0.484
+L	5	17	CRIT Rate%	0.258
+L	5	17	CRIT DMG%	0.516
+L	5	17	ER%	0.43
+L	5	17	Healing Bonus%	0.298
+L	5	17	EM	154.8
+L	5	17	Pyro DMG%	0.387
+L	5	17	Electro DMG%	0.387
+L	5	17	Hydro DMG%	0.387
+L	5	17	Anemo DMG%	0.387
+L	5	17	Geo DMG%	0.387
+L	5	17	Dendro DMG%	0.387
+L	5	17	Cryo DMG%	0.387
+L	5	17	Physical DMG%	0.484
+L	5	18	HP	4171.0
+L	5	18	HP%	0.407
+L	5	18	ATK	272.0
+L	5	18	ATK%	0.407
+L	5	18	DEF	646.0
+L	5	18	DEF%	0.508
+L	5	18	CRIT Rate%	0.271
+L	5	18	CRIT DMG%	0.542
+L	5	18	ER%	0.452
+L	5	18	Healing Bonus%	0.313
+L	5	18	EM	162.7
+L	5	18	Pyro DMG%	0.407
+L	5	18	Electro DMG%	0.407
+L	5	18	Hydro DMG%	0.407
+L	5	18	Anemo DMG%	0.407
+L	5	18	Geo DMG%	0.407
+L	5	18	Dendro DMG%	0.407
+L	5	18	Cryo DMG%	0.407
+L	5	18	Physical DMG%	0.508
+L	5	19	HP	4374.0
+L	5	19	HP%	0.427
+L	5	19	ATK	285.0
+L	5	19	ATK%	0.427
+L	5	19	DEF	678.0
+L	5	19	DEF%	0.533
+L	5	19	CRIT Rate%	0.284
+L	5	19	CRIT DMG%	0.569
+L	5	19	ER%	0.474
+L	5	19	Healing Bonus%	0.328
+L	5	19	EM	170.6
+L	5	19	Pyro DMG%	0.427
+L	5	19	Electro DMG%	0.427
+L	5	19	Hydro DMG%	0.427
+L	5	19	Anemo DMG%	0.427
+L	5	19	Geo DMG%	0.427
+L	5	19	Dendro DMG%	0.427
+L	5	19	Cryo DMG%	0.427
+L	5	19	Physical DMG%	0.533
+L	5	20	HP	4577.0
+L	5	20	HP%	0.446
+L	5	20	ATK	298.0
+L	5	20	ATK%	0.446
+L	5	20	DEF	709.0
+L	5	20	DEF%	0.558
+L	5	20	CRIT Rate%	0.298
+L	5	20	CRIT DMG%	0.595
+L	5	20	ER%	0.496
+L	5	20	Healing Bonus%	0.343
+L	5	20	EM	178.6
+L	5	20	Pyro DMG%	0.446
+L	5	20	Electro DMG%	0.446
+L	5	20	Hydro DMG%	0.446
+L	5	20	Anemo DMG%	0.446
+L	5	20	Geo DMG%	0.446
+L	5	20	Dendro DMG%	0.446
+L	5	20	Cryo DMG%	0.446
+L	5	20	Physical DMG%	0.558
+L	5	21	HP	4780.0
+L	5	21	HP%	0.466
+L	5	21	ATK	311.0
+L	5	21	ATK%	0.466
+L	5	21	DEF	741.0
+L	5	21	DEF%	0.583
+L	5	21	CRIT Rate%	0.311
+L	5	21	CRIT DMG%	0.622
+L	5	21	ER%	0.518
+L	5	21	Healing Bonus%	0.359
+L	5	21	EM	186.5
+L	5	21	Pyro DMG%	0.466
+L	5	21	Electro DMG%	0.466
+L	5	21	Hydro DMG%	0.466
+L	5	21	Anemo DMG%	0.466
+L	5	21	Geo DMG%	0.466
+L	5	21	Dendro DMG%	0.466
+L	5	21	Cryo DMG%	0.466
+L	5	21	Physical DMG%	0.583
+F	101021	HP	23.9
+F	101022	HP	29.88
+F	201021	HP	50.19
+F	201022	HP	60.95
+F	201023	HP	71.7
+F	301021	HP	100.38
+F	301022	HP	114.72
+F	301023	HP	129.06
+F	301024	HP	143.4
+F	401021	HP	167.3
+F	401022	HP	191.2
+F	401023	HP	215.1
+F	401024	HP	239.0
+F	501021	HP	209.13
+F	501022	HP	239.0
+F	501023	HP	268.88
+F	501024	HP	298.75
+F	101031	HP%	0.0117
+F	101032	HP%	0.0146
+F	201031	HP%	0.0163
+F	201032	HP%	0.0198
+F	201033	HP%	0.0233
+F	301031	HP%	0.0245
+F	301032	HP%	0.028
+F	301033	HP%	0.0315
+F	301034	HP%	0.035
+F	401031	HP%	0.0326
+F	401032	HP%	0.0373
+F	401033	HP%	0.042
+F	401034	HP%	0.0466
+F	501031	HP%	0.0408
+F	501032	HP%	0.0466
+F	501033	HP%	0.0525
+F	501034	HP%	0.0583
+F	101051	ATK	1.56
+F	101052	ATK	1.95
+F	201051	ATK	3.27
+F	201052	ATK	3.97
+F	201053	ATK	4.67
+F	301051	ATK	6.54
+F	301052	ATK	7.47
+F	301053	ATK	8.4
+F	301054	ATK	9.34
+F	401051	ATK	10.89
+F	401052	ATK	12.45
+F	401053	ATK	14.0
+F	401054	ATK	15.56
+F	501051	ATK	13.62
+F	501052	ATK	15.56
+F	501053	ATK	17.51
+F	501054	ATK	19.45
+F	101061	ATK%	0.0117
+F	101062	ATK%	0.0146
+F	201061	ATK%	0.0163
+F	201062	ATK%	0.0198
+F	201063	ATK%	0.0233
+F	301061	ATK%	0.0245
+F	301062	ATK%	0.028
+F	301063	ATK%	0.0315
+F	301064	ATK%	0.035
+F	401061	ATK%	0.0326
+F	401062	ATK%	0.0373
+F	401063	ATK%	0.042
+F	401064	ATK%	0.0466
+F	501061	ATK%	0.0408
+F	501062	ATK%	0.0466
+F	501063	ATK%	0.0525
+F	501064	ATK%	0.0583
+F	101081	DEF	1.85
+F	101082	DEF	2.31
+F	201081	DEF	3.89
+F	201082	DEF	4.72
+F	201083	DEF	5.56
+F	301081	DEF	7.78
+F	301082	DEF	8.89
+F	301083	DEF	10.0
+F	301084	DEF	11.11
+F	401081	DEF	12.96
+F	401082	DEF	14.82
+F	401083	DEF	16.67
+F	401084	DEF	18.52
+F	501081	DEF	16.2
+F	501082	DEF	18.52
+F	501083	DEF	20.83
+F	501084	DEF	23.15
+F	101091	DEF%	0.0146
+F	101092	DEF%	0.0182
+F	201091	DEF%	0.0204
+F	201092	DEF%	0.0248
+F	201093	DEF%	0.0291
+F	301091	DEF%	0.0306
+F	301092	DEF%	0.035
+F	301093	DEF%	0.0393
+F	301094	DEF%	0.0437
+F	401091	DEF%	0.0408
+F	401092	DEF%	0.0466
+F	401093	DEF%	0.0525
+F	401094	DEF%	0.0583
+F	501091	DEF%	0.051
+F	501092	DEF%	0.0583
+F	501093	DEF%	0.0656
+F	501094	DEF%	0.0729
+F	101231	ER%	0.013
+F	101232	ER%	0.0162
+F	201231	ER%	0.0181
+F	201232	ER%	0.022
+F	201233	ER%	0.0259
+F	301231	ER%	0.0272
+F	301232	ER%	0.0311
+F	301233	ER%	0.035
+F	301234	ER%	0.0389
+F	401231	ER%	0.0363
+F	401232	ER%	0.0414
+F	401233	ER%	0.0466
+F	401234	ER%	0.0518
+F	501231	ER%	0.0453
+F	501232	ER%	0.0518
+F	501233	ER%	0.0583
+F	501234	ER%	0.0648
+F	101241	EM	4.66
+F	101242	EM	5.83
+F	201241	EM	6.53
+F	201242	EM	7.93
+F	201243	EM	9.33
+F	301241	EM	9.79
+F	301242	EM	11.19
+F	301243	EM	12.59
+F	301244	EM	13.99
+F	401241	EM	13.06
+F	401242	EM	14.92
+F	401243	EM	16.79
+F	401244	EM	18.65
+F	501241	EM	16.32
+F	501242	EM	18.65
+F	501243	EM	20.98
+F	501244	EM	23.31
+F	101201	CRIT Rate%	0.0078
+F	101202	CRIT Rate%	0.0097
+F	201201	CRIT Rate%	0.0109
+F	201202	CRIT Rate%	0.0132
+F	201203	CRIT Rate%	0.0155
+F	301201	CRIT Rate%	0.0163
+F	301202	CRIT Rate%	0.0186
+F	301203	CRIT Rate%	0.021
+F	301204	CRIT Rate%	0.0233
+F	401201	CRIT Rate%	0.0218
+F	401202	CRIT Rate%	0.0249
+F	401203	CRIT Rate%	0.028
+F	401204	CRIT Rate%	0.0311
+F	501201	CRIT Rate%	0.0272
+F	501202	CRIT Rate%	0.0311
+F	501203	CRIT Rate%	0.035
+F	501204	CRIT Rate%	0.0389
+F	101221	CRIT DMG%	0.0155
+F	101222	CRIT DMG%	0.0194
+F	201221	CRIT DMG%	0.0218
+F	201222	CRIT DMG%	0.0264
+F	201223	CRIT DMG%	0.0311
+F	301221	CRIT DMG%	0.0326
+F	301222	CRIT DMG%	0.0373
+F	301223	CRIT DMG%	0.042
+F	301224	CRIT DMG%	0.0466
+F	401221	CRIT DMG%	0.0435
+F	401222	CRIT DMG%	0.0497
+F	401223	CRIT DMG%	0.056
+F	401224	CRIT DMG%	0.0622
+F	501221	CRIT DMG%	0.0544
+F	501222	CRIT DMG%	0.0622
+F	501223	CRIT DMG%	0.0699
+F	501224	CRIT DMG%	0.0777
+F	999001	CRIT DMG%	3.5
+F	999002	CRIT Rate%	1.0
+F	999003	ATK	233333.0
+F	999004	DEF	233333.0
+F	998001	HP%	0.1457
+F	998002	ATK%	0.1457
+F	998003	DEF%	0.1821
+F	998004	CRIT Rate%	0.0971
+F	998005	ER%	0.1619
+F	998006	EM	58.28
+F	998007	CRIT DMG%	0.1943
+F	995001	HP%	0.1457
+F	995002	ATK%	0.1457
+F	995003	DEF%	0.1821
+F	995004	CRIT Rate%	0.0971
+F	995005	ER%	0.1619
+F	995006	EM	58.28
+F	995007	CRIT DMG%	0.1943
+F	997001	HP%	0.0932
+F	997002	ATK%	0.0932
+F	997003	DEF%	0.1166
+F	997004	CRIT Rate%	0.0622
+F	997005	ER%	0.1036
+F	997006	EM	37.3
+F	997007	CRIT DMG%	0.1243
+F	996001	HP%	0.0932
+F	996002	ATK%	0.0932
+F	996003	DEF%	0.1166
+F	996004	CRIT Rate%	0.0622
+F	996005	ER%	0.1036
+F	996006	EM	37.3
+F	996007	CRIT DMG%	0.1243
+F	996008	HP	478.0
+F	996009	ATK	31.12
+F	996010	DEF	37.04
+F	994001	CRIT Rate%	0.8
+F	993001	CRIT DMG%	0.8
+F	991001	Healing Bonus%	0.8
+F	987001	Pyro DMG%	0.8
+F	986001	Electro DMG%	0.8
+F	985001	Hydro DMG%	0.8
+F	984001	Dendro DMG%	0.8
+F	983001	Anemo DMG%	0.8
+F	982001	Geo DMG%	0.8
+F	981001	Cryo DMG%	0.8
+F	980001	Physical DMG%	0.8
+F	969001	DEF	-500.0
+F	968001	EM	-300.0
+F	967001	CRIT Rate%	1.0
+F	966001	EM	300.0
+F	961001	HP%	0.1457
+F	961002	ATK%	0.1457
+F	961003	DEF%	0.1821
+F	961004	CRIT Rate%	0.0971
+F	961005	ER%	0.1619
+F	961006	EM	58.28
+F	961007	CRIT DMG%	0.1943
+F	961008	HP	746.88
+F	961009	ATK	48.63
+F	961010	DEF	57.87
+F	962001	HP%	0.1457
+F	962002	ATK%	0.1457
+F	962003	DEF%	0.1821
+F	962004	CRIT Rate%	0.0971
+F	962005	ER%	0.1619
+F	962006	EM	58.28
+F	962007	CRIT DMG%	0.1943
+F	962008	HP	746.88
+F	962009	ATK	48.63
+F	962010	DEF	57.87
+F	963001	HP%	0.1457
+F	963002	ATK%	0.1457
+F	963003	DEF%	0.1821
+F	963004	CRIT Rate%	0.0971
+F	963005	ER%	0.1619
+F	963006	EM	58.28
+F	963007	CRIT DMG%	0.1943
+F	963008	HP	746.88
+F	963009	ATK	48.63
+F	963010	DEF	57.87
+F	964001	HP%	0.1457
+F	964002	ATK%	0.1457
+F	964003	DEF%	0.1821
+F	964004	CRIT Rate%	0.0971
+F	964005	ER%	0.1619
+F	964006	EM	58.28
+F	964007	CRIT DMG%	0.1943
+F	964008	HP	746.88
+F	964009	ATK	48.63
+F	964010	DEF	57.87
+F	965001	HP%	0.1457
+F	965002	ATK%	0.1457
+F	965003	DEF%	0.1821
+F	965004	CRIT Rate%	0.0971
+F	965005	ER%	0.1619
+F	965006	EM	58.28
+F	965007	CRIT DMG%	0.1943
+F	965008	HP	746.88
+F	965009	ATK	48.63
+F	965010	DEF	57.87
+F	951001	HP%	0.1457
+F	951002	ATK%	0.1457
+F	951003	DEF%	0.1821
+F	951004	CRIT Rate%	0.0971
+F	951005	ER%	0.1619
+F	951006	EM	58.28
+F	951007	CRIT DMG%	0.1943
+F	952001	HP%	0.1457
+F	952002	ATK%	0.1457
+F	952003	DEF%	0.1821
+F	952004	CRIT Rate%	0.0971
+F	952005	ER%	0.1619
+F	952006	EM	58.28
+F	952007	CRIT DMG%	0.1943
+F	953001	HP%	0.1457
+F	953002	ATK%	0.1457
+F	953003	DEF%	0.1821
+F	953004	CRIT Rate%	0.0971
+F	953005	ER%	0.1619
+F	953006	EM	58.28
+F	953007	CRIT DMG%	0.1943
+F	956001	HP%	0.1457
+F	956002	ATK%	0.1457
+F	956003	DEF%	0.1821
+F	956004	CRIT Rate%	0.0971
+F	956005	ER%	0.1619
+F	956006	EM	58.28
+F	956007	CRIT DMG%	0.1943
+F	941001	HP%	0.0932
+F	941002	ATK%	0.0932
+F	941003	DEF%	0.1166
+F	941004	CRIT Rate%	0.0622
+F	941005	ER%	0.1036
+F	941006	EM	37.3
+F	941007	CRIT DMG%	0.1243
+F	942001	HP%	0.0932
+F	942002	ATK%	0.0932
+F	942003	DEF%	0.1166
+F	942004	CRIT Rate%	0.0622
+F	942005	ER%	0.1036
+F	942006	EM	37.3
+F	942007	CRIT DMG%	0.1243
+F	943001	HP%	0.0932
+F	943002	ATK%	0.0932
+F	943003	DEF%	0.1166
+F	943004	CRIT Rate%	0.0622
+F	943005	ER%	0.1036
+F	943006	EM	37.3
+F	943007	CRIT DMG%	0.1243
+F	946001	HP%	0.0932
+F	946002	ATK%	0.0932
+F	946003	DEF%	0.1166
+F	946004	CRIT Rate%	0.0622
+F	946005	ER%	0.1036
+F	946006	EM	37.3
+F	946007	CRIT DMG%	0.1243
+F	947001	HP%	0.0396
+F	947002	ATK%	0.0396
+F	947003	DEF%	0.0495
+F	947004	CRIT Rate%	0.0264
+F	947005	ER%	0.044
+F	947006	EM	15.85
+F	947007	CRIT DMG%	0.0528
+F	947008	HP	203.15
+F	947009	ATK	13.23
+F	947010	DEF	15.74

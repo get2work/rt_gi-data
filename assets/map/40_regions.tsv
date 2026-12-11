@@ -1,0 +1,6 @@
+region_id	name	parent	area_id	pins	boxes
+# map 40; ys_obc map_anchor/list top-level areas; parent 0 = nation (10000 + area_id); boxes l,t,r,b in zoom-0 px; pins = kept pins filed there
+10015	Frost Moon	0	15	278	
+348	Dark Side of the Moon	10015	15	34	1957,3620,3273,4692
+349	Lunar Highlands	10015	15	190	6942,3786,8701,5262;7243,3920,7819,4489;7818,4441,8327,4913;8593,3830,8963,4202;8943,4121,9204,4381;6663,4079,7014,4409;7240,5248,7726,5758;6012,5179,6249,5418
+350	Moontide Sea	10015	15	54	5812,2459,7114,3497;6413,3305,6817,3602
