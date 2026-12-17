@@ -1,5 +1,5 @@
 # Custom-name overlay (data/names.em loads it like names_table.tsv).
-# source: configs/names_learned.txt on this machine (dev-curated), exported 2026-12-05.
+# source: configs/names_learned.txt on this machine (dev-curated), exported 2026-12-05, rows learned since merged 2026-12-17.
 # Columns identical to names_table.tsv: id key, GO key, display name, category, region, hint, GO-key prefix.
 # Deduped against names_table.tsv by id/GO key; a loader pass in data/names.em should overlay this file AFTER
 # names_table.tsv and BEFORE learned_go so a hand-curated name wins over an in-game-fetched one.
@@ -45,6 +45,20 @@ g70290096		Electro Statue	learned	All
 g70290116		Electric Power Collector	learned	All		
 g70290158		Electro Statue	learned	All		
 g70290325		Camera Activity	learned	All		
+g70290600		Spirit Energy Gear	learned	All		
+g70290635		Sumeru Puzzle	learned	All		
+g70290636		Sumeru Puzzle	learned	All		
+g70290637		Sumeru Puzzle	learned	All		
+g70290641		Primal Obelisk	learned	All		
+g70290675		Sumeru Puzzle	learned	All		
+g70290676		Sumeru Puzzle	learned	All		
+g70290683		Sumeru Puzzle	learned	All		
+g70290684		Sumeru Puzzle	learned	All		
+g70290686		Sumeru Puzzle	learned	All		
+g70290687		Sumeru Puzzle	learned	All		
+g70290689		Sumeru Puzzle	learned	All		
+g70290690		Sumeru Puzzle	learned	All		
+g70290892		Sumeru Puzzle	learned	All		
 g70291479		Antihydro Machine	learned	All		
 g70291485		Catapult Jellyfish	learned	All		
 g70291515		Cannon	learned	All		
@@ -62,6 +76,7 @@ g70310010		Stove	learned	All
 g70310017		Heat Source	learned	All		
 g70310198		Dendrograna	learned	All		
 g70310200		Dendro Projector	learned	All		
+g70320005		Torch Puzzle	learned	All		
 g70320088		Energy Caster	learned	All		
 g70320089		Energy Operator	learned	All		
 g70320091		Energy Cell	learned	All		
@@ -74,6 +89,10 @@ g70330083		Cube Puzzle	learned	All
 g70330084		Cube Puzzle	learned	All		
 g70330112		Electric Power Source	learned	All		
 g70330197		Jump Mushroom	learned	All		
+g70330199		Sumeru Puzzle	learned	All		
+g70330200		Sumeru Puzzle	learned	All		
+g70330229		Dendro Flower	learned	All		
+g70330236		AraAra Portal	learned	All		
 g70330265		Mirage Mural	learned	All		
 g70330266		Sandpile	learned	All		
 g70330315		Cell Module	learned	All		
@@ -82,6 +101,11 @@ g70330332		Pyro Totem	learned	All
 g70330334		Challenge	learned	All		
 g70330343		Challenge	learned	All		
 g70330344		Challenge	learned	All		
+g70330379		Sacred Seal	learned	All		
+g70330381		Sacred Seal	learned	All		
+g70330387		Sacred Seal	learned	All		
+g70330391		Sacred Seal	learned	All		
+g70330402		Anemo Totem	learned	All		
 g70330411		Torch Puzzle	learned	All		
 g70330507		Bullet Spout	learned	All		
 g70330512		Cannon	learned	All		
@@ -148,7 +172,11 @@ g70710006		Seelie Court	learned	All
 g70710091		Stone Board	learned	All		
 g70710111		Feed Dog	learned	All		
 g70710470		Quest Interaction	learned	All		
+g70710776		Quest Interaction	learned	All		
+g70710953		Quest Item	learned	All		
 g70711024		Quest Interaction	learned	All		
+g70711025		Quest Interaction	learned	All		
+g707111119		Quest Interaction	learned	All		
 g707111125		Quest Objective	learned	All		
 g70711196		Quest Lever	learned	All		
 g70711528		Quest Objective	learned	All		
@@ -159,6 +187,7 @@ g70900008		Electro Totem	learned	All
 g70900009		Cryo Totem	learned	All		
 g70900039		Anemo Totem	learned	All		
 g70900049		Hydro Totem	learned	All		
+g70900050		Dendro Totem	learned	All		
 g70900051		Geo Totem	learned	All		
 g70900340		Anemograna	learned	All		
 g70900380		Electric Teleport	learned	All		
@@ -182,6 +211,7 @@ g70950095		Teleport Highway	learned	All
 g70950099		Fishing Spot	learned	All		
 g70950134		Quest Object	learned	All		
 g71700430		Stove	learned	All		
+g73074062		Health	learned	All		
 g73094009		Springboard	learned	All		
 g73094015		Hook	learned	All		
 g73094020		Heat Source	learned	All		
@@ -215,6 +245,7 @@ g73154107		Rune	learned	All
 g73154108		Rune	learned	All		
 g73159003		Ice	learned	All		
 g73159005		Ice	learned	All		
+g73159006		Ice	learned	All		
 g73167043		Drawing	learned	All		
 g73172001		Snowball Launcher	learned	All		
 g73172047		Snowball Launcher	learned	All		
@@ -226,6 +257,7 @@ g73174083		Firearm Blueprint	learned	All
 g73174085		Firearm Blueprint	learned	All		
 g73176007		Frostfairy Flower	learned	All		
 g73176046		Cooking Pot	learned	All		
+g73176078		Shrine of Depths	learned	All		
 g73190025		Health	learned	All		
 g74003011		Cooking Pot	learned	All		
 g74049029		Notes	learned	All		

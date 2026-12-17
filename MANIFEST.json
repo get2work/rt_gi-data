@@ -1,5 +1,5 @@
 {
- "version": "1.0.0-beta",
+ "version": "1.0.1-beta",
  "files": [
   {
    "path": "assets/THIRD_PARTY.md",
@@ -10488,8 +10488,8 @@
   },
   {
    "path": "names/names_custom.tsv",
-   "size": 10797,
-   "sha256": "c33109ecefdf4ea30308ad31ce0b6fbd2e407cc9d8586e05dbd13399364909cd"
+   "size": 12073,
+   "sha256": "8155f679b7c1eea682994b30618459a0777e452770c9c876c865a298f4bb30ac"
   },
   {
    "path": "names/names_en.tsv",
