@@ -1,0 +1,82 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Teleport Waypoints Of Nod-Krai / Full Teleport Waypoints Of Nod-Krai; from pxtk08/Electro-Cat-App-Data Data/Full Teleport Waypoints Of Nod-Krai.zip (zip sha256 a2fa04f8b576e37b8b3470ee0142996b04e93ff7974d29f4cafaae19fc36ebcf); format: README.md
+0	26469	statue	item	other	1	1732.64	226.68	9494.40	88128	6.24	sure	3	1516	(1) Nod-Krai - Statue Of The Seven
+1	26470	waypoint	item	other	2	1661.16	228.23	9452.67	88142	1.22	sure	3	1730	(2) Nod-Krai - Teleport Waypoint
+2	26471	waypoint	item	other	3	1628.78	305.12	9528.17	88143	4.71	sure	3	1682	(3) Nod-Krai - Teleport Waypoint
+3	26472	waypoint	item	other	4	1729.87	206.69	9657.22	88144	2.49	sure	3	1736	(4) Nod-Krai - Teleport Waypoint
+4	26473	waypoint	item	other	5	1808.96	256.53	9728.88	88145	2.52	sure	3	1726	(5) Nod-Krai - Teleport Waypoint
+5	26474	waypoint	item	other	6	1718.08	261.32	9874.26	88140	3.43	sure	3	1727	(6) Nod-Krai - Teleport Waypoint
+6	26475	waypoint	item	other	7	1537.67	204.41	10021.23	88139	2.13	sure	3	1719	(7) Nod-Krai - Teleport Waypoint
+7	26476	other	item	other	8	1831.17	204.23	9970.39	88122	2.07	sure	-	-	(8) Nod-Krai - Domain
+8	26477	waypoint	item	other	9	1913.19	201.29	9744.95	88146	1.10	sure	3	1728	(9) Nod-Krai - Teleport Waypoint
+9	26478	waypoint	item	other	10	2133.17	232.32	9558.62	88149	2.45	sure	3	1729	(10) Nod-Krai - Teleport Waypoint
+10	26479	waypoint	item	other	11	1856.89	239.00	9357.33	88147	2.56	sure	3	1579	(11) Nod-Krai - Teleport Waypoint
+11	26480	waypoint	item	other	12	1902.38	253.68	9220.39	88148	2.08	sure	3	1735	(12) Nod-Krai - Teleport Waypoint
+12	26481	waypoint	item	other	13	2109.06	306.18	9354.05	88150	2.20	sure	3	1731	(13) Nod-Krai - Teleport Waypoint
+13	26482	waypoint	item	other	14	2238.67	267.93	9230.30	88151	1.97	sure	3	1581	(14) Nod-Krai - Teleport Waypoint
+14	26483	waypoint	item	other	15	2348.68	212.67	9251.81	88153	2.11	sure	3	1583	(15) Nod-Krai - Teleport Waypoint
+15	26484	waypoint	item	other	16	2299.40	275.29	9095.38	88152	1.60	sure	3	1732	(16) Nod-Krai - Teleport Waypoint
+16	26485	waypoint	item	other	17	2208.51	204.41	8838.59	88154	1.80	sure	3	1585	(17) Nod-Krai - Teleport Waypoint
+17	26486	waypoint	item	other	18	2504.95	326.53	8953.67	88155	1.45	sure	3	1733	(18) Nod-Krai - Teleport Waypoint
+18	26487	waypoint	item	other	19	2521.88	340.75	9212.00	88156	2.71	sure	3	1584	(19) Nod-Krai - Teleport Waypoint
+19	26488	waypoint	item	other	20	2478.90	195.95	9266.25	-	4.66	ambiguous	3	1580	(20) Nod-Krai - Teleport Waypoint
+20	26489	waypoint	item	other	21	2847.05	225.77	9187.06	88157	2.58	sure	3	1582	(21) Nod-Krai - Teleport Waypoint
+21	26490	waypoint	item	other	22	2278.11	201.29	10792.88	88137	2.78	sure	3	1572	(22) Nod-Krai - Teleport Waypoint
+22	26491	waypoint	item	other	23	2055.37	303.68	10755.82	88136	1.54	sure	3	1547	(23) Nod-Krai - Teleport Waypoint
+23	26492	waypoint	item	other	24	1919.61	235.72	10526.79	88131	0.62	sure	3	1546	(24) Nod-Krai - Teleport Waypoint
+24	26493	waypoint	item	other	25	1855.70	238.10	10386.16	88132	2.75	sure	3	1545	(25) Nod-Krai - Teleport Waypoint
+25	26494	statue	item	other	26	1652.17	221.82	10407.90	88127	5.26	sure	3	1517	(26) Nod-Krai - Statue Of The Seven
+26	26495	waypoint	item	other	27	1783.49	205.47	10551.94	88130	5.40	sure	3	1549	(27) Nod-Krai - Teleport Waypoint
+27	26496	waypoint	item	other	28	1795.24	200.93	10782.96	88133	1.71	sure	3	1725	(28) Nod-Krai - Teleport Waypoint
+28	26497	other	item	other	29	1939.09	210.68	10824.89	88121	4.99	sure	-	-	(29) Nod-Krai - Domain
+29	26498	waypoint	item	other	30	1693.07	202.15	10959.92	88134	2.16	sure	3	1548	(30) Nod-Krai - Teleport Waypoint
+30	26499	waypoint	item	other	31	1589.74	227.45	11061.97	88135	3.75	sure	3	1724	(31) Nod-Krai - Teleport Waypoint
+31	26500	waypoint	item	other	32	2828.83	201.62	9900.29	88160	1.33	sure	3	1558	(32) Nod-Krai - Teleport Waypoint
+32	26501	waypoint	item	other	33	3026.12	203.81	9822.15	88161	0.27	sure	3	1557	(33) Nod-Krai - Teleport Waypoint
+33	26502	waypoint	item	other	34	3130.61	203.76	9703.78	88163	0.93	sure	3	1556	(34) Nod-Krai - Teleport Waypoint
+34	26503	waypoint	item	other	35	3091.04	205.41	9551.82	88164	1.40	sure	3	1555	(35) Nod-Krai - Teleport Waypoint
+35	26504	statue	item	other	36	3044.10	207.33	9428.23	88129	4.61	sure	3	1515	(36) Nod-Krai - Statue Of The Seven
+36	26505	other	item	other	37	3151.96	205.87	9378.86	88123	4.88	sure	-	-	(37) Nod-Krai - Domain
+37	26506	waypoint	item	other	38	3305.00	203.13	9203.21	88165	2.98	sure	3	1734	(38) Nod-Krai - Teleport Waypoint
+38	26507	waypoint	item	other	39	3545.18	200.69	9309.33	88166	1.41	sure	3	1568	(39) Nod-Krai - Teleport Waypoint
+39	26508	waypoint	item	other	40	3353.03	103.30	9480.27	-	7.24	ambiguous	3	1866	(40) Nod-Krai - Teleport Waypoint
+40	26509	waypoint	item	other	41	3397.98	231.27	9594.87	88167	2.13	sure	3	1562	(41) Nod-Krai - Teleport Waypoint
+41	26510	waypoint	item	other	42	3287.03	379.75	9735.68	-	3.29	ambiguous	3	1578	(42) Nod-Krai - Teleport Waypoint
+42	26511	waypoint	item	other	43	3207.02	351.33	9843.06	-	3.04	ambiguous	3	1588	(43) Nod-Krai - Teleport Waypoint
+43	26512	waypoint	item	other	44	3133.45	357.44	9912.04	-	1.53	ambiguous	3	1587	(44) Nod-Krai - Teleport Waypoint
+44	26513	waypoint	item	other	45	3231.86	377.78	9930.68	-	2.31	ambiguous	3	1589	(45) Nod-Krai - Teleport Waypoint
+45	26514	waypoint	item	other	46	3346.46	409.00	9952.10	-	1.35	ambiguous	3	1590	(46) Nod-Krai - Teleport Waypoint
+46	26515	waypoint	item	other	47	3594.45	236.89	9873.61	88168	1.14	sure	3	1563	(47) Nod-Krai - Teleport Waypoint
+47	26516	waypoint	item	other	48	3322.57	93.42	10202.88	-	2.97	ambiguous	3	1561	(48) Nod-Krai - Teleport Waypoint
+48	26517	waypoint	item	other	49	3279.68	153.18	10179.49	-	2.63	ambiguous	3	1560	(49) Nod-Krai - Teleport Waypoint
+49	26518	waypoint	item	other	50	3139.41	203.28	10107.67	88162	0.92	sure	3	1559	(50) Nod-Krai - Teleport Waypoint
+50	26519	statue	item	other	51	4974.97	220.00	9635.44	92864	4.28	sure	3	1613	(51) Nod-Krai - Statue Of The Seven
+51	26520	waypoint	item	other	52	5155.55	237.40	9553.35	92868	0.58	sure	3	1831	(52) Nod-Krai - Teleport Waypoint
+52	26521	waypoint	item	other	53	5232.69	342.14	9453.70	92869	0.37	sure	3	1666	(53) Nod-Krai - Teleport Waypoint
+53	26522	waypoint	item	other	54	5440.89	201.61	9353.14	92872	3.94	sure	3	1803	(54) Nod-Krai - Teleport Waypoint
+54	26523	waypoint	item	other	55	5522.35	212.66	9496.73	92873	2.00	sure	3	1669	(55) Nod-Krai - Teleport Waypoint
+55	26524	waypoint	item	other	56	5420.58	233.84	9550.49	92871	2.04	sure	3	1668	(56) Nod-Krai - Teleport Waypoint
+56	26525	waypoint	item	other	57	5321.48	243.42	9564.04	92870	1.97	sure	3	1667	(57) Nod-Krai - Teleport Waypoint
+57	26526	waypoint	item	other	58	5445.85	252.62	9723.49	92875	0.39	sure	3	1670	(58) Nod-Krai - Teleport Waypoint
+58	26527	waypoint	item	other	59	5271.16	200.44	9847.87	92874	1.97	sure	3	1829	(59) Nod-Krai - Teleport Waypoint
+59	26528	waypoint	item	other	60	5549.20	232.51	9771.44	92876	0.37	sure	3	1956	(60) Nod-Krai - Teleport Waypoint
+60	26529	statue	item	other	61	5566.91	246.89	9665.48	92865	3.93	sure	3	1614	(61) Nod-Krai - Statue Of The Seven
+61	26530	waypoint	item	other	62	5677.15	278.47	9702.03	92877	1.32	sure	3	1873	(62) Nod-Krai - Teleport Waypoint
+62	26531	waypoint	item	other	63	5696.50	198.82	9666.94	-	5.40	ambiguous	3	1707	(63) Nod-Krai - Teleport Waypoint
+63	26532	waypoint	item	other	64	5733.61	220.43	9512.47	92879	2.22	sure	3	1679	(64) Nod-Krai - Teleport Waypoint
+64	26533	waypoint	item	other	65	5864.61	260.49	9541.25	92880	11.93	sure	3	1673	(65) Nod-Krai - Teleport Waypoint
+65	26534	waypoint	item	other	66	5812.15	270.01	9777.16	-	16.83	none	3	1675	(66) Nod-Krai - Teleport Waypoint
+66	26535	waypoint	item	other	67	5719.70	223.01	9927.65	92883	3.68	sure	3	1957	(67) Nod-Krai - Teleport Waypoint
+67	26536	waypoint	item	other	68	5481.17	200.45	10030.89	92881	3.12	sure	3	1830	(68) Nod-Krai - Teleport Waypoint
+68	26537	waypoint	item	other	69	5630.48	211.53	10057.62	92882	1.41	sure	3	1671	(69) Nod-Krai - Teleport Waypoint
+69	26538	waypoint	item	other	70	5759.29	200.52	10274.92	92884	1.59	sure	3	1672	(70) Nod-Krai - Teleport Waypoint
+70	26539	waypoint	item	other	71	5912.10	241.54	9904.37	92885	12.06	sure	3	1680	(71) Nod-Krai - Teleport Waypoint
+71	26540	other	item	other	72	5942.93	201.21	10043.75	92859	7.36	sure	-	-	(72) Nod-Krai - Domain
+72	26541	waypoint	item	other	73	6352.80	224.52	10288.98	92891	1.68	sure	3	1676	(73) Nod-Krai - Teleport Waypoint
+73	26542	waypoint	item	other	74	6342.59	241.20	10102.29	92890	0.74	sure	3	1678	(74) Nod-Krai - Teleport Waypoint
+74	26543	waypoint	item	other	75	6217.43	229.00	9965.12	92888	10.92	sure	3	1677	(75) Nod-Krai - Teleport Waypoint
+75	26544	statue	item	other	76	6079.89	223.61	9870.17	92866	8.83	sure	3	1615	(76) Nod-Krai - Statue Of The Seven
+76	26545	waypoint	item	other	77	6215.93	294.66	9782.35	-	15.08	none	3	1953	(77) Nod-Krai - Teleport Waypoint
+77	26546	waypoint	item	other	78	6261.65	200.42	9549.16	92887	13.93	sure	3	1674	(78) Nod-Krai - Teleport Waypoint
+78	26547	waypoint	item	other	79	6381.46	-254.55	9902.63	-	4.29	ambiguous	3	1742	(79) Nod-Krai - Teleport Waypoint
+79	26548	statue	item	other	80	5503.70	200.76	8956.67	99223	2.20	sure	3	1752	(80) Nod-Krai - Statue Of The Seven

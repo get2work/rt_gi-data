@@ -1,0 +1,32 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Wolfhook (en) / Wolfhook (en); from pxtk08/Electro-Cat-App-Data Data/Wolfhook (en).zip (zip sha256 138efba184ec2aa23060e62df0ba4539abb0cc1d5bf261c5e01457b66482d482); format: README.md
+0	24796	specialty	item	-	1	4320.09	592.92	3723.63	-	-	none	-	-	(1) Wolfhook
+1	24797	specialty	item	-	2	4319.28	593.93	3721.19	-	-	none	-	-	(2) Wolfhook
+2	24798	specialty	item	-	3,4	1950.59	272.61	-216.55	-	-	none	-	-	(3,4) Wolfhook
+3	24799	specialty	item	-	5	1948.29	272.35	-218.62	-	-	none	-	-	(5) Wolfhook
+4	24800	specialty	item	-	6	1933.77	272.03	-228.73	-	-	none	-	-	(6) Wolfhook
+5	24801	specialty	item	-	7	1934.72	271.20	-242.20	-	-	none	-	-	(7) Wolfhook
+6	24802	specialty	item	-	8	1940.96	269.24	-267.81	-	-	none	-	-	(8) Wolfhook
+7	24803	specialty	item	-	9	1939.00	270.06	-272.26	-	-	none	-	-	(9) Wolfhook
+8	24804	specialty	item	-	10	2004.22	257.06	-328.92	-	-	none	-	-	(10) Wolfhook
+9	24805	specialty	item	-	11	1985.90	255.19	-369.97	-	-	none	-	-	(11) Wolfhook
+10	24806	specialty	item	-	12,13	2023.80	261.38	-359.81	-	-	none	-	-	(12,13) Wolfhook
+11	24807	specialty	item	-	14	2023.77	258.83	-343.61	-	-	none	-	-	(14) Wolfhook
+12	24808	specialty	item	-	15	2037.73	260.77	-318.27	-	-	none	-	-	(15) Wolfhook
+13	24809	specialty	item	-	16	2040.96	261.23	-317.24	-	-	none	-	-	(16) Wolfhook
+14	24810	specialty	item	-	17	2045.33	260.08	-328.87	-	-	none	-	-	(17) Wolfhook
+15	24811	specialty	item	-	18,19	2043.84	261.20	-351.32	-	-	none	-	-	(18,19) Wolfhook
+16	24812	specialty	item	-	20	2060.25	261.53	-353.16	-	-	none	-	-	(20) Wolfhook
+17	24813	specialty	item	-	21	2070.53	261.64	-363.70	-	-	none	-	-	(21) Wolfhook
+18	24814	specialty	item	-	22	2072.58	261.25	-363.47	-	-	none	-	-	(22) Wolfhook
+19	24815	specialty	item	-	23	2066.68	263.10	-371.55	-	-	none	-	-	(23) Wolfhook
+20	24816	specialty	item	-	24	2090.48	260.99	-395.09	-	-	none	-	-	(24) Wolfhook
+21	24817	specialty	item	-	25	2078.68	262.75	-389.96	-	-	none	-	-	(25) Wolfhook
+22	24818	specialty	item	-	26,27	2049.28	263.15	-386.07	-	-	none	-	-	(26,27) Wolfhook
+23	24819	specialty	item	-	28	2044.21	261.16	-388.68	-	-	none	-	-	(28) Wolfhook
+24	24820	specialty	item	-	29	2041.19	260.27	-390.43	-	-	none	-	-	(29) Wolfhook
+25	24821	specialty	item	-	30	2018.93	257.47	-389.27	-	-	none	-	-	(30) Wolfhook
+26	24822	specialty	item	-	31	2033.63	253.96	-413.57	-	-	none	-	-	(31) Wolfhook
+27	24823	specialty	item	-	32	2047.77	247.87	-467.22	-	-	none	-	-	(32) Wolfhook
+28	24824	specialty	item	-	33,34	2154.82	238.14	-427.07	-	-	none	-	-	(33,34) Wolfhook
+29	24825	specialty	item	-	35	2181.04	237.62	-437.66	-	-	none	-	-	(35) Wolfhook

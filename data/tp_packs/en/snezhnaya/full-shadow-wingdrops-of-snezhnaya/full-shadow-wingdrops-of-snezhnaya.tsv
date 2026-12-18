@@ -1,0 +1,169 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Shadow Wingdrops Of Snezhnaya / Full Shadow Wingdrops Of Snezhnaya; from pxtk08/Electro-Cat-App-Data Data/Full Shadow Wingdrops Of Snezhnaya.zip (zip sha256 873ce4c5664278607ed39abde4232ef0fe91d7579fd2eb1f9a93a00378c748a2); format: README.md
+0	27372	wingdrop	action	-	-	7868.61	200.82	7082.53	-	-	none	-	-	Open The Shadow Realm
+1	27373	wingdrop	action	-	-	7778.57	214.61	6984.86	-	-	none	-	-	Stand Here & Kill The Enemies
+2	27374	wingdrop	action	-	-	7800.58	218.92	6973.54	-	-	none	-	-	Stand Here & Kill The Enemies
+3	27375	wingdrop	action	-	-	7764.57	208.90	6970.34	-	-	none	-	-	Stand Here For A Moment
+4	27376	wingdrop	action	-	-	7766.19	212.31	6954.40	-	-	none	-	-	Stand Here & Kill The Enemies
+5	27377	wingdrop	action	-	-	7760.76	208.24	6946.54	-	-	none	-	-	Stand Here & Kill The Enemies
+6	27378	wingdrop	action	-	-	7799.99	207.32	6948.97	-	-	none	-	-	Stand Here For A Moment
+7	27379	wingdrop	action	-	-	7780.93	209.42	6951.16	-	-	none	-	-	Stand Here For A Moment
+8	27380	wingdrop	action	-	-	7803.35	207.08	6977.60	-	-	none	-	-	Stand Here & Kill The Enemies
+9	27381	wingdrop	action	-	-	7785.19	207.31	6960.25	-	-	none	-	-	Stand Here For A Moment
+10	27382	wingdrop	action	-	-	7895.04	207.75	6902.91	-	-	none	-	-	Stand Here & Kill The Enemies
+11	27383	wingdrop	action	-	-	7914.00	207.75	6952.83	-	-	none	-	-	Stand Here & Kill The Enemies
+12	27384	wingdrop	action	-	-	7919.31	207.90	6952.51	-	-	none	-	-	Pick Up Grenade
+13	27385	wingdrop	action	-	-	7913.70	208.65	6949.76	-	-	none	-	-	Throw Bomb At Enemies
+14	27386	wingdrop	action	-	-	7901.36	207.90	6898.52	-	-	none	-	-	Pick Up Grenade
+15	27387	wingdrop	action	-	-	7895.51	207.75	6907.01	-	-	none	-	-	Throw Bomb At Enemies
+16	27388	wingdrop	action	-	-	7906.00	207.87	6922.85	-	-	none	-	-	Stand Here & Kill The Enemies
+17	27389	wingdrop	item	-	-	7926.68	201.13	6938.54	100740	6.26	sure	-	-	Shadow Wingdrop
+18	27390	wingdrop	item	-	-	7819.66	199.63	6968.06	-	6.65	ambiguous	-	-	Shadow Wingdrop
+19	27391	wingdrop	item	-	-	7801.36	207.03	6978.00	-	1.06	ambiguous	-	-	Shadow Wingdrop
+20	27392	wingdrop	item	-	-	7796.22	200.07	6982.62	-	6.00	ambiguous	-	-	Shadow Wingdrop
+21	27393	wingdrop	item	-	-	7749.20	207.02	6972.10	-	10.93	ambiguous	-	-	Shadow Wingdrop
+22	27394	wingdrop	item	-	-	7740.50	206.65	6961.33	-	9.47	ambiguous	-	-	Shadow Wingdrop
+23	27395	wingdrop	item	-	-	7773.88	207.57	6940.65	100735	10.87	sure	-	-	Shadow Wingdrop
+24	27396	wingdrop	action	-	-	7910.59	207.86	6923.78	-	-	none	-	-	Exit The Shadow Realm
+25	27397	wingdrop	action	-	-	8720.02	68.47	7231.17	-	-	none	-	-	Open The Shadow Realm
+26	27398	wingdrop	action	-	-	8746.81	67.83	7213.95	-	-	none	-	-	Stand Here & Kill The Enemies
+27	27399	wingdrop	action	-	-	8775.91	71.84	7198.35	-	-	none	-	-	Stand Here & Kill The Enemies
+28	27400	wingdrop	action	-	-	8765.30	74.83	7217.41	-	-	none	-	-	Stand Here & Kill The Enemies
+29	27401	wingdrop	action	-	-	8807.46	72.04	7203.53	-	-	none	-	-	Stand Here & Kill The Enemies
+30	27402	wingdrop	action	-	-	8846.29	73.26	7248.41	-	-	none	-	-	Stand Here & Kill The Enemies
+31	27403	wingdrop	action	-	-	8828.32	72.55	7255.96	-	-	none	-	-	Stand Here & Kill The Enemies
+32	27404	wingdrop	action	-	-	8845.61	84.18	7269.57	-	-	none	-	-	Stand Here & Kill The Enemies
+33	27405	wingdrop	action	-	-	8814.79	75.52	7277.71	-	-	none	-	-	Stand Here & Kill The Enemies
+34	27406	wingdrop	action	-	-	8824.11	75.52	7287.68	-	-	none	-	-	Start
+35	27407	wingdrop	action	-	-	8783.65	72.03	7261.12	-	-	none	-	-	Stand Here & Kill The Enemies
+36	27408	wingdrop	action	-	-	8800.53	75.60	7238.54	-	-	none	-	-	Stand Here & Kill The Enemies
+37	27409	wingdrop	action	-	-	8818.05	72.03	7226.65	-	-	none	-	-	Stand Here & Kill The Enemies
+38	27410	wingdrop	action	-	-	8820.87	72.10	7203.29	-	-	none	-	-	Stand Here & Kill The Enemies
+39	27411	wingdrop	action	-	-	8805.48	72.01	7256.59	-	-	none	-	-	Stand Here & Kill The Enemies
+40	27412	wingdrop	action	-	-	8799.19	75.59	7240.31	-	-	none	-	-	Stand Here & Kill The Enemies
+41	27413	wingdrop	action	-	-	8811.33	71.95	7228.46	-	-	none	-	-	Stand Here & Kill The Enemies
+42	27414	wingdrop	action	-	-	8820.21	72.04	7219.30	-	-	none	-	-	Stand Here & Kill The Enemies
+43	27415	wingdrop	action	-	-	8807.14	72.03	7242.55	-	-	none	-	-	Stand Here & Kill The Enemies
+44	27416	wingdrop	item	-	-	8831.08	75.52	7290.93	-	16.11	none	-	-	Shadow Wingdrop
+45	27417	wingdrop	item	-	-	8844.65	84.19	7271.35	-	7.90	ambiguous	-	-	Shadow Wingdrop
+46	27418	wingdrop	item	-	-	8802.18	72.03	7250.21	100743	7.52	sure	-	-	Shadow Wingdrop
+47	27419	wingdrop	item	-	-	8757.64	67.85	7214.64	100744	9.55	sure	-	-	Shadow Wingdrop
+48	27420	wingdrop	item	-	-	8854.64	72.03	7211.47	-	17.56	none	-	-	Shadow Wingdrop
+49	27421	wingdrop	action	-	-	8837.06	75.52	7282.83	-	-	none	-	-	Exit Shadow Realm
+50	27422	wingdrop	action	-	-	8485.46	338.63	6782.60	-	-	none	-	-	Open The Shadow Realm
+51	27423	wingdrop	action	-	-	8452.29	340.29	6804.98	-	-	none	-	-	Stand Here & Kill The Enemies
+52	27424	wingdrop	action	-	-	8432.77	351.69	6817.80	-	-	none	-	-	Stand Here & Kill The Enemies
+53	27425	wingdrop	action	-	-	8460.48	340.28	6814.28	-	-	none	-	-	Stand Here & Kill The Enemies
+54	27426	wingdrop	action	-	-	8443.32	340.28	6813.69	-	-	none	-	-	Stand Here & Kill The Enemies
+55	27427	wingdrop	action	-	-	8443.27	340.32	6798.20	-	-	none	-	-	Stand Here & Kill The Enemies
+56	27428	wingdrop	action	-	-	8448.67	340.28	6797.55	-	-	none	-	-	Pick Up Grenade
+57	27429	wingdrop	action	other	-	8447.68	340.30	6802.03	-	-	none	-	-	Throw At Enemies - Defeat Enemies
+58	27430	wingdrop	action	-	-	8449.39	340.28	6796.82	-	-	none	-	-	Pick Up Grenade
+59	27431	wingdrop	action	other	-	8445.11	340.32	6804.41	-	-	none	-	-	Throw At Enemies - Defeat Enemies - Stand Here For A Moment
+60	27432	wingdrop	action	-	-	8457.91	340.30	6811.97	-	-	none	-	-	Pick Up Grenade
+61	27433	wingdrop	action	other	-	8449.94	340.29	6809.20	-	-	none	-	-	Throw At Enemies - Defeat Enemies
+62	27434	wingdrop	action	-	-	8430.76	341.12	6818.74	-	-	none	-	-	Teleport Here
+63	27435	wingdrop	action	-	-	8457.39	340.37	6832.72	-	-	none	-	-	Stand Here & Kill The Enemies
+64	27436	wingdrop	action	-	-	8471.18	341.08	6825.51	-	-	none	-	-	Stand Here & Kill The Enemies
+65	27437	wingdrop	action	-	-	8456.89	340.30	6812.35	-	-	none	-	-	Pick Up Grenade
+66	27438	wingdrop	action	other	-	8453.67	340.28	6810.16	-	-	none	-	-	Throw At Enemies - Defeat Enemies
+67	27439	wingdrop	item	-	-	8470.40	341.08	6823.73	100731	3.96	sure	-	-	Shadow Wingdrop
+68	27440	wingdrop	item	-	-	8427.08	351.71	6815.48	100733	6.22	sure	-	-	Shadow Wingdrop
+69	27441	wingdrop	item	-	-	8440.69	351.88	6781.22	100732	13.71	sure	-	-	Shadow Wingdrop
+70	27442	wingdrop	action	-	-	8454.61	340.32	6802.23	-	-	none	-	-	Exit Shadow Realm
+71	27443	wingdrop	action	-	-	9343.36	203.46	8017.78	-	-	none	-	-	Open The Shadow Realm
+72	27444	wingdrop	action	-	-	9387.58	206.24	8017.52	-	-	none	-	-	Stand Here & Kill The Enemies
+73	27445	wingdrop	action	-	-	9392.83	201.27	8024.72	-	-	none	-	-	Stand Here & Kill The Enemies
+74	27446	wingdrop	action	-	-	9415.39	204.06	8044.85	-	-	none	-	-	Stand Here & Kill The Enemies
+75	27447	wingdrop	action	-	-	9408.65	204.06	8062.19	-	-	none	-	-	Stand Here & Kill The Enemies
+76	27448	wingdrop	action	-	-	9401.33	201.21	8045.48	-	-	none	-	-	Stand Here & Kill The Enemies
+77	27449	wingdrop	action	-	-	9406.08	204.07	8063.12	-	-	none	-	-	Stand Here & Kill The Enemies
+78	27450	wingdrop	action	-	-	9400.81	201.14	8077.90	-	-	none	-	-	Stand Here & Kill The Enemies
+79	27451	wingdrop	action	-	-	9390.25	201.14	8047.17	-	-	none	-	-	Stand Here & Kill The Enemies
+80	27452	wingdrop	action	-	-	9364.89	200.69	8056.78	-	-	none	-	-	Stand Here & Kill The Enemies
+81	27453	wingdrop	action	-	-	9359.96	203.51	8070.22	-	-	none	-	-	Stand Here & Kill The Enemies
+82	27454	wingdrop	action	-	-	9350.36	204.94	8093.88	-	-	none	-	-	Stand Here & Kill The Enemies
+83	27455	wingdrop	action	-	-	9332.71	204.67	8084.37	-	-	none	-	-	Stand Here & Kill The Enemies
+84	27456	wingdrop	action	-	-	9350.86	215.32	8110.59	-	-	none	-	-	Stand Here & Kill The Enemies
+85	27457	wingdrop	action	-	-	9319.24	205.38	8080.40	-	-	none	-	-	Stand Here & Kill The Enemies
+86	27458	wingdrop	action	-	-	9326.56	201.47	8069.73	-	-	none	-	-	You Must Walk Down Yourself
+87	27459	wingdrop	action	-	-	9365.90	168.24	8113.16	-	-	none	-	-	Stand Here & Kill The Enemies
+88	27460	wingdrop	action	-	-	9369.82	168.49	8122.68	-	-	none	-	-	Stand Here & Kill The Enemies
+89	27461	wingdrop	action	-	-	9345.75	169.17	8119.86	-	-	none	-	-	Stand Here & Kill The Enemies
+90	27462	wingdrop	item	-	-	9388.45	201.22	8025.42	-	6.28	ambiguous	-	-	Shadow Wingdrop
+91	27463	wingdrop	item	-	-	9366.25	199.06	8032.60	-	5.90	ambiguous	-	-	Shadow Wingdrop
+92	27464	wingdrop	item	-	-	9405.59	201.16	8041.14	-	3.79	ambiguous	-	-	Shadow Wingdrop
+93	27465	wingdrop	item	-	-	9422.80	203.75	8087.08	100725	3.30	sure	-	-	Shadow Wingdrop
+94	27466	wingdrop	item	-	-	9380.25	200.13	8078.40	100726	4.68	sure	-	-	Shadow Wingdrop
+95	27467	wingdrop	item	-	-	9334.00	216.13	8101.97	100729	4.56	sure	-	-	Shadow Wingdrop
+96	27468	wingdrop	item	-	-	9309.77	205.46	8068.11	100728	10.18	sure	-	-	Shadow Wingdrop
+97	27469	wingdrop	item	-	-	9342.70	168.79	8129.88	-	9.58	ambiguous	-	-	Shadow Wingdrop
+98	27470	wingdrop	action	-	-	9362.96	168.24	8107.84	-	-	none	-	-	Exit Shadow Realm
+99	27471	wingdrop	item	-	-	9130.96	6.44	8427.09	-	14.25	ambiguous	-	-	Shadow Wingdrop
+100	27472	wingdrop	item	-	-	9085.92	-10.28	8465.30	-	20.92	none	-	-	Shadow Wingdrop
+101	27473	wingdrop	item	-	-	9082.27	-10.09	8501.92	-	1.40	ambiguous	-	-	Shadow Wingdrop
+102	27474	wingdrop	item	-	-	8996.45	70.57	8475.92	-	6.33	ambiguous	-	-	Shadow Wingdrop
+103	27475	wingdrop	item	-	-	9000.21	70.99	8482.99	-	6.38	ambiguous	-	-	Shadow Wingdrop
+104	27476	wingdrop	item	-	-	8863.68	36.22	8534.17	100714	13.31	sure	-	-	Shadow Wingdrop
+105	27477	wingdrop	item	-	-	8882.69	50.90	8478.91	100715	8.06	sure	-	-	Shadow Wingdrop
+106	27478	wingdrop	item	-	-	8972.96	50.83	8471.15	100716	0.84	sure	-	-	Shadow Wingdrop
+107	27479	wingdrop	item	-	-	8993.89	93.85	8317.29	100722	8.99	sure	-	-	Shadow Wingdrop
+108	27480	wingdrop	item	-	-	8785.95	87.30	8493.59	-	3.70	ambiguous	-	-	Shadow Wingdrop
+109	27481	wingdrop	item	-	-	8738.16	108.34	8553.13	-	7.49	ambiguous	-	-	Shadow Wingdrop
+110	27482	wingdrop	item	-	-	8770.89	112.75	8508.42	-	4.57	ambiguous	-	-	Shadow Wingdrop
+111	27483	wingdrop	item	-	-	8701.53	153.27	8541.57	-	0.62	ambiguous	-	-	Shadow Wingdrop
+112	27484	wingdrop	item	-	-	8679.32	147.29	8576.85	-	8.77	ambiguous	-	-	Shadow Wingdrop
+113	27485	wingdrop	action	-	-	10328.35	203.14	6953.80	-	-	none	-	-	Open The Shadow Realm
+114	27486	wingdrop	action	-	-	10356.54	203.89	6933.96	-	-	none	-	-	Stand Here & Kill The Enemies
+115	27487	wingdrop	action	-	-	10374.22	203.85	6922.66	-	-	none	-	-	Stand Here & Kill The Enemies
+116	27488	wingdrop	action	-	-	10380.92	203.87	6934.78	-	-	none	-	-	Stand Here & Kill The Enemies
+117	27489	wingdrop	action	-	-	10381.83	216.67	6909.94	-	-	none	-	-	Stand Here & Kill The Enemies
+118	27490	wingdrop	action	-	-	10389.60	217.28	6945.52	-	-	none	-	-	Stand Here & Kill The Enemies
+119	27491	wingdrop	action	other	-	10388.95	207.05	6931.76	-	-	none	-	-	Wait Boss Shield - Grenades - Chip HP - Teleport, Get Grenades
+120	27492	wingdrop	action	-	-	10329.54	233.66	6842.84	-	-	none	-	-	Pick Up Grenade
+121	27491	wingdrop	action	other	-	10388.95	207.05	6931.76	-	-	none	-	-	Wait Boss Shield - Grenades - Chip HP - Teleport, Get Grenades
+122	27493	wingdrop	action	-	-	10395.88	234.20	7020.78	-	-	none	-	-	Pick Up Grenade
+123	27491	wingdrop	action	other	-	10388.95	207.05	6931.76	-	-	none	-	-	Throw At Enemies - Defeat Enemies
+124	27494	wingdrop	action	-	-	10376.08	203.80	6916.07	-	-	none	-	-	Stand Here & Kill The Enemies
+125	27495	wingdrop	action	-	-	10382.80	203.81	6938.23	-	-	none	-	-	Stand Here & Kill The Enemies
+126	27496	wingdrop	action	-	-	10379.47	216.68	6911.67	-	-	none	-	-	Stand Here & Kill The Enemies
+127	27497	wingdrop	action	-	-	10377.55	203.80	6918.25	-	-	none	-	-	Stand Here & Kill The Enemies
+128	27498	wingdrop	action	-	-	10377.84	203.83	6939.28	-	-	none	-	-	Stand Here & Kill The Enemies
+129	27499	wingdrop	item	-	-	10338.21	203.87	6953.74	100761	9.42	sure	-	-	Shadow Wingdrop
+130	27500	wingdrop	item	-	-	10369.38	211.90	6973.44	100766	12.17	sure	-	-	Shadow Wingdrop
+131	27501	wingdrop	item	-	-	10386.27	203.80	6946.25	100765	9.44	sure	-	-	Shadow Wingdrop
+132	27502	wingdrop	item	-	-	10398.25	203.68	6918.89	100764	3.03	sure	-	-	Shadow Wingdrop
+133	27503	wingdrop	item	-	-	10373.49	203.86	6899.63	-	2.64	ambiguous	-	-	Shadow Wingdrop
+134	27504	wingdrop	item	-	-	10345.81	213.19	6890.16	100762	6.35	sure	-	-	Shadow Wingdrop
+135	27505	wingdrop	item	-	-	10356.50	203.86	6938.12	-	32.76	none	-	-	Shadow Wingdrop
+136	27506	wingdrop	action	-	-	10358.77	203.86	6937.27	-	-	none	-	-	Exit Shadow Realm
+137	27507	wingdrop	item	-	-	10151.46	447.04	5598.05	105013	12.70	sure	-	-	Shadow Wingdrop
+138	27508	wingdrop	item	-	-	10140.66	448.66	5503.32	100747	7.69	sure	-	-	Shadow Wingdrop
+139	27509	wingdrop	item	-	-	10341.50	472.19	5461.05	-	6.95	ambiguous	-	-	Shadow Wingdrop
+140	27510	wingdrop	item	-	-	10403.36	472.44	5494.20	-	4.04	ambiguous	-	-	Shadow Wingdrop
+141	27511	wingdrop	item	-	-	10515.06	480.95	5507.82	-	12.65	ambiguous	-	-	Shadow Wingdrop
+142	27512	wingdrop	item	-	-	10492.53	479.51	5527.31	-	8.51	ambiguous	-	-	Shadow Wingdrop
+143	27513	wingdrop	item	-	-	10414.17	525.13	5529.23	-	16.13	none	-	-	Shadow Wingdrop
+144	27514	wingdrop	item	-	-	10258.70	524.08	5478.60	-	15.18	none	-	-	Shadow Wingdrop
+145	27515	wingdrop	item	-	-	10238.30	534.85	5549.57	-	20.20	none	-	-	Shadow Wingdrop
+146	27516	wingdrop	item	-	-	10378.94	562.54	5453.08	-	11.02	ambiguous	-	-	Shadow Wingdrop
+147	27517	wingdrop	action	-	-	10451.82	564.52	5486.62	-	-	none	-	-	Crystalwing Above The Head
+148	27518	wingdrop	action	-	-	10426.13	592.76	5416.90	-	-	none	-	-	Crystalwing Above The Head
+149	27519	wingdrop	item	-	-	10475.19	589.46	5551.89	-	11.55	ambiguous	-	-	Shadow Wingdrop
+150	27520	wingdrop	action	-	-	10313.57	472.07	5509.32	-	-	none	-	-	Crystalwing Above The Head
+151	27521	wingdrop	item	-	-	10378.54	524.35	5500.02	-	10.20	ambiguous	-	-	Shadow Wingdrop
+152	27522	wingdrop	item	-	-	9287.48	-286.83	3776.29	-	10.16	ambiguous	-	-	Shadow Wingdrop
+153	27523	wingdrop	item	-	-	9284.29	-275.74	3739.77	-	11.21	ambiguous	-	-	Shadow Wingdrop
+154	27524	wingdrop	item	-	-	9610.19	-214.23	3682.72	-	6.20	ambiguous	-	-	Shadow Wingdrop
+155	27525	wingdrop	item	-	-	9598.45	-212.56	3694.32	-	0.62	ambiguous	-	-	Shadow Wingdrop
+156	27526	wingdrop	item	-	-	9602.90	-216.19	3637.32	-	3.16	ambiguous	-	-	Shadow Wingdrop
+157	27527	wingdrop	item	-	-	9592.64	-217.13	3634.53	-	2.53	ambiguous	-	-	Shadow Wingdrop
+158	27528	wingdrop	item	-	-	10951.80	-49.16	4227.34	-	4.44	ambiguous	-	-	Shadow Wingdrop
+159	27529	wingdrop	item	-	-	11016.45	-33.15	4282.09	-	4.84	ambiguous	-	-	Shadow Wingdrop
+160	27530	wingdrop	item	-	-	11007.11	-43.31	4328.12	-	3.74	ambiguous	-	-	Shadow Wingdrop
+161	27531	wingdrop	item	-	-	9529.33	-681.03	3925.09	-	4.56	ambiguous	-	-	Shadow Wingdrop
+162	27532	wingdrop	item	-	-	9517.43	-700.17	3810.69	-	7.59	ambiguous	-	-	Shadow Wingdrop
+163	27533	wingdrop	item	-	-	9533.96	-700.06	3777.79	-	4.28	ambiguous	-	-	Shadow Wingdrop
+164	27534	wingdrop	item	-	-	9521.96	-652.48	3764.36	-	2.73	ambiguous	-	-	Shadow Wingdrop
+165	27535	wingdrop	item	-	-	9498.28	-662.05	3788.89	-	8.32	ambiguous	-	-	Shadow Wingdrop
+166	27536	wingdrop	item	-	-	9518.65	-628.10	3784.90	-	4.55	ambiguous	-	-	Shadow Wingdrop

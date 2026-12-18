@@ -1,0 +1,66 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Dragonspine Split Ver / 3. Combat Chest; from pxtk08/Electro-Cat-App-Data Data/Full Dragonspine Split Ver.zip (zip sha256 d84eb797f9dc150ca444f901ae71930b2098042760ed75a3031faee0bd4ef140); format: README.md
+0	362	combat_chest	item	-	76	1495.47	268.09	-1147.07	7434	2.36	sure	-	-	(76) Combat Chest
+1	363	combat_chest	item	-	77	1458.29	278.20	-1010.39	7271	4.86	sure	-	-	(77) Combat Chest
+2	364	combat_chest	action	-	78	1399.15	284.85	-1038.38	-	-	none	-	-	(78) Stand Here & Kill The Enemies
+3	365	combat_chest	item	-	78	1384.56	286.77	-1046.44	6573	5.98	sure	-	-	(78) Combat Chest
+4	366	combat_chest	item	-	79	1425.04	267.86	-1123.53	7435	4.69	sure	-	-	(79) Combat Chest
+5	367	combat_chest	action	-	80	1282.46	271.39	-1203.80	-	-	none	-	-	(80) Stand Here & Kill The Enemies
+6	368	combat_chest	action	-	80	1275.97	272.96	-1216.14	-	-	none	-	-	(80) Stand Here & Kill The Enemies
+7	369	combat_chest	action	-	80	1294.93	273.13	-1220.99	-	-	none	-	-	(80) Stand Here & Kill The Enemies
+8	370	combat_chest	item	-	80	1291.25	273.71	-1228.08	6584	4.11	sure	-	-	(80) Combat Chest
+9	371	combat_chest	item	-	81	1273.26	274.12	-1172.42	6627	14.95	sure	-	-	(81) Combat Chest
+10	372	combat_chest	item	-	82	1336.05	316.27	-843.14	6615	2.29	sure	-	-	(82) Combat Chest
+11	373	combat_chest	action	-	83	1339.12	308.50	-889.10	-	-	none	-	-	(83) Start
+12	374	combat_chest	item	-	83	1329.93	302.06	-908.51	-	23.08	none	-	-	(83) Combat Chest
+13	375	combat_chest	item	-	84	1298.80	301.97	-1081.78	6656	6.40	sure	-	-	(84) Combat Chest
+14	376	combat_chest	action	-	85	1229.10	340.14	-1011.18	-	-	none	-	-	(85) Stand Here & Kill The Enemies
+15	377	combat_chest	item	-	85	1221.28	342.99	-1002.35	-	13.10	ambiguous	-	-	(85) Combat Chest
+16	378	combat_chest	item	-	86	1265.56	383.60	-888.17	6665	2.13	sure	-	-	(86) Combat Chest
+17	379	combat_chest	item	-	87	1410.71	320.31	-963.82	6530	8.83	sure	-	-	(87) Combat Chest
+18	380	combat_chest	item	-	88	1425.86	336.70	-909.32	6496	8.00	sure	-	-	(88) Combat Chest
+19	381	combat_chest	item	-	89	1530.22	271.37	-864.82	6491	8.81	sure	-	-	(89) Combat Chest
+20	382	combat_chest	item	-	90	1459.95	273.81	-764.90	-	7.02	ambiguous	-	-	(90) Combat Chest
+21	383	combat_chest	item	-	91	1270.06	341.97	-782.21	7384	3.86	sure	-	-	(91) Combat Chest
+22	384	combat_chest	item	-	92	1418.48	273.75	-655.08	6475	7.67	sure	-	-	(92) Combat Chest
+23	385	combat_chest	item	-	93	1356.89	270.11	-558.62	6459	7.68	sure	-	-	(93) Combat Chest
+24	386	combat_chest	action	-	94	1404.99	270.78	-503.61	-	-	none	-	-	(94) Stand Here & Kill The Enemies
+25	387	combat_chest	item	-	94	1395.86	272.51	-487.72	7383	0.80	sure	-	-	(94) Combat Chest
+26	388	combat_chest	item	-	95	769.69	325.96	-534.53	6644	11.19	sure	-	-	(95) Combat Chest
+27	389	combat_chest	action	-	96	987.32	271.34	-388.27	-	-	none	-	-	(96) Stand Here & Kill The Enemies
+28	390	combat_chest	item	-	96	981.76	270.45	-399.57	-	21.38	none	-	-	(96) Chest Spawns After Clearing Enemies
+29	391	combat_chest	action	-	97	1088.49	253.69	-365.75	-	-	none	-	-	(97) Stand Here & Kill The Enemies
+30	392	combat_chest	item	-	97	1079.56	252.84	-353.09	6433	10.57	sure	-	-	(97) Combat Chest
+31	393	combat_chest	action	other	98	928.96	299.21	-444.55	-	-	none	-	-	(98) Combat Chest - I Missed This One =))
+32	394	combat_chest	item	-	99	1225.04	386.11	-708.88	-	33.21	none	-	-	(99) Chest Spawns After Clearing Enemies
+33	395	combat_chest	item	-	100	1087.27	407.91	-697.68	-	-	none	-	-	(100) Chest Spawns After Clearing Enemies
+34	396	combat_chest	item	-	101	1016.72	350.64	-649.85	-	6.67	ambiguous	-	-	(101) Combat Chest
+35	397	combat_chest	action	-	102	956.24	342.36	-596.73	-	-	none	-	-	(102) Stand Here & Kill The Enemies
+36	398	combat_chest	item	-	102	956.06	343.72	-581.69	6523	10.45	sure	-	-	(102) Combat Chest
+37	399	combat_chest	item	-	103	903.90	343.15	-637.70	7451	12.30	sure	-	-	(103) Combat Chest
+38	400	combat_chest	item	-	104	945.79	366.17	-724.47	-	29.20	none	-	-	(104) Chest Spawns After Clearing Enemies
+39	401	combat_chest	action	-	105	959.45	336.20	-872.55	-	-	none	-	-	(105) Stand Here & Kill The Enemies
+40	402	combat_chest	item	-	105	947.14	340.48	-876.19	-	1.16	ambiguous	-	-	(105) Combat Chest
+41	403	combat_chest	item	-	106	989.84	336.33	-965.90	-	3.31	ambiguous	-	-	(106) Combat Chest
+42	404	combat_chest	item	-	107	1040.52	335.28	-963.26	7273	6.95	sure	-	-	(107) Combat Chest
+43	405	combat_chest	item	-	108	840.68	294.14	-989.92	6517	6.59	sure	-	-	(108) Combat Chest
+44	406	combat_chest	action	-	109	817.02	288.54	-919.51	-	-	none	-	-	(109) Stand Here & Kill The Enemies
+45	407	combat_chest	item	-	109	821.47	289.34	-911.29	6515	7.73	sure	-	-	(109) Combat Chest
+46	408	combat_chest	item	-	110	950.63	384.05	-895.32	-	1.33	ambiguous	-	-	(110) Combat Chest
+47	409	combat_chest	action	-	111	1062.29	434.00	-875.90	-	-	none	-	-	(111) Stand Here & Kill The Enemies
+48	410	combat_chest	item	-	111	1053.71	430.27	-886.01	-	2.86	ambiguous	-	-	(111) Combat Chest
+49	411	combat_chest	item	-	112	1044.14	472.57	-785.28	6636	6.03	sure	-	-	(112) Combat Chest
+50	412	combat_chest	item	-	113	892.25	203.19	-1131.07	6532	13.45	sure	-	-	(113) Combat Chest
+51	413	combat_chest	item	-	114	752.25	201.66	-1163.14	6504	7.60	sure	-	-	(114) Combat Chest
+52	414	combat_chest	action	-	115	633.83	201.02	-1129.06	-	-	none	-	-	(115) Stand Here & Kill The Enemies
+53	415	combat_chest	item	-	115	612.16	200.91	-1164.87	6468	5.01	sure	-	-	(115) Combat Chest
+54	416	combat_chest	action	-	116	769.48	201.77	-1088.71	-	-	none	-	-	(116) Stand Here & Kill The Enemies
+55	417	combat_chest	action	-	116	779.01	206.62	-1107.22	-	-	none	-	-	(116) Stand Here & Kill The Enemies
+56	418	combat_chest	item	-	116	749.76	201.36	-1102.85	6492	5.10	sure	-	-	(116) Combat Chest
+57	419	combat_chest	item	-	117	657.92	203.09	-931.13	6509	2.21	sure	-	-	(117) Combat Chest
+58	420	combat_chest	action	-	118	660.97	201.22	-841.00	-	-	none	-	-	(118) Stand Here & Kill The Enemies
+59	421	combat_chest	item	-	118	653.81	200.46	-862.29	-	6.98	ambiguous	-	-	(118) Combat Chest
+60	422	combat_chest	item	-	119	1145.15	381.38	-998.66	-	5.45	ambiguous	-	-	(119) Combat Chest
+61	423	combat_chest	action	-	120	1091.83	200.07	-1194.38	-	-	none	-	-	(120) Stand Here & Kill The Enemies
+62	424	combat_chest	action	-	120	1100.18	200.58	-1180.98	-	-	none	-	-	(120) Stand Here & Kill The Enemies
+63	425	combat_chest	item	-	120	1105.89	199.89	-1186.23	6565	6.41	sure	-	-	(120) Combat Chest

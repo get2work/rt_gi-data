@@ -1,0 +1,81 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Sea Of Bygone Eras Unsplit Ver / Full Sea Of Bygone Eras Chest File; from pxtk08/Electro-Cat-App-Data Data/Full Sea Of Bygone Eras Unsplit Ver.zip (zip sha256 8ec7b52fde130a41114ee4444794cc80aeba5073740b32360f04ebd0c2e71a5f); format: README.md
+0	29510	combat_chest	action	-	1	1343.85	280.38	4415.12	-	-	none	-	-	(1) Stand Here & Kill The Enemies
+1	29511	combat_chest	item	-	1	1331.33	280.13	4426.02	-	-	none	-	-	(1) Combat Chest
+2	29512	challenge	action	-	2	1346.71	280.25	4345.52	-	-	none	-	-	(2) Challenge
+3	29513	challenge	item	-	2	1241.80	369.28	4267.92	-	-	none	-	-	(2) Challenge Chest
+4	29514	chest	item	-	3	1224.15	278.97	4211.89	-	-	none	-	-	(3) Chest
+5	29515	chest	item	other	4	1190.24	274.59	4224.69	-	-	none	-	-	(4) Dig Up - Chest
+6	29516	puzzle_chest	action	-	5	1187.88	280.58	4160.96	-	-	none	-	-	(5) Pick Up
+7	29517	puzzle_chest	action	-	5	1193.92	279.59	4156.19	-	-	none	-	-	(5) Stand Here
+8	29518	puzzle_chest	action	-	5	1191.66	279.64	4134.19	-	-	none	-	-	(5) Move
+9	29519	puzzle_chest	action	-	5	1189.83	280.15	4142.35	-	-	none	-	-	(5) Stand Here
+10	29520	puzzle_chest	item	-	5	1183.57	280.52	4150.56	-	-	none	-	-	(5) Puzzle Chest
+11	29521	chest	item	other	6	1219.65	280.40	4120.11	-	-	none	-	-	(6) Dig Up - Chest
+12	29522	chest	item	-	7	1193.55	296.51	4372.68	-	-	none	-	-	(7) Chest
+13	29523	chest	item	-	8	1230.44	300.58	4345.24	-	-	none	-	-	(8) Chest
+14	29524	chest	item	-	9	1222.66	317.11	4311.07	-	-	none	-	-	(9) Chest
+15	29525	chest	item	other	10	1230.32	313.36	4293.94	-	-	none	-	-	(10) Dig Up - Chest
+16	29526	puzzle_chest	action	other	11	1224.94	290.48	4266.07	-	-	none	-	-	(11) Break This - Pick Up
+17	29527	puzzle_chest	action	-	11	1224.39	291.75	4273.55	-	-	none	-	-	(11) Hit Here
+18	29528	puzzle_chest	action	-	11	1230.52	291.77	4268.91	-	-	none	-	-	(11) Pick Up
+19	29529	puzzle_chest	action	-	11	1230.45	288.91	4259.85	-	-	none	-	-	(11) Hit Here
+20	29530	puzzle_chest	item	-	11	1227.22	289.69	4264.27	-	-	none	-	-	(11) Puzzle Chest
+21	29531	challenge	action	-	12	1074.82	280.52	4305.93	-	-	none	-	-	(12) Challenge
+22	29532	challenge	item	-	12	1140.18	295.33	4203.05	-	-	none	-	-	(12) Challenge Chest
+23	29533	puzzle_chest	action	-	13	1288.22	297.34	4203.51	-	-	none	-	-	(13) Pick Up
+24	29534	puzzle_chest	item	other	13	1279.59	283.12	4176.04	-	-	none	-	-	(13) Hit Here - Puzzle Chest
+25	29535	combat_chest	action	-	14	1328.44	280.21	4244.18	-	-	none	-	-	(14) Stand Here & Kill The Enemies
+26	29536	combat_chest	item	-	14	1312.50	283.59	4245.10	-	-	none	-	-	(14) Combat Chest
+27	29537	chest	item	other	15	1340.38	280.29	4216.48	-	-	none	-	-	(15) Dig Up - Chest
+28	29538	chest	item	-	16	1245.84	81.53	3907.74	-	-	none	-	-	(16) Chest
+29	29539	puzzle_chest	action	-	17	1219.98	66.77	3915.82	-	-	none	-	-	(17) Stand Here
+30	29540	puzzle_chest	action	-	17	1196.86	62.88	3924.32	-	-	none	-	-	(17) Stand Here
+31	29541	puzzle_chest	action	-	17	1194.49	63.99	3929.73	-	-	none	-	-	(17) Stand Here
+32	29542	puzzle_chest	action	-	17	1190.81	65.52	3932.85	-	-	none	-	-	(17) Stand Here
+33	29543	puzzle_chest	action	-	17	1178.96	72.85	3934.46	-	-	none	-	-	(17) Stand Here
+34	29544	puzzle_chest	action	-	17	1168.96	75.17	3924.84	-	-	none	-	-	(17) Stand Here
+35	29545	puzzle_chest	item	-	17	1161.19	74.07	3919.21	-	-	none	-	-	(17) Puzzle Chest
+36	29546	other	action	other	-	1161.17	63.58	3899.34	-	-	none	-	-	Use Skill - Pick Up
+37	29547	combat_chest	item	-	18	1137.14	29.78	3878.32	-	-	none	-	-	(18) Combat Chest
+38	29548	puzzle_chest	action	-	19	1253.16	85.61	3946.31	-	-	none	-	-	(19) Interact
+39	29549	puzzle_chest	item	-	19	1292.71	84.95	3954.16	-	-	none	-	-	(19) Puzzle Chest
+40	29550	puzzle_chest	action	other	20	1274.45	96.81	3916.32	-	-	none	-	-	(20) Use Skill - Pick Up
+41	29551	puzzle_chest	action	-	20	1275.55	96.86	3920.51	-	-	none	-	-	(20) Interact
+42	29552	puzzle_chest	item	-	20	1275.44	96.81	3924.04	-	-	none	-	-	(20) Puzzle Chest
+43	29553	chest	item	-	21	1313.62	107.17	3852.45	-	-	none	-	-	(21) Chest
+44	29554	other	action	other	-	1276.32	108.49	3855.84	-	-	none	-	-	Use Skill - Pick Up
+45	29555	challenge	action	-	22	1261.90	108.81	3886.03	-	-	none	-	-	(22) Challenge
+46	29556	challenge	item	-	22	1268.04	108.81	3883.81	-	-	none	-	-	(22) Challenge Chest
+47	29557	puzzle_chest	action	-	23	1246.53	127.11	3901.05	-	-	none	-	-	(23) Interact
+48	29558	puzzle_chest	item	-	23	1247.48	127.65	3878.87	-	-	none	-	-	(23) Puzzle Chest
+49	29559	chest	item	-	24	1264.97	111.76	3827.71	-	-	none	-	-	(24) Chest
+50	29560	puzzle_chest	action	-	25,26,27	1245.44	96.38	3823.65	-	-	none	-	-	(25,26,27) Interact
+51	29560	puzzle_chest	action	-	25,26,27	1245.44	96.38	3823.65	-	-	none	-	-	(25,26,27) Interact
+52	29561	puzzle_chest	item	-	25	1242.42	96.61	3830.30	-	-	none	-	-	(25) Puzzle Chest
+53	29562	puzzle_chest	item	-	26	1245.52	96.61	3829.44	-	-	none	-	-	(26) Puzzle Chest
+54	29563	puzzle_chest	item	-	27	1249.04	96.61	3830.30	-	-	none	-	-	(27) Puzzle Chest
+55	29564	puzzle_chest	action	other	28	1250.36	90.94	3855.56	-	-	none	-	-	(28) Use Skill - Pick Up
+56	29565	puzzle_chest	action	-	28	1263.45	96.81	3885.91	-	-	none	-	-	(28) Interact
+57	29566	puzzle_chest	item	-	28	1267.78	96.81	3884.61	-	-	none	-	-	(28) Puzzle Chest
+58	29567	other	action	other	-	1238.57	96.82	3883.39	-	-	none	-	-	Use Skill - Pick Up
+59	29568	puzzle_chest	action	-	29	1241.44	53.34	3889.19	-	-	none	-	-	(29) Level 3
+60	29569	puzzle_chest	action	-	29	1240.04	51.77	3871.54	-	-	none	-	-	(29) Level 2
+61	29570	puzzle_chest	action	-	29	1260.52	52.31	3866.89	-	-	none	-	-	(29) Level 1
+62	29571	puzzle_chest	item	-	29	1249.81	51.02	3878.90	-	-	none	-	-	(29) Puzzle Chest
+63	29572	combat_chest	action	-	30	1186.92	101.41	3896.34	-	-	none	-	-	(30) Stand Here & Kill The Enemies
+64	29573	combat_chest	item	-	30	1173.60	101.68	3900.85	-	-	none	-	-	(30) Combat Chest
+65	29574	puzzle_chest	action	other	31	1173.53	109.57	3862.84	-	-	none	-	-	(31) Use Skill - Pick Up
+66	29575	puzzle_chest	action	-	31	1195.87	111.92	3846.06	-	-	none	-	-	(31) Interact
+67	29576	puzzle_chest	item	-	31	1203.68	112.00	3846.86	-	-	none	-	-	(31) Puzzle Chest
+68	29577	puzzle_chest	action	-	32	1206.96	117.81	3816.25	-	-	none	-	-	(32) Stand Here & Kill The Enemies
+69	29578	puzzle_chest	item	-	32	1207.50	117.81	3806.18	-	-	none	-	-	(32) Puzzle Chest
+70	29579	other	action	-	-	1192.73	119.26	3812.99	-	-	none	-	-	Pick Up
+71	29580	puzzle_chest	action	-	33	1163.62	117.81	3861.23	-	-	none	-	-	(33) Interact
+72	29581	puzzle_chest	item	-	33	1155.57	117.81	3859.97	-	-	none	-	-	(33) Puzzle Chest
+73	29582	puzzle_chest	action	other	34	1163.99	124.54	3844.55	-	-	none	-	-	(34) Use Skill - Pick Up
+74	29583	puzzle_chest	action	-	34	1165.07	126.84	3835.99	-	-	none	-	-	(34) Interact
+75	29584	puzzle_chest	item	-	34	1164.82	127.03	3829.52	-	-	none	-	-	(34) Puzzle Chest
+76	29585	puzzle_chest	action	other	35	1184.78	149.29	3864.43	-	-	none	-	-	(35) Use Skill - Pick Up
+77	29586	puzzle_chest	action	-	35	1187.89	149.08	3862.71	-	-	none	-	-	(35) Interact
+78	29587	puzzle_chest	item	-	35	1195.36	149.35	3863.20	-	-	none	-	-	(35) Puzzle Chest

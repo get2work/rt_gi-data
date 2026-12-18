@@ -1,0 +1,133 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Inazuma Split Ver / 4. Challenges (5 Islands); from pxtk08/Electro-Cat-App-Data Data/Full Inazuma Split Ver.zip (zip sha256 119b4cd7f624433a52cde023c3161dbbe7f07adb703e24318e348e17fa45c23c); format: README.md
+0	4350	challenge	action	-	231	-2786.90	205.45	-4203.07	-	-	none	-	-	(231) Challenge
+1	4351	challenge	item	-	231	-2800.49	199.19	-4222.11	-	38.14	none	-	-	(231) Challenge Chest
+2	4352	challenge	action	-	232	-2804.21	200.02	-4695.15	-	-	none	-	-	(232) Challenge
+3	4353	challenge	item	-	232	-2793.51	199.89	-4685.48	-	-	none	-	-	(232) Challenge Chest
+4	4354	challenge	action	-	233	-2698.03	230.22	-4443.41	-	-	none	-	-	(233) Challenge
+5	4355	challenge	item	-	233	-2694.90	230.31	-4440.51	-	35.61	none	-	-	(233) Challenge Chest
+6	4356	challenge	action	-	234	-2642.42	218.78	-4134.13	-	-	none	-	-	(234) Challenge
+7	4357	challenge	item	-	234	-2569.52	289.36	-4204.91	-	-	none	-	-	(234) Challenge Chest
+8	4358	challenge	action	-	235	-2573.33	320.02	-4542.03	-	-	none	-	-	(235) Challenge
+9	4359	challenge	item	-	235	-2486.84	328.14	-4507.01	-	-	none	-	-	(235) Challenge Chest
+10	4360	challenge	action	-	236	-3012.30	208.67	-3935.87	-	-	none	-	-	(236) Challenge
+11	4361	challenge	item	-	236	-3197.07	223.56	-3950.39	-	-	none	-	-	(236) Challenge Chest
+12	4362	challenge	action	-	237	-2611.61	228.88	-4278.48	-	-	none	-	-	(237) Challenge
+13	4363	challenge	item	-	237	-2604.54	246.36	-4334.24	-	-	none	-	-	(237) Challenge Chest
+14	4364	challenge	action	-	238	-3290.34	222.15	-3403.11	-	-	none	-	-	(238) Challenge
+15	4365	challenge	item	-	238	-3291.26	222.08	-3402.54	-	-	none	-	-	(238) Challenge Chest
+16	4366	challenge	action	-	239	-3279.95	200.17	-3649.82	-	-	none	-	-	(239) Challenge
+17	4367	challenge	item	-	239	-3177.80	200.26	-3917.21	-	-	none	-	-	(239) Challenge Chest
+18	4368	challenge	action	-	240	-3447.09	199.80	-3407.69	-	-	none	-	-	(240) Challenge
+19	4369	challenge	item	-	240	-3451.36	200.03	-3405.14	-	11.30	ambiguous	-	-	(240) Challenge Chest
+20	4370	challenge	action	-	241	-3457.64	201.45	-3329.84	-	-	none	-	-	(241) Challenge
+21	4371	challenge	item	-	241	-3460.88	201.80	-3334.41	-	-	none	-	-	(241) Challenge Chest
+22	4372	challenge	action	-	242	-2945.70	200.05	-3312.54	-	-	none	-	-	(242) Challenge
+23	4373	challenge	item	-	242	-3003.93	229.09	-3221.06	-	-	none	-	-	(242) Challenge Chest
+24	4374	challenge	action	-	243	-3586.80	216.41	-3303.81	-	-	none	-	-	(243) Challenge
+25	4375	challenge	item	-	243	-3586.52	216.65	-3299.86	-	-	none	-	-	(243) Challenge Chest
+26	4376	challenge	action	-	244	-3791.21	205.41	-2759.40	-	-	none	-	-	(244) Challenge
+27	4377	challenge	item	-	244	-3806.62	200.27	-2660.97	-	-	none	-	-	(244) Challenge Chest
+28	4378	challenge	action	-	245	-3489.02	223.29	-3088.75	-	-	none	-	-	(245) Challenge
+29	4379	challenge	item	-	245	-3620.67	280.02	-3049.72	-	-	none	-	-	(245) Challenge Chest
+30	4380	challenge	action	-	246	-3629.36	280.02	-3068.66	-	-	none	-	-	(246) Challenge
+31	4381	challenge	item	-	246	-3869.14	359.03	-3149.69	-	23.60	none	-	-	(246) Challenge Chest
+32	4382	challenge	action	-	247	-3715.74	273.79	-3122.30	-	-	none	-	-	(247) Challenge
+33	4383	challenge	item	-	247	-3727.54	254.98	-3116.67	-	-	none	-	-	(247) Challenge Chest
+34	4384	challenge	action	-	248	-3711.93	200.60	-3138.20	-	-	none	-	-	(248) Challenge
+35	4385	challenge	item	-	248	-3708.70	200.60	-3137.27	-	28.50	none	-	-	(248) Challenge Chest
+36	4386	challenge	action	-	249	-3769.31	199.21	-3485.60	-	-	none	-	-	(249) Challenge
+37	4387	challenge	action	-	249	-3774.20	200.36	-3467.24	-	-	none	-	-	(249) Wind Glider
+38	4388	challenge	item	-	249	-3767.73	200.26	-3482.21	-	-	none	-	-	(249) Challenge Chest
+39	4389	challenge	action	-	250	-4013.21	200.94	-3121.44	-	-	none	-	-	(250) Challenge
+40	4390	challenge	item	-	250	-3989.78	235.45	-3155.42	-	28.78	none	-	-	(250) Challenge Chest
+41	4391	challenge	action	-	251	-3931.86	212.20	-2907.42	-	-	none	-	-	(251) Challenge
+42	4392	challenge	item	-	251	-3934.24	212.76	-2908.32	-	-	none	-	-	(251) Challenge Chest
+43	4393	challenge	action	-	252	-3930.21	260.24	-3003.28	-	-	none	-	-	(252) Challenge
+44	4394	challenge	item	-	252	-3929.49	260.40	-2997.89	-	37.30	none	-	-	(252) Challenge Chest
+45	4395	challenge	action	-	253	-3673.68	270.41	-3001.14	-	-	none	-	-	(253) Challenge
+46	4396	challenge	item	-	253	-3654.42	271.74	-3022.93	-	14.82	ambiguous	-	-	(253) Challenge Chest
+47	4397	challenge	action	-	254	-3785.17	257.30	-3092.37	-	-	none	-	-	(254) Challenge
+48	4398	challenge	item	-	254	-3820.65	232.26	-3160.69	-	15.71	none	-	-	(254) Challenge Chest
+49	4399	challenge	action	-	255	-3913.01	272.99	-3180.22	-	-	none	-	-	(255) Challenge
+50	4400	challenge	item	-	255	-3935.61	224.89	-3286.35	-	34.81	none	-	-	(255) Challenge Chest
+51	4401	challenge	action	-	256	-3932.88	224.66	-3288.36	-	-	none	-	-	(256) Challenge
+52	4402	challenge	item	-	256	-3930.36	223.61	-3287.34	-	33.16	none	-	-	(256) Challenge Chest
+53	4403	challenge	action	-	257	-3785.23	267.94	-3196.64	-	-	none	-	-	(257) Challenge
+54	4404	challenge	action	boom	257	-3762.20	265.67	-3180.97	-	-	none	-	-	(257) Booooom
+55	4405	challenge	action	boom	257	-3772.02	255.59	-3146.41	-	-	none	-	-	(257) Booooom
+56	4406	challenge	action	boom	257	-3722.51	235.82	-3166.08	-	-	none	-	-	(257) Booooom
+57	4407	challenge	item	-	257	-3781.22	267.13	-3194.75	-	4.03	ambiguous	-	-	(257) Challenge Chest
+58	4408	challenge	action	-	258	-3771.14	198.85	-3135.63	-	-	none	-	-	(258) Challenge
+59	4409	challenge	item	-	258	-3771.82	200.17	-3132.86	-	-	none	-	-	(258) Challenge Chest
+60	4410	challenge	action	-	259	-3562.84	213.25	-2003.59	-	-	none	-	-	(259) Challenge
+61	4411	challenge	item	-	259	-3560.08	213.26	-2002.26	-	-	none	-	-	(259) Challenge Chest
+62	4412	challenge	action	-	260	-4003.49	247.40	-2439.57	-	-	none	-	-	(260) Challenge
+63	4413	challenge	item	-	260	-4005.97	248.08	-2433.54	-	-	none	-	-	(260) Challenge Chest
+64	4414	challenge	action	-	261	-4097.99	220.90	-2438.73	-	-	none	-	-	(261) Challenge
+65	4415	challenge	item	-	261	-4097.00	221.04	-2435.45	-	-	none	-	-	(261) Challenge Chest
+66	4416	challenge	action	-	262	-4005.33	217.58	-2130.34	-	-	none	-	-	(262) Challenge
+67	4417	challenge	item	-	262	-4003.07	214.26	-2117.09	-	-	none	-	-	(262) Challenge Chest
+68	4418	challenge	action	-	263	-3872.10	314.08	-2348.86	-	-	none	-	-	(263) Challenge
+69	4419	challenge	item	-	263	-3902.12	308.93	-2240.93	-	-	none	-	-	(263) Challenge Chest
+70	4420	challenge	action	-	264	-3824.10	282.35	-2437.53	-	-	none	-	-	(264) Challenge
+71	4421	challenge	item	-	264	-3829.93	256.59	-2471.42	-	-	none	-	-	(264) Challenge Chest
+72	4422	challenge	action	-	265	-4258.29	199.00	-3667.72	-	-	none	-	-	(265) Wind Glider
+73	4423	challenge	action	-	265	-4261.50	199.92	-3631.43	-	-	none	-	-	(265) Challenge
+74	4424	challenge	item	-	265	-4083.48	205.33	-3482.10	-	-	none	-	-	(265) Challenge Chest
+75	4425	challenge	action	-	266	-3882.89	254.52	-500.29	-	-	none	-	-	(266) Challenge
+76	4426	challenge	item	-	266	-3884.03	200.38	-367.71	-	-	none	-	-	(266) Challenge Chest
+77	4427	challenge	action	-	-	-4042.88	198.84	-370.01	-	-	none	-	-	(UC) Challenge
+78	4428	challenge	item	-	-	-4045.43	198.84	-372.06	-	1.62	ambiguous	-	-	(UC) Challenge Chest...
+79	4429	challenge	action	-	267	-3986.91	170.37	-766.01	-	-	none	-	-	(267) Challenge
+80	4430	challenge	item	-	267	-3986.42	170.37	-762.11	-	-	none	-	-	(267) Challenge Chest
+81	4431	challenge	action	-	268	-3937.20	199.41	-676.85	-	-	none	-	-	(268) Challenge
+82	4432	challenge	item	-	268	-3932.13	139.96	-687.19	-	-	none	-	-	(268) Challenge Chest
+83	4433	challenge	action	-	269	-3625.41	133.63	-648.73	-	-	none	-	-	(269) Challenge
+84	4434	challenge	item	-	269	-3744.18	158.65	-606.10	-	-	none	-	-	(269) Challenge Chest
+85	4435	challenge	action	-	270	-3754.68	170.54	-723.22	-	-	none	-	-	(270) Challenge
+86	4436	challenge	item	-	270	-3842.75	174.32	-721.21	-	29.54	none	-	-	(270) Challenge Chest
+87	4437	challenge	action	-	271	-3562.92	200.71	-800.72	-	-	none	-	-	(271) Challenge
+88	4438	challenge	item	-	271	-3614.62	122.72	-763.87	-	38.39	none	-	-	(271) Challenge Chest
+89	4439	challenge	action	-	272	-3726.40	201.25	-1004.07	-	-	none	-	-	(272) Challenge
+90	4440	challenge	item	-	272	-3684.23	171.25	-950.68	-	-	none	-	-	(272) Challenge Chest
+91	4441	challenge	action	-	273	-3892.67	122.38	-969.65	-	-	none	-	-	(273) Challenge
+92	4442	challenge	item	-	273	-3936.19	127.10	-1022.64	-	-	none	-	-	(273) Challenge Chest
+93	4443	challenge	action	-	274	-3903.09	120.18	-904.40	-	-	none	-	-	(274) Challenge
+94	4444	challenge	item	-	274	-3905.32	120.29	-903.90	-	-	none	-	-	(274) Challenge Chest
+95	4445	challenge	action	-	275	-4028.93	207.96	-901.98	-	-	none	-	-	(275) Challenge
+96	4446	challenge	item	-	275	-4028.16	207.94	-901.06	-	-	none	-	-	(275) Challenge Chest
+97	4447	challenge	action	-	-	-4204.41	199.03	-864.50	-	-	none	-	-	(UC) Challenge
+98	4448	challenge	action	-	-	-4074.85	200.44	-949.92	-	-	none	-	-	(UC) Wind Glider
+99	4449	challenge	item	-	-	-4208.71	199.03	-864.62	-	-	none	-	-	(UC) Challenge Chest
+100	4450	challenge	action	-	276	-3919.34	201.34	-1159.97	-	-	none	-	-	(276) Challenge
+101	4451	challenge	item	-	276	-3914.89	200.52	-1165.28	-	-	none	-	-	(276) Challenge Chest
+102	4452	challenge	action	-	277	-3861.62	202.12	-1079.74	-	-	none	-	-	(277) Challenge
+103	4453	challenge	item	-	277	-3831.85	202.80	-1058.18	-	-	none	-	-	(277) Challenge Chest
+104	4454	challenge	action	-	278	-3574.43	207.62	-907.49	-	-	none	-	-	(278) Challenge
+105	4455	challenge	item	-	278	-3482.25	224.05	-839.29	-	-	none	-	-	(278) Challenge Chest
+106	4456	challenge	action	-	-	-3415.85	198.72	-632.77	-	-	none	-	-	(UC) Challenge
+107	4457	challenge	action	-	-	-3526.21	200.09	-1233.02	-	-	none	-	-	(UC) Wind Glider
+108	4458	challenge	item	-	-	-3418.98	198.87	-633.16	-	-	none	-	-	(UC) Challenge Chest
+109	4459	challenge	action	-	279	-4397.24	237.25	-3864.40	-	-	none	-	-	(279) Challenge
+110	4460	challenge	item	-	279	-4372.36	234.13	-3889.06	-	30.55	none	-	-	(279) Challenge Chest
+111	4461	challenge	action	-	280	-4627.82	203.38	-3794.35	-	-	none	-	-	(280) Challenge
+112	4462	challenge	item	-	280	-4634.02	200.77	-3772.48	-	-	none	-	-	(280) Challenge Chest
+113	4463	challenge	action	-	281	-4521.12	203.83	-3743.90	-	-	none	-	-	(281) Challenge
+114	4464	challenge	item	-	281	-4440.96	200.45	-3664.26	-	-	none	-	-	(281) Challenge Chest
+115	4465	challenge	action	-	282	-4271.90	211.17	-4252.66	-	-	none	-	-	(282) Challenge
+116	4466	challenge	item	-	282	-4336.40	238.14	-4223.65	-	18.43	none	-	-	(282) Challenge Chest
+117	4467	challenge	action	-	283	-4272.94	198.06	-4275.82	-	-	none	-	-	(283) Challenge
+118	4468	challenge	item	-	283	-4268.39	198.15	-4274.83	-	-	none	-	-	(283) Challenge Chest
+119	4469	challenge	action	-	284	-4492.00	200.47	-4417.87	-	-	none	-	-	(284) Challenge
+120	4470	challenge	item	-	284	-4551.68	205.66	-4558.43	-	-	none	-	-	(284) Challenge Chest
+121	4471	challenge	action	-	285	-4952.67	200.37	-4598.55	-	-	none	-	-	(285) Challenge
+122	4472	challenge	item	-	285	-4954.45	201.29	-4601.62	-	36.62	none	-	-	(285) Challenge Chest
+123	4473	challenge	action	-	286	-4636.79	201.97	-4108.30	-	-	none	-	-	(286) Challenge
+124	4474	challenge	item	-	286	-4642.36	201.75	-4097.11	-	-	none	-	-	(286) Challenge Chest
+125	4475	challenge	action	-	287	-4927.12	202.77	-3804.18	-	-	none	-	-	(287) Challenge
+126	4476	challenge	item	-	287	-4904.11	200.71	-3812.77	-	-	none	-	-	(287) Challenge Chest
+127	4477	challenge	action	-	288	-4711.25	444.46	-4126.43	-	-	none	-	-	(288) Challenge
+128	4478	challenge	item	-	288	-4712.30	444.56	-4129.12	-	-	none	-	-	(288) Challenge Chest
+129	4479	challenge	action	-	289	-4493.40	367.45	-4249.40	-	-	none	-	-	(289) Challenge
+130	4480	challenge	item	-	289	-4492.85	367.51	-4247.53	-	35.56	none	-	-	(289) Challenge Chest

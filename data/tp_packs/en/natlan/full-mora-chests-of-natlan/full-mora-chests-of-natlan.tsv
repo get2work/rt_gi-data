@@ -1,0 +1,388 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Mora Chests Of Natlan / Full Mora Chests Of Natlan; from pxtk08/Electro-Cat-App-Data Data/Full Mora Chests Of Natlan.zip (zip sha256 77c5240a1c0ddf909daf5d419acdac017cfc53e39b0610f2a1ddef56583ebc41); format: README.md
+0	24932	mora	item	-	1	-1687.67	196.93	7488.64	-	10.23	none	-	-	(1) Natlan Mora Chest
+1	24933	mora	item	-	2	-1558.25	196.49	7521.37	71508	4.65	sure	-	-	(2) Natlan Mora Chest
+2	24934	mora	item	-	3	-1542.36	202.02	7538.02	-	6.67	ambiguous	-	-	(3) Natlan Mora Chest
+3	24935	mora	item	-	4	-1375.99	150.72	7650.55	-	6.00	ambiguous	-	-	(4) Natlan Mora Chest
+4	24936	mora	item	-	5	-1385.12	177.64	7681.18	-	6.56	ambiguous	-	-	(5) Natlan Mora Chest
+5	24937	mora	item	-	6	-1451.83	275.77	7745.19	71450	7.59	sure	-	-	(6) Natlan Mora Chest
+6	24938	mora	item	-	7	-1361.31	144.88	7956.73	71501	4.56	sure	-	-	(7) Natlan Mora Chest
+7	24939	mora	item	-	8	-1478.94	130.72	7906.91	73919	8.12	sure	-	-	(8) Natlan Mora Chest
+8	24940	mora	item	-	9	-1494.37	100.46	7933.00	71470	7.63	sure	-	-	(9) Natlan Mora Chest
+9	24941	mora	item	-	10	-1569.66	103.25	7964.19	71467	5.88	sure	-	-	(10) Natlan Mora Chest
+10	24942	mora	item	-	11	-1598.29	91.81	8008.90	-	6.32	ambiguous	-	-	(11) Natlan Mora Chest
+11	24943	mora	item	-	12	-1591.37	119.81	8016.59	-	6.01	ambiguous	-	-	(12) Natlan Mora Chest
+12	24944	mora	action	-	-	-1607.72	121.40	8010.51	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+13	24945	mora	item	-	13	-1599.62	120.43	8005.28	-	7.15	ambiguous	-	-	(13) Natlan Mora Chest
+14	24946	mora	item	-	14	-1475.76	71.88	8101.83	71502	7.20	sure	-	-	(14) Natlan Mora Chest
+15	24947	mora	item	-	15	-1507.53	57.07	8100.90	71466	5.54	sure	-	-	(15) Natlan Mora Chest
+16	24948	mora	item	-	16	-1521.33	57.83	8230.05	71503	6.24	sure	-	-	(16) Natlan Mora Chest
+17	24949	mora	item	-	17	-1570.96	39.82	8274.13	71504	4.81	sure	-	-	(17) Natlan Mora Chest
+18	24950	mora	item	-	18	-1457.18	66.90	8278.45	-	6.19	ambiguous	-	-	(18) Natlan Mora Chest
+19	24951	mora	action	-	-	-1507.81	124.30	8341.40	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+20	24952	mora	action	-	-	-1611.91	118.40	8375.38	-	-	none	-	-	Puzzle
+21	24953	mora	item	-	19	-1511.05	123.88	8340.48	73925	7.27	sure	-	-	(19) Natlan Mora Chest
+22	24954	mora	action	-	-	-1520.64	123.30	8441.22	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+23	24955	mora	item	-	20	-1528.86	123.06	8441.69	76538	8.23	sure	-	-	(20) Natlan Mora Chest
+24	24956	mora	action	-	-	-1505.05	70.42	8450.46	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+25	24957	mora	action	-	-	-1532.59	71.20	8436.55	-	-	none	-	-	Puzzle
+26	24958	mora	item	-	21	-1502.38	70.22	8451.21	-	2.91	ambiguous	-	-	(21) Natlan Mora Chest
+27	24959	mora	item	-	22	-1457.34	82.04	8415.69	-	5.52	ambiguous	-	-	(22) Natlan Mora Chest
+28	24960	mora	item	-	23	-1390.86	51.10	8441.62	-	8.68	ambiguous	-	-	(23) Natlan Mora Chest
+29	24961	mora	action	-	-	-1456.52	126.57	8466.93	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+30	24962	mora	item	-	24	-1461.66	126.03	8470.63	-	13.53	none	-	-	(24) Natlan Mora Chest
+31	24963	mora	action	-	-	-1462.30	38.40	8555.23	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+32	24964	mora	item	-	25	-1465.09	39.52	8543.93	-	6.39	ambiguous	-	-	(25) Natlan Mora Chest
+33	24965	mora	item	-	26	-1460.70	38.65	8559.69	-	5.10	ambiguous	-	-	(26) Natlan Mora Chest
+34	24966	mora	item	-	27	-1386.45	61.00	8628.22	-	7.73	ambiguous	-	-	(27) Natlan Mora Chest
+35	24967	mora	item	-	28	-1541.27	10.93	8719.77	-	7.35	ambiguous	-	-	(28) Natlan Mora Chest
+36	24968	mora	item	-	29	-1546.27	129.77	8666.14	73847	8.30	sure	-	-	(29) Natlan Mora Chest
+37	24969	mora	item	-	30	-1592.34	33.46	8649.61	-	5.30	ambiguous	-	-	(30) Natlan Mora Chest
+38	24970	mora	item	-	31	-1638.65	125.53	8675.75	71500	4.74	sure	-	-	(31) Natlan Mora Chest
+39	24971	mora	item	-	32	-1784.89	-7.46	8658.06	-	3.81	ambiguous	-	-	(32) Natlan Mora Chest
+40	24972	mora	item	-	33	-1694.04	121.33	8797.92	71499	4.41	sure	-	-	(33) Natlan Mora Chest
+41	24973	mora	item	-	34	-1775.42	68.67	8886.98	73686	5.99	sure	-	-	(34) Natlan Mora Chest
+42	24974	mora	item	-	35	-1774.35	39.71	9012.05	73346	3.15	sure	-	-	(35) Natlan Mora Chest
+43	24975	mora	item	-	36	-1697.09	90.15	9007.88	71497	5.15	sure	-	-	(36) Natlan Mora Chest
+44	24976	mora	item	-	37	-1611.17	151.84	9020.92	71498	4.52	sure	-	-	(37) Natlan Mora Chest
+45	24977	mora	item	-	38	-1522.68	184.75	8847.50	-	10.17	none	-	-	(38) Natlan Mora Chest
+46	24978	mora	action	-	-	-1507.08	151.40	8800.51	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+47	24979	mora	action	-	-	-1532.82	144.28	8781.04	-	-	none	-	-	Also Need To Rescue This Monetoo
+48	24980	mora	action	-	-	-1436.55	208.03	8837.55	-	-	none	-	-	Puzzle
+49	24981	mora	item	-	39	-1511.25	151.08	8799.73	77547	9.40	sure	-	-	(39) Natlan Mora Chest
+50	24982	mora	item	-	40	-1476.84	149.97	8815.09	-	7.42	ambiguous	-	-	(40) Natlan Mora Chest
+51	24983	mora	item	-	41	-1473.16	149.92	8819.43	-	6.35	ambiguous	-	-	(41) Natlan Mora Chest
+52	24984	mora	item	-	42	-1299.21	172.65	8791.01	73846	6.98	sure	-	-	(42) Natlan Mora Chest
+53	24985	mora	item	-	43	-1257.36	191.87	8895.88	71511	5.89	sure	-	-	(43) Natlan Mora Chest
+54	24986	mora	action	-	-	-1280.11	190.68	8948.06	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+55	24987	mora	action	-	-	-1394.87	175.45	8789.56	-	-	none	-	-	Puzzle
+56	24988	mora	item	-	44	-1282.35	190.76	8948.13	-	4.96	ambiguous	-	-	(44) Natlan Mora Chest
+57	24989	mora	action	-	-	-1286.50	191.76	8954.49	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+58	24990	mora	item	-	45	-1284.06	191.78	8956.27	-	8.04	ambiguous	-	-	(45) Natlan Mora Chest
+59	24991	mora	item	-	46	-1427.19	236.92	9029.11	73694	4.94	sure	-	-	(46) Natlan Mora Chest (Dig Up)
+60	24992	mora	item	-	47	-1445.28	26.47	9155.71	-	5.96	ambiguous	-	-	(47) Natlan Mora Chest
+61	24993	mora	item	-	48	-1438.47	18.13	9265.01	-	5.62	ambiguous	-	-	(48) Natlan Mora Chest
+62	24994	mora	item	-	49	-1533.82	188.36	9314.70	-	4.53	ambiguous	-	-	(49) Natlan Mora Chest
+63	24995	mora	item	-	50	-1538.46	182.67	9300.64	-	4.63	ambiguous	-	-	(50) Natlan Mora Chest
+64	24996	mora	action	-	-	-1784.40	95.32	9318.38	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+65	24997	mora	action	-	-	-1836.74	92.88	9324.08	-	-	none	-	-	Puzzle
+66	24998	mora	item	-	51	-1788.39	94.95	9318.13	80542	3.88	sure	-	-	(51) Natlan Mora Chest
+67	24999	mora	item	-	52	-1881.77	54.17	9117.54	-	7.18	ambiguous	-	-	(52) Natlan Mora Chest
+68	25000	mora	item	-	53	-1922.02	57.41	8992.69	-	10.31	none	-	-	(53) Natlan Mora Chest
+69	25001	mora	item	-	54	-1943.68	52.82	8986.85	71494	5.81	sure	-	-	(54) Natlan Mora Chest
+70	25002	mora	item	-	55	-2022.03	1.93	8991.73	-	10.05	none	-	-	(55) Natlan Mora Chest
+71	25003	mora	item	-	56	-1947.45	8.67	8906.69	71496	6.42	sure	-	-	(56) Natlan Mora Chest
+72	25004	mora	item	-	57	-1876.77	6.74	8897.18	71495	6.54	sure	-	-	(57) Natlan Mora Chest
+73	25005	mora	item	-	58	-1865.36	23.77	8889.08	-	9.69	ambiguous	-	-	(58) Natlan Mora Chest
+74	25006	mora	item	-	59	-1983.60	117.84	8746.68	71516	6.00	sure	-	-	(59) Natlan Mora Chest
+75	25007	mora	item	-	60	-2109.30	100.29	8760.10	71505	2.70	sure	-	-	(60) Natlan Mora Chest
+76	25008	mora	item	-	61	-2183.53	88.22	8891.32	-	4.63	ambiguous	-	-	(61) Natlan Mora Chest
+77	25009	mora	item	-	62	-2258.79	41.84	8853.36	-	5.48	ambiguous	-	-	(62) Natlan Mora Chest
+78	25010	mora	item	-	63,64	-2360.32	202.46	8793.29	-	1.59	ambiguous	-	-	(63,64) Wooden Mora Chest
+79	25011	mora	item	-	65	-2357.20	207.39	8687.00	71510	3.39	sure	-	-	(65) Natlan Mora Chest
+80	25012	mora	item	-	66	-2344.77	250.99	8556.70	74843	7.55	sure	-	-	(66) Natlan Mora Chest
+81	25013	mora	item	-	67	-2353.78	299.88	8521.99	73486	7.94	sure	-	-	(67) Natlan Mora Chest
+82	25014	mora	item	-	68	-2397.17	307.73	8522.66	-	11.16	none	-	-	(68) Natlan Mora Chest
+83	25015	mora	item	-	69	-2359.62	287.95	8432.69	71492	3.19	sure	-	-	(69) Natlan Mora Chest
+84	25016	mora	item	-	70	-2526.71	222.12	8414.20	71517	7.74	sure	-	-	(70) Natlan Mora Chest
+85	25017	mora	action	-	-	-2475.19	226.04	8351.74	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+86	25018	mora	action	-	-	-2470.07	253.34	8361.86	-	-	none	-	-	Puzzle
+87	25019	mora	item	-	71	-2477.37	225.00	8350.98	75051	8.30	sure	-	-	(71) Natlan Mora Chest
+88	25020	mora	item	-	72	-2493.18	205.17	8295.29	75052	8.44	sure	-	-	(72) Natlan Mora Chest
+89	25021	mora	item	-	73	-2418.82	347.76	8295.51	71506	3.80	sure	-	-	(73) Natlan Mora Chest
+90	25022	mora	item	-	74	-2353.54	282.86	8348.39	-	8.45	ambiguous	-	-	(74) Natlan Mora Chest
+91	25023	mora	item	-	75	-2250.92	350.93	8298.70	75039	5.55	sure	-	-	(75) Natlan Mora Chest
+92	25024	mora	item	-	76	-2291.83	341.09	8163.52	71490	5.65	sure	-	-	(76) Natlan Mora Chest
+93	25025	mora	item	-	77	-2231.40	228.74	8100.11	-	5.78	ambiguous	-	-	(77) Natlan Mora Chest
+94	25026	mora	item	-	78	-2239.88	216.69	8108.06	-	6.76	ambiguous	-	-	(78) Natlan Mora Chest
+95	25027	mora	item	-	79	-2143.51	311.38	8165.51	73946	7.12	sure	-	-	(79) Natlan Mora Chest
+96	25028	mora	item	-	80	-2075.56	347.23	8166.73	71491	4.48	sure	-	-	(80) Natlan Mora Chest
+97	25029	mora	item	-	81	-1989.47	102.50	8390.23	78376	1.69	sure	-	-	(81) Natlan Mora Chest (Puzzle)
+98	25030	mora	item	-	82	-1777.29	33.63	8399.75	-	9.41	ambiguous	-	-	(82) Natlan Mora Chest
+99	25031	mora	item	-	-	-1761.24	50.95	8407.56	-	9.98	ambiguous	-	-	Stand Here And Wait For The Mora Box To Appear (Relog If Need)
+100	25032	mora	item	-	83	-1801.08	34.51	8415.17	74709	7.96	sure	-	-	(83) Natlan Mora Chest (!)
+101	25033	mora	item	-	84	-1763.27	22.68	8342.92	74710	4.05	sure	-	-	(84) Natlan Mora Chest
+102	25034	mora	item	-	85	-1765.52	48.03	8239.18	71474	9.74	sure	-	-	(85) Natlan Mora Chest
+103	25035	mora	item	-	86	-1759.37	51.32	8157.71	-	6.72	ambiguous	-	-	(86) Natlan Mora Chest
+104	25036	mora	item	-	87	-1780.45	24.51	8146.19	-	11.44	none	-	-	(87) Natlan Mora Chest
+105	25037	mora	item	-	88	-1727.91	24.58	8127.95	74840	5.14	sure	-	-	(88) Natlan Mora Chest
+106	25038	mora	item	-	89	-1804.37	-43.70	8089.19	-	7.33	ambiguous	-	-	(89) Natlan Mora Chest
+107	25039	mora	item	-	90	-1747.62	56.65	8016.11	71513	5.14	sure	-	-	(90) Natlan Mora Chest (Puzzle)
+108	25040	mora	item	-	91	-1882.21	-151.76	7797.00	-	4.61	ambiguous	-	-	(91) Natlan Mora Chest
+109	25041	mora	item	-	92	-1958.42	-137.19	7760.15	-	5.29	ambiguous	-	-	(92) Natlan Mora Chest
+110	25042	mora	item	-	93	-2167.15	104.37	7496.61	-	2.58	ambiguous	-	-	(93) Natlan Mora Chest
+111	25043	mora	item	-	94	-2065.15	103.41	7688.46	-	3.43	ambiguous	-	-	(94) Natlan Mora Chest
+112	25044	mora	item	-	95	-1986.29	-152.08	7801.44	-	6.18	ambiguous	-	-	(95) Wooden Mora Chest
+113	25045	mora	item	-	96	-1989.33	-152.42	7806.50	-	6.83	ambiguous	-	-	(96) Wooden Mora Chest
+114	25046	mora	item	-	97	-1968.19	-152.93	7806.11	-	7.33	ambiguous	-	-	(97) Wooden Mora Chest
+115	25047	mora	item	-	98	-2200.27	211.45	7891.61	74995	7.81	sure	-	-	(98) Natlan Mora Chest
+116	25048	mora	item	-	99	-2225.55	226.32	7972.08	71484	7.68	sure	-	-	(99) Natlan Mora Chest
+117	25049	mora	item	-	100	-2169.85	226.23	8050.80	73887	7.08	sure	-	-	(100) Natlan Mora Chest
+118	25050	mora	item	-	101	-2207.17	316.47	8068.62	-	7.62	ambiguous	-	-	(101) Natlan Mora Chest
+119	25051	mora	item	-	102	-2230.87	252.52	8064.45	71486	6.44	sure	-	-	(102) Natlan Mora Chest
+120	25052	mora	item	-	103	-2240.16	216.83	8040.44	71487	5.78	sure	-	-	(103) Natlan Mora Chest
+121	25053	mora	item	-	104	-2314.83	225.73	8085.16	71452	6.89	sure	-	-	(104) Natlan Mora Chest
+122	25054	mora	item	-	105	-2291.44	209.76	8007.06	71485	6.73	sure	-	-	(105) Natlan Mora Chest
+123	25055	mora	item	-	106	-2373.99	107.71	7912.97	-	8.02	ambiguous	-	-	(106) Natlan Mora Chest
+124	25056	mora	item	-	107	-2448.40	201.20	7872.23	75025	8.89	sure	-	-	(107) Natlan Mora Chest
+125	25057	mora	item	-	108	-2851.82	200.99	7764.99	71483	8.37	sure	-	-	(108) Natlan Mora Chest
+126	25058	mora	item	-	109	-2783.16	200.28	8271.64	71453	5.79	sure	-	-	(109) Natlan Mora Chest
+127	25059	mora	item	-	110	-2967.12	223.31	8301.19	73693	8.92	sure	-	-	(110) Natlan Mora Chest
+128	25060	mora	item	-	111	-2807.72	421.07	8356.64	-	7.58	ambiguous	-	-	(111) Natlan Mora Chest
+129	25061	mora	item	-	112	-2703.44	194.46	8553.11	-	4.21	ambiguous	-	-	(112) Natlan Mora Chest
+130	25062	mora	item	-	113	-2887.14	201.19	8727.01	71454	5.51	sure	-	-	(113) Natlan Mora Chest
+131	25063	mora	item	-	114	-2792.72	15.93	8687.01	-	8.38	ambiguous	-	-	(114) Natlan Mora Chest
+132	25064	mora	item	-	115	-2722.47	34.48	8633.93	-	9.42	ambiguous	-	-	(115) Natlan Mora Chest
+133	25065	mora	item	-	116	-2795.39	18.80	8613.93	-	3.29	ambiguous	-	-	(116) Natlan Mora Chest
+134	25066	mora	item	-	117	-2825.59	123.67	8600.22	-	8.05	ambiguous	-	-	(117) Natlan Mora Chest (Rock Pile)
+135	25067	mora	item	-	118	-2803.09	95.92	8533.36	-	8.69	ambiguous	-	-	(118) Natlan Mora Chest
+136	25068	mora	item	-	119	-2715.23	40.46	8554.87	-	7.73	ambiguous	-	-	(119) Natlan Mora Chest
+137	25069	mora	item	-	120	-2584.12	212.58	8542.74	71507	6.51	sure	-	-	(120) Natlan Mora Chest
+138	25070	mora	item	-	121	-2667.47	202.47	8653.42	-	12.69	none	-	-	(121) Wooden Mora Chest
+139	25071	mora	item	-	122	-2559.61	205.42	8684.98	71460	7.89	sure	-	-	(122) Natlan Mora Chest
+140	25072	mora	item	-	123	-2536.84	205.86	8693.03	-	7.35	ambiguous	-	-	(123) Natlan Mora Chest
+141	25073	mora	item	-	124	-2655.07	211.37	8785.74	71456	8.61	sure	-	-	(124) Wooden Mora Chest
+142	25074	mora	item	-	125,126	-2658.39	215.86	8845.46	-	5.25	ambiguous	-	-	(125,126) Wooden Mora Chest
+143	25075	mora	item	-	127	-2479.66	220.36	8885.28	71509	4.63	sure	-	-	(127) Natlan Mora Chest
+144	25076	mora	item	-	128	-2578.71	306.95	8941.98	71458	1.60	sure	-	-	(128) Natlan Mora Chest
+145	25077	mora	item	-	129	-2807.12	202.91	9100.71	73367	8.86	sure	-	-	(129) Natlan Mora Chest
+146	25078	mora	item	-	130	-2533.12	257.12	9066.17	71457	9.68	sure	-	-	(130) Natlan Mora Chest
+147	25079	mora	item	-	131	-2511.27	203.25	9091.54	73885	4.97	sure	-	-	(131) Natlan Mora Chest
+148	25080	mora	item	-	132	-2467.78	206.20	9130.07	75069	6.85	sure	-	-	(132) Natlan Mora Chest (Dig Up)
+149	25081	mora	item	-	133	-2447.29	222.72	9113.50	71459	2.73	sure	-	-	(133) Natlan Mora Chest
+150	25082	mora	item	-	134	-2181.55	125.80	9241.85	82950	2.08	sure	-	-	(134) Natlan Mora Chest
+151	25083	mora	item	-	135	-2196.50	224.09	9302.31	82951	4.00	sure	-	-	(135) Natlan Mora Chest
+152	25084	mora	action	-	-	-2221.15	164.96	9336.81	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+153	25085	mora	item	-	136	-2214.53	166.59	9338.15	82949	0.94	sure	-	-	(136) Natlan Mora Chest
+154	25086	mora	item	-	137	-2274.51	185.62	9399.43	82948	3.63	sure	-	-	(137) Natlan Mora Chest
+155	25087	mora	item	-	138	-2403.04	199.13	9414.14	82875	7.88	sure	-	-	(138) Wooden Mora Chest
+156	25088	mora	item	-	139	-2415.89	198.87	9447.89	-	10.66	none	-	-	(139) Wooden Mora Chest
+157	25089	mora	item	-	140	-2405.42	198.87	9481.79	82877	1.49	sure	-	-	(140) Wooden Mora Chest
+158	25090	mora	item	-	141	-2411.30	199.10	9510.87	82878	3.88	sure	-	-	(141) Wooden Mora Chest
+159	25091	mora	action	-	-	-2397.63	205.07	9620.17	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+160	25092	mora	item	-	142,143,144	-2402.17	208.63	9629.24	-	4.59	ambiguous	-	-	(142,143,144) Natlan Mora Chest
+161	25093	mora	item	-	145,146	-2334.12	217.69	9653.00	-	8.32	ambiguous	-	-	(145,146) Natlan Mora Chest
+162	25094	mora	item	-	147	-2304.88	210.10	9605.03	82936	7.14	sure	-	-	(147) Natlan Mora Chest
+163	25095	mora	item	-	148,149,150	-2254.71	200.78	9520.00	-	2.79	ambiguous	-	-	(148,149,150) Natlan Mora Chest (Relog If Needed)
+164	25096	mora	item	-	151	-2205.86	203.87	9554.78	82954	6.43	sure	-	-	(151) Natlan Mora Chest (Dig Up)
+165	25097	mora	item	-	152	-1957.56	156.04	9578.13	80296	8.97	sure	-	-	(152) Natlan Mora Chest
+166	25098	mora	item	-	153	-1650.60	97.01	9604.47	80317	5.48	sure	-	-	(153) Natlan Mora Chest
+167	10453	mora	action	-	-	-1542.05	36.65	9621.34	-	-	none	-	-	Puzzle
+168	25099	mora	item	-	154	829.60	-684.78	10576.21	-	-	none	-	-	(154) Natlan Mora Chest
+169	25100	mora	item	-	155	-1458.60	158.55	9434.80	80361	5.96	sure	-	-	(155) Natlan Mora Chest (Solved In Oculus File)
+170	25101	mora	item	-	156,157	-1327.97	248.23	9521.49	-	0.57	ambiguous	-	-	(156,157) Fontaine Mora Chest
+171	25102	mora	action	-	-	-1203.96	303.23	9470.53	-	-	none	-	-	Turn Off Auto Dialogs
+172	10309	mora	action	-	-	-1204.67	305.79	9457.39	-	-	none	-	-	Talk To NPC
+173	10310	mora	action	-	-	-1203.20	305.77	9444.54	-	-	none	-	-	Start
+174	10311	mora	action	-	-	-1200.49	305.79	9453.75	-	-	none	-	-	Choose This
+175	25103	mora	item	-	158	-1202.61	305.74	9453.86	80404	5.60	sure	-	-	(158) Natlan Mora Chest
+176	25104	mora	item	-	159	-996.67	257.64	9484.89	80438	4.84	sure	-	-	(159) Natlan Mora Chest
+177	25105	mora	item	-	160	-1054.17	198.85	9533.82	80405	4.99	sure	-	-	(160) Wooden Mora Chest
+178	25106	mora	item	-	161	-1058.77	244.71	9597.42	80368	8.62	sure	-	-	(161) Natlan Mora Chest
+179	25107	mora	item	-	162	-895.88	243.65	9673.61	-	10.62	none	-	-	(162) Natlan Mora Chest
+180	25108	mora	item	-	163	-747.24	241.33	9595.03	80432	2.24	sure	-	-	(163) Natlan Mora Chest
+181	25109	mora	item	-	164	-750.61	240.33	9501.17	80437	1.76	sure	-	-	(164) Natlan Mora Chest
+182	25110	mora	item	-	165	-828.60	199.03	9482.90	80431	1.63	sure	-	-	(165) Wooden Mora Chest
+183	25111	mora	item	-	166	-804.67	259.42	9441.82	80433	2.99	sure	-	-	(166) Natlan Mora Chest
+184	25112	mora	item	-	167	-584.56	261.13	9177.34	-	0.34	ambiguous	-	-	(167) Natlan Mora Chest
+185	25113	mora	item	-	168	-607.28	258.33	9171.72	80522	5.42	sure	-	-	(168) Natlan Mora Chest
+186	25114	mora	item	-	169	-575.44	255.80	9149.36	80528	2.27	sure	-	-	(169) Natlan Mora Chest
+187	25115	mora	item	-	170	-274.92	236.78	8930.88	80523	2.72	sure	-	-	(170) Natlan Mora Chest
+188	25116	mora	item	-	171	-378.06	12.33	9516.11	-	5.49	ambiguous	-	-	(171) Natlan Mora Chest
+189	25117	mora	item	-	172	-467.78	-24.84	9626.14	-	2.34	ambiguous	-	-	(172) Natlan Mora Chest
+190	25118	mora	item	-	173	-373.02	-11.64	9750.10	-	9.10	ambiguous	-	-	(173) Wooden Mora Chest
+191	25119	mora	item	-	174	-323.62	73.09	9866.74	-	0.91	ambiguous	-	-	(174) Natlan Mora Chest
+192	25120	mora	item	-	175	-240.71	199.95	9829.26	80312	4.98	sure	-	-	(175) Natlan Mora Chest
+193	25121	mora	item	-	176	174.61	236.12	9619.48	80340	2.00	sure	-	-	(176) Natlan Mora Chest
+194	25122	mora	item	-	177	206.22	295.21	9604.78	80353	3.22	sure	-	-	(177) Natlan Mora Chest
+195	25123	mora	item	-	178	238.90	248.95	9685.78	80342	2.08	sure	-	-	(178) Natlan Mora Chest
+196	25124	mora	item	-	179	147.37	202.46	10028.13	80314	2.50	sure	-	-	(179) Natlan Mora Chest
+197	25125	mora	item	-	180	18.99	219.20	9992.42	80311	1.03	sure	-	-	(180) Natlan Mora Chest
+198	25126	mora	item	-	181	-51.53	344.86	10075.32	80430	2.41	sure	-	-	(181) Natlan Mora Chest
+199	25127	mora	item	-	182	-86.05	440.96	10082.46	80411	2.29	sure	-	-	(182) Natlan Mora Chest
+200	25128	mora	item	-	183	-59.30	694.49	10038.95	80504	4.49	sure	-	-	(183) Natlan Mora Chest
+201	25129	mora	item	-	184	-253.46	295.50	10055.44	-	4.15	ambiguous	-	-	(184) Natlan Mora Chest
+202	25130	mora	item	-	185	-260.88	328.10	10050.27	-	3.61	ambiguous	-	-	(185) Natlan Mora Chest
+203	25131	mora	item	-	186	-178.74	315.28	10179.89	80359	3.60	sure	-	-	(186) Natlan Mora Chest
+204	25132	mora	item	-	187	-214.06	126.95	10359.91	-	4.73	ambiguous	-	-	(187) Natlan Mora Chest
+205	25133	mora	item	-	188	-397.58	127.26	10295.98	-	6.40	ambiguous	-	-	(188) Natlan Mora Chest
+206	25134	mora	item	-	189	-350.08	216.32	10112.58	80313	2.00	sure	-	-	(189) Natlan Mora Chest
+207	25135	mora	item	-	190	-442.36	201.75	10047.06	80339	2.96	sure	-	-	(190) Natlan Mora Chest
+208	25136	mora	item	-	191	-571.00	213.68	10024.06	80416	1.78	sure	-	-	(191) Natlan Mora Chest
+209	25137	mora	item	-	192	-432.97	271.90	9910.35	80310	1.19	sure	-	-	(192) Natlan Mora Chest
+210	25138	mora	item	-	193	-384.34	285.62	9918.02	80316	2.53	sure	-	-	(193) Natlan Mora Chest
+211	25139	mora	item	-	194	-377.35	309.53	9876.42	80493	2.70	sure	-	-	(194) Natlan Mora Chest
+212	25140	mora	item	-	195	-471.44	262.16	9853.48	80517	2.25	sure	-	-	(195) Natlan Mora Chest
+213	25141	mora	item	-	196	-454.42	274.06	9803.57	80492	0.84	sure	-	-	(196) Natlan Mora Chest
+214	25142	mora	item	-	197	-503.29	214.10	9757.40	80358	3.89	sure	-	-	(197) Natlan Mora Chest
+215	25143	mora	item	-	198	-561.08	271.77	9837.04	80309	0.97	sure	-	-	(198) Natlan Mora Chest
+216	25144	mora	item	-	199	-609.72	303.80	9756.66	-	1.58	ambiguous	-	-	(199) Natlan Mora Chest
+217	25145	mora	item	-	200	-620.82	300.17	9765.62	-	1.39	ambiguous	-	-	(200) Natlan Mora Chest
+218	25146	mora	item	-	201	-802.15	242.09	9882.95	80321	3.25	sure	-	-	(201) Natlan Mora Chest
+219	25147	mora	item	-	202	-880.52	246.91	9965.98	80503	6.52	sure	-	-	(202) Natlan Mora Chest
+220	25148	mora	item	-	203	-1441.37	203.56	9941.90	80295	9.17	sure	-	-	(203) Natlan Mora Chest
+221	25149	mora	item	-	204	-1516.70	200.02	10056.27	80333	8.31	sure	-	-	(204) Natlan Mora Chest
+222	25150	mora	item	-	205	-1585.74	199.63	10169.41	-	14.42	none	-	-	(205) Wooden Mora Chest
+223	10407	mora	action	-	-	-1911.84	203.40	9912.84	-	-	none	-	-	Puzzle
+224	25151	mora	item	-	206	755.43	-707.24	10667.13	-	-	none	-	-	(206) Natlan Mora Chest
+225	25152	mora	item	-	207	-2129.70	234.66	9741.02	82952	6.89	sure	-	-	(207) Natlan Mora Chest
+226	25153	mora	item	-	208	-2276.01	199.60	9761.12	82886	6.12	sure	-	-	(208) Wooden Mora Chest
+227	25154	mora	action	-	-	-2212.21	219.22	9789.16	-	-	none	-	-	TURN OFF KILL AURA
+228	25155	mora	action	-	-	-2237.30	209.43	9815.25	-	-	none	-	-	Stand Here And Wait
+229	25156	mora	item	-	209	-2241.66	208.95	9808.30	-	11.82	none	-	-	(209) Natlan Mora Chest
+230	25157	mora	item	-	210	-2214.87	198.97	9852.82	-	12.08	none	-	-	(210) Wooden Mora Chest
+231	25158	mora	item	-	211	-2234.46	198.72	9850.79	-	6.04	ambiguous	-	-	(211) Wooden Mora Chest
+232	25159	mora	item	-	212	-2250.43	198.72	9835.76	-	1.20	ambiguous	-	-	(212) Wooden Mora Chest
+233	25160	mora	item	-	213	-2257.56	198.72	9833.73	-	8.33	ambiguous	-	-	(213) Wooden Mora Chest
+234	25161	mora	item	-	214	-2277.13	198.72	9835.05	-	11.21	none	-	-	(214) Wooden Mora Chest
+235	25162	mora	item	-	215	-2382.19	200.07	9902.89	82957	7.64	sure	-	-	(215) Natlan Mora Chest (Dig Up)
+236	25163	mora	item	-	216	-2433.41	201.74	9870.28	82929	3.50	sure	-	-	(216) Natlan Mora Chest
+237	25164	mora	item	-	217	-2557.88	229.53	9799.37	82958	6.45	sure	-	-	(217) Natlan Mora Chest
+238	25165	mora	item	-	218	-2511.45	202.49	9644.10	82944	4.54	sure	-	-	(218) Natlan Mora Chest
+239	25166	mora	action	-	-	-2673.07	251.42	9624.90	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+240	25167	mora	action	-	-	-2697.04	247.40	9625.89	-	-	none	-	-	Puzzle
+241	25168	mora	item	-	219	-2668.93	252.64	9625.63	82960	7.99	sure	-	-	(219) Natlan Mora Chest
+242	25169	mora	item	-	220	-2738.91	210.73	9632.64	82959	7.55	sure	-	-	(220) Natlan Mora Chest (Puzzle)
+243	25170	mora	item	-	221	-2717.67	167.21	9640.09	-	10.77	none	-	-	(221) Natlan Mora Chest
+244	25171	mora	item	-	222	-2862.66	111.87	9653.69	-	4.62	ambiguous	-	-	(222) Natlan Mora Chest
+245	25172	mora	action	-	-	-2790.56	227.99	9818.89	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+246	25173	mora	action	-	-	-2799.85	213.45	9771.54	-	-	none	-	-	Puzzle
+247	25174	mora	item	-	223	-2794.86	227.62	9824.25	82927	6.76	sure	-	-	(223) Natlan Mora Chest
+248	25175	mora	item	-	224	-3126.07	199.79	9841.95	-	12.50	none	-	-	(224) Natlan Mora Chest
+249	25176	mora	action	-	-	-3087.95	290.43	10110.27	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+250	25177	mora	item	-	225	-3094.01	291.08	10108.56	82925	6.69	sure	-	-	(225) Natlan Mora Chest
+251	25178	mora	item	-	226,227,228	-3042.40	294.83	10137.92	-	2.63	ambiguous	-	-	(226,227,228) Natlan Mora Chest
+252	25179	mora	action	-	-	-3062.16	297.92	10161.47	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+253	25180	mora	action	-	-	-3054.17	296.04	10135.97	-	-	none	-	-	Puzzle
+254	25181	mora	item	-	229	-3067.34	297.82	10164.25	82924	3.81	sure	-	-	(229) Natlan Mora Chest
+255	25182	mora	item	-	230	-3408.02	211.00	10089.02	-	11.87	none	-	-	(230) Natlan Mora Chest
+256	25183	mora	item	-	231	-3422.32	200.69	10428.64	-	11.13	none	-	-	(231) Natlan Mora Chest
+257	25184	mora	item	-	232	-3460.81	200.40	10512.92	82968	7.42	sure	-	-	(232) Natlan Mora Chest
+258	25185	mora	action	-	-	-3295.73	220.96	10459.42	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+259	25186	mora	action	-	-	-3352.09	203.09	10379.01	-	-	none	-	-	Puzzle
+260	25187	mora	item	-	233	-3300.52	222.21	10467.07	-	25.64	none	-	-	(233) Natlan Mora Chest
+261	25188	mora	item	-	234	-3215.15	266.67	10506.34	82946	6.01	sure	-	-	(234) Natlan Mora Chest
+262	25189	mora	item	-	235	-3156.78	295.09	10356.29	82947	2.03	sure	-	-	(235) Natlan Mora Chest
+263	25190	mora	item	-	236	-3193.43	524.29	10423.18	-	7.02	ambiguous	-	-	(236) Natlan Mora Chest
+264	25191	mora	item	-	237	-3209.42	536.64	10455.35	-	9.74	ambiguous	-	-	(237) Natlan Mora Chest
+265	25192	mora	item	-	238	-3114.78	606.73	10599.85	-	8.38	ambiguous	-	-	(238) Natlan Mora Chest
+266	25193	mora	item	-	239	-2770.88	706.78	10455.21	-	4.48	ambiguous	-	-	(239) Natlan Mora Chest
+267	25194	mora	item	-	240,241	-2742.02	291.65	10388.60	-	16.73	none	-	-	(240,241) Natlan Mora Chest
+268	25195	mora	action	-	-	-2721.65	296.03	10626.19	-	-	none	-	-	Indwell A Saurian And Solve The Puzzle Around
+269	25196	mora	item	-	242	-2723.24	295.99	10629.00	82956	3.03	sure	-	-	(242) Natlan Mora Chest
+270	25197	mora	item	-	243	-2986.66	261.03	10781.06	-	24.54	none	-	-	(243) Natlan Mora Chest
+271	25198	mora	item	-	244	-3177.09	201.19	10833.60	-	11.18	none	-	-	(244) Natlan Mora Chest
+272	25199	mora	item	-	245	-2585.75	200.51	11119.61	-	10.66	none	-	-	(245) Natlan Mora Chest
+273	25200	mora	item	-	246	-2322.20	198.89	10696.52	-	2.00	ambiguous	-	-	(246) Wooden Mora Chest
+274	25201	mora	item	-	247	-2310.96	198.89	10697.54	-	12.07	none	-	-	(247) Wooden Mora Chest
+275	25202	mora	item	-	248	-1731.54	288.04	10621.49	80319	5.02	sure	-	-	(248) Natlan Mora Chest
+276	25203	mora	item	-	249	-1711.15	284.21	10751.32	-	10.34	none	-	-	(249) Natlan Mora Chest
+277	25204	mora	item	-	250	-1388.83	149.40	10727.56	80318	4.25	sure	-	-	(250) Natlan Mora Chest
+278	25205	mora	action	-	-	-84.48	206.50	13631.45	-	-	none	-	-	Color These 3 Balloons
+279	25206	mora	action	-	-	-95.19	206.50	13614.61	-	-	none	-	-	Puzzle
+280	25207	mora	item	-	251	-78.72	206.51	13626.37	-	36.94	none	-	-	(251) Natlan Mora Chest
+281	25208	mora	action	-	-	-101.04	200.05	13682.58	-	-	none	-	-	Color Surface Board On Blue
+282	25209	mora	action	-	-	-66.10	200.43	13683.24	-	-	none	-	-	Puzzle
+283	25210	mora	item	-	252	-104.28	200.06	13687.03	-	39.52	none	-	-	(252) Natlan Mora Chest
+284	25211	mora	item	-	253	71.81	179.47	13614.15	-	-	none	-	-	(253) Natlan Mora Chest
+285	25212	mora	item	-	254	103.77	199.84	13537.77	-	-	none	-	-	(254) Natlan Mora Chest
+286	25213	mora	item	-	255	190.45	185.10	13683.08	-	-	none	-	-	(255) Natlan Mora Chest
+287	25214	mora	action	-	-	133.21	203.86	13738.59	-	-	none	-	-	Color This Balloon
+288	25215	mora	action	-	-	95.92	205.13	13750.53	-	-	none	-	-	Puzzle
+289	25216	mora	item	-	256	130.47	203.94	13738.64	-	20.16	none	-	-	(256) Natlan Mora Chest
+290	25217	mora	action	-	-	76.94	203.38	13750.21	-	-	none	-	-	Color These 5 Things
+291	25218	mora	item	-	257	78.15	205.86	13747.14	-	-	none	-	-	(257) Natlan Mora Chest
+292	25219	mora	action	-	-	108.79	199.86	13768.56	-	-	none	-	-	Color These 4 Things
+293	25220	mora	item	-	258	109.54	200.27	13771.57	-	-	none	-	-	(258) Natlan Mora Chest
+294	25221	mora	action	-	-	161.60	199.71	13954.86	-	-	none	-	-	Puzzle
+295	25222	mora	action	-	-	187.83	199.94	13959.89	-	-	none	-	-	Puzzle
+296	25223	mora	item	-	259	205.61	199.96	13976.56	-	-	none	-	-	(259) Natlan Mora Chest
+297	25224	mora	action	-	-	334.69	262.85	14065.99	-	-	none	-	-	Erase All 5 Stains On Floor And Wall
+298	25225	mora	item	-	260	337.21	262.84	14079.15	-	-	none	-	-	(260) Natlan Mora Chest
+299	25226	mora	action	-	-	393.36	205.52	14144.60	-	-	none	-	-	Paint This Thing
+300	25227	mora	action	-	-	415.57	201.15	14156.63	-	-	none	-	-	Puzzle
+301	25228	mora	item	-	261	391.20	205.49	14144.46	-	-	none	-	-	(261) Natlan Mora Chest
+302	25229	mora	item	-	262	450.84	200.38	14212.42	-	-	none	-	-	(262) Natlan Mora Chest
+303	25230	mora	action	-	-	413.35	223.75	13983.28	-	-	none	-	-	Color The Baloon Yellow
+304	25231	mora	item	-	263	410.99	224.54	13984.14	-	-	none	-	-	(263) Natlan Mora Chest
+305	25232	mora	action	-	-	473.47	221.16	13957.24	-	-	none	-	-	Color This Star Yellow
+306	25233	mora	action	-	-	466.50	221.76	13981.46	-	-	none	-	-	Puzzle
+307	25234	mora	item	-	264	469.99	217.32	13956.23	-	10.54	none	-	-	(264) Natlan Mora Chest
+308	25235	mora	action	-	-	445.90	200.62	13925.66	-	-	none	-	-	Color These Things
+309	25236	mora	item	-	265	443.48	200.74	13927.57	-	28.34	none	-	-	(265) Natlan Mora Chest
+310	25237	mora	action	-	-	436.07	211.82	13937.16	-	-	none	-	-	Color These 3 Things
+311	25238	mora	item	-	266	433.45	211.81	13935.37	-	31.44	none	-	-	(266) Natlan Mora Chest
+312	25239	mora	action	-	-	404.52	211.14	13929.63	-	-	none	-	-	Color This Thing Red
+313	25240	mora	action	-	-	418.45	206.86	13907.68	-	-	none	-	-	Puzzle
+314	25241	mora	item	-	267	402.62	211.09	13929.14	-	-	none	-	-	(267) Natlan Mora Chest
+315	25242	mora	action	-	-	415.97	206.86	13906.68	-	-	none	-	-	Color These 2 Balloons
+316	25243	mora	item	-	268	417.67	206.86	13903.93	-	33.85	none	-	-	(268) Natlan Mora Chest
+317	25244	mora	action	-	-	392.43	209.43	13869.63	-	-	none	-	-	Color These 2 Balloons
+318	25245	mora	action	-	-	390.28	205.59	13859.47	-	-	none	-	-	Puzzle
+319	25246	mora	item	-	269	386.12	209.48	13870.43	-	-	none	-	-	(269) Natlan Mora Chest
+320	25247	mora	action	-	-	472.07	262.62	13760.65	-	-	none	-	-	Color This Thing Blue
+321	25248	mora	action	-	-	481.68	262.73	13765.01	-	-	none	-	-	Puzzle
+322	25249	mora	item	-	270	468.41	262.23	13760.81	-	-	none	-	-	(270) Natlan Mora Chest
+323	25250	mora	action	-	-	537.35	246.70	13826.02	-	-	none	-	-	Color These 3 Balloons With Colors Other Than Red, Yellow, Blue
+324	25251	mora	action	-	-	566.09	242.98	13819.54	-	-	none	-	-	Puzzle
+325	25252	mora	item	-	271	534.34	248.40	13818.69	-	-	none	-	-	(271) Natlan Mora Chest
+326	25253	mora	action	-	-	599.39	250.01	13755.70	-	-	none	-	-	Color These 4 Balloons
+327	25254	mora	item	-	272	595.76	249.78	13755.88	-	32.35	none	-	-	(272) Natlan Mora Chest
+328	25255	mora	action	-	-	690.94	239.15	13867.99	-	-	none	-	-	Color The Signboard Blue
+329	25256	mora	item	-	273	689.84	239.02	13863.77	-	36.66	none	-	-	(273) Natlan Mora Chest
+330	25257	mora	action	-	-	658.57	257.20	13923.09	-	-	none	-	-	Color All These Things (Only Spawns After Doing Quest)
+331	25258	mora	item	-	274	661.81	243.41	13933.32	-	-	none	-	-	(274) Natlan Mora Chest
+332	25259	mora	action	-	-	711.25	239.79	13959.90	-	-	none	-	-	Color All These Things
+333	25260	mora	item	-	275	707.57	237.81	13969.21	-	-	none	-	-	(275) Natlan Mora Chest
+334	25261	mora	action	-	-	774.64	248.51	13926.09	-	-	none	-	-	Color This Thing Red
+335	25262	mora	action	-	-	764.63	244.97	13922.17	-	-	none	-	-	Puzzle
+336	25263	mora	item	-	276	773.33	248.52	13924.50	86305	3.35	sure	-	-	(276) Natlan Mora Chest
+337	25264	mora	action	-	-	822.66	245.97	14016.77	-	-	none	-	-	Color This Thing
+338	25265	mora	item	-	277	823.39	245.96	14019.78	-	-	none	-	-	(277) Natlan Mora Chest
+339	25266	mora	action	-	-	864.08	200.02	14173.50	-	-	none	-	-	Color All 3 Umbrellas And Swim Ring Green
+340	25267	mora	item	-	278	859.14	200.25	14176.56	-	-	none	-	-	(278) Natlan Mora Chest
+341	25268	mora	action	-	-	949.74	200.06	14223.74	-	-	none	-	-	Color All These Things Blue
+342	25269	mora	item	-	279	955.37	200.09	14221.34	-	-	none	-	-	(279) Natlan Mora Chest
+343	25270	mora	item	-	280	870.95	201.61	14337.99	-	32.16	none	-	-	(280) Natlan Mora Chest
+344	25271	mora	action	-	-	812.40	203.84	14338.71	-	-	none	-	-	Color All These Things
+345	25272	mora	item	-	281	811.51	200.39	14337.67	-	-	none	-	-	(281) Natlan Mora Chest
+346	25273	mora	action	-	-	820.05	204.02	14352.67	-	-	none	-	-	Color This Fish
+347	25274	mora	item	-	282	826.16	204.03	14370.66	-	-	none	-	-	(282) Natlan Mora Chest
+348	25275	mora	item	-	283	717.38	217.77	14433.00	-	-	none	-	-	(283) Natlan Mora Chest
+349	25276	mora	action	-	-	572.68	243.51	14331.09	-	-	none	-	-	TURN OFF KILL AURA
+350	25277	mora	action	-	-	594.72	242.04	14332.41	-	-	none	-	-	Follow This Squirrel
+351	25278	mora	item	-	284	646.03	224.39	14365.27	-	-	none	-	-	(284) Natlan Mora Chest
+352	25279	mora	item	-	285	472.54	200.61	14408.33	-	22.84	none	-	-	(285) Natlan Mora Chest (Dig Up)
+353	25280	mora	item	-	286,287	442.57	200.49	14443.12	-	-	none	-	-	(286,287) Natlan Mora Chest
+354	25281	mora	item	-	288	423.95	200.44	14575.86	-	-	none	-	-	(288) Natlan Mora Chest
+355	25282	mora	item	-	289	478.94	199.72	14686.58	-	-	none	-	-	(289) Wooden Mora Chest
+356	25283	mora	item	-	290	487.27	199.66	14702.27	-	-	none	-	-	(290) Wooden Mora Chest
+357	25284	mora	item	-	291	501.87	199.58	14699.27	-	-	none	-	-	(291) Wooden Mora Chest
+358	25285	mora	item	-	292	583.37	199.67	14688.03	-	-	none	-	-	(292) Natlan Mora Chest (Dig Up)
+359	25286	mora	item	-	293	576.87	264.26	14702.83	-	-	none	-	-	(293) Natlan Mora Chest
+360	25287	mora	item	-	294	700.88	199.57	14956.97	-	-	none	-	-	(294) Wooden Mora Chest
+361	25288	mora	item	-	295	708.18	199.17	14882.57	-	-	none	-	-	(295) Wooden Mora Chest
+362	25289	mora	item	-	296	747.58	203.74	14852.96	-	12.00	none	-	-	(296) Natlan Mora Chest
+363	25290	mora	item	-	297	711.54	233.02	14772.04	-	-	none	-	-	(297) Natlan Mora Chest
+364	25291	mora	action	-	-	768.72	237.77	14661.14	-	-	none	-	-	Color This Thing
+365	25292	mora	item	-	298	767.04	237.76	14657.65	-	-	none	-	-	(298) Natlan Mora Chest
+366	25293	mora	item	-	299	734.43	237.66	14560.14	-	-	none	-	-	(299) Natlan Mora Chest
+367	25294	mora	item	-	300	866.63	229.63	14501.37	-	-	none	-	-	(300) Natlan Mora Chest
+368	25295	mora	action	-	-	913.46	200.48	14464.87	-	-	none	-	-	Color All These Star
+369	25296	mora	item	-	301	915.91	202.91	14455.73	-	12.82	none	-	-	(301) Natlan Mora Chest
+370	25297	mora	item	-	302	935.24	234.46	14437.47	-	19.24	none	-	-	(302) Natlan Mora Chest
+371	25298	mora	action	-	-	955.02	227.07	14434.03	-	-	none	-	-	Jump And Dive
+372	25299	mora	item	-	303	950.89	199.77	14449.70	-	22.02	none	-	-	(303) Natlan Mora Chest
+373	25300	mora	item	-	304	1406.22	60.64	14132.53	-	-	none	-	-	(304) Natlan Mora Chest
+374	25301	mora	action	-	-	1104.21	200.78	14660.23	-	-	none	-	-	Color This Surface Board Blue
+375	25302	mora	item	-	305	1097.52	200.29	14655.15	-	-	none	-	-	(305) Natlan Mora Chest
+376	25303	mora	action	-	-	1318.67	209.37	15023.53	-	-	none	-	-	Talk To NPC
+377	25304	mora	action	-	-	1316.31	209.37	15024.80	-	-	none	-	-	Puzzle
+378	25305	mora	item	-	306	1320.66	209.37	15024.62	-	37.91	none	-	-	(306) Natlan Mora Chest
+379	25306	mora	action	-	-	1255.25	200.44	15103.24	-	-	none	-	-	Color This Thing Blue
+380	25307	mora	item	-	307	1252.25	200.46	15102.70	-	-	none	-	-	(307) Natlan Mora Chest
+381	25308	mora	item	-	308	1421.37	210.49	15245.69	-	-	none	-	-	(308) Natlan Mora Chest (Puzzle)
+382	11127	mora	item	-	309	1425.84	208.63	15250.99	-	-	none	-	-	(309) Natlan Mora Chest (Puzzle)
+383	25309	mora	item	-	310	1590.51	251.69	15181.35	-	-	none	-	-	(310) Natlan Mora Chest (Puzzle)
+384	25310	mora	action	-	-	1626.00	202.27	15141.57	-	-	none	-	-	Talk To NPC
+385	25311	mora	item	-	311	1627.08	201.99	15143.07	-	16.74	none	-	-	(311) Natlan Mora Chest

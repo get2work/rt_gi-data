@@ -1,0 +1,29 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Lumidouce Bell (en) / Lumidouce Bell (en); from pxtk08/Electro-Cat-App-Data Data/Lumidouce Bell (en).zip (zip sha256 17ad95837b6ce334d03a6e9684a52b09b4ad36cd453a68d286456c9b3f1c0693); format: README.md
+0	21633	specialty	item	-	1	2371.29	490.05	4139.70	-	-	none	-	-	(1) Lumidouce Bell
+1	21634	specialty	item	-	2	2366.94	489.92	4133.47	-	-	none	-	-	(2) Lumidouce Bell
+2	21635	specialty	item	-	3	2566.38	510.09	4159.52	-	-	none	-	-	(3) Lumidouce Bell
+3	21636	specialty	item	-	4	2583.81	507.84	4155.86	-	-	none	-	-	(4) Lumidouce Bell
+4	21637	specialty	item	-	5	2782.84	440.39	3988.80	-	-	none	-	-	(5) Lumidouce Bell
+5	21638	specialty	item	-	6,7	3497.52	455.69	3826.39	-	-	none	-	-	(6,7) Lumidouce Bell
+6	21639	specialty	item	-	8	3774.67	493.34	3605.62	-	-	none	-	-	(8) Lumidouce Bell
+7	21640	specialty	item	-	9	3837.60	503.28	3701.96	-	-	none	-	-	(9) Lumidouce Bell
+8	21641	specialty	item	-	10	3883.36	511.52	3725.72	-	-	none	-	-	(10) Lumidouce Bell
+9	21642	specialty	item	-	11	4001.70	442.19	4577.36	-	-	none	-	-	(11) Lumidouce Bell
+10	21643	specialty	item	-	12	3981.54	475.72	4690.92	-	-	none	-	-	(12) Lumidouce Bell
+11	21644	specialty	item	-	13,14	3904.42	466.14	4579.59	-	-	none	-	-	(13,14) Lumidouce Bell
+12	21645	specialty	item	-	15	3902.05	466.09	4581.70	-	-	none	-	-	(15) Lumidouce Bell
+13	21646	specialty	item	-	16,17	3861.87	466.21	4589.14	-	-	none	-	-	(16,17) Lumidouce Bell
+14	21647	specialty	item	-	18	3882.06	461.58	4556.66	-	-	none	-	-	(18) Lumidouce Bell
+15	21648	specialty	item	-	19	3827.05	450.23	4501.32	-	-	none	-	-	(19) Lumidouce Bell
+16	21649	specialty	item	-	20	2957.13	459.68	4759.96	-	-	none	-	-	(20) Lumidouce Bell
+17	21650	specialty	item	-	21	2949.87	461.74	4757.91	-	-	none	-	-	(21) Lumidouce Bell
+18	21651	specialty	item	-	22	2781.09	463.15	4844.09	-	-	none	-	-	(22) Lumidouce Bell
+19	21652	specialty	item	-	23	2768.55	467.14	4861.90	-	-	none	-	-	(23) Lumidouce Bell
+20	21653	specialty	item	-	24	2766.16	455.43	4822.15	-	-	none	-	-	(24) Lumidouce Bell
+21	21654	specialty	item	-	25	2399.70	475.22	4679.96	-	-	none	-	-	(25) Lumidouce Bell
+22	21655	specialty	item	-	26	2389.66	475.73	4674.89	-	-	none	-	-	(26) Lumidouce Bell
+23	21656	specialty	item	-	27	2371.94	480.45	4681.47	-	-	none	-	-	(27) Lumidouce Bell
+24	21657	specialty	item	-	28	2551.44	483.71	5068.90	-	-	none	-	-	(28) Lumidouce Bell
+25	21658	specialty	item	-	29	2980.69	440.09	5261.40	-	-	none	-	-	(29) Lumidouce Bell
+26	21659	specialty	item	-	30	2775.33	439.91	3992.59	-	-	none	-	-	(30) Lumidouce Bell

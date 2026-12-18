@@ -1,0 +1,97 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Natlan Split Ver / 4. Challenge; from pxtk08/Electro-Cat-App-Data Data/Full Natlan Split Ver.zip (zip sha256 4cdd608db47011c18546bcc1090bbbaeacd39a22e6c636fd2c29b5b198b6a36f); format: README.md
+0	9675	challenge	action	-	392	-1652.88	171.92	7754.81	-	-	none	-	-	(392) Challenge
+1	9676	challenge	item	-	392	-1753.55	209.19	7754.04	-	22.87	none	-	-	(392) Challenge Chest
+2	9677	challenge	action	-	393	-1691.74	146.03	7893.14	-	-	none	-	-	(393) Challenge
+3	9678	challenge	item	-	393	-1794.82	131.96	7982.16	-	-	none	-	-	(393) Challenge Chest
+4	9679	challenge	action	-	394	-2104.02	267.58	7816.79	-	-	none	-	-	(394) Indwell Saurian Then Swing Across To The Challenge
+5	9680	challenge	action	-	394	-2139.43	269.93	7732.37	-	-	none	-	-	(394) Challenge
+6	9681	challenge	item	-	394	-2135.16	257.91	7730.33	-	-	none	-	-	(394) Challenge Chest
+7	9682	challenge	action	-	395	-2270.73	248.72	7807.20	-	-	none	-	-	(395) Challenge
+8	9683	challenge	item	-	395	-2304.50	277.86	7865.52	-	-	none	-	-	(395) Challenge Chest
+9	9684	challenge	action	-	396	-2379.45	224.86	8066.61	-	-	none	-	-	(396) Challenge
+10	9685	challenge	item	-	396	-2455.65	200.21	8141.41	-	-	none	-	-	(396) Challenge Chest
+11	9686	challenge	action	other	397	-2767.55	200.87	7875.59	-	-	none	-	-	(397) Interact - Challenge
+12	9687	challenge	action	-	397	-2783.58	222.64	7856.63	-	-	none	-	-	(397) Interact
+13	9688	challenge	action	-	397	-2829.61	209.37	7802.73	-	-	none	-	-	(397) Interact
+14	9689	challenge	action	-	397	-2827.18	225.84	7756.74	-	-	none	-	-	(397) Interact
+15	9690	challenge	action	-	397	-2817.68	221.87	7758.30	-	-	none	-	-	(397) Interact
+16	9691	challenge	item	-	397	-2817.11	222.26	7755.94	-	7.37	ambiguous	-	-	(397) Challenge Chest
+17	9692	challenge	action	-	398	-2833.44	199.97	7860.14	-	-	none	-	-	(398) Challenge
+18	9693	challenge	action	-	398	-2854.30	201.45	7823.95	-	-	none	-	-	(398) Interact
+19	9694	challenge	action	-	398	-2838.83	201.98	7731.25	-	-	none	-	-	(398) Interact
+20	9695	challenge	action	-	398	-2811.57	202.13	7748.47	-	-	none	-	-	(398) Interact
+21	9696	challenge	action	-	398	-2839.34	198.71	7724.46	-	-	none	-	-	(398) Interact
+22	9697	challenge	item	-	398	-2843.93	201.25	7726.88	-	39.83	none	-	-	(398) Challenge Chest
+23	9698	challenge	action	-	399	-2821.14	223.62	7749.13	-	-	none	-	-	(399) Challenge
+24	9699	challenge	item	-	399	-2817.58	224.14	7746.54	-	6.94	ambiguous	-	-	(399) Challenge Chest
+25	9700	challenge	action	-	400	-1956.01	305.37	7991.36	-	-	none	-	-	(400) Challenge
+26	9701	challenge	item	-	400	-2048.75	343.12	8035.04	-	-	none	-	-	(400) Challenge Chest
+27	9702	challenge	action	-	401	-1875.39	81.76	8353.75	-	-	none	-	-	(401) Challenge
+28	9703	challenge	item	-	401	-1868.14	82.48	8353.70	78343	12.49	sure	-	-	(401) Challenge Chest
+29	9704	challenge	action	-	402	-2377.89	265.47	8451.71	-	-	none	-	-	(402) Challenge
+30	9705	challenge	item	-	402	-2346.49	287.06	8387.40	-	12.06	ambiguous	-	-	(402) Challenge Chest
+31	9706	challenge	action	-	403	-2473.20	314.58	8392.72	-	-	none	-	-	(403) Challenge
+32	9707	challenge	item	-	403	-2420.10	347.95	8272.82	-	36.41	none	-	-	(403) Challenge Chest
+33	9708	challenge	action	-	404	-2532.27	238.10	8299.45	-	-	none	-	-	(404) Challenge
+34	9709	challenge	action	-	404	-2566.41	222.46	8308.90	-	-	none	-	-	(404) Stand Here & Kill The Enemies
+35	9710	challenge	action	-	404	-2580.71	216.90	8312.17	-	-	none	-	-	(404) Stand Here & Kill The Enemies
+36	9711	challenge	action	-	404	-2606.33	211.56	8318.02	-	-	none	-	-	(404) Stand Here & Kill The Enemies
+37	9712	challenge	action	-	404	-2592.44	214.13	8314.98	-	-	none	-	-	(404) Stand Here & Kill The Enemies
+38	9713	challenge	item	-	404	-2532.25	237.84	8302.00	-	-	none	-	-	(404) Challenge Chest
+39	9714	challenge	action	-	405	-2749.91	45.06	8536.98	-	-	none	-	-	(405) Challenge
+40	9715	challenge	item	-	405	-2708.86	40.27	8610.35	-	33.87	none	-	-	(405) Challenge Chest
+41	9716	challenge	action	-	406	-2468.37	235.11	9008.09	-	-	none	-	-	(406) Challenge
+42	9717	challenge	item	-	406	-2575.94	302.50	8949.94	-	-	none	-	-	(406) Challenge Chest
+43	9718	challenge	action	-	407	-2199.28	225.01	8847.10	-	-	none	-	-	(407) Challenge
+44	9719	challenge	item	-	407	-2205.74	224.08	8757.97	-	20.70	none	-	-	(407) Challenge Chest
+45	9720	challenge	action	-	408	-1788.33	45.02	8464.16	-	-	none	-	-	(408) Challenge
+46	9721	challenge	item	-	408	-1878.88	66.82	8514.55	-	-	none	-	-	(408) Challenge Chest
+47	9722	challenge	action	-	409	-1740.71	153.74	8690.68	-	-	none	-	-	(409) Challenge
+48	9723	challenge	item	-	409	-1802.36	201.10	8628.89	-	-	none	-	-	(409) Challenge Chest
+49	9724	challenge	action	-	410	-1775.46	17.16	8990.76	-	-	none	-	-	(410) Challenge
+50	9725	challenge	item	-	410	-1778.05	61.62	9024.84	-	-	none	-	-	(410) Challenge Chest
+51	9726	challenge	action	-	411	-1808.91	122.32	9426.64	-	-	none	-	-	(411) Challenge
+52	9727	challenge	item	-	411	-1822.34	151.38	9457.23	-	-	none	-	-	(411) Challenge Chest
+53	9728	challenge	action	-	412	-1317.09	208.85	10018.90	-	-	none	-	-	(412) Challenge
+54	9729	challenge	item	-	412	-1306.79	200.11	10027.83	-	-	none	-	-	(412) Challenge Chest
+55	9730	challenge	action	-	413	-738.94	260.02	10278.93	-	-	none	-	-	(413) Challenge
+56	9731	challenge	item	-	413	-729.45	259.18	10287.17	79287	12.07	sure	-	-	(413) Challenge Chest
+57	9732	challenge	action	-	414	86.86	794.94	9711.04	-	-	none	-	-	(414) Challenge
+58	9733	challenge	item	-	414	79.30	794.74	9708.10	-	-	none	-	-	(414) Challenge Chest
+59	9734	challenge	action	-	415	-2340.79	218.38	9446.28	-	-	none	-	-	(415) Challenge
+60	9735	challenge	item	-	415	-2343.10	218.06	9447.13	-	-	none	-	-	(415) Challenge Chest
+61	9736	challenge	action	-	416	-2178.87	249.94	9488.08	-	-	none	-	-	(416) Challenge
+62	9737	challenge	item	-	416	-2176.26	242.97	9541.95	-	-	none	-	-	(416) Challenge Chest
+63	9738	challenge	action	-	417	-2201.00	201.49	9847.41	-	-	none	-	-	(417) Challenge
+64	9739	challenge	item	-	417	-2283.49	199.80	9845.73	-	-	none	-	-	(417) Challenge Chest
+65	9740	challenge	action	-	418	-2371.65	201.52	9986.25	-	-	none	-	-	(418) Challenge
+66	9741	challenge	item	-	418	-2417.65	231.27	9982.14	-	-	none	-	-	(418) Challenge Chest
+67	9742	challenge	action	-	419	-3014.24	200.12	10879.66	-	-	none	-	-	(419) Challenge
+68	9743	challenge	item	-	419	-3027.13	245.87	10823.49	-	17.86	none	-	-	(419) Challenge Chest
+69	9744	challenge	action	-	420	-2619.06	207.49	10792.59	-	-	none	-	-	(420) Challenge
+70	9745	challenge	item	-	420	-2889.37	201.28	10993.36	-	-	none	-	-	(420) Challenge Chest
+71	9746	challenge	action	-	421	-2872.59	200.16	11010.96	-	-	none	-	-	(421) Challenge
+72	9747	challenge	item	-	421	-2625.25	208.28	10798.90	-	-	none	-	-	(421) Challenge Chest
+73	9748	challenge	action	-	422,423,424	-2322.17	199.98	10287.22	-	-	none	-	-	(422,423,424) Challenge
+74	9749	challenge	item	-	422,423,424	-2337.38	199.92	10271.00	-	-	none	-	-	(422,423,424) Challenge Chest
+75	9750	challenge	action	-	425	346.32	236.76	13682.59	-	-	none	-	-	(425) Challenge
+76	9751	challenge	item	-	425	263.45	239.97	13785.78	-	-	none	-	-	(425) Challenge Chest
+77	9752	challenge	action	-	426	246.88	199.90	14008.29	-	-	none	-	-	(426) Challenge
+78	9753	challenge	item	-	426	249.27	201.22	13991.17	-	-	none	-	-	(426) Challenge Chest
+79	9754	challenge	action	-	427	548.51	235.87	14002.82	-	-	none	-	-	(427) Challenge
+80	9755	challenge	action	-	427	559.33	236.89	14015.20	-	-	none	-	-	(427) Asha
+81	9756	challenge	item	-	427	546.99	235.66	13999.99	-	-	none	-	-	(427) Challenge Chest
+82	9757	challenge	action	-	428	484.22	252.85	13682.14	-	-	none	-	-	(428) Interact x2
+83	9758	challenge	action	-	428	490.01	253.51	13681.88	-	-	none	-	-	(428) Challenge
+84	9759	challenge	item	-	428	488.99	253.50	13680.88	-	-	none	-	-	(428) Challenge Chest
+85	9760	challenge	action	-	429	815.48	298.50	13712.44	-	-	none	-	-	(429) Challenge
+86	9761	challenge	item	-	429	817.06	299.71	13702.67	-	-	none	-	-	(429) Challenge Chest
+87	9762	challenge	action	-	430	607.08	275.89	14828.05	-	-	none	-	-	(430) Challenge
+88	9763	challenge	item	-	430	539.91	218.65	14941.36	-	-	none	-	-	(430) Challenge Chest
+89	9764	challenge	action	-	431	1279.24	85.97	14170.78	-	-	none	-	-	(431) Challenge
+90	9765	challenge	item	-	431	1257.07	50.50	14108.18	-	-	none	-	-	(431) Challenge Chest
+91	9766	challenge	action	-	432	1243.66	205.32	14838.51	-	-	none	-	-	(432) Challenge
+92	9767	challenge	item	-	432	1240.30	205.89	14844.44	-	-	none	-	-	(432) Challenge Chest
+93	9768	challenge	action	-	433	1629.21	268.53	15049.94	-	-	none	-	-	(433) Challenge
+94	9769	challenge	item	-	433	1626.81	267.84	15054.17	-	-	none	-	-	(433) Challenge Chest

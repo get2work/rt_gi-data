@@ -1,0 +1,93 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Sumeru Split Ver / 4. Challenges (Rainforest); from pxtk08/Electro-Cat-App-Data Data/Full Sumeru Split Ver.zip (zip sha256 ae555096e297811cc2621b7ab224e2dfe910e70b5f4c05ca765e0be203335c02); format: README.md
+0	16797	challenge	action	-	265	-837.02	131.45	2462.78	-	-	none	-	-	(265) Challenge
+1	16798	challenge	item	-	265	-854.93	131.45	2464.35	-	30.27	none	-	-	(265) Challenge Chest
+2	16799	challenge	action	-	266	-400.44	104.09	2275.33	-	-	none	-	-	(266) Challenge
+3	16800	challenge	item	-	266	-399.64	104.31	2273.27	-	29.40	none	-	-	(266) Challenge Chest
+4	16801	challenge	action	-	267	-89.12	305.93	2144.58	-	-	none	-	-	(267) Challenge
+5	16802	challenge	item	-	267	-85.63	305.95	2145.95	-	-	none	-	-	(267) Challenge Chest
+6	16803	challenge	action	-	268	264.99	362.78	2071.66	-	-	none	-	-	(268) Challenge
+7	16804	challenge	item	-	268	150.95	395.54	2093.58	-	-	none	-	-	(268) Challenge Chest
+8	16805	challenge	action	-	269	-245.68	218.85	2334.69	-	-	none	-	-	(269) Challenge
+9	16806	challenge	item	-	269	-243.40	219.09	2334.07	-	-	none	-	-	(269) Challenge Chest
+10	16807	challenge	action	-	270	-7.98	260.69	2367.53	-	-	none	-	-	(270) Challenge
+11	16808	challenge	item	-	270	52.07	292.37	2318.91	-	-	none	-	-	(270) Challenge Chest
+12	16809	challenge	action	-	271	96.68	298.10	2310.22	-	-	none	-	-	(271) Challenge
+13	16810	challenge	item	-	271	215.50	329.95	2392.74	-	24.51	none	-	-	(271) Challenge Chest
+14	16811	challenge	action	-	272	573.76	149.27	2435.66	-	-	none	-	-	(272) Challenge
+15	16812	challenge	item	-	272	597.64	142.11	2503.10	-	-	none	-	-	(272) Challenge Chest
+16	16813	challenge	action	-	273	529.26	130.30	2571.46	-	-	none	-	-	(273) Challenge
+17	16814	challenge	item	-	273	526.92	132.85	2566.79	-	-	none	-	-	(273) Challenge Chest
+18	16815	challenge	action	-	274	533.71	97.52	2495.25	-	-	none	-	-	(274) Challenge
+19	16816	challenge	item	-	274	533.19	97.71	2500.87	-	-	none	-	-	(274) Challenge Chest
+20	16817	challenge	action	-	275	-2.66	273.44	2745.36	-	-	none	-	-	(275) Challenge
+21	16818	challenge	item	-	275	-7.94	261.76	2529.07	-	-	none	-	-	(275) Challenge Chest
+22	16819	challenge	action	-	276	159.71	196.23	2789.22	-	-	none	-	-	(276) Challenge
+23	16820	challenge	item	-	276	161.89	197.50	2785.59	-	-	none	-	-	(276) Challenge Chest
+24	16821	challenge	action	-	277	-2.48	250.23	3057.77	-	-	none	-	-	(277) Challenge
+25	16822	challenge	item	-	277	-262.67	220.10	3079.88	-	-	none	-	-	(277) Challenge Chest
+26	16823	challenge	action	other	278	-361.37	214.93	3340.61	-	-	none	-	-	(278) Dig Up - Challenge
+27	16824	challenge	item	-	278	-389.49	189.60	3417.45	-	-	none	-	-	(278) Challenge Chest
+28	16825	challenge	action	-	279	-217.43	256.06	3633.83	-	-	none	-	-	(279) Challenge
+29	16826	challenge	item	-	279	-155.59	308.87	3499.78	-	-	none	-	-	(279) Challenge Chest
+30	16827	challenge	action	-	280	-240.05	96.83	3927.27	-	-	none	-	-	(280) Challenge
+31	16828	challenge	item	-	280	-209.95	118.58	3908.63	-	-	none	-	-	(280) Challenge Chest
+32	16829	challenge	action	-	281	-288.23	282.77	3677.22	-	-	none	-	-	(281) Challenge
+33	16830	challenge	item	-	281	-439.93	251.91	3713.72	-	-	none	-	-	(281) Challenge Chest
+34	16831	challenge	action	-	282	-1322.60	283.17	3719.77	-	-	none	-	-	(282) Challenge
+35	16832	challenge	item	-	282	-1318.91	282.42	3720.04	-	-	none	-	-	(282) Challenge Chest
+36	16833	challenge	action	-	283	-1202.38	231.89	3589.90	-	-	none	-	-	(283) Challenge
+37	16834	challenge	item	-	283	-1199.43	231.02	3588.32	-	-	none	-	-	(283) Challenge Chest
+38	16835	challenge	action	-	284	-1068.88	200.38	3565.55	-	-	none	-	-	(284) Challenge
+39	16836	challenge	item	-	284	-1066.41	199.70	3567.23	-	30.97	none	-	-	(284) Challenge Chest
+40	16837	challenge	action	-	285	-1260.61	209.27	3880.32	-	-	none	-	-	(285) Challenge
+41	16838	challenge	item	-	285	-1269.21	221.09	3939.71	-	-	none	-	-	(285) Challenge Chest
+42	16839	challenge	action	-	286	-681.37	212.93	3570.05	-	-	none	-	-	(286) Challenge
+43	16840	challenge	item	-	286	-691.43	252.45	3680.72	-	33.24	none	-	-	(286) Challenge Chest
+44	16841	challenge	action	-	287	-840.86	298.29	3155.35	-	-	none	-	-	(287) Challenge
+45	16842	challenge	item	-	287	-934.94	313.62	3125.07	-	27.99	none	-	-	(287) Challenge Chest
+46	16843	challenge	action	-	288	-1172.19	295.86	2855.67	-	-	none	-	-	(288) Challenge
+47	16844	challenge	item	-	288	-1112.90	249.08	2851.93	-	-	none	-	-	(288) Challenge Chest
+48	16845	challenge	action	-	289	-579.30	203.66	3311.04	-	-	none	-	-	(289) Challenge
+49	16846	challenge	item	-	289	-551.22	198.82	3412.98	-	35.55	none	-	-	(289) Challenge Chest
+50	16847	challenge	action	-	290	-1497.35	222.37	2502.30	-	-	none	-	-	(290) Challenge
+51	16848	challenge	item	-	290	-1535.89	306.57	2354.15	-	35.66	none	-	-	(290) Challenge Chest
+52	16849	challenge	action	-	291	-1332.00	198.99	2219.42	-	-	none	-	-	(291) Challenge
+53	16850	challenge	item	-	291	-1332.90	198.10	2222.80	31133	14.24	sure	-	-	(291) Challenge Chest
+54	16851	challenge	action	-	292	-1747.51	194.24	2235.97	-	-	none	-	-	(292) Challenge
+55	16852	challenge	item	-	292	-1641.16	214.56	2275.19	-	26.11	none	-	-	(292) Challenge Chest
+56	16853	challenge	action	-	293	-1742.56	376.72	2252.82	-	-	none	-	-	(293) Challenge
+57	16854	challenge	item	-	293	-1701.55	448.73	2245.50	-	-	none	-	-	(293) Challenge Chest
+58	16855	challenge	action	-	294	-1557.45	523.17	2158.25	-	-	none	-	-	(294) Challenge
+59	16856	challenge	item	-	294	-1519.85	374.52	2125.69	-	-	none	-	-	(294) Challenge Chest
+60	16857	challenge	action	-	295	-1638.30	201.68	2591.13	-	-	none	-	-	(295) Challenge
+61	16858	challenge	item	-	295	-1808.33	201.37	2653.41	-	-	none	-	-	(295) Challenge Chest
+62	16859	challenge	action	-	296	-1476.77	277.39	3045.58	-	-	none	-	-	(296) Challenge
+63	16860	challenge	item	-	296	-1563.58	296.97	3036.40	-	-	none	-	-	(296) Challenge Chest
+64	16861	challenge	action	-	297	-1501.79	191.97	3464.85	-	-	none	-	-	(297) Challenge
+65	16862	challenge	item	-	297	-1504.45	191.84	3464.60	-	-	none	-	-	(297) Challenge Chest
+66	16863	challenge	action	-	298	-1581.35	170.94	3384.39	-	-	none	-	-	(298) Challenge
+67	16864	challenge	item	-	298	-1547.18	176.78	3328.16	-	36.72	none	-	-	(298) Challenge Chest
+68	16865	challenge	action	-	299	-1461.80	128.44	3340.75	-	-	none	-	-	(299) Play The Lyre Here
+69	16866	challenge	action	-	299	-1459.76	128.52	3327.65	-	-	none	-	-	(299) Play The Lyre Here
+70	16867	challenge	action	-	299	-1448.74	128.59	3333.85	-	-	none	-	-	(299) Play The Lyre Here
+71	16868	challenge	action	-	299	-1459.86	128.49	3340.64	-	-	none	-	-	(299) Dendrogranum
+72	16869	challenge	action	-	299	-1490.52	153.64	3327.88	-	-	none	-	-	(299) Hit Here
+73	16870	challenge	action	-	299	-1458.44	128.72	3329.04	-	-	none	-	-	(299) Dendrogranum
+74	16871	challenge	action	-	299	-1443.76	141.50	3297.82	-	-	none	-	-	(299) Hit Here
+75	16872	challenge	action	-	299	-1447.70	128.47	3335.53	-	-	none	-	-	(299) Dendrogranum
+76	16873	challenge	action	-	299	-1418.09	137.58	3367.63	-	-	none	-	-	(299) Hit Here
+77	16874	challenge	action	-	299	-1456.26	128.97	3334.54	-	-	none	-	-	(299) Challenge
+78	16875	challenge	item	-	299	-1456.41	128.70	3338.04	-	-	none	-	-	(299) Challenge Chest
+79	16876	challenge	action	-	300	-1243.86	241.67	3342.23	-	-	none	-	-	(300) Challenge
+80	16877	challenge	item	-	300	-1247.97	241.19	3340.20	-	-	none	-	-	(300) Challenge Chest
+81	16878	challenge	action	-	301	-1812.50	156.19	3373.89	-	-	none	-	-	(301) Challenge
+82	16879	challenge	item	-	301	-1895.09	195.33	3335.18	-	25.02	none	-	-	(301) Challenge Chest
+83	16880	challenge	action	-	302	-1895.85	19.07	3185.30	-	-	none	-	-	(302) Challenge
+84	16881	challenge	item	-	302	-1952.73	68.17	3187.84	-	-	none	-	-	(302) Challenge Chest
+85	16882	challenge	action	-	303	-1838.33	133.35	3513.26	-	-	none	-	-	(303) Challenge
+86	16883	challenge	item	-	303	-1774.00	147.24	3534.04	-	-	none	-	-	(303) Challenge Chest
+87	16884	challenge	action	-	304	-1597.89	285.34	3736.17	-	-	none	-	-	(304) Challenge
+88	16885	challenge	item	-	304	-1631.58	309.93	3661.06	-	-	none	-	-	(304) Challenge Chest
+89	16886	challenge	action	-	305	-765.77	202.15	2920.73	-	-	none	-	-	(305) Challenge
+90	16887	challenge	item	-	305	-842.13	199.78	3003.70	-	-	none	-	-	(305) Challenge Chest

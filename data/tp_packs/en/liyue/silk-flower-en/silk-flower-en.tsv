@@ -1,0 +1,18 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Silk Flower (en) / Silk Flower (en); from pxtk08/Electro-Cat-App-Data Data/Silk Flower (en).zip (zip sha256 f9b10c99053ccb977233bfa0d6ab63e565ab2254a171d8d923d3ea51f17fd536); format: README.md
+0	23784	specialty	item	-	1	1598.22	207.83	1922.37	-	-	none	-	-	(1) Silk Flower
+1	23785	specialty	item	-	2	1544.91	230.58	1662.19	-	-	none	-	-	(2) Silk Flower
+2	24051	specialty	item	-	3	1602.06	229.71	1646.34	-	-	none	-	-	(3) Silk Flower
+3	24052	specialty	item	-	4	1033.38	206.46	381.37	-	-	none	-	-	(4) Silk Flower
+4	24053	specialty	item	-	5	1020.99	207.62	348.90	-	-	none	-	-	(5) Silk Flower
+5	24054	specialty	item	-	6	937.81	208.04	301.98	-	-	none	-	-	(6) Silk Flower
+6	24055	specialty	item	-	7	945.59	209.06	284.17	-	-	none	-	-	(7) Silk Flower
+7	24056	specialty	item	-	8	914.80	208.55	274.70	-	-	none	-	-	(8) Silk Flower
+8	24057	specialty	item	-	9	887.39	208.68	285.56	-	-	none	-	-	(9) Silk Flower
+9	24058	specialty	item	-	10	860.48	207.24	267.42	-	-	none	-	-	(10) Silk Flower
+10	24059	specialty	item	-	11	-520.12	250.74	498.96	-	-	none	-	-	(11) Silk Flower
+11	24060	specialty	item	-	12	-538.60	248.60	439.24	-	-	none	-	-	(12) Silk Flower
+12	24061	specialty	item	-	13	-534.33	249.39	428.16	-	-	none	-	-	(13) Silk Flower
+13	24062	specialty	item	-	14,15	-586.25	250.32	410.75	-	-	none	-	-	(14,15) Silk Flower
+14	24063	specialty	item	-	16	-607.03	250.19	431.65	-	-	none	-	-	(16) Silk Flower
+15	24064	specialty	item	-	17	-607.95	249.41	447.62	-	-	none	-	-	(17) Silk Flower

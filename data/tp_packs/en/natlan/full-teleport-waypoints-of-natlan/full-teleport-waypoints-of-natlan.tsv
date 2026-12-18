@@ -1,0 +1,130 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Teleport Waypoints Of Natlan / Full Teleport Waypoints Of Natlan; from pxtk08/Electro-Cat-App-Data Data/Full Teleport Waypoints Of Natlan.zip (zip sha256 aa696d570d3fd5d42a5ec96af39003076662a34f04dc0c53f247aec97d4f5b8e); format: README.md
+0	25562	statue	item	other	1	-2656.54	230.29	8579.10	72758	5.56	sure	3	1168	(1) Natlan - Statue Of The Seven
+1	25563	waypoint	item	other	2	-2669.67	87.69	8346.93	-	6.79	ambiguous	3	1408	(2) Natlan - Teleport Waypoint
+2	25564	waypoint	item	other	3	-2521.25	241.35	8292.34	72420	1.55	sure	3	1407	(3) Natlan - Teleport Waypoint
+3	25565	waypoint	item	other	4	-2346.24	288.73	8376.02	-	2.41	ambiguous	3	1179	(4) Natlan - Teleport Waypoint
+4	25566	waypoint	item	other	5	-2192.39	357.25	8366.59	72426	5.47	sure	3	1219	(5) Natlan - Teleport Waypoint
+5	25567	waypoint	item	other	6	-2284.51	354.58	8193.95	72424	3.14	sure	3	1341	(6) Natlan - Teleport Waypoint
+6	25568	waypoint	item	other	7	-2369.62	225.26	8064.53	72417	2.28	sure	3	1271	(7) Natlan - Teleport Waypoint
+7	25569	waypoint	item	other	8	-2752.04	201.20	7876.32	72456	1.90	sure	3	1324	(8) Natlan - Teleport Waypoint
+8	25570	waypoint	item	other	9	-2930.72	253.49	8285.93	72418	7.31	sure	3	1418	(9) Natlan - Teleport Waypoint
+9	25571	waypoint	item	other	10	-2846.51	423.14	8351.00	-	1.20	ambiguous	3	1238	(10) Natlan - Teleport Waypoint
+10	25572	waypoint	item	other	11	-3029.81	380.22	8546.48	-	2.63	ambiguous	3	1297	(11) Natlan - Teleport Waypoint
+11	25573	waypoint	item	other	12	-3012.73	207.81	8744.13	72419	2.31	sure	3	1272	(12) Natlan - Teleport Waypoint
+12	25574	waypoint	item	other	13	-2740.17	44.01	8660.71	-	1.71	ambiguous	3	1228	(13) Natlan - Teleport Waypoint
+13	25575	waypoint	item	other	14	-2681.74	218.39	8913.55	72421	4.12	sure	3	1254	(14) Natlan - Teleport Waypoint
+14	25576	other	item	other	15	-2421.48	213.12	9041.29	73160	4.35	sure	-	-	(15) Natlan - Domain
+15	25577	waypoint	item	other	16	-2301.10	244.37	8945.76	72422	4.13	sure	3	1178	(16) Natlan - Teleport Waypoint
+16	25578	waypoint	item	other	17	-2442.14	254.14	8640.97	72423	2.97	sure	3	1270	(17) Natlan - Teleport Waypoint
+17	25579	waypoint	item	other	18	-2219.83	256.12	8508.93	72427	5.13	sure	3	1253	(18) Natlan - Teleport Waypoint
+18	25580	statue	item	other	19	-2223.44	201.71	8667.52	72759	4.83	sure	3	1169	(19) Natlan - Statue Of The Seven
+19	25581	waypoint	item	other	20	-2061.47	151.86	8669.19	72428	0.88	sure	3	1184	(20) Natlan - Teleport Waypoint
+20	25582	waypoint	item	other	21	-1856.55	132.74	8734.27	72453	1.64	sure	3	1246	(21) Natlan - Teleport Waypoint
+21	25583	statue	item	other	22	-1933.43	97.12	8598.17	72760	4.08	sure	3	1167	(22) Natlan - Statue Of The Seven
+22	25584	waypoint	item	other	23	-1815.34	-62.52	8428.53	-	2.05	ambiguous	3	1220	(23) Natlan - Teleport Waypoint
+23	25585	waypoint	item	other	24	-1735.89	51.57	8242.93	72437	0.79	sure	3	1177	(24) Natlan - Teleport Waypoint
+24	25586	waypoint	item	other	25	-1803.52	-39.45	8112.95	-	1.82	ambiguous	3	1304	(25) Natlan - Teleport Waypoint
+25	25587	other	item	other	26	-1871.38	131.88	8175.03	73161	1.69	sure	-	-	(26) Natlan - Domain
+26	25588	waypoint	item	other	27	-2120.81	257.54	8060.94	72440	2.40	sure	3	1336	(27) Natlan - Teleport Waypoint
+27	25589	waypoint	item	other	28	-2227.46	226.47	7976.40	72416	8.35	sure	3	1227	(28) Natlan - Teleport Waypoint
+28	25590	waypoint	item	other	29	-2253.51	252.31	7738.60	72415	0.23	sure	3	1183	(29) Natlan - Teleport Waypoint
+29	25591	waypoint	item	other	30	-2106.97	111.52	7657.33	-	3.33	ambiguous	3	1327	(30) Natlan - Teleport Waypoint
+30	25592	waypoint	item	other	31	-2046.99	267.52	7847.63	72414	4.11	sure	3	1181	(31) Natlan - Teleport Waypoint
+31	25593	other	item	other	32	-1867.73	217.78	7793.69	73159	8.32	sure	-	-	(32) Natlan - Domain
+32	25594	waypoint	item	other	33	-1748.77	191.49	7856.11	72438	2.10	sure	3	1182	(33) Natlan - Teleport Waypoint
+33	25595	waypoint	item	other	34	-1644.71	269.35	7629.47	72413	1.71	sure	3	1419	(34) Natlan - Teleport Waypoint
+34	25596	waypoint	item	other	35	-1441.13	174.23	7229.10	72412	4.27	sure	3	1170	(35) Natlan - Teleport Waypoint
+35	25597	waypoint	item	other	36	-1357.90	141.16	7528.02	-	2.73	ambiguous	3	1252	(36) Natlan - Teleport Waypoint
+36	25598	statue	item	other	37	-1394.74	200.30	7745.07	72761	7.29	sure	3	1166	(37) Natlan - Statue Of The Seven
+37	25599	waypoint	item	other	38	-1565.14	103.67	7974.33	72439	1.98	sure	3	1172	(38) Natlan - Teleport Waypoint
+38	25600	waypoint	item	other	39	-1513.46	-75.53	8024.58	-	1.20	ambiguous	3	1237	(39) Natlan - Teleport Waypoint
+39	25601	waypoint	item	other	40	-1331.21	61.10	7994.35	-	2.49	ambiguous	3	1239	(40) Natlan - Teleport Waypoint
+40	25602	waypoint	item	other	41	-1424.97	66.55	8269.53	-	3.56	ambiguous	3	1173	(41) Natlan - Teleport Waypoint
+41	25603	waypoint	item	other	42	-1485.56	127.43	8444.53	72434	1.89	sure	3	1176	(42) Natlan - Teleport Waypoint
+42	25604	waypoint	item	other	43	-1216.94	175.48	8396.76	72436	6.10	sure	3	1273	(43) Natlan - Teleport Waypoint
+43	25605	waypoint	item	other	44	-1265.99	255.50	8672.76	72433	1.74	sure	3	1175	(44) Natlan - Teleport Waypoint
+44	25606	waypoint	item	other	45	-1409.42	32.05	8709.89	-	3.81	ambiguous	3	1306	(45) Natlan - Teleport Waypoint
+45	25607	waypoint	item	other	46	-1579.91	145.48	8708.75	72435	1.62	sure	3	1174	(46) Natlan - Teleport Waypoint
+46	25608	waypoint	item	other	47	-1631.91	130.73	8907.53	72431	6.09	sure	3	1274	(47) Natlan - Teleport Waypoint
+47	25609	waypoint	item	other	48	-1460.62	127.26	9045.01	-	5.57	ambiguous	3	1185	(48) Natlan - Teleport Waypoint
+48	25610	waypoint	item	other	49	-1381.11	244.29	9051.92	72432	3.88	sure	3	1368	(49) Natlan - Teleport Waypoint
+49	25611	waypoint	item	other	50	-1420.89	215.89	9306.80	79387	2.43	sure	3	1329	(50) Natlan - Teleport Waypoint
+50	25612	waypoint	item	other	51	-1287.75	301.02	9589.25	79058	4.08	sure	3	1284	(51) Natlan - Teleport Waypoint
+51	25613	statue	item	other	52	-1288.81	223.17	9847.06	79542	8.65	sure	3	1429	(52) Natlan - Statue Of The Seven
+52	25614	waypoint	item	other	53	-638.66	290.34	10033.26	79539	0.87	sure	3	1334	(53) Natlan - Teleport Waypoint
+53	25615	waypoint	item	other	54	-399.75	203.43	10162.92	79540	0.94	sure	3	1320	(54) Natlan - Teleport Waypoint
+54	25616	waypoint	item	other	55	-338.68	279.55	10010.21	79514	0.91	sure	3	1303	(55) Natlan - Teleport Waypoint
+55	25617	waypoint	item	other	56	-394.36	269.71	9869.07	80025	1.38	sure	3	1245	(56) Natlan - Teleport Waypoint
+56	25618	waypoint	item	other	57	-214.06	472.44	9954.81	79546	1.90	sure	3	1417	(57) Natlan - Teleport Waypoint
+57	25619	waypoint	item	other	58	-208.54	644.47	10077.97	80035	3.35	sure	3	1479	(58) Natlan - Teleport Waypoint
+58	25620	waypoint	item	other	59	-134.11	467.07	10119.76	79523	0.69	sure	3	1305	(59) Natlan - Teleport Waypoint
+59	25621	waypoint	item	other	60	-202.92	209.21	10276.45	79541	2.44	sure	3	1477	(60) Natlan - Teleport Waypoint
+60	25622	waypoint	item	other	61	21.15	214.82	10073.65	79549	2.67	sure	3	1349	(61) Natlan - Teleport Waypoint
+61	25623	waypoint	item	other	62	167.51	243.76	9674.37	79550	0.92	sure	3	1332	(62) Natlan - Teleport Waypoint
+62	25624	waypoint	item	other	63	258.44	682.42	9967.69	79295	0.71	sure	3	1421	(63) Natlan - Teleport Waypoint
+63	25625	waypoint	item	other	64	57.01	795.67	9702.96	80846	2.96	sure	3	1422	(64) Natlan - Teleport Waypoint
+64	25626	waypoint	item	other	65	-31.19	678.85	9183.20	80030	2.04	sure	3	1490	(65) Natlan - Teleport Waypoint
+65	25627	waypoint	item	other	66	-576.31	261.40	9191.38	79512	1.08	sure	3	1333	(66) Natlan - Teleport Waypoint
+66	25628	waypoint	item	other	67	-354.11	266.96	9428.33	79538	3.29	sure	3	1449	(67) Natlan - Teleport Waypoint
+67	25629	waypoint	item	other	68	-383.93	-10.42	9683.15	-	1.35	ambiguous	3	1269	(68) Natlan - Teleport Waypoint
+68	25630	statue	item	other	69	-616.11	288.07	9755.53	79319	0.80	sure	3	1233	(69) Natlan - Statue Of The Seven
+69	25631	waypoint	item	other	70	-846.51	246.70	9716.55	79060	2.69	sure	3	1244	(70) Natlan - Teleport Waypoint
+70	25632	waypoint	item	other	71	-1112.83	314.47	9542.71	79059	6.05	sure	3	1243	(71) Natlan - Teleport Waypoint
+71	25633	waypoint	item	other	72	-1331.79	50.86	9350.39	-	2.25	ambiguous	3	1299	(72) Natlan - Teleport Waypoint
+72	25634	waypoint	item	other	73	-1493.05	22.24	9386.71	-	2.73	ambiguous	3	1350	(73) Natlan - Teleport Waypoint
+73	25635	waypoint	item	other	74	-1733.40	114.21	9230.66	79050	0.39	sure	3	1298	(74) Natlan - Teleport Waypoint
+74	25636	waypoint	item	other	75	-1848.08	67.64	9050.99	-	2.33	ambiguous	3	1249	(75) Natlan - Teleport Waypoint
+75	25637	waypoint	item	other	76	-1878.81	60.48	8973.50	72430	1.68	sure	3	1250	(76) Natlan - Teleport Waypoint
+76	25638	waypoint	item	other	77	-1970.29	64.65	9089.57	72429	1.47	sure	3	1251	(77) Natlan - Teleport Waypoint
+77	25639	waypoint	item	other	78	-1805.02	118.27	9393.04	79051	4.09	sure	3	1427	(78) Natlan - Teleport Waypoint
+78	25640	statue	item	other	79	-1777.45	161.94	9520.92	79545	2.79	sure	3	1232	(79) Natlan - Statue Of The Seven
+79	25641	waypoint	item	other	80	-1667.75	240.91	9470.13	79057	1.66	sure	3	1319	(80) Natlan - Teleport Waypoint
+80	25642	waypoint	item	other	81	-1624.00	173.76	9691.03	-	4.03	ambiguous	3	1301	(81) Natlan - Teleport Waypoint
+81	25643	waypoint	item	other	82	-1551.96	254.50	9711.51	79056	3.69	sure	3	1300	(82) Natlan - Teleport Waypoint
+82	25644	waypoint	item	other	83	-1605.09	236.77	9970.92	79055	2.79	sure	3	1302	(83) Natlan - Teleport Waypoint
+83	25645	waypoint	item	other	84	-1768.51	173.01	9781.83	79053	2.75	sure	3	1318	(84) Natlan - Teleport Waypoint
+84	25646	waypoint	item	other	85	-1857.21	152.05	9643.33	79052	1.99	sure	3	1432	(85) Natlan - Teleport Waypoint
+85	25647	waypoint	item	other	86	-1851.98	45.83	9606.02	-	2.93	ambiguous	3	1480	(86) Natlan - Teleport Waypoint
+86	25648	waypoint	item	other	87	-2204.74	215.38	9515.66	82572	1.18	sure	3	1392	(87) Natlan - Teleport Waypoint
+87	25649	waypoint	item	other	88	-2209.42	62.53	9884.05	-	1.55	ambiguous	3	1405	(88) Natlan - Teleport Waypoint
+88	25650	waypoint	item	other	89	-2357.33	203.06	9833.86	82558	2.32	sure	3	1396	(89) Natlan - Teleport Waypoint
+89	25651	waypoint	item	other	90	-2415.48	235.99	9709.07	82559	3.99	sure	3	1395	(90) Natlan - Teleport Waypoint
+90	25652	waypoint	item	other	91	-2811.67	114.01	9648.73	-	3.27	ambiguous	3	1535	(91) Natlan - Teleport Waypoint
+91	25653	waypoint	item	other	92	-2847.08	216.15	9807.33	82561	3.26	sure	3	1439	(92) Natlan - Teleport Waypoint
+92	25654	waypoint	item	other	93	-2667.32	225.40	9808.46	82560	2.13	sure	3	1394	(93) Natlan - Teleport Waypoint
+93	25655	statue	item	other	94	-2611.77	275.72	10026.32	82557	4.01	sure	3	1359	(94) Natlan - Statue Of The Seven
+94	25656	waypoint	item	other	95	-2527.08	270.10	10260.96	82570	2.27	sure	3	1428	(95) Natlan - Teleport Waypoint
+95	25657	waypoint	item	other	96	-2668.66	277.67	10595.94	82566	3.42	sure	3	1372	(96) Natlan - Teleport Waypoint
+96	25658	waypoint	item	other	97	-2367.53	219.08	10929.62	82571	1.32	sure	3	1440	(97) Natlan - Teleport Waypoint
+97	25659	waypoint	item	other	98	-3061.64	252.05	10789.70	82565	0.87	sure	3	1438	(98) Natlan - Teleport Waypoint
+98	25660	waypoint	item	other	99	-3127.14	595.80	10574.51	-	3.38	ambiguous	3	1373	(99) Natlan - Teleport Waypoint
+99	25661	waypoint	item	other	100	-2874.33	743.77	10381.38	-	1.47	ambiguous	3	1526	(100) Natlan - Teleport Waypoint
+100	25662	waypoint	item	other	101	-3110.59	494.54	10274.52	-	3.99	ambiguous	3	1374	(101) Natlan - Teleport Waypoint
+101	25663	waypoint	item	other	102	-3021.98	310.88	10170.45	82562	3.87	sure	3	1371	(102) Natlan - Teleport Waypoint
+102	25664	waypoint	item	other	103	-3274.67	200.27	9918.15	82563	1.36	sure	3	1437	(103) Natlan - Teleport Waypoint
+103	25665	waypoint	item	other	104	-3319.81	213.85	10368.60	82564	1.35	sure	3	1542	(104) Natlan - Teleport Waypoint
+104	25666	other	item	other	105	-3379.34	202.90	10548.65	82577	3.71	sure	-	-	(105) Natlan - Domain
+105	25667	waypoint	item	other	106	-3754.02	201.47	11013.71	82576	7.15	sure	3	1448	(106) Natlan - Teleport Waypoint
+106	25668	waypoint	item	other	107	-3638.70	220.78	11958.78	85349	2.39	sure	3	1518	(107) Natlan - Teleport Waypoint
+107	25669	waypoint	item	other	108	-333.47	201.36	13619.18	-	29.19	none	3	1644	(108) Natlan - Teleport Waypoint
+108	25670	statue	item	other	109	-160.41	200.62	13597.27	-	34.05	none	3	1376	(109) Natlan - Statue Of The Seven
+109	25671	waypoint	item	other	110	380.91	248.99	13615.02	-	-	none	3	1600	(110) Natlan - Teleport Waypoint
+110	25672	waypoint	item	other	111	386.79	210.70	13756.29	-	-	none	3	1592	(111) Natlan - Teleport Waypoint
+111	25673	waypoint	item	other	112	323.68	235.10	13916.20	-	-	none	3	1594	(112) Natlan - Teleport Waypoint
+112	25674	waypoint	item	other	113	465.99	222.10	13974.37	-	-	none	3	1593	(113) Natlan - Teleport Waypoint
+113	25675	waypoint	item	other	114	424.04	201.19	14151.00	-	-	none	3	1595	(114) Natlan - Teleport Waypoint
+114	25676	waypoint	item	other	115	630.70	223.75	14164.01	-	-	none	3	1603	(115) Natlan - Teleport Waypoint
+115	25677	waypoint	item	other	116	619.66	213.79	14290.01	-	-	none	3	1643	(116) Natlan - Teleport Waypoint
+116	25678	waypoint	item	other	117	556.34	258.80	14651.49	-	-	none	3	1606	(117) Natlan - Teleport Waypoint
+117	25679	waypoint	item	other	118	727.41	269.12	14731.41	-	-	none	3	1645	(118) Natlan - Teleport Waypoint
+118	25680	waypoint	item	other	119	995.88	297.64	14641.57	-	-	none	3	1605	(119) Natlan - Teleport Waypoint
+119	25681	waypoint	item	other	120	792.39	214.81	14431.60	-	-	none	3	1604	(120) Natlan - Teleport Waypoint
+120	25682	waypoint	item	other	121	802.66	200.48	14221.92	-	-	none	3	1602	(121) Natlan - Teleport Waypoint
+121	25683	waypoint	item	other	122	764.90	222.18	14115.87	-	-	none	3	1596	(122) Natlan - Teleport Waypoint
+122	25684	waypoint	item	other	123	673.42	243.46	13941.04	-	-	none	3	1597	(123) Natlan - Teleport Waypoint
+123	25685	waypoint	item	other	124	845.82	307.80	13729.84	-	-	none	3	1598	(124) Natlan - Teleport Waypoint
+124	25686	waypoint	item	other	125	1127.26	203.67	14051.33	-	-	none	3	1611	(125) Natlan - Teleport Waypoint
+125	25687	waypoint	item	other	126	1416.65	66.42	14228.32	-	-	none	3	1607	(126) Natlan - Teleport Waypoint
+126	25688	waypoint	item	other	127	1444.77	128.85	13984.12	-	-	none	3	1609	(127) Natlan - Teleport Waypoint
+127	25689	waypoint	item	other	128	1531.22	94.47	13920.74	-	11.78	ambiguous	3	1610	(128) Natlan - Teleport Waypoint

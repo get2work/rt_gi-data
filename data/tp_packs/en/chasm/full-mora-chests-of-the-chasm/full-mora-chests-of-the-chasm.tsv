@@ -1,0 +1,31 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Mora Chests Of The Chasm / Full Mora Chests Of The Chasm; from pxtk08/Electro-Cat-App-Data Data/Full Mora Chests Of The Chasm.zip (zip sha256 708d9ef05652ff559f42dd565aba5ed75d936610d1d5724c615abf104173e151); format: README.md
+0	20595	mora	item	-	1	-81.91	285.80	1503.19	-	-	none	-	-	(1) Stone Pile Mora Chest
+1	20596	mora	item	-	2	-210.74	285.45	1434.21	-	-	none	-	-	(2) Stone Pile Mora Chest
+2	20597	mora	item	-	3	-377.61	347.01	1373.90	-	-	none	-	-	(3) Stone Pile Mora Chest
+3	20598	mora	item	-	4	-478.16	203.99	1599.86	-	-	none	-	-	(4) Stone Pile Mora Chest
+4	20599	mora	item	-	5	-515.02	137.94	1778.78	-	-	none	-	-	(5) Stone Pile Mora Chest (After Quest)
+5	20600	mora	item	-	6	-554.42	127.47	1780.30	-	-	none	-	-	(6) Stone Pile Mora Chest
+6	20601	mora	item	-	7	-557.54	127.83	1794.02	-	-	none	-	-	(7) Stone Pile Mora Chest
+7	20602	mora	item	-	8	-655.72	102.57	1831.82	-	-	none	-	-	(8) Stone Pile Mora Chest
+8	20603	mora	item	-	9	-686.13	107.70	1941.95	-	-	none	-	-	(9) Stone Pile Mora Chest
+9	20604	mora	item	-	10	-755.61	100.83	1880.84	-	-	none	-	-	(10) Stone Pile Mora Chest
+10	20605	mora	item	-	11	-825.32	96.25	1915.24	-	-	none	-	-	(11) Wooden Mora Chest
+11	20606	mora	item	-	12	-832.71	96.25	1909.76	-	-	none	-	-	(12) Wooden Mora Chest
+12	20607	mora	item	-	13	-793.41	112.91	1837.74	-	-	none	-	-	(13) Stone Pile Mora Chest
+13	20608	mora	item	-	14	-925.66	220.42	1769.07	-	-	none	-	-	(14) Stone Pile Mora Chest
+14	20609	mora	item	-	15	-948.07	214.55	1778.20	-	-	none	-	-	(15) Stone Pile Mora Chest
+15	20610	mora	item	-	16	-1026.91	262.04	1771.86	-	-	none	-	-	(16) Stone Pile Mora Chest
+16	20611	mora	item	-	17	-963.23	261.45	1610.66	-	-	none	-	-	(17) Stone Pile Mora Chest
+17	20612	mora	item	-	18	-744.46	160.94	1553.94	-	-	none	-	-	(18) Stone Pile Mora Chest
+18	20613	mora	item	-	19	-725.90	193.07	1563.97	-	-	none	-	-	(19) Stone Pile Mora Chest
+19	20614	mora	item	-	20	-846.02	107.42	1765.27	-	-	none	-	-	(20) Wooden Mora Chest
+20	20615	mora	item	-	21	-853.56	107.42	1775.39	-	-	none	-	-	(21) Wooden Mora Chest
+21	20616	mora	item	-	22	-861.75	150.75	1835.93	-	-	none	-	-	(22) Stone Pile Mora Chest
+22	20617	mora	item	-	23	-942.39	217.87	1920.88	-	-	none	-	-	(23) Stone Pile Mora Chest
+23	20618	mora	item	-	24	-930.52	231.26	1984.90	-	-	none	-	-	(24) Stone Pile Mora Chest
+24	20619	mora	item	-	25	-883.83	206.15	1972.34	-	-	none	-	-	(25) Stone Pile Mora Chest
+25	20620	mora	item	-	26	-855.37	184.07	1993.82	-	-	none	-	-	(26) Stone Pile Mora Chest
+26	20621	mora	item	-	27	-869.03	225.66	2014.24	-	-	none	-	-	(27) Stone Pile Mora Chest
+27	20622	mora	item	-	28	-776.49	241.99	2030.88	-	-	none	-	-	(28) Stone Pile Mora Chest
+28	20623	mora	item	-	29	-723.89	370.22	2067.40	-	-	none	-	-	(29) Stone Pile Mora Chest

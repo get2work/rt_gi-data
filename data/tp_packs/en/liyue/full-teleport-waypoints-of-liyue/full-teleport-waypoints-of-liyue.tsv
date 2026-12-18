@@ -1,0 +1,54 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Teleport Waypoints Of Liyue / Full Teleport Waypoints Of Liyue; from pxtk08/Electro-Cat-App-Data Data/Full Teleport Waypoints Of Liyue.zip (zip sha256 b859ef34c04f45d1a290370e3a45d45c048654c4a6b696d3983c1c01f870c0e1); format: README.md
+0	23713	other	item	other	1	1470.32	244.50	-321.17	10009	3.00	sure	-	-	(1) Liyue - Domain
+1	23714	waypoint	item	other	2	1182.26	203.61	-160.24	50	3.33	sure	3	116	(2) Liyue - Teleport Waypoint
+2	23715	waypoint	item	other	3	968.04	260.25	-187.32	34	1.47	sure	3	92	(3) Liyue - Teleport Waypoint
+3	23716	statue	item	other	4	1283.17	204.73	251.65	33	8.75	sure	3	72	(4) Liyue - Statue Of The Seven
+4	23717	waypoint	item	other	5	1446.32	252.29	482.23	32	7.23	sure	3	162	(5) Liyue - Teleport Waypoint
+5	23718	waypoint	item	other	6	1570.36	227.81	203.53	30	5.88	sure	3	76	(6) Liyue - Teleport Waypoint
+6	23719	waypoint	item	other	7	1669.57	201.12	292.05	29	5.23	sure	3	180	(7) Liyue - Teleport Waypoint
+7	23720	waypoint	item	other	8	1768.11	255.83	543.93	31	4.82	sure	3	154	(8) Liyue - Teleport Waypoint
+8	23721	waypoint	item	other	9	1791.07	231.72	799.46	37	11.46	sure	3	100	(9) Liyue - Teleport Waypoint
+9	23722	waypoint	item	other	10	1530.02	210.67	841.33	36	6.85	sure	3	99	(10) Liyue - Teleport Waypoint
+10	23723	waypoint	item	other	11	1562.55	227.95	1274.75	38	8.05	sure	3	153	(11) Liyue - Teleport Waypoint
+11	23724	other	item	other	12	1291.17	282.26	1432.44	7114	9.21	sure	-	-	(12) Liyue - Domain
+12	23725	waypoint	item	other	13	1044.16	392.34	1603.66	118	3.55	sure	3	87	(13) Liyue - Teleport Waypoint
+13	23726	waypoint	item	other	14	1027.57	268.89	1447.00	39	2.16	sure	3	96	(14) Liyue - Teleport Waypoint
+14	23727	waypoint	item	other	15	831.76	475.28	1434.48	40	2.55	sure	3	152	(15) Liyue - Teleport Waypoint
+15	23728	statue	item	other	16	762.85	409.62	1472.26	41	8.37	sure	3	74	(16) Liyue - Statue Of The Seven
+16	23729	waypoint	item	other	17	714.13	427.44	1798.38	45	4.62	sure	3	86	(17) Liyue - Teleport Waypoint
+17	23730	waypoint	item	other	18	390.34	235.04	1664.82	47	5.10	sure	3	95	(18) Liyue - Teleport Waypoint
+18	23731	waypoint	item	other	19	-285.32	294.21	1659.13	26445	0.36	sure	3	446	(19) Liyue - Teleport Waypoint
+19	23732	waypoint	item	other	20	-989.56	256.17	1122.84	48	4.53	sure	3	104	(20) Liyue - Teleport Waypoint
+20	23733	waypoint	item	other	21	-769.89	225.13	713.96	49	0.54	sure	3	103	(21) Liyue - Teleport Waypoint
+21	23734	waypoint	item	other	22	-623.16	366.01	526.03	111	1.23	sure	3	156	(22) Liyue - Teleport Waypoint
+22	23735	waypoint	item	other	23	-665.44	220.85	270.76	104	1.71	sure	3	128	(23) Liyue - Teleport Waypoint
+23	23736	waypoint	item	other	24	-506.45	229.20	372.29	937	6.36	sure	3	127	(24) Liyue - Teleport Waypoint
+24	23737	waypoint	item	other	25	-244.57	265.66	293.45	94	2.74	sure	3	155	(25) Liyue - Teleport Waypoint
+25	23738	waypoint	item	other	26	-115.98	279.01	26.51	96	2.31	sure	3	93	(26) Liyue - Teleport Waypoint
+26	23739	waypoint	item	other	27	136.49	271.49	54.17	100	4.50	sure	3	168	(27) Liyue - Teleport Waypoint
+27	8005	statue	item	other	28	-10.72	271.94	254.13	97	7.19	sure	3	73	(28) Liyue - Statue Of The Seven
+28	23740	waypoint	item	other	29	225.32	232.91	487.11	101	3.61	sure	3	82	(29) Liyue - Teleport Waypoint
+29	23741	waypoint	item	other	30	-280.87	369.73	609.03	92	2.97	sure	3	167	(30) Liyue - Teleport Waypoint
+30	23742	waypoint	item	other	31	-584.06	312.59	828.57	105	4.72	sure	3	166	(31) Liyue - Teleport Waypoint
+31	23743	other	item	other	32	-583.24	213.42	889.04	-	16.05	none	-	-	(32) Liyue - Domain
+32	23744	waypoint	item	other	33	-559.42	226.17	1036.53	106	2.04	sure	3	105	(33) Liyue - Teleport Waypoint
+33	23745	statue	item	other	34	-345.21	286.50	987.97	107	5.55	sure	3	75	(34) Liyue - Statue Of The Seven
+34	23746	waypoint	item	other	35	-64.55	233.93	1264.79	108	2.17	sure	3	84	(35) Liyue - Teleport Waypoint
+35	23747	waypoint	item	other	36	140.30	215.79	1150.95	109	0.62	sure	3	200	(36) Liyue - Teleport Waypoint
+36	23748	waypoint	item	other	37	242.79	237.83	836.22	110	1.83	sure	3	181	(37) Liyue - Teleport Waypoint
+37	23749	waypoint	item	other	38	585.57	214.27	895.00	43	3.20	sure	3	78	(38) Liyue - Teleport Waypoint
+38	23750	waypoint	item	other	39	515.24	361.47	1392.48	46	9.37	sure	3	97	(39) Liyue - Teleport Waypoint
+39	23751	waypoint	item	other	40	622.70	186.87	1184.97	42	3.07	sure	3	85	(40) Liyue - Teleport Waypoint
+40	23752	waypoint	item	other	41	945.56	280.55	1044.47	44	5.78	sure	3	197	(41) Liyue - Teleport Waypoint
+41	23753	waypoint	item	other	42	1188.15	261.11	1114.10	119	12.06	sure	3	77	(42) Liyue - Teleport Waypoint
+42	23754	waypoint	item	other	43	1063.52	205.07	725.76	1748	5.15	sure	3	121	(43) Liyue - Teleport Waypoint
+43	23755	waypoint	item	other	44	878.70	265.21	329.08	51	2.73	sure	3	79	(44) Liyue - Teleport Waypoint
+44	23756	waypoint	item	other	45	542.07	206.72	338.66	343	5.49	sure	3	81	(45) Liyue - Teleport Waypoint
+45	23757	other	item	other	46	384.49	203.74	178.97	7190	7.77	sure	-	-	(46) Liyue - Domain
+46	23758	waypoint	item	other	47	658.24	204.77	-55.08	52	4.09	sure	3	114	(47) Liyue - Teleport Waypoint
+47	23759	statue	item	other	48	627.89	331.41	-257.00	35	3.82	sure	3	182	(48) Liyue - Statue Of The Seven
+48	23760	other	item	other	49	733.95	250.49	-416.01	7173	2.76	sure	-	-	(49) Liyue - Domain
+49	23761	waypoint	item	other	50	440.63	200.46	-477.49	53	2.05	sure	3	165	(50) Liyue - Teleport Waypoint
+50	23762	waypoint	item	other	51	-90.44	203.68	-665.55	54	3.47	sure	3	91	(51) Liyue - Teleport Waypoint
+51	23763	other	item	other	52	-292.01	212.35	-965.08	7215	7.05	sure	-	-	(52) Liyue - Domain

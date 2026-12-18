@@ -1,0 +1,37 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Snezhnaya Split Ver / 4. Challenge; from pxtk08/Electro-Cat-App-Data Data/Full Snezhnaya Split Ver.zip (zip sha256 3c00994cb743d6233c0905931c96f4cd29cfc530d59817ebe2344c6793c370ed); format: README.md
+0	13740	challenge	action	-	320	9035.98	202.86	3403.15	-	-	none	-	-	(320) Challenge
+1	13741	challenge	item	-	320	8934.69	213.07	3453.83	-	30.02	none	-	-	(320) Challenge Chest
+2	13742	challenge	action	-	321	10655.09	-90.76	3975.92	-	-	none	-	-	(321) Challenge
+3	13743	challenge	item	-	321	10688.47	-87.98	3988.59	-	-	none	-	-	(321) Challenge Chest
+4	13744	challenge	action	other	322	10532.75	-129.32	4087.96	-	-	none	-	-	(322) Place Luminous Lamp Crystal Here - Take Luminous Lamp Crystal
+5	13745	challenge	action	-	322	10535.85	-129.28	4085.18	-	-	none	-	-	(322) Challenge
+6	13746	challenge	action	-	322	10520.82	-129.39	4112.44	-	-	none	-	-	(322) Stand Here
+7	13747	challenge	action	-	322	10536.18	-129.12	4106.50	-	-	none	-	-	(322) Interact
+8	13748	challenge	action	-	322	10542.02	-129.99	4095.95	-	-	none	-	-	(322) Stand Here
+9	13749	challenge	action	-	322	10562.49	-129.41	4091.33	-	-	none	-	-	(322) Interact
+10	13750	challenge	action	-	322	10567.77	-130.01	4067.58	-	-	none	-	-	(322) Stand Here
+11	13751	challenge	action	-	322	10559.84	-124.09	4005.78	-	-	none	-	-	(322) Stand Here
+12	13752	challenge	action	-	322	10570.53	-128.74	4071.98	-	-	none	-	-	(322) Interact
+13	13753	challenge	item	-	322	10539.43	-129.44	4088.26	-	-	none	-	-	(322) Challenge Chest
+14	13754	challenge	action	-	323	10438.85	-131.14	4148.75	-	-	none	-	-	(323) Challenge
+15	13755	challenge	item	-	323	10397.46	-155.99	4164.42	-	-	none	-	-	(323) Challenge Chest
+16	13756	challenge	action	-	324	10227.00	-196.41	4323.73	-	-	none	-	-	(324) Challenge
+17	13757	challenge	item	-	324	9976.40	-315.49	4458.75	-	-	none	-	-	(324) Challenge Chest
+18	13758	challenge	action	-	325	10132.18	163.36	3893.00	-	-	none	-	-	(325) Challenge
+19	13759	challenge	action	-	325	10121.53	162.65	3869.49	-	-	none	-	-	(325) Stand Here
+20	13760	challenge	action	-	325	10109.56	161.63	3890.02	-	-	none	-	-	(325) Stand Here
+21	13761	challenge	action	-	325	10117.30	163.05	3919.72	-	-	none	-	-	(325) Stand Here
+22	13762	challenge	action	-	325	10139.34	165.94	3932.99	-	-	none	-	-	(325) Stand Here
+23	13763	challenge	action	-	325	10138.13	165.88	3970.85	-	-	none	-	-	(325) Stand Here
+24	13764	challenge	action	-	325	10206.96	174.39	3963.22	-	-	none	-	-	(325) Stand Here
+25	13765	challenge	action	-	325	10215.53	175.47	3927.33	-	-	none	-	-	(325) Stand Here
+26	13766	challenge	item	-	325	10212.26	174.98	3923.42	-	36.06	none	-	-	(325) Challenge Chest
+27	13767	challenge	action	-	326	9931.73	177.42	3687.12	-	-	none	-	-	(326) Challenge
+28	13768	challenge	item	-	326	10070.82	179.69	3764.82	-	8.73	ambiguous	-	-	(326) Challenge Chest
+29	13769	challenge	action	-	327	9339.55	282.98	2720.22	-	-	none	-	-	(327) Challenge
+30	13770	challenge	item	-	327	9387.63	298.84	2695.64	-	31.90	none	-	-	(327) Challenge Chest
+31	13771	challenge	action	-	328	9397.15	333.19	2551.68	-	-	none	-	-	(328) Challenge
+32	13772	challenge	item	-	328	9395.80	333.20	2548.28	106864	6.04	sure	-	-	(328) Challenge Chest
+33	13773	challenge	action	-	329	9376.25	549.61	2010.94	-	-	none	-	-	(329) Challenge
+34	13774	challenge	item	-	329	9388.80	534.41	2010.74	-	-	none	-	-	(329) Challenge Chest

@@ -1,0 +1,37 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Dragonspine Split Ver / 4. Challenge; from pxtk08/Electro-Cat-App-Data Data/Full Dragonspine Split Ver.zip (zip sha256 d84eb797f9dc150ca444f901ae71930b2098042760ed75a3031faee0bd4ef140); format: README.md
+0	426	challenge	action	-	121	1309.07	362.78	-891.00	-	-	none	-	-	(121) Challenge
+1	427	challenge	item	-	121	1311.50	362.17	-894.21	-	9.32	ambiguous	-	-	(121) Challenge Chest
+2	428	challenge	action	-	122	1519.73	266.47	-797.50	-	-	none	-	-	(122) Challenge
+3	429	challenge	item	-	122	1517.45	266.51	-796.15	-	33.77	none	-	-	(122) Challenge Chest
+4	430	challenge	action	-	123	1304.18	348.23	-744.22	-	-	none	-	-	(123) Challenge
+5	431	challenge	item	-	123	1367.86	316.43	-802.07	-	-	none	-	-	(123) Challenge Chest
+6	432	challenge	action	-	124	1364.01	332.73	-825.10	-	-	none	-	-	(124) Challenge
+7	433	challenge	action	boom	124	1327.97	336.86	-805.76	-	-	none	-	-	(124) Booom
+8	434	challenge	action	boom	124	1338.60	344.30	-779.95	-	-	none	-	-	(124) Booom
+9	435	challenge	action	boom	124	1318.60	363.44	-807.16	-	-	none	-	-	(124) Booom
+10	436	challenge	item	-	124	1366.88	332.98	-826.10	-	35.00	none	-	-	(124) Challenge Chest
+11	437	challenge	action	-	125	1435.03	268.42	-617.92	-	-	none	-	-	(125) Challenge
+12	438	challenge	item	-	125	1402.87	266.57	-575.13	-	-	none	-	-	(125) Challenge Chest
+13	439	challenge	action	-	126	1342.21	309.61	-417.60	-	-	none	-	-	(126) Challenge
+14	440	challenge	item	-	126	1291.00	282.89	-434.04	-	-	none	-	-	(126) Challenge Chest
+15	441	challenge	action	-	127	1051.21	341.68	-497.47	-	-	none	-	-	(127) Challenge
+16	442	challenge	item	-	127	1049.37	342.07	-497.77	-	-	none	-	-	(127) Challenge Chest
+17	443	challenge	action	-	128,129,130	1085.80	285.87	-438.91	-	-	none	-	-	(128,129,130) Challenge
+18	444	challenge	item	-	128	1072.12	285.87	-441.52	-	32.47	none	-	-	(128) Challenge Chest
+19	445	challenge	item	-	129	1074.09	285.87	-439.04	-	32.94	none	-	-	(129) Challenge Chest
+20	446	challenge	item	-	130	1072.27	285.87	-436.58	-	30.22	none	-	-	(130) Challenge Chest
+21	447	challenge	action	-	131	988.28	366.51	-941.35	-	-	none	-	-	(131) Challenge
+22	448	challenge	item	-	131	990.03	366.61	-940.20	-	22.64	none	-	-	(131) Challenge Chest
+23	449	challenge	action	-	132	828.25	332.94	-770.24	-	-	none	-	-	(132) Challenge
+24	450	challenge	item	-	132	718.96	214.56	-830.89	-	-	none	-	-	(132) Challenge Chest
+25	451	challenge	action	-	133	877.95	199.36	-1257.45	-	-	none	-	-	(133) Challenge
+26	452	challenge	item	-	133	866.31	200.82	-1252.36	-	-	none	-	-	(133) Challenge Chest
+27	453	challenge	action	-	134	1002.28	448.15	-1036.18	-	-	none	-	-	(134) Challenge
+28	454	challenge	item	-	134	915.44	389.79	-1027.70	-	-	none	-	-	(134) Challenge Chest
+29	455	challenge	action	-	135	543.41	203.18	-1185.47	-	-	none	-	-	(135) Challenge
+30	456	challenge	item	-	135	595.60	230.18	-1149.53	-	25.95	none	-	-	(135) Challenge Chest
+31	457	challenge	action	-	136	648.86	200.66	-947.50	-	-	none	-	-	(136) Challenge
+32	458	challenge	item	-	136	661.01	217.70	-876.12	-	11.94	ambiguous	-	-	(136) Challenge Chest
+33	459	challenge	action	-	137	1124.38	273.58	-1126.61	-	-	none	-	-	(137) Challenge
+34	460	challenge	item	-	137	1183.22	200.08	-1222.11	-	23.84	none	-	-	(137) Challenge Chest

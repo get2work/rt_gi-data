@@ -1,0 +1,153 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Sumeru Split Ver / 7. Chests (Desert); from pxtk08/Electro-Cat-App-Data Data/Full Sumeru Split Ver.zip (zip sha256 ae555096e297811cc2621b7ab224e2dfe910e70b5f4c05ca765e0be203335c02); format: README.md
+0	17959	chest	item	other	1	-1981.21	283.54	3992.49	-	7.65	ambiguous	-	-	(1) Hit Here With Anemo - Chest
+1	17960	chest	item	-	2	-2007.32	310.50	4157.60	36736	8.35	sure	-	-	(2) Chest
+2	17961	chest	item	-	3	-2058.10	277.84	4234.35	36737	8.93	sure	-	-	(3) Chest
+3	17962	chest	item	other	4	-2070.97	189.66	4342.09	-	7.98	ambiguous	-	-	(4) Hit Here With Pyro - Chest
+4	17963	chest	action	-	5	-1680.17	280.17	3973.19	-	-	none	-	-	(5) Dendrogranum
+5	17964	chest	action	-	5	-1659.17	284.18	3965.00	-	-	none	-	-	(5) Hit Here
+6	17965	chest	item	-	5	-1659.10	284.73	3961.85	-	-	none	-	-	(5) Chest
+7	17966	chest	item	other	6	-2358.14	290.75	4223.52	36971	6.13	sure	-	-	(6) Hit Here With Pyro - Chest
+8	17967	chest	item	-	7	-3020.92	114.84	4467.14	-	-	none	-	-	(7) Chest
+9	17968	chest	item	other	8	-2745.17	191.19	4565.30	39531	8.70	sure	-	-	(8) Hit Here With Pyro - Chest
+10	17969	chest	item	-	9	-2826.93	309.10	4160.08	36753	3.53	sure	-	-	(9) Chest
+11	17970	chest	item	-	10	-3284.86	272.53	4592.70	36796	3.44	sure	-	-	(10) Chest
+12	17971	chest	action	-	11	-2101.15	21.55	4503.31	-	-	none	-	-	(11) Stand Here & Kill The Enemies
+13	17972	chest	item	other	11	-2100.60	21.47	4504.44	36968	8.81	sure	-	-	(11) Dig Up - Chest
+14	17973	chest	item	other	12	-2205.67	61.10	4264.46	-	6.03	ambiguous	-	-	(12) Hit Here With Anemo - Chest
+15	17974	chest	item	other	13	-2202.71	71.17	4290.47	-	6.36	ambiguous	-	-	(13) Hit Here With Anemo - Chest
+16	17975	chest	item	-	14	-2376.26	44.72	4241.62	-	30.58	none	-	-	(14) Chest
+17	17976	chest	item	-	15	-2293.64	59.19	4468.59	-	6.06	ambiguous	-	-	(15) Chest
+18	17977	chest	item	-	16	-2306.22	59.30	4464.57	-	7.26	ambiguous	-	-	(16) Chest
+19	17978	chest	item	-	17	-2256.64	63.42	4493.85	-	5.42	ambiguous	-	-	(17) Chest
+20	17979	chest	item	-	18	-2280.64	119.11	4911.95	36789	9.86	sure	-	-	(18) Chest
+21	17980	chest	action	-	19	-2333.56	119.04	5046.02	-	-	none	-	-	(19) Interact
+22	17981	chest	item	-	19	-2304.61	119.02	5060.02	-	15.14	none	-	-	(19) Chest
+23	17982	chest	item	other	20	-2779.45	165.79	5042.13	-	11.80	none	-	-	(20) Hit Here With Anemo - Dig Up - Chest
+24	17983	chest	item	-	21	-2090.88	203.09	5895.94	36731	3.21	sure	-	-	(21) Chest
+25	16261	chest	item	-	22Q	-2040.64	160.43	5550.77	-	11.48	none	-	-	(22Q) Chest
+26	16288	chest	item	-	23Q	-1903.98	123.42	5378.56	-	-	none	-	-	(23Q) Chest
+27	17984	chest	item	-	24	-1869.52	132.66	5126.03	-	-	none	-	-	(24) Chest
+28	17985	chest	action	-	25	-2379.90	7.52	5333.37	-	-	none	-	-	(25) Interact
+29	17986	chest	action	-	25	-2379.35	35.61	5302.79	-	-	none	-	-	(25) Interact
+30	17987	chest	item	-	25	-2380.25	21.60	5321.55	-	-	none	-	-	(25) Chest
+31	17988	chest	item	-	26	-2554.03	-18.40	5465.79	-	5.63	ambiguous	-	-	(26) Chest
+32	15586	chest	item	-	27Q	-2239.24	-12.72	5568.45	-	15.33	none	-	-	(27Q) Chest
+33	17989	chest	item	-	28	-1640.31	237.65	4372.23	-	10.14	none	-	-	(28) Chest
+34	17990	chest	item	-	29	-1700.51	224.43	4544.23	-	10.86	none	-	-	(29) Chest
+35	17991	chest	item	-	30	-1438.88	13.43	4725.72	-	16.90	none	-	-	(30) Chest
+36	17992	chest	item	-	31	-1418.92	14.70	4752.62	-	5.69	ambiguous	-	-	(31) Chest
+37	17993	chest	item	-	32	-1539.51	64.89	4392.12	39278	5.99	sure	-	-	(32) Chest
+38	17994	chest	item	-	33	-2282.91	-75.13	5878.91	-	10.71	none	-	-	(33) Chest
+39	16386	chest	item	-	34Q	-1972.18	282.93	3994.88	-	7.41	ambiguous	-	-	(34Q) Chest
+40	16387	chest	item	-	35Q	-2493.37	191.12	4519.37	-	21.44	none	-	-	(35Q) Chest
+41	16388	chest	item	-	36Q	-2235.83	161.99	4703.16	-	12.23	none	-	-	(36Q) Chest
+42	16396	chest	item	-	37Q	-1837.41	213.55	4626.65	-	-	none	-	-	(37Q) Chest
+43	15633	chest	item	-	38Q	-1461.51	1.54	4737.80	-	10.46	none	-	-	(38Q) Chest
+44	15637	chest	item	-	39Q	-1428.24	1.57	4754.16	-	4.28	ambiguous	-	-	(39Q) Chest
+45	16252	chest	item	-	40Q	-2349.42	462.23	5538.06	-	11.75	none	-	-	(40Q) Chest
+46	16274	chest	item	-	41Q	-2503.97	136.84	5116.31	36841	7.53	sure	-	-	(41Q) Chest
+47	16268	chest	item	-	42Q	-2602.68	177.91	5434.49	36837	9.23	sure	-	-	(42Q) Chest
+48	16256	chest	item	-	43Q	-2123.52	145.30	5173.03	-	37.23	none	-	-	(43Q) Chest
+49	16265	chest	item	-	44Q	-2011.28	160.41	5590.87	-	7.40	ambiguous	-	-	(44Q) Chest
+50	16283	chest	item	-	45Q	-3182.29	260.94	4763.80	-	8.52	ambiguous	-	-	(45Q) Chest
+51	16290	chest	item	-	46Q	-1905.75	149.14	5310.99	-	9.39	ambiguous	-	-	(46Q) Chest
+52	17995	chest	action	-	47	-1444.39	52.31	5054.04	-	-	none	-	-	(47) Stand Here
+53	17996	chest	action	-	47	-1447.48	52.26	5042.16	-	-	none	-	-	(47) Use Liloupar
+54	17997	chest	item	-	47	-1452.02	52.30	5040.52	-	20.29	none	-	-	(47) Chest
+55	16020	chest	item	-	48Q	-834.96	-64.38	5057.78	-	-	none	-	-	(48Q) Chest
+56	16034	chest	item	-	49Q	-758.38	-87.80	4880.49	-	6.15	ambiguous	-	-	(49Q) Chest
+57	17998	chest	action	-	50	-1005.25	129.45	5061.60	-	-	none	-	-	(50) Stand Here
+58	17999	chest	action	-	50	-991.76	129.39	5061.40	-	-	none	-	-	(50) Use Liloupar
+59	18000	chest	item	-	50	-988.55	129.30	5057.21	-	2.80	ambiguous	-	-	(50) Chest
+60	18001	chest	action	-	51	-411.11	181.87	4819.35	-	-	none	-	-	(51) Stand Here
+61	18002	chest	action	-	51	-409.82	182.79	4828.68	-	-	none	-	-	(51) Use Liloupar
+62	18003	chest	item	-	51	-410.22	183.83	4837.84	42021	5.37	sure	-	-	(51) Chest
+63	18004	chest	item	-	52	-822.73	38.95	4708.37	-	3.00	ambiguous	-	-	(52) Chest
+64	18005	chest	item	other	53	-740.50	-234.77	6010.97	-	4.31	ambiguous	-	-	(53) Hit Here With Anemo - Chest
+65	16144	chest	item	-	54Q	-716.58	-229.38	5810.28	-	-	none	-	-	(54Q) Chest
+66	18006	chest	item	-	55	-762.70	-50.84	4414.16	-	1.52	ambiguous	-	-	(55) Chest
+67	18007	chest	action	-	56	-770.43	-123.43	4428.37	-	-	none	-	-	(56) Activate The Monument
+68	18008	chest	item	-	56	-769.91	-54.28	4448.54	-	4.26	ambiguous	-	-	(56) Chest
+69	18009	chest	item	-	57	-716.36	-12.46	4473.09	-	4.79	ambiguous	-	-	(57) Chest
+70	18010	chest	action	-	58	-302.97	-25.21	4777.84	-	-	none	-	-	(58) Interact
+71	18011	chest	action	-	58	-315.99	-45.86	4785.70	-	-	none	-	-	(58) Hit Here With Pyro
+72	18012	chest	item	-	58	-318.39	-49.15	4788.43	-	4.79	ambiguous	-	-	(58) Chest
+73	18013	chest	action	-	59	-532.80	226.08	5078.65	-	-	none	-	-	(59) Stand Here
+74	18014	chest	action	-	59	-538.02	226.24	5090.21	-	-	none	-	-	(59) Use Liloupar
+75	18015	chest	item	-	59	-535.05	226.18	5095.49	42019	4.38	sure	-	-	(59) Chest
+76	18016	chest	action	-	60	-360.59	221.01	5159.08	-	-	none	-	-	(60) Stand Here
+77	18017	chest	action	-	60	-367.36	220.71	5165.61	-	-	none	-	-	(60) Use Liloupar
+78	18018	chest	item	-	60	-367.31	220.71	5171.73	42041	5.93	sure	-	-	(60) Chest
+79	18019	chest	item	-	61	-390.78	131.58	5497.49	-	3.90	ambiguous	-	-	(61) Chest
+80	16116	chest	item	-	62Q	-336.17	-32.63	5562.67	-	-	none	-	-	(62Q) Chest
+81	16084	chest	item	-	63Q	-462.42	-9.54	5226.66	-	11.20	none	-	-	(63Q) Chest
+82	18020	chest	item	-	64	-456.67	-24.26	5228.13	-	5.99	ambiguous	-	-	(64) Chest
+83	18021	chest	item	-	65	-1706.38	6.73	5675.38	-	20.91	none	-	-	(65) Chest
+84	15953	chest	item	-	66Q	-1651.56	23.32	5807.11	-	-	none	-	-	(66Q) Chest
+85	15926	chest	item	-	67Q	-1733.35	23.34	5583.31	-	27.69	none	-	-	(67Q) Chest
+86	16430	chest	item	-	68Q,69Q,70Q	-1553.90	13.99	5086.45	-	4.52	ambiguous	-	-	(68Q,69Q,70Q) 3 Chests
+87	16431	chest	item	-	71Q	-1555.18	14.65	5082.07	-	7.31	ambiguous	-	-	(71Q) Chest
+88	18022	chest	item	-	72	-1409.59	-28.43	5636.53	-	9.10	ambiguous	-	-	(72) Chest
+89	18023	chest	item	-	73	-1407.14	-28.34	5606.95	42054	4.03	sure	-	-	(73) Chest
+90	18024	chest	item	-	74	-1428.27	-28.50	5589.52	-	7.64	ambiguous	-	-	(74) Chest
+91	18025	chest	item	-	75	-1437.83	-28.49	5574.34	42052	3.05	sure	-	-	(75) Chest
+92	18026	chest	item	-	76	-1454.89	-28.50	5620.22	-	3.92	ambiguous	-	-	(76) Chest
+93	18027	chest	item	-	77	-1446.42	-28.33	5629.83	-	8.03	ambiguous	-	-	(77) Chest
+94	16432	chest	item	-	78	-1423.69	-28.49	5628.81	-	5.77	ambiguous	-	-	(78) Chest
+95	16433	chest	item	-	79Q	-1108.18	-66.27	5689.70	-	4.54	ambiguous	-	-	(79Q) Chest
+96	16434	chest	item	-	80Q	-680.45	-122.84	4461.40	-	8.63	ambiguous	-	-	(80Q) Chest
+97	16330	chest	item	-	81Q	-1111.52	-67.92	5690.20	-	7.25	ambiguous	-	-	(81Q) Chest
+98	16041	chest	item	-	82Q	-999.99	-153.25	4999.31	-	2.35	ambiguous	-	-	(82Q) Chest
+99	16329	chest	item	-	83Q	-423.08	-35.40	5560.79	-	8.22	ambiguous	-	-	(83Q) Chest
+100	16331	chest	item	-	84Q	-718.70	-214.34	5858.79	-	7.32	ambiguous	-	-	(84Q) Chest
+101	16324	chest	item	-	85Q	-1132.15	30.25	4476.78	-	10.57	none	-	-	(85Q) Chest
+102	18028	chest	action	-	86	652.23	332.64	6147.24	-	-	none	-	-	(86) Rock Pile
+103	18029	chest	item	-	86	654.61	330.52	6148.10	-	13.50	none	-	-	(86) Chest
+104	18030	chest	item	-	87	506.69	352.51	6200.19	-	5.36	ambiguous	-	-	(87) Chest
+105	18031	chest	item	other	88	489.97	342.40	5971.85	46926	9.37	sure	-	-	(88) Dig Up - Chest
+106	18032	chest	item	-	89	329.30	269.72	6437.54	-	1.55	ambiguous	-	-	(89) Chest
+107	18033	chest	item	-	90	506.97	334.52	6196.86	-	7.32	ambiguous	-	-	(90) Chest
+108	18034	chest	item	-	91	620.12	389.70	6579.28	-	5.55	ambiguous	-	-	(91) Chest
+109	18035	chest	item	-	92	566.82	215.45	6769.57	-	1.86	ambiguous	-	-	(92) Chest
+110	18036	chest	item	-	93	496.07	137.86	6647.26	-	1.38	ambiguous	-	-	(93) Chest
+111	18037	chest	item	-	94	430.71	329.86	6218.63	46938	2.98	sure	-	-	(94) Chest
+112	18038	chest	item	-	95	541.37	120.95	6314.05	-	5.55	ambiguous	-	-	(95) Chest
+113	18039	chest	item	-	96	558.55	146.44	6258.05	-	5.72	ambiguous	-	-	(96) Chest
+114	18040	chest	item	-	97	587.43	120.53	6317.88	-	9.67	ambiguous	-	-	(97) Chest
+115	18041	chest	item	-	98	574.14	110.12	6322.50	-	1.21	ambiguous	-	-	(98) Chest
+116	18042	chest	item	-	99	591.59	130.99	6357.38	-	7.36	ambiguous	-	-	(99) Chest
+117	15843	combat_chest	item	-	100Q	379.12	118.31	6283.67	-	5.73	ambiguous	-	-	(100Q) Chest
+118	18043	chest	item	-	101	388.03	150.48	6282.23	-	4.00	ambiguous	-	-	(101) Chest
+119	18044	chest	item	-	102	481.07	-9.35	6116.49	-	12.58	none	-	-	(102) Chest
+120	18045	chest	item	-	103	420.65	60.30	6015.50	-	1.90	ambiguous	-	-	(103) Chest
+121	18046	chest	item	other	104	301.00	283.55	6766.13	46930	3.58	sure	-	-	(104) Hit Here With Pyro - Chest
+122	18047	chest	item	other	105	586.19	318.52	6818.73	46931	2.98	sure	-	-	(105) Hit Here With Pyro - Chest
+123	18048	chest	item	other	106	700.28	294.25	6660.88	-	-	none	-	-	(106) Hit Here With Anemo - Chest
+124	18049	chest	item	-	107	880.71	209.86	6723.64	46967	0.61	sure	-	-	(107) Chest
+125	18050	chest	item	other	108	908.61	201.21	6633.59	-	-	none	-	-	(108) Hit Here With Anemo - Chest
+126	18051	chest	item	other	109	1102.57	201.31	6540.45	46927	1.25	sure	-	-	(109) Dig Up - Chest
+127	18052	chest	item	-	110	1075.98	139.49	6373.90	-	-	none	-	-	(110) Chest
+128	18053	chest	item	-	111	965.99	136.82	6414.08	-	4.70	ambiguous	-	-	(111) Chest
+129	18054	chest	item	-	112	916.64	114.81	6500.21	-	3.89	ambiguous	-	-	(112) Chest
+130	15795	chest	item	-	113Q	914.21	99.73	6474.34	-	5.24	ambiguous	-	-	(113Q) Chest
+131	18055	chest	item	-	114	1142.24	92.04	6505.53	-	8.94	ambiguous	-	-	(114) Chest
+132	18056	chest	item	-	115	1217.66	103.36	6573.18	-	1.30	ambiguous	-	-	(115) Chest
+133	18057	chest	item	-	116	1129.35	202.19	6817.31	46968	3.56	sure	-	-	(116) Chest
+134	18058	chest	item	other	117	827.33	314.32	6124.88	-	-	none	-	-	(117) Hit Here With Anemo - Chest
+135	18059	chest	item	-	118	876.41	186.21	6023.10	-	8.69	ambiguous	-	-	(118) Chest
+136	18060	chest	action	-	119	1031.27	507.37	5819.72	-	-	none	-	-	(119) Rock Pile
+137	18061	chest	item	-	119	1035.79	508.54	5815.87	-	-	none	-	-	(119) Chest
+138	18062	chest	item	other	120	765.97	318.80	5788.79	-	-	none	-	-	(120) Hit Here With Anemo - Chest
+139	18063	chest	item	other	121	799.88	318.40	5667.88	-	-	none	-	-	(121) Hit Here With Anemo - Chest
+140	18064	chest	item	-	122	564.36	316.91	5861.26	46994	4.78	sure	-	-	(122) Chest
+141	18065	chest	item	other	123	363.71	309.48	5751.62	-	-	none	-	-	(123) Hit Here With Dendro - Chest
+142	18066	chest	item	-	124	407.41	343.69	5662.00	46991	5.33	sure	-	-	(124) Chest
+143	18067	chest	item	other	125	366.71	312.30	5625.69	-	-	none	-	-	(125) Hit Here With Anemo - Chest
+144	18068	chest	action	-	126	466.64	351.32	5507.05	-	-	none	-	-	(126) Rock Pile
+145	18069	chest	item	-	126	467.06	351.32	5505.32	-	-	none	-	-	(126) Chest
+146	18070	chest	item	-	127	444.67	338.53	5584.40	46992	6.76	sure	-	-	(127) Chest
+147	18071	chest	item	other	128	731.43	311.11	5512.60	62470	8.91	sure	-	-	(128) Hit Here With Dendro - Chest
+148	18072	chest	item	other	129	560.46	251.88	5759.62	-	-	none	-	-	(129) Hit Here With Dendro - Chest
+149	18073	chest	item	-	130	580.42	278.06	5660.98	-	3.83	ambiguous	-	-	(130) Chest
+150	18074	chest	item	-	131	662.51	139.97	6678.75	-	1.79	ambiguous	-	-	(131) Chest

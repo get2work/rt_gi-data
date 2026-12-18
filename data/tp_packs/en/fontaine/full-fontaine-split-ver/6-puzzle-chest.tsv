@@ -1,0 +1,1544 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Fontaine Split Ver / 6. Puzzle Chest; from pxtk08/Electro-Cat-App-Data Data/Full Fontaine Split Ver.zip (zip sha256 6248f70bb71091811639765be9272b3ad0078becf906c502cc41f75e17a68342); format: README.md
+0	2050	puzzle_chest	action	-	453	2180.58	461.81	4577.20	-	-	none	-	-	(453) Stand Here & Kill Birds
+1	2051	puzzle_chest	action	-	453	2181.98	467.52	4569.08	-	-	none	-	-	(453) Stand Here & Kill Birds
+2	2052	puzzle_chest	action	-	453	2198.15	464.96	4571.91	-	-	none	-	-	(453) Stand Here & Kill Birds
+3	2053	puzzle_chest	action	-	453	2178.07	453.73	4533.37	-	-	none	-	-	(453) Stand Here & Kill Birds
+4	2054	puzzle_chest	action	-	453	2198.38	449.67	4533.75	-	-	none	-	-	(453) Stand Here & Kill Birds
+5	2055	puzzle_chest	item	-	453	2191.54	451.32	4545.59	-	23.35	none	-	-	(453) Puzzle Chest
+6	2056	puzzle_chest	action	-	454	2336.04	462.01	4351.43	-	-	none	-	-	(454) Pick Up
+7	2057	puzzle_chest	action	-	454	2326.10	460.64	4341.56	-	-	none	-	-	(454) Hit Here
+8	2058	puzzle_chest	action	-	454	2310.91	454.46	4343.14	-	-	none	-	-	(454) Stand Here & Kill The Enemies
+9	2059	puzzle_chest	action	-	454	2337.60	460.71	4314.28	-	-	none	-	-	(454) Pick Up
+10	2057	puzzle_chest	action	-	454	2326.10	460.64	4341.56	-	-	none	-	-	(454) Hit Here
+11	2058	puzzle_chest	action	-	454	2310.91	454.46	4343.14	-	-	none	-	-	(454) Stand Here & Kill The Enemies
+12	2060	puzzle_chest	action	-	454	2318.27	457.05	4331.38	-	-	none	-	-	(454) Pick Up
+13	2057	puzzle_chest	action	-	454	2326.10	460.64	4341.56	-	-	none	-	-	(454) Hit Here
+14	2061	puzzle_chest	item	-	454	2330.06	461.43	4337.86	-	-	none	-	-	(454) Puzzle Chest
+15	2062	puzzle_chest	action	-	455	2561.80	440.02	4377.12	-	-	none	-	-	(455) Pick Up
+16	2063	puzzle_chest	action	-	455	2563.75	439.17	4383.25	-	-	none	-	-	(455) Stand Here
+17	2064	puzzle_chest	action	-	455	2557.77	440.33	4376.31	-	-	none	-	-	(455) Move
+18	2065	puzzle_chest	action	-	455	2521.39	440.23	4408.77	-	-	none	-	-	(455) Pick Up
+19	2066	puzzle_chest	action	-	455	2533.30	439.40	4408.46	-	-	none	-	-	(455) Stand Here
+20	2067	puzzle_chest	action	-	455	2521.28	440.46	4403.55	-	-	none	-	-	(455) Move
+21	2068	puzzle_chest	item	-	455	2503.60	446.04	4377.80	50212	5.71	sure	-	-	(455) Puzzle Chest
+22	2069	puzzle_chest	action	-	456	2488.01	524.84	4129.90	-	-	none	-	-	(456) Pick Up
+23	2070	puzzle_chest	action	-	456	2472.93	527.95	4121.81	-	-	none	-	-	(456) Hit Here
+24	2071	puzzle_chest	action	-	456	2598.33	567.10	4121.63	-	-	none	-	-	(456) Pick Up
+25	2072	puzzle_chest	action	-	456	2528.94	567.07	4146.87	-	-	none	-	-	(456) Hit Here
+26	2073	puzzle_chest	action	-	456	2496.98	567.45	4155.40	-	-	none	-	-	(456) Pick Up
+27	2074	puzzle_chest	action	-	456	2431.43	567.51	4172.22	-	-	none	-	-	(456) Hit Here
+28	2075	puzzle_chest	item	-	456	2459.02	622.06	4069.01	-	-	none	-	-	(456) Puzzle Chest
+29	2076	puzzle_chest	action	-	457	2732.29	453.27	4250.61	-	-	none	-	-	(457) Pick Up
+30	2077	puzzle_chest	item	other	457	2748.78	457.32	4221.56	-	29.28	none	-	-	(457) Hit Here - Puzzle Chest
+31	2078	puzzle_chest	action	-	458	2796.96	455.36	4192.31	-	-	none	-	-	(458) Pick Up
+32	2079	puzzle_chest	action	-	458	2811.19	463.85	4126.02	-	-	none	-	-	(458) Hit Here
+33	2080	puzzle_chest	action	-	458	2734.65	453.41	4128.34	-	-	none	-	-	(458) Pick Up
+34	2081	puzzle_chest	action	-	458	2803.14	463.85	4120.08	-	-	none	-	-	(458) Hit Here
+35	2082	puzzle_chest	item	-	458	2807.37	462.88	4122.76	-	9.23	ambiguous	-	-	(458) Puzzle Chest
+36	2083	puzzle_chest	action	-	459	2849.85	454.15	4201.69	-	-	none	-	-	(459) Pick Up
+37	2084	puzzle_chest	item	-	459	2851.16	454.37	4199.69	-	-	none	-	-	(459) Puzzle Chest
+38	2085	puzzle_chest	action	-	460	2439.75	478.32	4756.79	-	-	none	-	-	(460) Pick Up
+39	2086	puzzle_chest	item	other	460	2434.58	464.70	4759.44	-	38.82	none	-	-	(460) Hit Here - Puzzle Chest
+40	2087	puzzle_chest	action	-	461	2284.15	502.42	4758.66	-	-	none	-	-	(461) Break This x3
+41	2088	puzzle_chest	action	other	461	2282.47	502.69	4762.23	-	-	none	-	-	(461) Get Special Skill - Hit Here
+42	2089	puzzle_chest	item	-	461	2283.06	502.93	4763.02	-	10.73	ambiguous	-	-	(461) Puzzle Chest
+43	2090	puzzle_chest	action	-	462	2313.73	513.03	4706.12	-	-	none	-	-	(462) Pick Up
+44	2091	puzzle_chest	action	-	462	2306.62	516.27	4705.43	-	-	none	-	-	(462) Hit Here
+45	2092	puzzle_chest	item	-	462	2136.59	696.34	4747.60	-	18.89	none	-	-	(462) Puzzle Chest
+46	2093	puzzle_chest	action	-	463	2254.19	439.25	5000.64	-	-	none	-	-	(463) Pick Up
+47	2094	puzzle_chest	action	-	463	2248.83	448.33	4987.67	-	-	none	-	-	(463) Hit Here
+48	2095	puzzle_chest	action	-	463	2245.38	440.21	5002.55	-	-	none	-	-	(463) Stand Here & Kill The Enemies
+49	2096	puzzle_chest	action	-	463	2245.10	439.89	4994.50	-	-	none	-	-	(463) Pick Up
+50	2097	puzzle_chest	action	-	463	2253.80	448.33	4987.66	-	-	none	-	-	(463) Hit Here
+51	2095	puzzle_chest	action	-	463	2245.38	440.21	5002.55	-	-	none	-	-	(463) Stand Here & Kill The Enemies
+52	2098	puzzle_chest	action	-	463	2253.35	440.57	4991.75	-	-	none	-	-	(463) Pick Up
+53	2094	puzzle_chest	action	-	463	2248.83	448.33	4987.67	-	-	none	-	-	(463) Hit Here
+54	2099	puzzle_chest	item	-	463	2254.49	439.71	4989.26	-	-	none	-	-	(463) Puzzle Chest
+55	2100	puzzle_chest	action	-	464	2307.52	544.58	4850.33	-	-	none	-	-	(464) Pick Up
+56	2101	puzzle_chest	action	-	464	2306.83	539.08	4840.31	-	-	none	-	-	(464) Hit Here
+57	2102	puzzle_chest	action	-	464	2310.24	540.76	4840.44	-	-	none	-	-	(464) Pick Up
+58	2103	puzzle_chest	action	-	464	2301.10	538.35	4856.76	-	-	none	-	-	(464) Hit Here
+59	2104	puzzle_chest	item	-	464	2301.42	537.68	4851.06	-	21.72	none	-	-	(464) Puzzle Chest
+60	2105	puzzle_chest	action	-	465	2479.06	447.85	4676.38	-	-	none	-	-	(465) Move
+61	2106	puzzle_chest	action	-	465	2521.74	451.92	4697.96	-	-	none	-	-	(465) Pick Up
+62	2107	puzzle_chest	action	other	465	2531.04	448.82	4706.74	-	-	none	-	-	(465) Hit Here - Move
+63	2108	puzzle_chest	action	-	465	2483.39	451.60	4736.79	-	-	none	-	-	(465) Hit Here With Pyro
+64	2109	puzzle_chest	action	-	465	2480.88	451.41	4735.39	-	-	none	-	-	(465) Move
+65	2110	puzzle_chest	action	-	465	2498.80	451.05	4714.62	-	-	none	-	-	(465) Pick Up
+66	2111	puzzle_chest	action	-	465	2497.19	447.12	4712.80	-	-	none	-	-	(465) Stand Here
+67	2112	puzzle_chest	action	other	465	2497.36	448.09	4716.51	-	-	none	-	-	(465) Stand Here - Puzzle Chest - Enter
+68	2113	puzzle_chest	action	boom	466	2471.87	382.78	4695.87	-	-	none	-	-	(466) Boooom!! - Pick Up x3
+69	2114	puzzle_chest	action	-	466	2459.69	381.29	4680.12	-	-	none	-	-	(466) Interact
+70	2115	puzzle_chest	action	other	466	2465.26	373.21	4608.31	-	-	none	-	-	(466) Break This - Pick Up
+71	2116	puzzle_chest	action	-	466	2475.14	367.76	4588.46	-	-	none	-	-	(466) Stand Here
+72	2117	puzzle_chest	action	-	466	2472.63	370.08	4604.46	-	-	none	-	-	(466) Interact
+73	2118	puzzle_chest	action	other	466	2494.52	370.51	4648.83	-	-	none	-	-	(466) Break This - Pick Up
+74	2119	puzzle_chest	action	-	466	2494.37	369.21	4636.38	-	-	none	-	-	(466) Stand Here
+75	2120	puzzle_chest	action	-	466	2498.54	370.29	4627.49	-	-	none	-	-	(466) Interact
+76	2121	puzzle_chest	action	-	466	2474.50	372.97	4633.89	-	-	none	-	-	(466) Activate The Monument
+77	2122	puzzle_chest	item	-	466	2511.68	376.43	4690.03	-	6.77	ambiguous	-	-	(466) Puzzle Chest
+78	2123	puzzle_chest	item	-	467	2507.14	442.12	4722.07	-	11.83	ambiguous	-	-	(467) Puzzle Chest
+79	2124	puzzle_chest	item	-	468	2489.53	443.69	4718.90	-	6.09	ambiguous	-	-	(468) Puzzle Chest
+80	2125	puzzle_chest	action	-	469	2640.43	452.91	4666.92	-	-	none	-	-	(469) Pick Up
+81	2126	puzzle_chest	action	-	469	2635.98	456.04	4671.51	-	-	none	-	-	(469) Hit Here
+82	2127	puzzle_chest	item	-	469	2837.72	442.08	4356.23	-	14.01	ambiguous	-	-	(469) Puzzle Chest
+83	2128	puzzle_chest	action	-	470	2750.90	442.37	4634.60	-	-	none	-	-	(470) Pick Up
+84	2129	puzzle_chest	action	-	470	2747.84	449.48	4620.20	-	-	none	-	-	(470) Hit Here
+85	2130	puzzle_chest	action	-	470	2761.91	441.84	4633.36	-	-	none	-	-	(470) Stand Here & Kill The Enemies
+86	2131	puzzle_chest	action	-	470	2752.35	441.40	4626.91	-	-	none	-	-	(470) Pick Up
+87	2132	puzzle_chest	action	-	470	2751.34	449.30	4620.62	-	-	none	-	-	(470) Hit Here
+88	2130	puzzle_chest	action	-	470	2761.91	441.84	4633.36	-	-	none	-	-	(470) Stand Here & Kill The Enemies
+89	2133	puzzle_chest	action	-	470	2738.58	440.97	4629.76	-	-	none	-	-	(470) Pick Up
+90	2129	puzzle_chest	action	-	470	2747.84	449.48	4620.20	-	-	none	-	-	(470) Hit Here
+91	2134	puzzle_chest	item	-	470	2748.95	441.14	4629.92	-	-	none	-	-	(470) Puzzle Chest
+92	2135	puzzle_chest	action	-	471	2961.72	509.64	4911.51	-	-	none	-	-	(471) Pick Up
+93	2136	puzzle_chest	action	-	471	2972.78	503.97	4918.48	-	-	none	-	-	(471) Pick Up
+94	2137	puzzle_chest	action	-	471	2989.33	496.12	4927.04	-	-	none	-	-	(471) Pick Up
+95	2138	puzzle_chest	action	-	471	2985.62	497.70	4924.63	-	-	none	-	-	(471) Stand Here
+96	2139	puzzle_chest	item	-	471	2962.52	509.45	4913.24	-	21.15	none	-	-	(471) Puzzle Chest
+97	2140	puzzle_chest	action	-	472	2957.52	529.62	4982.66	-	-	none	-	-	(472) Pick Up
+98	2141	puzzle_chest	action	-	472	2955.41	526.78	4969.50	-	-	none	-	-	(472) Hit Here
+99	2142	puzzle_chest	action	-	472	2961.04	534.96	4983.40	-	-	none	-	-	(472) Pick Up
+100	2143	puzzle_chest	action	-	472	2967.48	526.15	4964.41	-	-	none	-	-	(472) Hit Here
+101	2144	puzzle_chest	item	-	472	2961.70	526.54	4961.98	-	-	none	-	-	(472) Puzzle Chest
+102	2145	puzzle_chest	action	-	473	2751.32	678.16	4955.36	-	-	none	-	-	(473) Pick Up
+103	2146	puzzle_chest	action	-	473	2753.36	678.16	4950.57	-	-	none	-	-	(473) Hit Here
+104	2147	puzzle_chest	item	-	473	2751.68	698.16	4954.54	-	6.92	ambiguous	-	-	(473) Puzzle Chest
+105	2148	puzzle_chest	action	-	474	2760.26	606.31	4953.71	-	-	none	-	-	(474) Activate The Monument
+106	2149	puzzle_chest	action	-	474	2751.14	604.79	4943.62	-	-	none	-	-	(474) Pick Up
+107	2150	puzzle_chest	action	-	474	2737.09	604.79	4939.44	-	-	none	-	-	(474) Pick Up
+108	2151	puzzle_chest	action	-	474	2732.95	604.79	4953.69	-	-	none	-	-	(474) Pick Up
+109	2152	puzzle_chest	action	-	474	2743.32	604.79	4949.02	-	-	none	-	-	(474) Stand Here
+110	2153	puzzle_chest	item	-	474	2741.20	604.79	4948.34	-	18.99	none	-	-	(474) Puzzle Chest
+111	2154	puzzle_chest	action	-	475	2920.41	470.95	4720.88	-	-	none	-	-	(475) Pick Up
+112	2155	puzzle_chest	action	-	475	2917.49	473.73	4713.53	-	-	none	-	-	(475) Hit Here
+113	2156	puzzle_chest	item	-	475	2752.07	678.20	4953.46	-	7.47	ambiguous	-	-	(475) Puzzle Chest
+114	2157	puzzle_chest	action	-	476	2758.52	515.69	5077.44	-	-	none	-	-	(476) Pick Up
+115	2158	puzzle_chest	action	other	476	2782.11	521.48	5059.43	-	-	none	-	-	(476) Hit Here - Pick Up
+116	2159	puzzle_chest	action	other	476	2767.67	521.66	5041.27	-	-	none	-	-	(476) Hit Here - Pick Up
+117	2160	puzzle_chest	action	-	476	2734.59	514.58	5064.93	-	-	none	-	-	(476) Hit Here
+118	2161	puzzle_chest	item	-	476	2758.64	514.74	5076.81	-	39.78	none	-	-	(476) Puzzle Chest
+119	2162	puzzle_chest	action	-	477	2812.22	515.76	5145.74	-	-	none	-	-	(477) Pick Up
+120	2163	puzzle_chest	action	-	477	2803.63	510.15	5132.23	-	-	none	-	-	(477) Hit Here
+121	2164	puzzle_chest	action	-	477	2797.71	510.40	5141.02	-	-	none	-	-	(477) Pick Up
+122	2165	puzzle_chest	action	-	477	2793.96	508.20	5137.97	-	-	none	-	-	(477) Hit Here
+123	2166	puzzle_chest	item	-	477	2798.63	508.98	5138.07	-	-	none	-	-	(477) Puzzle Chest
+124	2167	puzzle_chest	action	-	478	2952.41	542.62	5157.38	-	-	none	-	-	(478) Pick Up
+125	2168	puzzle_chest	action	-	478	2946.24	545.73	5154.61	-	-	none	-	-	(478) Hit Here
+126	2169	puzzle_chest	action	-	478	2888.40	563.49	5149.46	-	-	none	-	-	(478) Pick Up
+127	2170	puzzle_chest	action	-	478	2885.16	560.71	5163.31	-	-	none	-	-	(478) Hit Here
+128	2171	puzzle_chest	item	-	478	2758.01	561.51	5151.90	-	-	none	-	-	(478) Puzzle Chest
+129	2172	puzzle_chest	action	-	479	3136.59	525.27	4995.66	-	-	none	-	-	(479) Pick Up x3
+130	2173	puzzle_chest	action	-	479	3110.11	497.35	5027.30	-	-	none	-	-	(479) Stand Here
+131	2174	puzzle_chest	item	-	479	3110.34	497.80	5026.51	53338	12.24	sure	-	-	(479) Puzzle Chest
+132	2175	puzzle_chest	action	-	480	3137.72	538.29	4982.04	-	-	none	-	-	(480) Stand Here
+133	2176	puzzle_chest	action	-	480	3036.90	561.58	5164.84	-	-	none	-	-	(480) Stand Here
+134	2177	puzzle_chest	action	-	480	2955.82	575.16	5116.68	-	-	none	-	-	(480) Stand Here
+135	2178	puzzle_chest	action	-	480	3057.59	604.33	5081.57	-	-	none	-	-	(480) Stand Here
+136	2179	puzzle_chest	item	-	480	3063.15	608.34	5076.72	-	-	none	-	-	(480) Puzzle Chest
+137	2180	puzzle_chest	action	-	481	3055.62	424.67	4762.66	-	-	none	-	-	(481) Get Special Skill
+138	2181	puzzle_chest	action	-	481	3075.62	423.25	4746.04	-	-	none	-	-	(481) Hit Here
+139	2182	mora	item	-	481	3074.15	422.95	4744.51	-	10.80	none	-	-	(481) Mora Box
+140	2183	puzzle_chest	action	-	481	3044.71	424.08	4739.86	-	-	none	-	-	(481) Hit Here
+141	2184	puzzle_chest	action	-	481	3054.80	426.50	4764.88	-	-	none	-	-	(481) Use Skill
+142	2185	puzzle_chest	item	-	481	3053.75	419.45	4731.47	-	6.88	ambiguous	-	-	(481) Puzzle Chest
+143	2186	puzzle_chest	action	other	482	3052.96	420.96	4702.95	-	-	none	-	-	(482) Turn Off Invincible & Kill Aura - Use Skill To Destroy This
+144	2187	puzzle_chest	item	-	482	3065.28	416.09	4709.61	-	23.44	none	-	-	(482) Puzzle Chest
+145	2188	puzzle_chest	action	-	483	2688.33	417.77	4567.02	-	-	none	-	-	(483) Pick Up
+146	2189	puzzle_chest	action	-	483	2719.69	412.37	4553.83	-	-	none	-	-	(483) Hit Here
+147	2190	puzzle_chest	action	-	483	2734.35	432.52	4571.57	-	-	none	-	-	(483) Pick Up
+148	2191	puzzle_chest	action	-	483	2710.65	412.04	4552.54	-	-	none	-	-	(483) Hit Here
+149	2192	puzzle_chest	item	-	483	2711.80	411.68	4567.77	-	9.38	ambiguous	-	-	(483) Puzzle Chest
+150	2193	puzzle_chest	action	-	484	2821.88	412.02	4321.82	-	-	none	-	-	(484) Get Special Skill
+151	2194	puzzle_chest	action	other	484	2832.22	427.81	4322.15	-	-	none	-	-	(484) Turn Off Invincible & Kill Aura - Use Skill To Destroy This
+152	2195	puzzle_chest	action	other	484	2822.37	415.92	4311.35	-	-	none	-	-	(484) Turn Off Invincible & Kill Aura - Use Skill To Destroy This
+153	2196	puzzle_chest	item	-	484	2810.44	411.70	4335.05	-	20.50	none	-	-	(484) Puzzle Chest
+154	1700	challenge	action	-	485	3031.23	361.20	4134.56	-	-	none	-	-	(485) Get Special Skill
+155	2197	puzzle_chest	action	-	485	3046.61	377.52	4171.16	-	-	none	-	-	(485) Break This
+156	2198	puzzle_chest	action	-	485	3048.36	377.78	4175.39	-	-	none	-	-	(485) Pick Up
+157	2199	puzzle_chest	action	-	485	3023.22	383.88	4174.58	-	-	none	-	-	(485) Hit Here
+158	2200	puzzle_chest	action	other	485	3035.20	374.31	4180.84	-	-	none	-	-	(485) Turn Off Invincible - Use Skill To Destroy This
+159	2201	puzzle_chest	action	-	485	3039.06	370.98	4180.48	-	-	none	-	-	(485) Pick Up
+160	2199	puzzle_chest	action	-	485	3023.22	383.88	4174.58	-	-	none	-	-	(485) Hit Here
+161	2202	puzzle_chest	item	-	485	3019.52	383.42	4174.50	-	-	none	-	-	(485) Puzzle Chest
+162	2203	puzzle_chest	action	other	486	3006.72	368.84	4223.90	-	-	none	-	-	(486) Break This - Turn Off Invincible - Use Skill To Destroy This
+163	2204	puzzle_chest	item	-	486	3000.62	365.47	4226.43	-	-	none	-	-	(486) Puzzle Chest
+164	2205	puzzle_chest	action	-	487	3125.52	354.49	4436.21	-	-	none	-	-	(487) Break This
+165	2206	puzzle_chest	action	-	487	3124.49	351.64	4448.88	-	-	none	-	-	(487) Break This
+166	2207	puzzle_chest	action	-	487	3134.57	363.75	4400.82	-	-	none	-	-	(487) Pick Up
+167	2208	puzzle_chest	action	-	487	3125.38	350.84	4451.18	-	-	none	-	-	(487) Hit Here
+168	2209	puzzle_chest	item	-	487	3125.81	351.74	4453.05	-	7.72	ambiguous	-	-	(487) Puzzle Chest
+169	2210	puzzle_chest	action	other	488	3030.43	369.25	4364.69	-	-	none	-	-	(488) Break This - Hit Here x2
+170	2211	puzzle_chest	action	-	488	3033.18	367.57	4342.43	-	-	none	-	-	(488) Use Skill
+171	2212	puzzle_chest	item	-	488	3037.32	370.91	4347.51	-	-	none	-	-	(488) Puzzle Chest
+172	2213	seelie	item	-	489	2977.52	369.45	4500.35	-	13.90	ambiguous	-	-	(489) Seelie Location
+173	2214	seelie	item	-	489	2905.97	358.76	4465.80	-	-	none	-	-	(489) Seelie Court
+174	2215	puzzle_chest	item	-	489	2900.75	358.43	4465.54	-	33.31	none	-	-	(489) Puzzle Chest
+175	1710	challenge	action	-	490	3041.51	357.03	4504.80	-	-	none	-	-	(490) Get Special Skill
+176	2216	puzzle_chest	action	other	490	3124.47	380.22	4600.66	-	-	none	-	-	(490) Stand Here & Kill The Enemies - Turn Off Kill Aura
+177	2217	puzzle_chest	item	-	490	3122.26	383.05	4621.49	-	19.29	none	-	-	(490) Puzzle Chest
+178	2218	puzzle_chest	action	-	491	3148.76	397.01	4602.27	-	-	none	-	-	(491) Hit Here
+179	2219	puzzle_chest	item	-	491	3147.48	391.79	4601.89	-	5.51	ambiguous	-	-	(491) Puzzle Chest
+180	2220	puzzle_chest	action	-	492	3147.50	394.63	4600.63	-	-	none	-	-	(492) Pick Up
+181	2221	puzzle_chest	action	-	492	3154.69	404.48	4638.13	-	-	none	-	-	(492) Hit Here
+182	2222	puzzle_chest	action	-	492	3165.33	395.26	4656.03	-	-	none	-	-	(492) Pick Up
+183	2223	puzzle_chest	action	-	492	3135.02	404.03	4635.99	-	-	none	-	-	(492) Hit Here
+184	2224	puzzle_chest	item	-	492	3145.75	401.37	4640.51	-	15.52	none	-	-	(492) Puzzle Chest
+185	2225	puzzle_chest	action	-	493	3144.64	439.72	4654.35	-	-	none	-	-	(493) Enter
+186	2226	puzzle_chest	action	-	493	3146.60	467.74	4654.49	-	-	none	-	-	(493) Enter
+187	2227	puzzle_chest	action	-	493	3146.53	491.42	4654.57	-	-	none	-	-	(493) Enter
+188	2228	puzzle_chest	item	-	493	3145.58	512.69	4655.09	50228	4.27	sure	-	-	(493) Puzzle Chest
+189	2229	puzzle_chest	action	-	494	3170.25	448.57	4716.14	-	-	none	-	-	(494) Activate The Monument
+190	2230	puzzle_chest	action	-	494	3194.29	447.71	4741.00	-	-	none	-	-	(494) Activate The Monument
+191	2231	puzzle_chest	action	-	494	3225.64	446.50	4750.91	-	-	none	-	-	(494) Activate The Monument
+192	2232	puzzle_chest	item	-	494	3166.05	446.27	4708.43	-	-	none	-	-	(494) Puzzle Chest
+193	2233	puzzle_chest	action	-	495	3360.20	381.60	4833.30	-	-	none	-	-	(495) Stand Here
+194	2234	puzzle_chest	action	-	495	3354.67	383.18	4844.74	-	-	none	-	-	(495) Stand Here
+195	2235	puzzle_chest	action	-	495	3356.95	385.33	4851.02	-	-	none	-	-	(495) Stand Here
+196	2236	puzzle_chest	action	-	495	3359.43	385.17	4858.98	-	-	none	-	-	(495) Stand Here
+197	2237	puzzle_chest	action	-	495	3360.74	382.52	4865.06	-	-	none	-	-	(495) Stand Here
+198	2238	puzzle_chest	action	-	495	3360.90	378.92	4870.89	-	-	none	-	-	(495) Stand Here
+199	2239	puzzle_chest	action	-	495	3365.72	375.96	4875.47	-	-	none	-	-	(495) Stand Here
+200	2240	puzzle_chest	item	-	495	3379.03	369.86	4880.38	-	-	none	-	-	(495) Puzzle Chest
+201	2241	puzzle_chest	action	other	496	2997.60	387.83	4068.74	-	-	none	-	-	(496) Stand Here & Kill The Enemies - Pick Up
+202	2242	puzzle_chest	action	-	496	2996.51	392.40	4082.91	-	-	none	-	-	(496) Hit Here
+203	2243	puzzle_chest	action	-	496	3004.19	397.61	4046.59	-	-	none	-	-	(496) Pick Up
+204	2244	puzzle_chest	action	-	496	3004.71	399.24	4063.95	-	-	none	-	-	(496) Hit Here
+205	2245	puzzle_chest	item	-	496	3001.79	388.21	4066.11	-	-	none	-	-	(496) Puzzle Chest
+206	2246	puzzle_chest	action	other	497	3248.28	399.11	4032.89	-	-	none	-	-	(497) Dig Up - Pick Up
+207	2247	puzzle_chest	action	-	497	3254.30	419.11	4044.39	-	-	none	-	-	(497) Hit Here
+208	2248	puzzle_chest	action	-	497	3225.70	408.76	4063.72	-	-	none	-	-	(497) Dig Up
+209	2249	puzzle_chest	action	-	497	3223.22	409.23	4065.45	-	-	none	-	-	(497) Pick Up
+210	2247	puzzle_chest	action	-	497	3254.30	419.11	4044.39	-	-	none	-	-	(497) Hit Here
+211	2250	puzzle_chest	item	-	497	3253.23	417.95	4044.63	-	-	none	-	-	(497) Puzzle Chest
+212	2251	puzzle_chest	action	-	498	3337.74	374.51	4020.58	-	-	none	-	-	(498) Get Special Skill
+213	2252	puzzle_chest	action	-	498	3327.86	382.37	4012.71	-	-	none	-	-	(498) Break This
+214	2253	puzzle_chest	action	-	498	3369.70	380.31	4024.84	-	-	none	-	-	(498) Pick Up
+215	2254	puzzle_chest	item	other	498	3318.43	379.70	4010.42	-	4.50	ambiguous	-	-	(498) Hit Here - Puzzle Chest
+216	2255	puzzle_chest	action	-	499	3297.57	404.86	3911.16	-	-	none	-	-	(499) Break This
+217	2256	puzzle_chest	action	-	499	3315.81	418.18	3892.81	-	-	none	-	-	(499) Hit Here
+218	2257	puzzle_chest	action	-	499	3234.58	426.22	3906.80	-	-	none	-	-	(499) Use Skill
+219	2258	puzzle_chest	action	-	499	3268.97	406.82	3889.71	-	-	none	-	-	(499) Interact
+220	2259	puzzle_chest	action	-	499	3277.04	407.36	3898.07	-	-	none	-	-	(499) Interact
+221	2260	puzzle_chest	item	-	499	3281.48	407.46	3886.01	-	7.99	ambiguous	-	-	(499) Puzzle Chest
+222	2261	puzzle_chest	action	other	500	3095.81	365.72	4103.43	-	-	none	-	-	(500) Turn Off Invincible - Use Skill To Destroy This
+223	2262	puzzle_chest	action	other	500	3122.05	363.00	4108.56	-	-	none	-	-	(500) Turn Off Invincible - Use Skill To Destroy This
+224	2263	puzzle_chest	action	other	500	3122.00	358.03	4121.17	-	-	none	-	-	(500) Turn Off Invincible - Use Skill To Destroy This
+225	2264	puzzle_chest	action	other	500	3146.68	358.60	4129.90	-	-	none	-	-	(500) Turn Off Invincible - Use Skill To Destroy This
+226	2265	puzzle_chest	item	-	500	3095.70	365.03	4106.07	-	0.50	ambiguous	-	-	(500) Puzzle Chest
+227	2266	puzzle_chest	action	-	501	3254.86	338.87	4166.32	-	-	none	-	-	(501) Stand Here
+228	2267	puzzle_chest	action	-	501	3251.52	340.54	4166.86	-	-	none	-	-	(501) Stand Here
+229	2268	puzzle_chest	action	-	501	3244.71	340.99	4169.06	-	-	none	-	-	(501) Stand Here
+230	2269	puzzle_chest	action	-	501	3238.57	341.91	4170.30	-	-	none	-	-	(501) Stand Here
+231	2270	puzzle_chest	action	-	501	3231.28	338.93	4169.13	-	-	none	-	-	(501) Stand Here
+232	2271	puzzle_chest	action	-	501	3225.33	335.73	4170.42	-	-	none	-	-	(501) Stand Here
+233	2272	puzzle_chest	action	-	501	3219.91	335.81	4170.33	-	-	none	-	-	(501) Stand Here
+234	2273	puzzle_chest	action	-	501	3215.04	336.63	4168.78	-	-	none	-	-	(501) Stand Here
+235	2274	puzzle_chest	action	-	501	3208.71	336.90	4166.12	-	-	none	-	-	(501) Stand Here
+236	2275	puzzle_chest	action	-	501	3205.25	340.13	4162.70	-	-	none	-	-	(501) Stand Here
+237	2276	puzzle_chest	action	-	501	3201.93	342.06	4157.75	-	-	none	-	-	(501) Stand Here
+238	2277	puzzle_chest	action	-	501	3200.87	342.06	4153.08	-	-	none	-	-	(501) Stand Here
+239	2278	puzzle_chest	item	-	501	3203.25	340.56	4144.31	-	8.31	ambiguous	-	-	(501) Puzzle Chest
+240	2279	puzzle_chest	action	-	502	3389.12	393.23	4040.39	-	-	none	-	-	(502) Pick Up
+241	2280	puzzle_chest	action	-	502	3396.39	401.51	4031.49	-	-	none	-	-	(502) Hit Here
+242	2279	puzzle_chest	action	-	502	3389.12	393.23	4040.39	-	-	none	-	-	(502) Pick Up
+243	2281	puzzle_chest	action	-	502	3407.08	400.35	4024.59	-	-	none	-	-	(502) Hit Here
+244	2282	puzzle_chest	action	-	502	3432.70	406.53	4019.69	-	-	none	-	-	(502) Pick Up
+245	2283	puzzle_chest	action	-	502	3411.40	401.15	4030.74	-	-	none	-	-	(502) Hit Here
+246	2282	puzzle_chest	action	-	502	3432.70	406.53	4019.69	-	-	none	-	-	(502) Pick Up
+247	2284	puzzle_chest	action	-	502	3422.57	400.66	4023.37	-	-	none	-	-	(502) Hit Here
+248	2285	puzzle_chest	item	-	502	3395.94	400.19	4034.26	-	-	none	-	-	(502) Puzzle Chest
+249	2286	puzzle_chest	action	-	503	3454.50	427.79	3954.15	-	-	none	-	-	(503) Pick Up
+250	2287	puzzle_chest	action	-	503	3460.46	422.61	3984.88	-	-	none	-	-	(503) Hit Here
+251	2286	puzzle_chest	action	-	503	3454.50	427.79	3954.15	-	-	none	-	-	(503) Pick Up
+252	2288	puzzle_chest	action	-	503	3463.69	423.25	3973.86	-	-	none	-	-	(503) Hit Here
+253	2289	puzzle_chest	action	-	503	3461.74	419.66	3982.73	-	-	none	-	-	(503) Pick Up
+254	2290	puzzle_chest	action	-	503	3467.61	423.03	3965.13	-	-	none	-	-	(503) Hit Here
+255	2291	puzzle_chest	item	-	503	3459.78	426.62	3987.21	-	33.76	none	-	-	(503) Puzzle Chest
+256	2292	puzzle_chest	action	-	504	3475.88	397.17	4089.06	-	-	none	-	-	(504) Pick Up
+257	2293	puzzle_chest	action	-	504	3445.23	404.84	4093.37	-	-	none	-	-	(504) Hit Here
+258	2294	puzzle_chest	action	-	504	3475.88	399.33	4089.06	-	-	none	-	-	(504) Pick Up
+259	2293	puzzle_chest	action	-	504	3445.23	404.84	4093.37	-	-	none	-	-	(504) Hit Here
+260	2292	puzzle_chest	action	-	504	3475.88	397.17	4089.06	-	-	none	-	-	(504) Pick Up
+261	2293	puzzle_chest	action	-	504	3445.23	404.84	4093.37	-	-	none	-	-	(504) Hit Here
+262	2295	puzzle_chest	item	-	504	3443.24	404.09	4093.23	-	-	none	-	-	(504) Puzzle Chest
+263	1943	seelie	action	-	505	3499.82	399.20	4130.84	-	-	none	-	-	(505) Get Special Skill
+264	2296	puzzle_chest	action	-	505	3490.54	401.02	4122.18	-	-	none	-	-	(505) Cut Seaweed
+265	2297	puzzle_chest	item	-	505	3486.06	398.40	4118.82	-	8.63	ambiguous	-	-	(505) Puzzle Chest
+266	2298	puzzle_chest	action	-	506	3539.32	387.03	4265.99	-	-	none	-	-	(506) Cut Seaweed
+267	2299	puzzle_chest	item	-	506	3529.55	396.29	4274.45	-	5.94	ambiguous	-	-	(506) Puzzle Chest
+268	2300	puzzle_chest	action	-	507	3515.54	414.33	4219.42	-	-	none	-	-	(507) Cut Seaweed
+269	2301	puzzle_chest	item	-	507	3512.54	412.11	4216.78	-	8.19	ambiguous	-	-	(507) Puzzle Chest
+270	2302	puzzle_chest	action	-	508	3458.98	382.69	4212.56	-	-	none	-	-	(508) Cut Seaweed
+271	2303	puzzle_chest	item	-	508	3458.78	388.96	4202.40	-	4.99	ambiguous	-	-	(508) Puzzle Chest
+272	2304	puzzle_chest	action	-	509	3407.42	425.27	4214.64	-	-	none	-	-	(509) Turn Off Kill Aura
+273	2305	puzzle_chest	action	-	509,510	3411.01	428.30	4249.83	-	-	none	-	-	(509,510) Interact
+274	2306	puzzle_chest	action	-	509,510	3414.71	432.44	4306.27	-	-	none	-	-	(509,510) Interact
+275	2307	puzzle_chest	action	-	509,510	3375.86	423.66	4268.32	-	-	none	-	-	(509,510) Interact
+276	2308	puzzle_chest	action	other	509,510	3341.12	425.10	4253.50	-	-	none	-	-	(509,510) Interact - Recommended To Relog Game
+277	2309	puzzle_chest	item	-	509	3394.06	422.78	4264.24	-	9.79	ambiguous	-	-	(509) Puzzle Chest
+278	2310	puzzle_chest	item	-	510	3351.09	426.22	4262.07	-	9.24	ambiguous	-	-	(510) Puzzle Chest
+279	2311	puzzle_chest	action	-	511	3759.12	426.21	4172.68	-	-	none	-	-	(511) Get Special Skill
+280	2312	puzzle_chest	action	-	511	3739.63	421.36	4174.00	-	-	none	-	-	(511) Cut Seaweed
+281	2313	puzzle_chest	action	-	511	3734.57	422.39	4180.44	-	-	none	-	-	(511) Pick Up
+282	2314	puzzle_chest	action	-	511	3700.57	429.42	4166.35	-	-	none	-	-	(511) Hit Here
+283	2315	puzzle_chest	action	-	511	3678.11	411.00	4157.50	-	-	none	-	-	(511) Cut Seaweed
+284	2316	puzzle_chest	action	-	511	3684.93	409.65	4153.96	-	-	none	-	-	(511) Pick Up
+285	2314	puzzle_chest	action	-	511	3700.57	429.42	4166.35	-	-	none	-	-	(511) Hit Here
+286	2317	puzzle_chest	item	-	511	3700.09	428.21	4163.96	-	-	none	-	-	(511) Puzzle Chest
+287	2318	puzzle_chest	action	-	512	3707.79	430.83	4032.60	-	-	none	-	-	(512) Break This x3
+288	2319	puzzle_chest	action	-	512	3713.83	430.32	4037.31	-	-	none	-	-	(512) Break This
+289	2320	puzzle_chest	action	-	512	3742.31	435.71	4029.61	-	-	none	-	-	(512) Break This x3
+290	2321	puzzle_chest	action	other	512	3735.35	432.05	4050.44	-	-	none	-	-	(512) Break This - Investigate
+291	2322	puzzle_chest	action	-	512	3735.69	431.71	4059.69	-	-	none	-	-	(512) Break This x3
+292	2323	mora	item	other	512	3732.41	430.01	4060.25	-	8.38	ambiguous	-	-	(512) Investigate - Mora Box
+293	2324	mora	item	-	512	3705.00	431.40	4027.58	-	9.61	ambiguous	-	-	(512) Mora Box
+294	2325	puzzle_chest	item	-	512	3728.92	434.87	4041.92	-	12.22	ambiguous	-	-	(512) Puzzle Chest
+295	2326	puzzle_chest	action	-	513	3693.99	417.03	3968.32	-	-	none	-	-	(513) Get Special Skill
+296	2327	puzzle_chest	action	other	513	3651.20	415.68	3991.69	-	-	none	-	-	(513) Turn Off Invincible - Use Skill To Destroy This
+297	2328	puzzle_chest	action	-	513	3645.13	415.63	3989.90	-	-	none	-	-	(513) Break This
+298	2329	puzzle_chest	item	-	513	3661.36	416.75	3966.57	-	9.80	ambiguous	-	-	(513) Puzzle Chest
+299	2330	puzzle_chest	action	other	514	3805.87	426.97	4108.67	-	-	none	-	-	(514) Turn Off Kill Aura - Break This
+300	2331	puzzle_chest	item	-	514	3818.08	427.49	4095.76	-	16.14	none	-	-	(514) Puzzle Chest
+301	1959	seelie	action	-	515	3986.44	382.56	4330.39	-	-	none	-	-	(515) Get Special Skill
+302	2332	puzzle_chest	action	-	515	3988.02	377.51	4337.95	-	-	none	-	-	(515) Cut Seaweed
+303	2333	puzzle_chest	item	-	515	3994.01	387.42	4332.77	-	7.63	ambiguous	-	-	(515) Puzzle Chest
+304	2334	puzzle_chest	action	-	516	4013.03	385.00	4323.82	-	-	none	-	-	(516) Cut Seaweed
+305	2335	puzzle_chest	action	-	516	4014.57	382.80	4317.49	-	-	none	-	-	(516) Hit Here
+306	2336	puzzle_chest	action	wiii	516	4013.92	387.69	4307.63	-	-	none	-	-	(516) Wiiii
+307	2337	puzzle_chest	item	-	516	4008.11	413.08	4299.30	-	23.06	none	-	-	(516) Puzzle Chest
+308	1959	seelie	action	-	517	3986.44	382.56	4330.39	-	-	none	-	-	(517) Get Special Skill
+309	2338	puzzle_chest	action	other	517	3880.88	388.17	4258.43	-	-	none	-	-	(517) Turn Off Kill Aura - Cut Seaweed
+310	2339	puzzle_chest	item	-	517	3889.58	383.47	4272.15	-	11.19	ambiguous	-	-	(517) Puzzle Chest
+311	2340	puzzle_chest	action	-	518	3985.17	432.00	4270.87	-	-	none	-	-	(518) Cut Seaweed
+312	2341	puzzle_chest	action	-	518	3991.22	441.36	4276.49	-	-	none	-	-	(518) Pick Up
+313	2342	puzzle_chest	action	-	518	3994.92	441.37	4280.45	-	-	none	-	-	(518) Hit Here
+314	2343	puzzle_chest	item	-	518	3975.69	556.88	4270.48	-	23.62	none	-	-	(518) Puzzle Chest
+315	2344	puzzle_chest	action	-	519	3973.82	556.89	4269.20	-	-	none	-	-	(519) Stand Here
+316	2345	puzzle_chest	action	-	519	3962.58	551.29	4262.17	-	-	none	-	-	(519) Stand Here
+317	2346	puzzle_chest	action	-	519	3947.74	544.88	4253.16	-	-	none	-	-	(519) Stand Here
+318	2347	puzzle_chest	item	-	519	3944.56	544.88	4250.97	-	15.97	none	-	-	(519) Puzzle Chest
+319	2348	puzzle_chest	action	-	520	3221.87	467.74	4298.40	-	-	none	-	-	(520) Pick Up
+320	2349	puzzle_chest	action	-	520	3244.31	442.85	4309.44	-	-	none	-	-	(520) Hit Here
+321	2350	puzzle_chest	action	-	520	3272.30	454.31	4243.20	-	-	none	-	-	(520) Pick Up
+322	2351	puzzle_chest	action	-	520	3282.27	442.84	4265.03	-	-	none	-	-	(520) Hit Here
+323	2352	puzzle_chest	item	-	520	3258.60	443.85	4280.03	-	-	none	-	-	(520) Puzzle Chest
+324	2353	puzzle_chest	action	-	521	3721.56	456.73	4403.35	-	-	none	-	-	(521) Activate The Monument
+325	2354	puzzle_chest	action	-	521	3770.06	452.52	4442.54	-	-	none	-	-	(521) Activate The Monument
+326	2355	puzzle_chest	action	-	521	3787.14	451.53	4456.72	-	-	none	-	-	(521) Activate The Monument
+327	2356	puzzle_chest	action	-	521	3741.26	453.82	4457.43	-	-	none	-	-	(521) Activate The Monument
+328	2357	puzzle_chest	item	-	521	3745.80	452.80	4440.74	-	-	none	-	-	(521) Puzzle Chest
+329	2358	seelie	action	-	522	3788.22	440.78	4319.10	-	-	none	-	-	(522) Pick Up
+330	2359	seelie	action	-	522	3786.01	440.63	4315.25	-	-	none	-	-	(522) Pick Up
+331	2360	seelie	action	other	522	3796.12	440.58	4310.89	-	-	none	-	-	(522) Pick Up - Move
+332	2361	seelie	item	other	522	3835.31	440.49	4281.40	50970	6.01	sure	-	-	(522) Puzzle Chest - Seelie Location
+333	2362	seelie	item	-	-	3781.91	441.04	4317.25	-	-	none	-	-	Seelie Court
+334	2363	seelie	action	-	523	3746.23	440.56	4317.33	-	-	none	-	-	(523) Pick Up
+335	2364	seelie	action	-	523	3738.68	440.29	4324.98	-	-	none	-	-	(523) Pick Up
+336	2365	seelie	action	-	523	3735.87	440.23	4328.55	-	-	none	-	-	(523) Pick Up
+337	2366	seelie	action	-	523	3735.18	440.27	4322.73	-	-	none	-	-	(523) Interact
+338	2367	seelie	item	-	523	3707.82	441.01	4331.94	50973	11.76	sure	-	-	(523) Seelie Location
+339	2368	seelie	item	-	523	3744.52	441.01	4315.80	-	8.12	ambiguous	-	-	(523) Seelie Location
+340	2369	seelie	action	-	523	3767.70	440.68	4322.92	-	-	none	-	-	(523) 2 Seelie Courts + Puzzle Chest
+341	2370	seelie	item	-	-	3789.17	440.54	4331.45	-	-	none	-	-	Seelie Court
+342	2371	puzzle_chest	item	-	524	3777.12	441.90	4322.59	50364	6.93	sure	-	-	(524) Puzzle Chest
+343	2372	puzzle_chest	action	-	525	3354.01	460.33	3646.16	-	-	none	-	-	(525) 1
+344	2373	puzzle_chest	action	-	525	3290.17	452.36	3676.72	-	-	none	-	-	(525) 2
+345	2374	puzzle_chest	action	-	525	3316.47	446.72	3711.58	-	-	none	-	-	(525) 3
+346	2375	puzzle_chest	action	-	525	3330.36	455.73	3658.55	-	-	none	-	-	(525) 4
+347	2376	puzzle_chest	item	-	525	3329.35	455.46	3661.34	-	-	none	-	-	(525) Puzzle Chest
+348	2377	puzzle_chest	action	other	526	3369.48	390.71	3796.21	-	-	none	-	-	(526) Get Special Skill - Break This
+349	2378	puzzle_chest	action	-	526	3367.06	390.96	3782.14	-	-	none	-	-	(526) Break This
+350	2379	puzzle_chest	action	-	526	3332.34	391.21	3788.00	-	-	none	-	-	(526) Break This
+351	2380	puzzle_chest	action	-	526	3337.28	391.62	3800.83	-	-	none	-	-	(526) Break This
+352	2381	puzzle_chest	action	-	526	3343.97	390.93	3794.70	-	-	none	-	-	(526) Break This
+353	2382	puzzle_chest	action	-	526	3357.11	390.66	3796.52	-	-	none	-	-	(526) Break This
+354	2383	puzzle_chest	item	-	526	3349.27	391.87	3796.47	-	-	none	-	-	(526) Puzzle Chest
+355	2384	puzzle_chest	action	other	527	3626.65	485.12	3628.72	-	-	none	-	-	(527) Dig Up - Break This
+356	2385	puzzle_chest	item	-	527	3635.66	485.75	3632.94	50370	3.74	sure	-	-	(527) Puzzle Chest
+357	2386	puzzle_chest	action	-	528	3703.66	477.94	3707.82	-	-	none	-	-	(528) Move
+358	2387	puzzle_chest	action	-	528	3689.45	478.23	3722.26	-	-	none	-	-	(528) Move
+359	2388	puzzle_chest	action	-	528	3696.74	477.98	3713.72	-	-	none	-	-	(528) Move
+360	2389	puzzle_chest	item	-	528	3695.40	478.30	3706.54	50367	3.85	sure	-	-	(528) Puzzle Chest
+361	2390	puzzle_chest	item	other	529	3620.02	479.59	3687.80	50369	2.51	sure	-	-	(529) Turn Off Kill Aura - Wait For The Mage To Summon Rain - Puzzle Chest
+362	2391	puzzle_chest	action	-	530	3662.91	486.70	3678.63	-	-	none	-	-	(530) Activate The Monument
+363	2392	puzzle_chest	item	-	530	3665.87	485.71	3685.16	53555	1.79	sure	-	-	(530) Puzzle Chest
+364	2393	puzzle_chest	action	-	531	3934.85	480.37	3980.90	-	-	none	-	-	(531) Pick Up
+365	2394	puzzle_chest	action	-	531	3931.61	474.99	3984.76	-	-	none	-	-	(531) Hit Here
+366	2393	puzzle_chest	action	-	531	3934.85	480.37	3980.90	-	-	none	-	-	(531) Pick Up
+367	2395	puzzle_chest	action	-	531	3927.91	471.59	3997.58	-	-	none	-	-	(531) Hit Here
+368	2396	puzzle_chest	item	-	531	3928.56	474.08	3986.04	-	15.59	none	-	-	(531) Puzzle Chest
+369	2397	puzzle_chest	action	-	532	3777.28	475.96	4886.17	-	-	none	-	-	(532) Enter
+370	2398	puzzle_chest	item	-	532	3775.05	475.74	4893.09	-	9.34	ambiguous	-	-	(532) Puzzle Chest
+371	2399	puzzle_chest	action	-	533	3740.55	474.45	4905.78	-	-	none	-	-	(533) Enter
+372	2400	puzzle_chest	item	-	533	3746.31	531.81	4900.55	-	4.97	ambiguous	-	-	(533) Puzzle Chest
+373	2401	puzzle_chest	action	-	534	3735.39	473.83	4876.00	-	-	none	-	-	(534) Enter
+374	2402	puzzle_chest	action	-	534	3735.76	516.36	4870.67	-	-	none	-	-	(534) Move
+375	2403	puzzle_chest	item	-	534	3735.74	516.36	4809.63	-	-	none	-	-	(534) Puzzle Chest
+376	2404	puzzle_chest	item	-	535	3756.81	475.03	4888.86	-	7.03	ambiguous	-	-	(535) Puzzle Chest
+377	2405	puzzle_chest	action	-	536	3879.36	511.98	4927.38	-	-	none	-	-	(536) Pick Up
+378	2406	puzzle_chest	action	-	536	3892.58	512.81	4925.00	-	-	none	-	-	(536) Hit Here
+379	2407	puzzle_chest	item	-	536	3665.16	630.30	4669.24	-	14.19	ambiguous	-	-	(536) Puzzle Chest
+380	2408	puzzle_chest	action	-	537	3993.59	440.48	4551.70	-	-	none	-	-	(537) Dig Up
+381	2409	puzzle_chest	action	-	537	3995.27	440.09	4542.54	-	-	none	-	-	(537) Dig Up
+382	2410	puzzle_chest	action	-	537	3977.69	439.72	4524.05	-	-	none	-	-	(537) Dig Up
+383	2411	puzzle_chest	action	-	537	3991.92	440.34	4542.32	-	-	none	-	-	(537) Dig Up
+384	2412	puzzle_chest	action	-	537	4008.89	439.99	4534.61	-	-	none	-	-	(537) Dig Up
+385	2413	puzzle_chest	action	-	537	3969.23	440.79	4568.54	-	-	none	-	-	(537) Stand Here & Kill Monsters (Kill All Crabs Here)
+386	2414	puzzle_chest	action	-	537	3968.83	440.20	4541.69	-	-	none	-	-	(537) Stand Here & Kill The Enemies
+387	2415	puzzle_chest	action	-	537	3980.72	440.37	4556.50	-	-	none	-	-	(537) Stand Here & Kill The Enemies
+388	2416	puzzle_chest	item	-	537	3990.87	440.53	4553.41	-	-	none	-	-	(537) Puzzle Chest
+389	2417	puzzle_chest	action	-	538	3884.12	461.93	4557.86	-	-	none	-	-	(538) 1
+390	2418	puzzle_chest	action	-	538	3865.66	466.39	4588.36	-	-	none	-	-	(538) 2
+391	2419	puzzle_chest	action	-	538	3900.13	466.40	4579.84	-	-	none	-	-	(538) 3
+392	2420	puzzle_chest	item	-	538	3876.83	466.17	4578.64	-	-	none	-	-	(538) Puzzle Chest
+393	2421	puzzle_chest	action	-	539	3867.81	586.60	4717.17	-	-	none	-	-	(539) Stand Here
+394	2422	puzzle_chest	item	-	539	3871.88	615.57	4720.68	50360	3.46	sure	-	-	(539) Puzzle Chest
+395	2423	puzzle_chest	action	-	540	3742.67	473.28	4759.91	-	-	none	-	-	(540) Shoot Slimes
+396	2424	puzzle_chest	item	-	540	3751.70	473.27	4748.84	-	-	none	-	-	(540) Puzzle Chest
+397	2425	puzzle_chest	action	-	541	3777.80	491.39	4665.23	-	-	none	-	-	(541) Pick Up
+398	2426	mora	action	-	541	3752.73	479.62	4670.68	52165	5.73	sure	-	-	(541) Hit Here
+399	2425	puzzle_chest	action	-	541	3777.80	491.39	4665.23	-	-	none	-	-	(541) Pick Up
+400	2427	puzzle_chest	action	-	541	3734.75	478.68	4687.89	-	-	none	-	-	(541) Hit Here
+401	2425	puzzle_chest	action	-	541	3777.80	491.39	4665.23	-	-	none	-	-	(541) Pick Up
+402	2428	puzzle_chest	action	other	541	3713.79	478.62	4677.43	-	-	none	-	-	(541) Hit Here - Stand Here & Kill The Enemies
+403	2429	puzzle_chest	action	-	541	3722.34	476.23	4690.04	-	-	none	-	-	(541) Stand Here & Kill The Enemies
+404	2430	puzzle_chest	item	-	541	3733.35	476.89	4676.71	-	-	none	-	-	(541) Puzzle Chest
+405	2431	puzzle_chest	action	-	542	3669.50	468.98	4778.84	-	-	none	-	-	(542) Pick Up
+406	2432	puzzle_chest	action	-	542	3637.28	486.91	4784.10	-	-	none	-	-	(542) Hit Here
+407	2433	puzzle_chest	action	-	542	3630.45	470.43	4747.09	-	-	none	-	-	(542) Pick Up
+408	2434	puzzle_chest	action	-	542	3625.85	457.33	4735.75	-	-	none	-	-	(542) Hit Here
+409	2435	puzzle_chest	action	-	542	3563.87	452.78	4736.63	-	-	none	-	-	(542) Pick Up
+410	2436	puzzle_chest	action	-	542	3580.62	449.21	4736.28	-	-	none	-	-	(542) Hit Here
+411	2437	puzzle_chest	action	-	542	3627.93	462.71	4784.10	-	-	none	-	-	(542) Pick Up
+412	2438	puzzle_chest	action	-	542	3597.33	462.74	4777.87	-	-	none	-	-	(542) Hit Here
+413	2439	puzzle_chest	item	-	542	3614.74	454.11	4753.56	-	-	none	-	-	(542) Puzzle Chest
+414	2440	puzzle_chest	action	-	543	3493.83	326.30	4973.31	-	-	none	-	-	(543) Turn Off Kill Aura
+415	2441	puzzle_chest	action	-	543	3499.48	322.79	4967.58	-	-	none	-	-	(543) Hit Here
+416	2442	puzzle_chest	item	-	543	3494.18	332.02	4962.69	-	16.83	none	-	-	(543) Puzzle Chest
+417	2443	puzzle_chest	action	-	544	3574.45	292.84	4941.82	-	-	none	-	-	(544) Light The Torches
+418	2444	puzzle_chest	item	-	544	3572.93	293.58	4942.38	-	-	none	-	-	(544) Puzzle Chest
+419	2445	puzzle_chest	action	-	-	3661.08	276.87	5046.27	-	-	none	-	-	Interact
+420	2446	puzzle_chest	action	-	545	3732.01	250.77	4971.00	-	-	none	-	-	(545) Stand Here
+421	2447	puzzle_chest	action	-	545	3737.17	254.43	4964.52	-	-	none	-	-	(545) Stand Here
+422	2448	puzzle_chest	action	-	545	3745.35	258.71	4959.31	-	-	none	-	-	(545) Stand Here
+423	2449	puzzle_chest	action	-	545	3751.83	259.37	4956.44	-	-	none	-	-	(545) Stand Here
+424	2450	puzzle_chest	action	-	545	3760.00	260.14	4954.79	-	-	none	-	-	(545) Stand Here
+425	2451	puzzle_chest	action	-	545	3756.79	262.72	4959.61	-	-	none	-	-	(545) Stand Here
+426	2452	puzzle_chest	action	-	545	3755.25	265.02	4963.96	-	-	none	-	-	(545) Stand Here
+427	2453	puzzle_chest	item	-	545	3751.00	265.72	4972.46	-	13.26	ambiguous	-	-	(545) Puzzle Chest
+428	2454	puzzle_chest	action	-	546	3231.52	230.89	4107.82	-	-	none	-	-	(546) Pick Up
+429	2455	puzzle_chest	action	-	546	3253.74	221.62	4109.19	-	-	none	-	-	(546) Hit Here
+430	2456	puzzle_chest	action	-	546	3278.61	225.87	4119.02	-	-	none	-	-	(546) Pick Up
+431	2457	puzzle_chest	action	-	546	3273.85	222.72	4121.11	-	-	none	-	-	(546) Hit Here
+432	2458	puzzle_chest	item	-	546	3280.55	221.62	4115.59	-	15.75	none	-	-	(546) Puzzle Chest
+433	2459	puzzle_chest	action	-	547	2690.88	427.02	4812.04	-	-	none	-	-	(547) Get Special Skill
+434	2460	puzzle_chest	action	-	547	2684.49	325.46	4808.44	-	-	none	-	-	(547) Use Skill
+435	2461	puzzle_chest	item	-	547	2632.41	333.29	4810.39	-	10.81	ambiguous	-	-	(547) Puzzle Chest
+436	2462	puzzle_chest	action	-	548	2597.24	248.70	4779.42	-	-	none	-	-	(548) Rock Pile
+437	2463	puzzle_chest	action	-	548	2614.25	247.26	4763.95	-	-	none	-	-	(548) Pick Up
+438	2464	puzzle_chest	action	-	548	2617.50	245.46	4772.07	-	-	none	-	-	(548) Place Here
+439	2465	puzzle_chest	action	-	548	2620.36	245.29	4782.48	-	-	none	-	-	(548) Hit Here
+440	2466	puzzle_chest	action	-	548	2617.68	245.39	4773.57	-	-	none	-	-	(548) Pick Up
+441	2467	puzzle_chest	action	other	548	2606.74	246.30	4762.84	-	-	none	-	-	(548) Place Here - Hit Here
+442	2468	puzzle_chest	item	-	548	2591.23	245.85	4777.80	-	16.95	none	-	-	(548) Puzzle Chest
+443	2469	puzzle_chest	action	-	549	2674.99	215.16	5007.39	-	-	none	-	-	(549) Hit Here
+444	2470	puzzle_chest	action	-	549	2646.17	214.54	5009.04	-	-	none	-	-	(549) Hit Here
+445	2471	puzzle_chest	action	other	549	2667.99	213.57	5015.44	-	-	none	-	-	(549) Pick Up - Stand Here
+446	2472	puzzle_chest	action	-	549	2665.36	214.32	5029.42	-	-	none	-	-	(549) Stand Here
+447	2473	puzzle_chest	item	-	549	2665.52	213.96	5025.48	-	17.89	none	-	-	(549) Puzzle Chest
+448	2474	puzzle_chest	action	-	550	2667.53	233.97	4982.84	-	-	none	-	-	(550) Shoot Slimes
+449	2475	puzzle_chest	item	-	550	2666.60	223.87	4991.86	-	8.38	ambiguous	-	-	(550) Puzzle Chest
+450	2476	puzzle_chest	action	-	551	2452.49	238.79	4757.39	-	-	none	-	-	(551) Pick Up
+451	2477	puzzle_chest	action	other	551	2461.16	237.21	4753.85	-	-	none	-	-	(551) Place Here - Hit Here
+452	2478	puzzle_chest	item	-	551	2461.08	238.29	4741.56	-	10.79	ambiguous	-	-	(551) Puzzle Chest
+453	2479	puzzle_chest	action	-	552	2369.34	233.59	4693.12	-	-	none	-	-	(552) Pick Up
+454	2480	puzzle_chest	action	-	552	2378.19	233.76	4695.11	-	-	none	-	-	(552) Place Here
+455	2481	puzzle_chest	action	-	552	2399.56	233.85	4696.28	-	-	none	-	-	(552) Hit Here
+456	2482	puzzle_chest	action	-	552	2378.31	233.73	4696.40	-	-	none	-	-	(552) Pick Up
+457	2483	puzzle_chest	action	-	552	2361.57	233.81	4694.50	-	-	none	-	-	(552) Hit Here
+458	2484	puzzle_chest	action	-	552	2346.45	233.96	4683.16	-	-	none	-	-	(552) Pick Up
+459	2485	puzzle_chest	action	other	552	2338.84	234.67	4688.92	-	-	none	-	-	(552) Place Here - Hit Here
+460	2486	puzzle_chest	item	-	552	2335.59	235.80	4691.59	-	29.08	none	-	-	(552) Puzzle Chest
+461	2487	puzzle_chest	action	-	553	2254.83	222.37	4721.31	-	-	none	-	-	(553) Pick Up
+462	2488	puzzle_chest	action	-	553	2257.54	224.00	4729.63	-	-	none	-	-	(553) Place Here
+463	2489	puzzle_chest	action	-	553	2278.68	222.63	4738.86	-	-	none	-	-	(553) Pick Up
+464	2490	puzzle_chest	action	other	553	2270.84	223.51	4735.45	-	-	none	-	-	(553) Place Here - Hit Here
+465	2491	puzzle_chest	action	-	553	2258.79	223.73	4728.95	-	-	none	-	-	(553) Pick Up
+466	2492	puzzle_chest	action	other	553	2249.75	221.64	4715.68	-	-	none	-	-	(553) Place Here - Hit Here
+467	2493	puzzle_chest	item	-	553	2247.16	221.56	4711.17	-	9.00	ambiguous	-	-	(553) Puzzle Chest
+468	2494	puzzle_chest	action	-	554	2275.84	200.91	4816.31	-	-	none	-	-	(554) Get Special Skill
+469	2495	puzzle_chest	action	-	554	2286.11	202.06	4810.95	-	-	none	-	-	(554) Cut Seaweed
+470	2496	puzzle_chest	action	-	554	2285.43	202.13	4820.47	-	-	none	-	-	(554) Cut Seaweed
+471	2497	puzzle_chest	item	-	554	2290.89	200.88	4827.17	-	8.84	ambiguous	-	-	(554) Puzzle Chest
+472	2498	seelie	item	other	555	2260.59	-401.78	4829.15	-	-	none	-	-	(555) Challenge - Seelie Location
+473	2499	puzzle_chest	item	-	555	2261.50	-401.91	4831.44	-	37.95	none	-	-	(555) Puzzle Chest
+474	2500	seelie	action	-	556	2413.88	-349.10	4854.72	-	-	none	-	-	(556) Challenge
+475	2501	seelie	item	other	556	2351.15	-352.74	4872.84	-	26.20	none	-	-	(556) Puzzle Chest - Seelie Location
+476	2502	seelie	action	-	557	2143.08	-389.91	4841.40	-	-	none	-	-	(557) Challenge
+477	2503	seelie	item	other	557	2073.05	-383.58	4922.34	-	-	none	-	-	(557) Puzzle Chest - Seelie Location
+478	2504	seelie	action	-	558	2167.89	-358.45	4829.21	-	-	none	-	-	(558) Challenge
+479	2505	seelie	item	other	558	2172.25	-357.29	4822.95	-	-	none	-	-	(558) Puzzle Chest - Seelie Location
+480	2506	seelie	item	-	559	2329.95	-353.50	4828.21	-	-	none	-	-	(559) Seelie Court x4
+481	2507	puzzle_chest	item	-	559	2324.09	-355.02	4830.53	-	24.63	none	-	-	(559) Puzzle Chest
+482	2508	puzzle_chest	action	-	560	2355.97	-358.97	4828.57	-	-	none	-	-	(560) Activate The Monument
+483	2509	puzzle_chest	action	-	560	2348.63	-363.55	4812.88	-	-	none	-	-	(560) Activate The Monument
+484	2510	puzzle_chest	action	-	560	2379.23	-356.00	4804.65	-	-	none	-	-	(560) Activate The Monument
+485	2511	puzzle_chest	action	-	560	2353.86	-353.27	4826.76	-	-	none	-	-	(560) Activate The Monument
+486	2512	puzzle_chest	item	-	560	2375.94	-350.87	4800.67	-	-	none	-	-	(560) Puzzle Chest
+487	2513	puzzle_chest	action	-	561	3426.94	401.90	4017.10	-	-	none	-	-	(561) Turn Off Kill Aura
+488	2514	puzzle_chest	item	-	561	3608.51	430.88	3921.60	-	5.74	ambiguous	-	-	(561) Puzzle Chest
+489	2515	puzzle_chest	action	-	562	2490.20	455.61	5079.92	-	-	none	-	-	(562) Stand Here To Watch 2 Crabs Race
+490	2516	puzzle_chest	item	-	562	2477.58	441.44	5104.94	-	-	none	-	-	(562) Puzzle Chest
+491	2517	puzzle_chest	action	-	563	2646.55	440.64	4373.29	-	-	none	-	-	(563) Stand Here & Kill The Enemies
+492	2518	puzzle_chest	action	-	563	2728.04	440.64	4586.58	-	-	none	-	-	(563) Stand Here & Kill The Enemies
+493	2519	puzzle_chest	action	-	563	2872.74	440.62	4364.22	-	-	none	-	-	(563) Stand Here & Kill The Enemies
+494	2520	puzzle_chest	action	-	563	2951.92	440.65	4225.40	-	-	none	-	-	(563) Stand Here & Kill The Enemies
+495	2521	puzzle_chest	action	-	563	3165.74	440.73	4347.26	-	-	none	-	-	(563) Stand Here & Kill The Enemies
+496	2522	puzzle_chest	action	-	563	3162.77	440.44	4596.48	-	-	none	-	-	(563) Stand Here & Kill The Enemies
+497	2523	puzzle_chest	action	-	563	3030.50	440.74	4353.16	-	-	none	-	-	(563) Stand Here & Kill The Enemies
+498	2524	puzzle_chest	action	-	563	2998.26	442.11	4370.08	-	-	none	-	-	(563) Enter
+499	2525	puzzle_chest	item	-	563	3076.98	541.60	4437.52	58180	14.91	sure	-	-	(563) Puzzle Chest
+500	2526	puzzle_chest	action	-	564,565	2906.25	440.18	4174.46	-	-	none	-	-	(564,565) Talk To NPC
+501	2527	puzzle_chest	action	-	564,565	2906.92	440.09	4174.28	-	-	none	-	-	(564,565) Investigate
+502	2528	puzzle_chest	action	-	564,565	2898.95	441.18	4169.87	-	-	none	-	-	(564,565) Investigate
+503	2529	puzzle_chest	action	-	564,565	2886.40	441.88	4157.04	-	-	none	-	-	(564,565) Investigate
+504	2530	puzzle_chest	action	-	564,565	2867.25	448.92	4163.33	-	-	none	-	-	(564,565) Talk To NPC
+505	2526	puzzle_chest	action	-	564,565	2906.25	440.18	4174.46	-	-	none	-	-	(564,565) Talk To NPC
+506	2531	puzzle_chest	action	-	564,565	2903.37	441.64	4184.51	-	-	none	-	-	(564,565) Talk To NPC
+507	2532	puzzle_chest	item	-	564,565	2901.88	441.65	4183.02	-	4.17	ambiguous	-	-	(564,565) Puzzle Chest x2
+508	2533	puzzle_chest	action	-	566	2214.85	450.43	4523.08	-	-	none	-	-	(566) Pick Up
+509	2534	puzzle_chest	action	-	566	2210.16	446.55	4519.78	-	-	none	-	-	(566) Hit Here
+510	2535	puzzle_chest	action	-	566	2198.81	445.55	4523.07	-	-	none	-	-	(566) Pick Up
+511	2536	puzzle_chest	action	-	566	2193.83	444.61	4520.07	-	-	none	-	-	(566) Hit Here
+512	2537	puzzle_chest	action	-	566	2181.65	443.65	4512.26	-	-	none	-	-	(566) Pick Up
+513	2538	puzzle_chest	action	-	566	2184.16	443.64	4512.15	-	-	none	-	-	(566) Hit Here
+514	2537	puzzle_chest	action	-	566	2181.65	443.65	4512.26	-	-	none	-	-	(566) Pick Up
+515	2539	puzzle_chest	action	-	566	2175.49	443.37	4511.51	-	-	none	-	-	(566) Hit Here
+516	2540	puzzle_chest	item	-	566	2161.92	449.21	4489.73	-	-	none	-	-	(566) Puzzle Chest
+517	2541	puzzle_chest	action	-	-	2173.69	443.36	4511.22	-	-	none	-	-	Pick Up
+518	2542	puzzle_chest	action	-	-	2173.79	443.77	4518.38	-	-	none	-	-	Place Here
+519	2543	puzzle_chest	action	-	567	2543.91	488.56	4253.90	-	-	none	-	-	(567) Pick Up
+520	2544	puzzle_chest	action	-	567	2529.09	492.22	4244.38	-	-	none	-	-	(567) Place Here
+521	2545	puzzle_chest	action	-	567	2528.14	492.51	4243.18	-	-	none	-	-	(567) Pick Up
+522	2546	puzzle_chest	action	-	567	2543.74	490.01	4250.46	-	-	none	-	-	(567) Pick Up
+523	2547	puzzle_chest	action	-	567	2542.55	489.15	4251.57	-	-	none	-	-	(567) Stand Here
+524	2548	puzzle_chest	item	-	567	2551.51	502.90	4219.08	-	-	none	-	-	(567) Puzzle Chest
+525	2549	puzzle_chest	action	-	-	2540.49	489.26	4252.30	-	-	none	-	-	Pick Up
+526	2550	puzzle_chest	action	-	-	2533.11	489.88	4254.58	-	-	none	-	-	Place Here
+527	2551	puzzle_chest	action	-	568	2529.76	464.43	4787.42	-	-	none	-	-	(568) Hit Here
+528	2552	puzzle_chest	item	-	568	2535.58	467.35	4793.04	-	-	none	-	-	(568) Puzzle Chest
+529	2553	puzzle_chest	action	-	-	2530.46	464.62	4788.38	-	-	none	-	-	Pick Up
+530	2554	puzzle_chest	action	-	-	2533.36	461.92	4773.32	-	-	none	-	-	Place Here
+531	2555	puzzle_chest	action	-	569	2707.88	476.20	5181.85	-	-	none	-	-	(569) Pick Up
+532	2556	puzzle_chest	action	-	569	2707.19	476.61	5176.97	-	-	none	-	-	(569) Pick Up
+533	2557	puzzle_chest	action	-	569	2689.80	482.86	5159.14	-	-	none	-	-	(569) Pick Up
+534	2558	puzzle_chest	action	-	569	2690.13	481.57	5164.13	-	-	none	-	-	(569) Move
+535	2559	puzzle_chest	action	-	569	2709.07	475.95	5183.29	-	-	none	-	-	(569) Move
+536	2560	puzzle_chest	action	-	569	2701.53	475.98	5177.74	-	-	none	-	-	(569) Stand Here
+537	2561	puzzle_chest	item	-	569	2700.75	475.65	5185.09	-	-	none	-	-	(569) Puzzle Chest
+538	2562	puzzle_chest	action	-	-	2702.66	475.99	5178.14	-	-	none	-	-	Pick Up
+539	2563	puzzle_chest	action	-	-	2708.75	476.41	5180.04	-	-	none	-	-	Place Here
+540	2564	puzzle_chest	action	-	570	3750.49	473.00	4784.30	-	-	none	-	-	(570) Hit Here With Anemo
+541	2565	puzzle_chest	action	-	570	3757.27	473.60	4793.03	-	-	none	-	-	(570) Hit Here With Anemo
+542	2566	puzzle_chest	action	-	570	3751.63	472.67	4797.05	-	-	none	-	-	(570) Hit Here With Anemo
+543	2567	puzzle_chest	action	-	570	3742.96	471.65	4797.12	-	-	none	-	-	(570) Hit Here With Anemo
+544	2568	puzzle_chest	action	-	570	3737.57	470.97	4788.17	-	-	none	-	-	(570) Hit Here With Anemo
+545	2569	puzzle_chest	item	-	570	3755.06	474.15	4783.35	-	-	none	-	-	(570) Puzzle Chest
+546	2570	puzzle_chest	action	-	-	3737.01	470.97	4786.46	-	-	none	-	-	Pick Up
+547	2571	puzzle_chest	action	-	-	3742.88	471.83	4788.36	-	-	none	-	-	Place Here
+548	2572	puzzle_chest	action	-	571	4007.38	480.19	4696.93	-	-	none	-	-	(571) Pick Up
+549	2573	puzzle_chest	action	-	571	4001.64	477.11	4692.54	-	-	none	-	-	(571) Pick Up
+550	2574	puzzle_chest	action	-	571	4003.25	477.81	4685.83	-	-	none	-	-	(571) Pick Up
+551	2575	puzzle_chest	action	-	571	4003.44	477.86	4687.95	-	-	none	-	-	(571) Interact
+552	2576	puzzle_chest	action	-	571	4012.90	481.40	4699.73	-	-	none	-	-	(571) Activate The Monument x2
+553	2577	puzzle_chest	item	-	571	3998.31	476.08	4689.88	-	-	none	-	-	(571) Puzzle Chest
+554	2578	puzzle_chest	action	-	-	4009.37	479.91	4701.86	-	-	none	-	-	Option 1
+555	2579	puzzle_chest	action	other	572	3499.25	455.11	3827.99	-	-	none	-	-	(572) Co-op Chest - Requires 2 Players Here
+556	2580	puzzle_chest	action	-	573	3178.95	422.66	4860.58	-	-	none	-	-	(573) Pick Up
+557	2581	puzzle_chest	action	-	573	3218.38	412.89	4853.68	-	-	none	-	-	(573) Hit Here
+558	2580	puzzle_chest	action	-	573	3178.95	422.66	4860.58	-	-	none	-	-	(573) Pick Up
+559	2582	puzzle_chest	action	-	573	3224.01	408.97	4883.07	-	-	none	-	-	(573) Hit Here
+560	2580	puzzle_chest	action	-	573	3178.95	422.66	4860.58	-	-	none	-	-	(573) Pick Up
+561	2583	puzzle_chest	action	-	573	3210.67	410.36	4871.86	-	-	none	-	-	(573) Hit Here
+562	2584	puzzle_chest	item	-	573	3223.82	409.78	4872.22	-	32.83	none	-	-	(573) Puzzle Chest
+563	2585	puzzle_chest	action	-	574	3215.58	409.05	4889.80	-	-	none	-	-	(574) Stand Here
+564	2586	puzzle_chest	action	-	574	3207.81	410.00	4898.04	-	-	none	-	-	(574) Feed The Seal
+565	2587	puzzle_chest	action	-	574	3215.40	409.12	4886.47	-	-	none	-	-	(574) Feed 4 Times (Every 8-9 Hours)
+566	2588	puzzle_chest	action	-	574	3213.99	409.12	4888.44	-	-	none	-	-	(574) Or Wait For Server Reset
+567	2589	puzzle_chest	action	-	574	3212.59	409.12	4890.36	-	-	none	-	-	(574) Turn Off Auto Dialogs To Read Requests Each Times
+568	2590	puzzle_chest	action	-	575	4114.69	411.27	4437.95	-	-	none	-	-	(575) Get Special Skill
+569	2591	puzzle_chest	action	-	575	4094.10	412.33	4453.16	-	-	none	-	-	(575) Cut Seaweed
+570	2592	puzzle_chest	item	-	575	4097.58	423.76	4463.44	-	2.15	ambiguous	-	-	(575) Puzzle Chest
+571	2593	puzzle_chest	action	-	576	2741.78	440.20	4006.71	-	-	none	-	-	(576) Interact
+572	2594	puzzle_chest	action	-	576	2754.98	439.78	3996.21	-	-	none	-	-	(576) 1
+573	2595	puzzle_chest	action	-	576	2762.45	439.86	4011.18	-	-	none	-	-	(576) 2
+574	2596	puzzle_chest	action	-	576	2785.16	439.65	4013.77	-	-	none	-	-	(576) 3
+575	2597	puzzle_chest	action	-	576	2790.08	439.93	3992.59	-	-	none	-	-	(576) 4
+576	2598	puzzle_chest	item	-	576	2776.37	440.12	3996.95	-	-	none	-	-	(576) Puzzle Chest
+577	2599	puzzle_chest	action	-	577	3499.00	483.26	3564.63	-	-	none	-	-	(577) Interact
+578	2600	puzzle_chest	action	manual	577	3494.81	483.43	3559.71	-	-	none	-	-	(577) Skill Issue
+579	2601	puzzle_chest	item	-	577	3494.63	483.45	3560.88	-	-	none	-	-	(577) Puzzle Chest
+580	2602	puzzle_chest	action	-	578	3880.19	518.47	3819.38	-	-	none	-	-	(578) Pick Up
+581	2603	puzzle_chest	action	-	578	3870.62	518.78	3797.77	-	-	none	-	-	(578) Hit Here
+582	2604	puzzle_chest	action	other	578	3891.42	522.62	3772.53	-	-	none	-	-	(578) Break This - Pick Up
+583	2605	puzzle_chest	action	-	578	3873.43	518.88	3787.25	-	-	none	-	-	(578) Hit Here
+584	2606	puzzle_chest	item	-	578	3869.45	518.99	3791.70	-	-	none	-	-	(578) Puzzle Chest
+585	2607	puzzle_chest	action	-	579	4108.51	411.82	4438.99	-	-	none	-	-	(579) Get Special Skill
+586	2608	puzzle_chest	action	-	579	4155.62	402.54	4461.17	-	-	none	-	-	(579) Cut Seaweed
+587	2609	puzzle_chest	item	-	579	4173.32	402.00	4468.13	-	12.49	ambiguous	-	-	(579) Puzzle Chest
+588	2610	puzzle_chest	action	-	580	4186.21	405.92	4487.64	-	-	none	-	-	(580) Get Special Skill
+589	2611	puzzle_chest	action	-	580	4230.92	403.76	4469.43	-	-	none	-	-	(580) Place Bomb Here
+590	2612	puzzle_chest	action	other	580	4206.26	410.84	4449.49	-	-	none	-	-	(580) Detonate Bomb - Hit Here
+591	2613	puzzle_chest	item	-	580	4207.07	410.55	4448.98	-	-	none	-	-	(580) Puzzle Chest
+592	2614	puzzle_chest	action	other	581	4208.06	424.35	4417.97	-	-	none	-	-	(581) Place Bomb Here - Detonate Bomb
+593	2615	puzzle_chest	item	-	581	4202.40	423.02	4422.73	-	-	none	-	-	(581) Puzzle Chest
+594	2616	puzzle_chest	action	-	582	4232.27	400.83	4507.16	-	-	none	-	-	(582) Break This
+595	2617	puzzle_chest	action	-	582	4237.79	403.50	4503.83	-	-	none	-	-	(582) Hit Here
+596	2618	puzzle_chest	action	-	582	4226.53	398.32	4521.82	-	-	none	-	-	(582) Place Bomb Here
+597	2619	puzzle_chest	item	-	582	4217.71	400.12	4520.16	-	-	none	-	-	(582) Puzzle Chest
+598	2620	puzzle_chest	action	-	583	4340.97	424.23	4499.05	-	-	none	-	-	(583) Place Bomb Here
+599	2621	puzzle_chest	action	other	583	4331.85	428.94	4487.35	-	-	none	-	-	(583) Detonate Bomb - Hit Here
+600	2622	puzzle_chest	item	-	583	4338.28	423.05	4501.16	-	-	none	-	-	(583) Puzzle Chest
+601	2623	puzzle_chest	action	-	584	4400.76	408.24	4532.34	-	-	none	-	-	(584) Use Skill To Hit The Eel
+602	2624	puzzle_chest	item	-	584	4415.15	405.05	4542.61	-	27.51	none	-	-	(584) Puzzle Chest
+603	2625	puzzle_chest	action	-	585	4339.15	394.45	4614.80	-	-	none	-	-	(585) Place Bomb Here
+604	2626	puzzle_chest	action	other	585	4330.61	401.73	4600.39	-	-	none	-	-	(585) Detonate Bomb - Hit Here
+605	2627	puzzle_chest	item	-	585	4333.95	397.28	4600.47	-	4.49	ambiguous	-	-	(585) Puzzle Chest
+606	2628	puzzle_chest	action	-	586	4376.64	337.45	4594.17	-	-	none	-	-	(586) Place Bomb Here
+607	2629	puzzle_chest	action	other	586	4378.43	332.60	4617.24	-	-	none	-	-	(586) Detonate Bomb - Hit Here
+608	2630	puzzle_chest	item	-	586	4379.50	336.24	4606.38	-	6.38	ambiguous	-	-	(586) Puzzle Chest
+609	2631	puzzle_chest	action	-	587	4196.83	502.37	4562.34	-	-	none	-	-	(587) Stand Here
+610	2632	puzzle_chest	action	-	587	4202.73	499.60	4570.31	-	-	none	-	-	(587) Stand Here
+611	2633	puzzle_chest	action	-	587	4208.82	495.27	4578.35	-	-	none	-	-	(587) Stand Here
+612	2634	puzzle_chest	action	-	587	4214.82	499.54	4586.31	-	-	none	-	-	(587) Stand Here
+613	2635	puzzle_chest	action	-	587	4223.54	502.37	4579.82	-	-	none	-	-	(587) Stand Here
+614	2636	puzzle_chest	action	-	587	4231.67	495.24	4573.60	-	-	none	-	-	(587) Stand Here
+615	2637	puzzle_chest	item	-	587	4230.28	490.38	4566.31	-	-	none	-	-	(587) Puzzle Chest
+616	2638	puzzle_chest	action	-	588	4230.96	478.38	4564.55	-	-	none	-	-	(588) Interact
+617	2639	puzzle_chest	action	-	588	4228.34	478.38	4574.19	-	-	none	-	-	(588) 1
+618	2640	puzzle_chest	action	-	588	4220.97	478.38	4580.07	-	-	none	-	-	(588) 2
+619	2641	puzzle_chest	action	-	588	4221.82	478.48	4577.36	-	-	none	-	-	(588) Interact
+620	2642	puzzle_chest	item	-	588	4224.36	478.38	4573.55	-	-	none	-	-	(588) Puzzle Chest
+621	2643	puzzle_chest	action	-	-	4157.93	508.35	4666.64	-	-	none	-	-	Stand Here & Kill The Enemies
+622	2644	puzzle_chest	action	-	589	4499.10	343.94	4765.43	-	-	none	-	-	(589) Get Special Skill
+623	2645	puzzle_chest	action	-	589	4509.45	342.32	4751.21	-	-	none	-	-	(589) Use Skill To Hit The Eel
+624	2646	puzzle_chest	item	-	589	4517.67	334.93	4745.59	-	-	none	-	-	(589) Puzzle Chest
+625	2647	puzzle_chest	action	-	590	4521.64	285.97	4812.47	-	-	none	-	-	(590) Break This
+626	2648	puzzle_chest	action	-	590	4502.78	281.21	4810.32	-	-	none	-	-	(590) Hit Here
+627	2649	puzzle_chest	action	-	590	4471.82	275.52	4794.75	-	-	none	-	-	(590) Hit Here
+628	2650	puzzle_chest	item	-	590	4472.41	273.72	4800.37	-	28.92	none	-	-	(590) Puzzle Chest
+629	2651	puzzle_chest	action	-	591	4432.15	394.39	4796.06	-	-	none	-	-	(591) Get Special Skill
+630	2652	puzzle_chest	action	-	591	4455.08	396.85	4831.62	-	-	none	-	-	(591) Cut Seaweed
+631	2653	puzzle_chest	action	-	591	4442.63	423.60	4858.00	-	-	none	-	-	(591) Pick Up
+632	2654	puzzle_chest	action	-	591	4445.10	396.67	4841.82	-	-	none	-	-	(591) Hit Here
+633	2653	puzzle_chest	action	-	591	4442.63	423.60	4858.00	-	-	none	-	-	(591) Pick Up
+634	2655	puzzle_chest	action	other	591	4441.75	397.55	4874.05	-	-	none	-	-	(591) Hit Here - Pick Up
+635	2656	puzzle_chest	action	-	591	4447.22	397.59	4849.53	-	-	none	-	-	(591) Hit Here
+636	2657	puzzle_chest	action	-	591	4447.08	396.81	4854.92	-	-	none	-	-	(591) Interact
+637	2658	puzzle_chest	action	-	591	4446.20	395.52	4834.77	-	-	none	-	-	(591) 1
+638	2659	puzzle_chest	action	-	591	4452.46	396.41	4841.82	-	-	none	-	-	(591) 2
+639	2660	puzzle_chest	item	-	591	4450.29	396.68	4844.66	-	-	none	-	-	(591) Puzzle Chest
+640	2661	puzzle_chest	action	-	592	4400.74	382.43	4764.24	-	-	none	-	-	(592) Cut Seaweed
+641	2662	puzzle_chest	item	-	592	4401.44	383.40	4754.05	-	4.27	ambiguous	-	-	(592) Puzzle Chest
+642	2663	puzzle_chest	action	-	593	4363.71	417.49	4819.04	-	-	none	-	-	(593) Get Special Skill
+643	2664	puzzle_chest	action	-	593	4374.02	412.00	4811.39	-	-	none	-	-	(593) Use Skill
+644	2665	puzzle_chest	item	-	593	4375.75	415.91	4821.71	-	-	none	-	-	(593) Puzzle Chest
+645	2666	puzzle_chest	action	-	594	4469.92	304.28	4718.39	-	-	none	-	-	(594) Use Skill
+646	2667	puzzle_chest	action	-	594	4465.89	302.06	4706.60	-	-	none	-	-	(594) Hit Here
+647	2668	puzzle_chest	action	-	594	4477.44	304.60	4709.90	-	-	none	-	-	(594) Use Skill
+648	2669	puzzle_chest	item	-	594	4470.77	303.67	4709.49	-	-	none	-	-	(594) Puzzle Chest
+649	2670	puzzle_chest	action	-	595	4439.41	313.94	4599.93	-	-	none	-	-	(595) Use Skill To Hit The Eel
+650	2671	puzzle_chest	item	-	595	4443.72	312.12	4597.32	-	-	none	-	-	(595) Puzzle Chest
+651	1775	challenge	action	-	596	4559.11	343.70	4629.14	-	-	none	-	-	(596) Get Special Skill
+652	2672	puzzle_chest	action	-	596	4487.51	330.91	4601.82	-	-	none	-	-	(596) Cut Seaweed
+653	2673	puzzle_chest	item	-	596	4496.31	329.78	4595.98	-	1.12	ambiguous	-	-	(596) Puzzle Chest
+654	2674	puzzle_chest	action	-	597	4611.67	426.58	4651.12	-	-	none	-	-	(597) Cut Seaweed
+655	2675	puzzle_chest	item	-	597	4608.77	415.46	4661.20	-	6.18	ambiguous	-	-	(597) Puzzle Chest
+656	2676	puzzle_chest	action	-	598	4628.88	332.21	4703.25	-	-	none	-	-	(598) Get Special Skill
+657	2677	puzzle_chest	action	-	598	4605.81	330.40	4702.80	-	-	none	-	-	(598) Place Bomb Here
+658	2678	puzzle_chest	action	other	598	4606.52	328.66	4688.74	-	-	none	-	-	(598) Detonate Bomb - Hit Here
+659	2679	puzzle_chest	action	-	598	4604.83	329.85	4704.70	-	-	none	-	-	(598) Pick Up
+660	2680	puzzle_chest	action	other	598	4600.92	328.03	4696.95	-	-	none	-	-	(598) Hit Here - 1
+661	2681	puzzle_chest	action	-	598	4602.99	327.96	4693.82	-	-	none	-	-	(598) Interact
+662	2682	puzzle_chest	action	-	598	4607.51	327.89	4693.13	-	-	none	-	-	(598) 2
+663	2683	puzzle_chest	item	other	598	4608.87	328.71	4692.46	-	28.21	none	-	-	(598) Interact - Puzzle Chest
+664	2684	puzzle_chest	action	-	599	4628.71	333.42	4719.10	-	-	none	-	-	(599) Use Skill To Hit The Eel
+665	2685	puzzle_chest	item	-	599	4627.88	338.84	4719.72	-	28.26	none	-	-	(599) Puzzle Chest
+666	2686	puzzle_chest	action	-	-	4751.68	353.79	4813.67	-	-	none	-	-	Stand Here & Kill The Enemies
+667	2687	puzzle_chest	action	-	600	4748.18	338.02	4807.93	-	-	none	-	-	(600) Place Bomb Here
+668	2688	puzzle_chest	action	other	600	4760.98	330.08	4823.66	-	-	none	-	-	(600) Detonate Bomb - Hit Here
+669	2689	puzzle_chest	action	-	600	4762.37	329.75	4825.45	-	-	none	-	-	(600) Pick Up
+670	2690	puzzle_chest	action	-	600	4763.69	329.33	4820.25	-	-	none	-	-	(600) Hit Here
+671	2691	puzzle_chest	action	-	600	4762.62	329.30	4822.48	-	-	none	-	-	(600) Interact
+672	2692	puzzle_chest	item	-	600	4768.96	334.80	4820.35	-	-	none	-	-	(600) Puzzle Chest
+673	2693	puzzle_chest	action	-	601	4616.24	290.94	4885.30	-	-	none	-	-	(601) Get Special Skill
+674	2694	puzzle_chest	action	-	601	4620.32	301.64	4869.24	-	-	none	-	-	(601) Use Skill
+675	2695	puzzle_chest	item	-	601	4625.02	311.32	4864.68	-	-	none	-	-	(601) Puzzle Chest
+676	1783	challenge	action	-	602	4733.05	351.87	4793.65	-	-	none	-	-	(602) Get Special Skill
+677	2696	puzzle_chest	action	-	602	4744.04	386.55	4730.99	-	-	none	-	-	(602) Break This
+678	2697	puzzle_chest	item	-	602	4740.97	395.65	4723.52	-	18.75	none	-	-	(602) Puzzle Chest
+679	2698	puzzle_chest	action	-	603	4714.57	351.17	4711.02	-	-	none	-	-	(603) Hit Here
+680	2699	puzzle_chest	item	-	603	4724.39	343.39	4720.18	-	2.02	ambiguous	-	-	(603) Puzzle Chest
+681	2700	puzzle_chest	item	other	604	4812.14	432.19	4750.81	-	3.51	ambiguous	-	-	(604) Place Bomb Here - Detonate Bomb - Puzzle Chest
+682	2701	puzzle_chest	action	-	605	4939.24	416.96	4880.86	-	-	none	-	-	(605) Use Skill To Hit The Eel
+683	2702	puzzle_chest	item	-	605	4939.07	414.72	4879.89	-	-	none	-	-	(605) Puzzle Chest
+684	2703	puzzle_chest	action	-	606	4859.19	370.22	5058.82	-	-	none	-	-	(606) Get Special Skill
+685	2704	puzzle_chest	action	-	606	4873.99	364.83	5052.21	-	-	none	-	-	(606) Challenge x3
+686	2705	puzzle_chest	item	-	606	4873.74	366.37	5055.69	-	3.03	ambiguous	-	-	(606) Puzzle Chest
+687	2706	puzzle_chest	action	-	607	4752.96	319.48	4939.02	-	-	none	-	-	(607) Use Skill To Hit The Eel
+688	2707	puzzle_chest	item	-	607	4738.41	324.02	4931.56	-	-	none	-	-	(607) Puzzle Chest
+689	2708	puzzle_chest	action	-	608	4887.96	396.99	4929.95	-	-	none	-	-	(608) Get Special Skill
+690	2709	puzzle_chest	action	-	608	4891.29	385.21	4970.02	-	-	none	-	-	(608) Cut Seaweed
+691	2710	puzzle_chest	item	-	608	4885.72	385.18	4956.88	-	6.19	ambiguous	-	-	(608) Puzzle Chest
+692	2711	puzzle_chest	action	-	609	4481.66	459.58	5013.76	-	-	none	-	-	(609) Shoot Slimes
+693	2712	puzzle_chest	item	-	609	4469.79	457.26	5014.16	-	-	none	-	-	(609) Puzzle Chest
+694	2713	puzzle_chest	action	-	610	4361.68	513.69	5043.86	-	-	none	-	-	(610) Pick Up
+695	2714	puzzle_chest	action	-	610	4362.79	506.95	5035.65	-	-	none	-	-	(610) Hit Here
+696	2713	puzzle_chest	action	-	610	4361.68	513.69	5043.86	-	-	none	-	-	(610) Pick Up
+697	2715	puzzle_chest	action	other	610	4369.58	514.43	5059.94	-	-	none	-	-	(610) Hit Here - Pick Up
+698	2716	puzzle_chest	action	-	610	4360.38	506.97	5025.94	-	-	none	-	-	(610) Hit Here
+699	2717	puzzle_chest	item	-	610	4359.53	504.74	5027.78	-	14.82	ambiguous	-	-	(610) Puzzle Chest
+700	2718	puzzle_chest	action	-	611	4296.07	557.47	5045.43	-	-	none	-	-	(611) Pick Up
+701	2719	puzzle_chest	action	-	611	4290.06	532.03	5041.29	-	-	none	-	-	(611) Place Here
+702	2720	puzzle_chest	action	-	611	4288.80	532.04	5040.23	-	-	none	-	-	(611) Interact
+703	2721	puzzle_chest	item	-	611	4293.31	532.03	5034.59	-	-	none	-	-	(611) Puzzle Chest
+704	2722	puzzle_chest	action	other	612	4220.29	529.47	5064.99	-	-	none	-	-	(612) Break This - Move
+705	2723	puzzle_chest	action	-	612	4176.87	525.85	4971.37	-	-	none	-	-	(612) Move
+706	2724	puzzle_chest	action	other	612	4212.33	526.37	4960.03	-	-	none	-	-	(612) Break This - Pick Up
+707	2725	puzzle_chest	action	-	612	4241.57	525.09	4988.20	-	-	none	-	-	(612) Place Here
+708	2726	puzzle_chest	action	other	612	4241.94	525.10	4989.42	-	-	none	-	-	(612) Interact - Move
+709	2727	puzzle_chest	action	-	612	4196.34	526.53	5011.09	-	-	none	-	-	(612) Pick Up
+710	2728	puzzle_chest	action	-	612	4189.02	525.25	5006.19	-	-	none	-	-	(612) Stand Here
+711	2729	puzzle_chest	action	-	612	4204.94	526.49	5010.20	-	-	none	-	-	(612) Hit Here
+712	2730	puzzle_chest	action	-	612	4196.73	527.55	5016.47	-	-	none	-	-	(612) Stand Here
+713	2731	puzzle_chest	item	-	612	4193.59	528.23	5019.35	54014	4.34	sure	-	-	(612) Puzzle Chest
+714	2732	puzzle_chest	item	other	613	4289.10	442.90	4655.37	-	-	none	-	-	(613) Break This - Puzzle Chest
+715	2733	puzzle_chest	action	-	614	4320.76	403.15	4689.77	-	-	none	-	-	(614) Get Special Skill
+716	2734	puzzle_chest	action	-	614	4331.04	404.56	4736.30	-	-	none	-	-	(614) Use Skill To Hit Both Eels
+717	2735	puzzle_chest	item	-	614	4332.69	412.13	4741.98	-	-	none	-	-	(614) Puzzle Chest
+718	2736	puzzle_chest	action	other	615	4364.69	440.52	4898.74	-	-	none	-	-	(615) Break This - Pick Up
+719	2737	puzzle_chest	action	-	615	4380.85	441.61	4870.81	-	-	none	-	-	(615) Place Here
+720	2738	puzzle_chest	action	-	615	4382.44	441.68	4871.96	-	-	none	-	-	(615) Interact
+721	2739	puzzle_chest	item	-	615	4378.91	440.52	4877.04	-	34.94	none	-	-	(615) Puzzle Chest
+722	2740	seelie	action	-	616	4380.40	441.47	4872.05	-	-	none	-	-	(616) Pick Up
+723	2741	seelie	item	other	616	4394.18	441.57	4919.15	54080	2.13	sure	-	-	(616) Place Here - Interact - Seelie Location
+724	2742	seelie	item	-	616	4430.40	443.97	4946.42	-	-	none	-	-	(616) Seelie Court + Puzzle Chest
+725	2743	puzzle_chest	action	-	617	4344.66	447.82	4970.46	-	-	none	-	-	(617) Break This
+726	2744	puzzle_chest	item	-	617	4348.42	447.98	4972.12	-	-	none	-	-	(617) Puzzle Chest
+727	2745	puzzle_chest	action	-	618	4272.18	439.15	4932.65	-	-	none	-	-	(618) Hit Here
+728	2746	puzzle_chest	action	-	618	4286.60	439.65	4950.21	-	-	none	-	-	(618) Hit Here
+729	2747	puzzle_chest	item	-	618	4274.88	439.35	4945.15	-	1.65	ambiguous	-	-	(618) Puzzle Chest
+730	2748	puzzle_chest	action	-	619	4313.64	324.00	4922.37	-	-	none	-	-	(619) Get Special Skill
+731	2749	puzzle_chest	action	-	619	4293.12	322.15	4944.91	-	-	none	-	-	(619) Place Bomb Here
+732	2750	puzzle_chest	action	other	619	4303.30	317.02	4925.07	-	-	none	-	-	(619) Detonate Bomb - Hit Here
+733	2751	puzzle_chest	item	-	619	4293.48	318.11	4929.28	-	7.10	ambiguous	-	-	(619) Puzzle Chest
+734	2752	puzzle_chest	action	-	-	4639.66	568.46	5250.73	-	-	none	-	-	Pick Up
+735	2753	puzzle_chest	action	other	-	4637.84	568.85	5262.09	-	-	none	-	-	Hit Here - Stand Here & Kill The Enemies
+736	2754	puzzle_chest	action	-	620	4601.52	447.22	5020.37	-	-	none	-	-	(620) Pick Up
+737	2755	puzzle_chest	action	-	620	4592.62	443.28	5006.18	-	-	none	-	-	(620) Hit Here
+738	2756	puzzle_chest	action	other	620	4577.79	441.91	4996.97	-	-	none	-	-	(620) Break This - Pick Up
+739	2757	puzzle_chest	action	-	620	4578.34	442.13	4999.70	-	-	none	-	-	(620) Hit Here
+740	2758	puzzle_chest	item	-	620	4582.54	443.08	5006.05	55165	4.09	sure	-	-	(620) Puzzle Chest
+741	2759	puzzle_chest	action	-	621	4599.64	336.43	4983.53	-	-	none	-	-	(621) Get Special Skill
+742	2760	puzzle_chest	action	-	621	4588.03	339.76	4965.04	-	-	none	-	-	(621) Use Skill On Eel (Note: There Are 2)
+743	2761	puzzle_chest	item	-	621	4592.93	334.40	4959.43	-	-	none	-	-	(621) Puzzle Chest
+744	2762	puzzle_chest	action	-	622	4492.80	321.18	4899.53	-	-	none	-	-	(622) Break This
+745	2763	puzzle_chest	action	-	622	4490.45	316.71	4901.63	-	-	none	-	-	(622) Pick Up
+746	2764	puzzle_chest	action	-	622	4544.79	293.00	4922.02	-	-	none	-	-	(622) Hit Here
+747	2765	puzzle_chest	action	-	622	4543.63	331.78	4927.13	-	-	none	-	-	(622) Pick Up
+748	2766	puzzle_chest	action	-	622	4558.21	296.86	4941.35	-	-	none	-	-	(622) Hit Here
+749	2763	puzzle_chest	action	-	622	4490.45	316.71	4901.63	-	-	none	-	-	(622) Pick Up
+750	2767	puzzle_chest	action	-	622	4569.53	293.85	4934.49	-	-	none	-	-	(622) Hit Here
+751	2768	puzzle_chest	item	-	622	4557.25	297.33	4929.28	-	-	none	-	-	(622) Puzzle Chest
+752	2769	puzzle_chest	action	-	623	4437.38	487.37	4149.36	-	-	none	-	-	(623) Pick Up
+753	2770	puzzle_chest	action	other	623	4409.59	478.86	4164.88	-	-	none	-	-	(623) Hit Here - 1
+754	2771	puzzle_chest	action	-	623	4418.72	473.15	4179.80	-	-	none	-	-	(623) Interact
+755	2772	puzzle_chest	action	-	623	4418.77	484.84	4180.27	-	-	none	-	-	(623) 2
+756	2773	puzzle_chest	action	-	623	4433.98	485.39	4153.56	-	-	none	-	-	(623) 3
+757	2774	puzzle_chest	action	-	623	4411.78	485.23	4141.46	-	-	none	-	-	(623) 4
+758	2775	puzzle_chest	item	other	623	4402.54	485.74	4149.10	-	-	none	-	-	(623) 5 - Interact - Puzzle Chest
+759	2776	puzzle_chest	action	-	624	4361.82	503.64	4176.91	-	-	none	-	-	(624) Shoot Bloatty Floatty
+760	2777	puzzle_chest	item	-	624	4362.98	503.27	4175.99	-	-	none	-	-	(624) Puzzle Chest
+761	2778	puzzle_chest	action	-	625	4286.40	499.33	4157.78	-	-	none	-	-	(625) Pick Up
+762	2779	puzzle_chest	action	-	625	4272.82	501.72	4152.00	-	-	none	-	-	(625) Pick Up
+763	2780	puzzle_chest	action	-	625	4282.08	503.16	4142.50	-	-	none	-	-	(625) Pick Up
+764	2781	puzzle_chest	action	-	625	4279.22	502.36	4147.23	-	-	none	-	-	(625) Interact
+765	2778	puzzle_chest	action	-	625	4286.40	499.33	4157.78	-	-	none	-	-	(625) Pick Up
+766	2782	puzzle_chest	action	-	625	4277.54	501.46	4151.55	-	-	none	-	-	(625) Stand Here
+767	2783	puzzle_chest	action	-	625	4275.66	500.11	4158.47	-	-	none	-	-	(625) Move
+768	2784	puzzle_chest	action	-	625	4267.49	503.89	4142.50	-	-	none	-	-	(625) Move
+769	2785	puzzle_chest	action	-	625	4288.66	502.24	4144.08	-	-	none	-	-	(625) Move
+770	2786	puzzle_chest	item	-	625	4277.61	503.24	4143.89	-	-	none	-	-	(625) Puzzle Chest
+771	2787	puzzle_chest	action	-	626	4191.12	473.74	4159.88	-	-	none	-	-	(626) Interact
+772	2788	puzzle_chest	item	-	626	4190.66	474.84	4155.73	-	-	none	-	-	(626) Puzzle Chest
+773	2789	puzzle_chest	item	other	627	4261.17	451.53	4279.49	-	22.42	none	-	-	(627) Break This - Puzzle Chest
+774	2790	puzzle_chest	action	-	628	4317.40	478.93	4335.73	-	-	none	-	-	(628) Pick Up
+775	2791	puzzle_chest	action	-	628	4329.07	469.46	4308.16	-	-	none	-	-	(628) Hit Here
+776	2790	puzzle_chest	action	-	628	4317.40	478.93	4335.73	-	-	none	-	-	(628) Pick Up
+777	2792	puzzle_chest	action	-	628	4334.80	462.04	4311.46	-	-	none	-	-	(628) Hit Here
+778	2793	puzzle_chest	item	-	628	4338.08	461.47	4319.32	-	-	none	-	-	(628) Puzzle Chest
+779	2794	puzzle_chest	action	-	629	4400.12	467.35	4384.01	-	-	none	-	-	(629) Pick Up
+780	2795	puzzle_chest	action	-	629	4411.03	467.33	4377.10	-	-	none	-	-	(629) Place Here
+781	2796	puzzle_chest	action	-	629	4409.82	467.34	4375.24	-	-	none	-	-	(629) Interact
+782	2797	puzzle_chest	item	-	629	4408.19	467.33	4373.70	-	-	none	-	-	(629) Puzzle Chest
+783	2798	puzzle_chest	action	-	630	4421.67	486.26	4280.28	-	-	none	-	-	(630) Pick Up
+784	2799	puzzle_chest	action	other	630	4442.39	470.84	4274.87	-	-	none	-	-	(630) Hit Here - 2
+785	2800	puzzle_chest	action	-	630	4424.95	480.54	4285.34	-	-	none	-	-	(630) 1
+786	2801	puzzle_chest	action	-	630	4443.56	479.10	4282.55	-	-	none	-	-	(630) 3
+787	2802	puzzle_chest	action	-	630	4424.82	470.86	4281.01	-	-	none	-	-	(630) 4
+788	2803	puzzle_chest	action	-	630	4427.47	482.91	4279.83	-	-	none	-	-	(630) Interact
+789	2804	puzzle_chest	item	other	630	4425.66	470.84	4279.69	-	-	none	-	-	(630) Interact - Puzzle Chest
+790	2805	puzzle_chest	action	-	631	4457.39	443.08	4358.87	-	-	none	-	-	(631) Hit Here
+791	2806	puzzle_chest	action	-	631	4443.77	445.91	4355.37	-	-	none	-	-	(631) Hit Here
+792	2807	puzzle_chest	action	-	631	4448.27	444.06	4343.28	-	-	none	-	-	(631) Hit Here
+793	2808	puzzle_chest	action	-	631	4459.99	441.67	4346.67	-	-	none	-	-	(631) Hit Here
+794	2809	puzzle_chest	item	-	631	4453.32	442.72	4350.89	53973	4.54	sure	-	-	(631) Puzzle Chest
+795	2810	puzzle_chest	action	-	632	4490.43	422.84	4331.41	-	-	none	-	-	(632) Get Special Skill
+796	2811	puzzle_chest	action	-	632	4503.81	353.40	4357.85	-	-	none	-	-	(632) Break This
+797	2812	puzzle_chest	action	-	632	4504.57	350.49	4364.26	-	-	none	-	-	(632) Break This
+798	2813	puzzle_chest	action	-	632	4504.17	352.02	4372.42	-	-	none	-	-	(632) Break This x2
+799	2814	puzzle_chest	item	-	632	4504.13	349.04	4365.73	-	-	none	-	-	(632) Puzzle Chest
+800	2815	puzzle_chest	action	other	633	4498.13	368.45	4492.48	-	-	none	-	-	(633) Hit Here - Hit Here
+801	2816	puzzle_chest	item	-	633	4500.56	365.93	4478.37	-	-	none	-	-	(633) Puzzle Chest
+802	2817	puzzle_chest	action	-	634	4350.71	546.93	4072.50	-	-	none	-	-	(634) Pick Up
+803	2818	puzzle_chest	item	other	634	4337.95	537.10	4065.74	-	-	none	-	-	(634) Hit Here - Puzzle Chest
+804	2819	puzzle_chest	action	other	635	4368.17	536.61	4085.31	-	-	none	-	-	(635) Hit Here With Hydro - Challenge
+805	2820	puzzle_chest	item	-	635	4492.33	561.81	4021.00	-	-	none	-	-	(635) Puzzle Chest
+806	2821	puzzle_chest	item	other	636	4398.84	483.93	4063.10	-	-	none	-	-	(636) Break This - Puzzle Chest
+807	2822	puzzle_chest	action	-	637	4355.73	499.16	4075.13	-	-	none	-	-	(637) Pick Up
+808	2823	puzzle_chest	action	-	637	4355.39	489.56	4078.92	-	-	none	-	-	(637) Hit Here
+809	2824	puzzle_chest	action	-	637	4358.03	489.46	4078.35	-	-	none	-	-	(637) Interact
+810	2825	puzzle_chest	action	-	637	4352.82	489.92	4073.59	-	-	none	-	-	(637) Hit Here
+811	2826	puzzle_chest	action	-	637	4366.75	489.52	4080.70	-	-	none	-	-	(637) Pick Up
+812	2827	puzzle_chest	action	-	637	4370.10	489.52	4082.69	-	-	none	-	-	(637) Pick Up
+813	2828	puzzle_chest	action	-	637	4372.52	489.62	4085.05	-	-	none	-	-	(637) Pick Up
+814	2829	puzzle_chest	action	-	637	4363.56	489.49	4076.73	-	-	none	-	-	(637) Stand Here
+815	2830	puzzle_chest	item	-	637	4359.50	489.49	4073.75	-	-	none	-	-	(637) Puzzle Chest
+816	2831	puzzle_chest	action	other	638	4309.54	549.84	3980.31	-	-	none	-	-	(638) Break This - Pick Up
+817	2832	puzzle_chest	action	-	638	4311.03	550.38	3974.11	-	-	none	-	-	(638) Place Here
+818	2833	puzzle_chest	item	other	638	4312.79	549.83	3973.90	-	-	none	-	-	(638) Interact - Puzzle Chest
+819	2834	puzzle_chest	action	-	639	4471.02	496.76	3898.99	-	-	none	-	-	(639) Pick Up
+820	2835	puzzle_chest	action	other	639	4461.33	492.81	3906.34	-	-	none	-	-	(639) Stand Here - Interact
+821	2836	puzzle_chest	action	-	639	4454.67	492.70	3893.46	-	-	none	-	-	(639) Activate The Monument
+822	2837	puzzle_chest	item	-	639	4467.83	494.44	3902.06	-	-	none	-	-	(639) Puzzle Chest
+823	2838	puzzle_chest	action	-	640	4521.01	496.82	3905.55	-	-	none	-	-	(640) Shoot Bloatty Floatty
+824	2839	puzzle_chest	item	-	640	4523.39	495.19	3906.60	-	-	none	-	-	(640) Puzzle Chest
+825	2840	puzzle_chest	action	-	641	4559.40	458.17	3930.72	-	-	none	-	-	(641) Pick Up
+826	2841	puzzle_chest	action	other	641	4567.01	444.27	3944.44	-	-	none	-	-	(641) Hit Here - 1
+827	2842	puzzle_chest	action	-	641	4555.59	448.17	3940.24	-	-	none	-	-	(641) 2
+828	2843	puzzle_chest	action	-	641	4557.07	451.03	3934.02	-	-	none	-	-	(641) Interact
+829	2844	puzzle_chest	action	-	641	4556.67	447.39	3941.61	-	-	none	-	-	(641) Interact
+830	2845	puzzle_chest	item	-	641	4559.55	446.91	3941.25	61985	2.64	sure	-	-	(641) Puzzle Chest
+831	2846	puzzle_chest	action	-	642	4644.01	448.11	3894.25	-	-	none	-	-	(642) Hit Here
+832	2847	puzzle_chest	item	-	642	4644.13	448.79	3891.44	61987	13.04	sure	-	-	(642) Puzzle Chest
+833	2848	puzzle_chest	action	-	643	4268.11	632.32	3834.05	-	-	none	-	-	(643) Pick Up
+834	2849	puzzle_chest	action	-	643	4277.38	629.32	3823.57	-	-	none	-	-	(643) Pick Up
+835	2850	puzzle_chest	action	-	643	4284.66	629.25	3823.93	-	-	none	-	-	(643) Pick Up
+836	2851	puzzle_chest	action	-	643	4286.67	627.10	3816.91	-	-	none	-	-	(643) Pick Up
+837	2852	puzzle_chest	action	-	643	4265.64	633.53	3824.08	-	-	none	-	-	(643) Pick Up
+838	2853	puzzle_chest	item	-	643	4277.86	629.75	3827.23	-	-	none	-	-	(643) Puzzle Chest
+839	2854	puzzle_chest	action	-	644	4296.27	607.23	3723.13	-	-	none	-	-	(644) Shoot Slimes
+840	2855	puzzle_chest	action	-	644	4294.90	605.71	3702.13	-	-	none	-	-	(644) Shoot Slimes
+841	2856	puzzle_chest	action	-	644	4293.30	604.98	3691.64	-	-	none	-	-	(644) Shoot Slimes
+842	2857	puzzle_chest	item	-	644	4297.55	603.95	3701.53	-	-	none	-	-	(644) Puzzle Chest
+843	2858	puzzle_chest	item	other	645	4268.77	612.95	3634.84	-	-	none	-	-	(645) Break This - Puzzle Chest
+844	2859	puzzle_chest	action	-	646	4350.91	564.22	3580.34	-	-	none	-	-	(646) Break This
+845	2860	puzzle_chest	item	-	646	4348.29	564.85	3581.85	-	21.88	none	-	-	(646) Puzzle Chest
+846	2861	puzzle_chest	action	other	647	4389.34	561.91	3548.66	-	-	none	-	-	(647) Sit Down - Change Time To 17:00
+847	2862	puzzle_chest	item	-	647	4386.62	561.87	3552.88	-	-	none	-	-	(647) Puzzle Chest
+848	2863	puzzle_chest	action	-	648	4414.49	527.08	3657.69	-	-	none	-	-	(648) Pick Up
+849	2864	puzzle_chest	action	other	648	4413.16	536.98	3638.19	-	-	none	-	-	(648) Hit Here - 1
+850	2865	puzzle_chest	action	-	648	4435.00	545.39	3644.26	-	-	none	-	-	(648) Pick Up
+851	2866	puzzle_chest	action	other	648	4423.13	544.86	3635.02	-	-	none	-	-	(648) Place Here - 2
+852	2867	puzzle_chest	action	-	648	4424.15	548.79	3642.22	-	-	none	-	-	(648) Interact
+853	2868	puzzle_chest	action	-	648	4424.37	545.26	3634.62	-	-	none	-	-	(648) Pick Up
+854	2869	puzzle_chest	action	-	648	4418.57	548.79	3636.19	-	-	none	-	-	(648) Place Here
+855	2870	puzzle_chest	action	-	648	4418.95	548.79	3638.16	-	-	none	-	-	(648) Interact
+856	2871	puzzle_chest	item	-	648	4420.45	548.79	3640.20	-	22.96	none	-	-	(648) Puzzle Chest
+857	2872	puzzle_chest	action	-	649	4402.01	544.56	3659.35	-	-	none	-	-	(649) Pick Up
+858	2873	puzzle_chest	action	-	649	4399.29	533.00	3654.26	-	-	none	-	-	(649) Hit Here
+859	2863	puzzle_chest	action	-	649	4414.49	527.08	3657.69	-	-	none	-	-	(649) Pick Up
+860	2874	puzzle_chest	action	-	649	4429.89	534.20	3657.30	-	-	none	-	-	(649) Hit Here
+861	2872	puzzle_chest	action	-	649	4402.01	544.56	3659.35	-	-	none	-	-	(649) Pick Up
+862	2875	puzzle_chest	action	-	649	4428.51	542.40	3686.66	-	-	none	-	-	(649) Hit Here
+863	2863	puzzle_chest	action	-	649	4414.49	527.08	3657.69	-	-	none	-	-	(649) Pick Up
+864	2876	puzzle_chest	action	-	649	4398.39	530.36	3704.03	-	-	none	-	-	(649) Hit Here
+865	2877	puzzle_chest	item	-	649	4422.62	531.77	3682.04	-	-	none	-	-	(649) Puzzle Chest
+866	2878	puzzle_chest	action	-	650	4355.89	423.23	3697.61	-	-	none	-	-	(650) Pick Up
+867	2879	puzzle_chest	action	-	650	4362.58	411.81	3701.00	-	-	none	-	-	(650) Hit Here
+868	2880	puzzle_chest	action	-	650	4366.67	411.85	3700.86	-	-	none	-	-	(650) Interact
+869	2881	puzzle_chest	item	-	650	4364.64	411.80	3704.75	-	-	none	-	-	(650) Puzzle Chest
+870	2882	puzzle_chest	item	other	651	4539.40	630.83	3732.08	-	-	none	-	-	(651) Break This - Puzzle Chest
+871	2883	puzzle_chest	action	-	652	4590.99	514.68	3564.98	-	-	none	-	-	(652) Break This
+872	2884	puzzle_chest	item	-	652	4591.67	513.67	3568.66	-	-	none	-	-	(652) Puzzle Chest
+873	2885	puzzle_chest	action	-	653	4653.66	504.62	3609.02	-	-	none	-	-	(653) Pick Up
+874	2886	puzzle_chest	action	-	653	4627.46	510.92	3609.88	-	-	none	-	-	(653) Place Here
+875	2887	puzzle_chest	action	-	653	4629.34	510.92	3609.06	-	-	none	-	-	(653) Interact
+876	2888	puzzle_chest	item	-	653	4629.47	507.49	3592.91	-	-	none	-	-	(653) Puzzle Chest
+877	2889	puzzle_chest	action	-	654	4606.40	525.62	3661.10	-	-	none	-	-	(654) Break This
+878	2890	puzzle_chest	action	-	654	4606.40	525.62	3664.76	-	-	none	-	-	(654) Break This
+879	2891	puzzle_chest	action	-	654	4611.74	525.62	3663.85	-	-	none	-	-	(654) Break This
+880	2892	puzzle_chest	item	-	654	4611.33	525.62	3660.23	-	29.58	none	-	-	(654) Puzzle Chest
+881	2893	puzzle_chest	action	other	655	4621.98	541.37	3634.53	-	-	none	-	-	(655) Interact - Hit Here With Pyro
+882	2894	puzzle_chest	action	-	655	4607.73	533.34	3663.54	-	-	none	-	-	(655) Stand Here
+883	2895	puzzle_chest	item	-	655	4621.49	541.14	3633.54	-	6.21	ambiguous	-	-	(655) Puzzle Chest
+884	2896	puzzle_chest	action	-	656	4737.35	475.73	3549.82	-	-	none	-	-	(656) Pick Up
+885	2897	puzzle_chest	action	-	656	4725.36	476.24	3560.53	-	-	none	-	-	(656) Place Here
+886	2898	puzzle_chest	item	other	656	4726.67	476.11	3560.32	-	-	none	-	-	(656) Interact - Puzzle Chest
+887	2899	puzzle_chest	action	-	657	4870.81	612.54	3974.58	-	-	none	-	-	(657) Get Special Skill
+888	2900	puzzle_chest	action	-	657	4878.67	621.76	3965.16	-	-	none	-	-	(657) Place Bomb Here
+889	2901	puzzle_chest	action	other	657	4869.24	614.19	3951.26	-	-	none	-	-	(657) Detonate Bomb - Hit Here
+890	2902	puzzle_chest	item	-	657	4868.37	612.53	3951.55	-	-	none	-	-	(657) Puzzle Chest
+891	2903	puzzle_chest	action	-	658	4775.18	572.23	3750.25	-	-	none	-	-	(658) Stand Here
+892	2904	puzzle_chest	action	-	658	4773.46	575.51	3751.50	-	-	none	-	-	(658) Stand Here
+893	2905	puzzle_chest	action	-	658	4776.09	574.19	3759.05	-	-	none	-	-	(658) Stand Here
+894	2906	puzzle_chest	action	-	658	4772.29	570.57	3756.59	-	-	none	-	-	(658) Stand Here
+895	2907	puzzle_chest	action	-	658	4766.77	574.56	3756.60	-	-	none	-	-	(658) Stand Here
+896	2908	puzzle_chest	item	-	658	4762.25	574.67	3756.43	-	-	none	-	-	(658) Puzzle Chest
+897	2909	puzzle_chest	action	-	659	4647.38	581.57	3836.08	-	-	none	-	-	(659) Get Special Skill
+898	2910	puzzle_chest	action	-	659	4648.13	573.44	3817.76	-	-	none	-	-	(659) Break This
+899	2911	puzzle_chest	action	-	659	4647.72	568.93	3813.67	-	-	none	-	-	(659) Pick Up
+900	2912	puzzle_chest	action	-	659	4637.14	571.44	3828.66	-	-	none	-	-	(659) Hit Here
+901	2913	puzzle_chest	action	-	659	4647.63	576.64	3832.68	-	-	none	-	-	(659) Pick Up
+902	2914	puzzle_chest	action	-	659	4650.36	579.02	3831.99	-	-	none	-	-	(659) Hit Here
+903	2915	puzzle_chest	item	-	659	4644.17	574.26	3829.84	-	-	none	-	-	(659) Puzzle Chest
+904	2916	puzzle_chest	action	other	660	5024.46	490.31	3904.06	-	-	none	-	-	(660) Break This - Pick Up x3 - Interact
+905	2917	puzzle_chest	action	-	660	5018.99	488.85	3897.30	-	-	none	-	-	(660) Hit Here With Hydro
+906	2918	puzzle_chest	item	-	660	5029.90	493.27	3912.59	-	-	none	-	-	(660) Puzzle Chest
+907	2919	puzzle_chest	action	-	661	4960.04	457.87	3768.43	-	-	none	-	-	(661) Pick Up
+908	2920	puzzle_chest	action	-	661	4938.34	447.43	3757.51	-	-	none	-	-	(661) Hit Here
+909	2921	puzzle_chest	item	-	661	4932.38	445.99	3757.51	-	-	none	-	-	(661) Puzzle Chest
+910	2922	puzzle_chest	action	-	662	5014.49	474.08	3747.00	-	-	none	-	-	(662) Pick Up
+911	2923	puzzle_chest	action	-	662	5014.38	474.04	3723.55	-	-	none	-	-	(662) Pick Up
+912	2924	puzzle_chest	action	other	662	5021.03	485.68	3718.84	-	-	none	-	-	(662) Hit Here - 1 - Place Here - 2
+913	2925	puzzle_chest	action	-	662	5010.38	473.97	3731.09	-	-	none	-	-	(662) Interact
+914	2926	puzzle_chest	action	-	662	5022.28	485.68	3718.34	-	-	none	-	-	(662) Pick Up
+915	2927	puzzle_chest	action	-	662	5013.72	459.17	3738.73	-	-	none	-	-	(662) Place Here
+916	2928	puzzle_chest	action	-	662	5012.13	459.10	3738.22	-	-	none	-	-	(662) Interact
+917	2929	puzzle_chest	item	-	662	5011.26	458.97	3742.44	-	-	none	-	-	(662) Puzzle Chest
+918	2930	puzzle_chest	action	-	663	4816.72	540.66	3994.08	-	-	none	-	-	(663) Break This
+919	2931	puzzle_chest	action	-	663	4814.64	539.43	3990.85	-	-	none	-	-	(663) Stand Here
+920	2932	puzzle_chest	action	-	663	4810.17	538.66	3983.74	-	-	none	-	-	(663) Stand Here
+921	2933	puzzle_chest	action	-	663	4806.49	537.53	3977.86	-	-	none	-	-	(663) Stand Here
+922	2934	puzzle_chest	action	-	663	4801.94	536.69	3970.56	-	-	none	-	-	(663) Stand Here
+923	2935	puzzle_chest	item	-	663	4798.01	535.93	3964.71	-	35.15	none	-	-	(663) Puzzle Chest
+924	2936	puzzle_chest	action	-	664	4717.34	521.92	4280.62	-	-	none	-	-	(664) Pick Up
+925	2937	puzzle_chest	action	-	664	4726.83	519.96	4269.76	-	-	none	-	-	(664) Hit Here
+926	2938	puzzle_chest	action	-	664	4725.00	519.97	4267.78	-	-	none	-	-	(664) Interact
+927	2939	puzzle_chest	item	-	664	4726.25	519.98	4270.58	-	-	none	-	-	(664) Puzzle Chest
+928	2940	puzzle_chest	action	-	665	4764.19	530.04	4348.89	-	-	none	-	-	(665) Pick Up
+929	2941	puzzle_chest	item	-	665	4755.77	527.07	4342.31	-	-	none	-	-	(665) Puzzle Chest
+930	2942	puzzle_chest	action	-	666	4718.06	500.38	4406.72	-	-	none	-	-	(666) Interact
+931	2943	puzzle_chest	action	-	666	4709.11	499.91	4402.83	-	-	none	-	-	(666) 1
+932	2944	puzzle_chest	action	-	666	4705.08	500.11	4408.96	-	-	none	-	-	(666) 2
+933	2945	puzzle_chest	item	other	666	4703.55	500.10	4407.31	54022	12.55	sure	-	-	(666) Interact - Puzzle Chest
+934	2946	puzzle_chest	action	other	667	4598.84	453.67	4478.88	-	-	none	-	-	(667) Pick Up - Break This - Stand Here
+935	2947	puzzle_chest	action	-	667	4609.03	440.89	4510.00	-	-	none	-	-	(667) Interact
+936	2948	puzzle_chest	action	other	667	4599.95	453.38	4477.62	-	-	none	-	-	(667) Pick Up - Stand Here
+937	2949	puzzle_chest	action	-	667	4576.34	441.59	4491.36	-	-	none	-	-	(667) Interact
+938	2948	puzzle_chest	action	other	667	4599.95	453.38	4477.62	-	-	none	-	-	(667) Pick Up - Stand Here
+939	2950	puzzle_chest	action	-	667	4584.26	446.88	4457.39	-	-	none	-	-	(667) Interact
+940	2951	puzzle_chest	item	-	667	4609.07	445.03	4483.68	-	-	none	-	-	(667) Puzzle Chest
+941	2952	puzzle_chest	action	-	668	4579.99	443.07	4383.04	-	-	none	-	-	(668) Pick Up
+942	2953	puzzle_chest	action	-	668	4578.13	444.86	4348.06	-	-	none	-	-	(668) Pick Up
+943	2954	puzzle_chest	action	-	668	4595.85	446.27	4345.63	-	-	none	-	-	(668) Pick Up
+944	2955	puzzle_chest	action	-	668	4598.67	447.37	4342.23	-	-	none	-	-	(668) Stand Here
+945	2956	puzzle_chest	item	-	668	4597.62	446.86	4345.02	61986	7.75	sure	-	-	(668) Puzzle Chest
+946	2957	puzzle_chest	action	-	669	4574.38	456.32	4282.37	-	-	none	-	-	(669) Pick Up
+947	2958	puzzle_chest	action	other	669	4577.52	447.89	4279.06	-	-	none	-	-	(669) Hit Here - Pick Up
+948	2959	puzzle_chest	action	-	669	4578.18	447.11	4291.39	-	-	none	-	-	(669) Place Here
+949	2960	puzzle_chest	action	-	669	4578.93	447.11	4288.91	-	-	none	-	-	(669) Interact
+950	2961	puzzle_chest	item	-	669	4576.74	447.11	4290.07	-	-	none	-	-	(669) Puzzle Chest
+951	2962	puzzle_chest	action	-	670	4628.78	448.12	4197.11	-	-	none	-	-	(670) Pick Up
+952	2963	puzzle_chest	action	-	670	4630.85	451.87	4202.09	-	-	none	-	-	(670) Pick Up
+953	2964	puzzle_chest	action	-	670	4631.66	459.29	4208.11	-	-	none	-	-	(670) Pick Up
+954	2965	puzzle_chest	action	-	670	4615.34	447.29	4200.45	-	-	none	-	-	(670) Hit Here
+955	2966	puzzle_chest	action	-	670	4616.86	447.29	4193.33	-	-	none	-	-	(670) Interact
+956	2967	puzzle_chest	action	-	670	4622.45	447.35	4193.68	-	-	none	-	-	(670) Hit Here
+957	2968	puzzle_chest	item	-	670	4626.86	447.29	4192.03	54020	6.22	sure	-	-	(670) Puzzle Chest
+958	2969	puzzle_chest	action	other	671	4890.21	440.78	4638.40	-	-	none	-	-	(671) Move - Take It Slow
+959	2970	puzzle_chest	action	-	671	4889.01	445.27	4651.18	-	-	none	-	-	(671) Hit Here
+960	2971	puzzle_chest	action	-	671	4874.17	440.24	4632.07	-	-	none	-	-	(671) Move
+961	2972	puzzle_chest	action	-	671	4901.70	439.60	4618.79	-	-	none	-	-	(671) Move
+962	2970	puzzle_chest	action	-	671	4889.01	445.27	4651.18	-	-	none	-	-	(671) Hit Here
+963	2973	puzzle_chest	action	-	671	4907.20	439.88	4661.44	-	-	none	-	-	(671) Move
+964	2974	puzzle_chest	item	-	671	4886.40	441.21	4639.67	54024	8.66	sure	-	-	(671) Puzzle Chest
+965	2975	puzzle_chest	action	-	672	4844.31	450.81	4531.52	-	-	none	-	-	(672) Pick Up
+966	2976	puzzle_chest	action	other	672	4850.11	448.68	4529.31	-	-	none	-	-	(672) Hit Here - Pick Up
+967	2977	puzzle_chest	action	-	672	4852.80	446.20	4540.56	-	-	none	-	-	(672) Place Here
+968	2978	puzzle_chest	action	-	672	4851.25	446.21	4539.04	-	-	none	-	-	(672) Interact
+969	2979	puzzle_chest	item	-	672	4855.52	446.18	4539.20	-	36.87	none	-	-	(672) Puzzle Chest
+970	2980	puzzle_chest	action	-	673	5074.53	500.74	4549.78	-	-	none	-	-	(673) 1
+971	2981	puzzle_chest	action	-	673	5090.02	494.80	4559.34	-	-	none	-	-	(673) 2
+972	2982	puzzle_chest	action	-	673	5091.09	501.95	4562.23	-	-	none	-	-	(673) 3
+973	2983	puzzle_chest	action	-	673	5076.39	494.29	4551.80	-	-	none	-	-	(673) 4
+974	2984	puzzle_chest	action	-	673	5081.80	494.13	4559.50	-	-	none	-	-	(673) Interact
+975	2985	puzzle_chest	action	-	673	5077.75	494.33	4550.59	-	-	none	-	-	(673) Interact
+976	2986	puzzle_chest	item	-	673	5081.26	494.23	4554.59	-	-	none	-	-	(673) Puzzle Chest
+977	2987	puzzle_chest	action	-	674	4902.45	497.93	4472.27	-	-	none	-	-	(674) Pick Up
+978	2988	puzzle_chest	action	-	674	4903.78	502.64	4479.40	-	-	none	-	-	(674) Hit Here
+979	2987	puzzle_chest	action	-	674	4902.45	497.93	4472.27	-	-	none	-	-	(674) Pick Up
+980	2989	puzzle_chest	action	-	674	4915.44	506.43	4455.52	-	-	none	-	-	(674) Hit Here
+981	2987	puzzle_chest	action	-	674	4902.45	497.93	4472.27	-	-	none	-	-	(674) Pick Up
+982	2990	puzzle_chest	action	-	674	4929.09	525.54	4459.59	-	-	none	-	-	(674) Hit Here
+983	2987	puzzle_chest	action	-	674	4902.45	497.93	4472.27	-	-	none	-	-	(674) Pick Up
+984	2991	puzzle_chest	action	-	674	4925.17	517.35	4468.46	-	-	none	-	-	(674) Hit Here
+985	2992	puzzle_chest	item	-	674	4898.31	496.95	4469.71	61983	5.41	sure	-	-	(674) Puzzle Chest
+986	943	puzzle_chest	action	-	675	4928.18	538.12	4396.30	-	-	none	-	-	(675) Pick Up
+987	2993	puzzle_chest	action	-	675	4930.80	546.30	4400.08	-	-	none	-	-	(675) Place Here
+988	2994	puzzle_chest	item	other	675	4930.86	546.55	4401.94	-	3.13	ambiguous	-	-	(675) Interact - Puzzle Chest
+989	2995	puzzle_chest	action	-	676	4897.90	582.31	4346.21	-	-	none	-	-	(676) 1
+990	2996	puzzle_chest	action	-	676	4913.19	590.73	4351.97	-	-	none	-	-	(676) 2
+991	2997	puzzle_chest	action	-	676	4872.44	565.22	4352.13	-	-	none	-	-	(676) 3
+992	2998	puzzle_chest	action	-	676	4891.12	576.76	4362.93	-	-	none	-	-	(676) 4
+993	2999	puzzle_chest	item	-	676	4883.63	573.27	4361.78	-	-	none	-	-	(676) Puzzle Chest
+994	3000	puzzle_chest	action	-	677	5117.10	558.51	4419.24	-	-	none	-	-	(677) Hit Here
+995	3001	puzzle_chest	action	-	677	5119.90	558.74	4413.66	-	-	none	-	-	(677) Pick Up
+996	3002	puzzle_chest	action	-	677	5122.60	558.12	4416.92	-	-	none	-	-	(677) Stand Here
+997	3003	puzzle_chest	action	-	677	5125.88	559.59	4423.83	-	-	none	-	-	(677) Interact
+998	3004	puzzle_chest	action	-	677	5121.90	558.97	4428.13	-	-	none	-	-	(677) Hit Here
+999	3005	puzzle_chest	action	-	677	5126.10	559.15	4418.72	-	-	none	-	-	(677) Pick Up
+1000	3002	puzzle_chest	action	-	677	5122.60	558.12	4416.92	-	-	none	-	-	(677) Stand Here
+1001	3006	puzzle_chest	action	-	677	5131.95	561.59	4408.07	-	-	none	-	-	(677) Stand Here
+1002	3007	puzzle_chest	item	-	677	5122.29	558.13	4416.37	-	-	none	-	-	(677) Puzzle Chest
+1003	3008	seelie	item	-	678	5122.29	558.13	4416.37	54082	7.78	sure	-	-	(678) Seelie Location
+1004	3009	seelie	item	-	678	5127.49	575.69	4370.36	-	-	none	-	-	(678) Seelie Court
+1005	3010	puzzle_chest	item	-	678	5004.65	764.80	4218.29	54029	6.23	sure	-	-	(678) Puzzle Chest
+1006	3011	puzzle_chest	action	-	679	5119.31	644.07	4219.45	-	-	none	-	-	(679) Pick Up
+1007	3012	puzzle_chest	item	other	679	5117.67	635.14	4213.23	-	-	none	-	-	(679) Hit Here - Puzzle Chest
+1008	3013	puzzle_chest	action	-	680	5064.14	573.68	4093.20	-	-	none	-	-	(680) Hit Here
+1009	3014	puzzle_chest	action	-	680	5085.30	576.91	4081.01	-	-	none	-	-	(680) Hit Here
+1010	3015	puzzle_chest	item	-	680	5067.05	572.88	4088.84	-	-	none	-	-	(680) Puzzle Chest
+1011	3016	puzzle_chest	action	-	681	4940.65	647.54	4125.71	-	-	none	-	-	(681) Stand Here
+1012	3017	puzzle_chest	action	-	681	4926.83	637.26	4118.51	-	-	none	-	-	(681) Stand Here
+1013	3018	puzzle_chest	action	-	681	4913.91	623.66	4102.74	-	-	none	-	-	(681) Stand Here
+1014	3019	puzzle_chest	action	-	681	4896.04	617.14	4096.99	-	-	none	-	-	(681) Stand Here
+1015	3020	puzzle_chest	action	-	681	4890.26	609.56	4096.33	-	-	none	-	-	(681) Stand Here
+1016	3021	puzzle_chest	action	-	681	4878.73	595.42	4090.04	-	-	none	-	-	(681) Stand Here
+1017	3022	puzzle_chest	action	-	681	4868.44	581.86	4089.89	-	-	none	-	-	(681) Stand Here
+1018	3023	puzzle_chest	action	-	681	4858.01	568.94	4097.11	-	-	none	-	-	(681) Stand Here
+1019	3024	puzzle_chest	action	-	681	4851.78	559.10	4109.68	-	-	none	-	-	(681) Stand Here
+1020	3025	puzzle_chest	item	-	681	4849.20	557.63	4111.46	-	-	none	-	-	(681) Puzzle Chest
+1021	3026	puzzle_chest	action	-	682	4891.90	572.31	4148.37	-	-	none	-	-	(682) Pick Up
+1022	3027	puzzle_chest	action	other	682	4880.31	560.39	4154.49	-	-	none	-	-	(682) Hit Here - 1
+1023	3028	puzzle_chest	action	-	682	4874.29	566.33	4140.28	-	-	none	-	-	(682) Pick Up
+1024	3029	puzzle_chest	action	other	682	4880.74	560.58	4155.53	-	-	none	-	-	(682) Place Here - 2
+1025	3030	puzzle_chest	action	-	682	4882.08	569.63	4144.70	-	-	none	-	-	(682) Interact
+1026	3031	puzzle_chest	action	-	682	4881.63	561.12	4155.42	-	-	none	-	-	(682) Pick Up
+1027	3032	puzzle_chest	action	-	682	4871.17	569.62	4135.08	-	-	none	-	-	(682) Place Here
+1028	3033	puzzle_chest	action	-	682	4872.71	569.61	4135.56	-	-	none	-	-	(682) Interact
+1029	3034	puzzle_chest	item	-	682	4873.21	569.62	4138.63	61984	6.67	sure	-	-	(682) Puzzle Chest
+1030	3035	puzzle_chest	action	-	683	4851.02	560.14	4241.62	-	-	none	-	-	(683) Pick Up
+1031	3036	puzzle_chest	action	-	683	4849.17	550.97	4235.96	-	-	none	-	-	(683) Hit Here
+1032	3037	puzzle_chest	action	-	683	4846.65	550.90	4233.19	-	-	none	-	-	(683) Interact
+1033	3038	puzzle_chest	item	-	683	4846.90	550.87	4229.44	-	-	none	-	-	(683) Puzzle Chest
+1034	3039	puzzle_chest	action	other	684	4844.34	541.21	4195.19	-	-	none	-	-	(684) Break This - Enter
+1035	3040	puzzle_chest	item	-	684	4849.42	602.48	4198.65	-	-	none	-	-	(684) Puzzle Chest
+1036	3041	puzzle_chest	action	-	685	4513.06	409.35	4083.15	-	-	none	-	-	(685) Get Special Skill
+1037	3042	puzzle_chest	action	other	685	4567.56	392.24	4056.42	-	-	none	-	-	(685) Break This - Hit Here
+1038	3043	puzzle_chest	action	-	685	4560.36	390.65	4052.16	-	-	none	-	-	(685) Interact
+1039	3044	puzzle_chest	action	-	685	4555.12	389.89	4056.10	-	-	none	-	-	(685) Interact
+1040	3045	puzzle_chest	item	-	685	4553.73	389.79	4059.49	-	31.03	none	-	-	(685) Puzzle Chest
+1041	3046	puzzle_chest	action	-	686	4484.49	425.54	4035.28	-	-	none	-	-	(686) Place Bomb Here
+1042	3047	puzzle_chest	action	other	686	4497.53	426.19	4034.68	-	-	none	-	-	(686) Detonate Bomb - Hit Here
+1043	3048	puzzle_chest	item	-	686	4486.69	423.22	4033.84	-	-	none	-	-	(686) Puzzle Chest
+1044	3049	puzzle_chest	action	-	687	4610.38	432.57	4119.16	-	-	none	-	-	(687) Use Skill To Hit The Eel
+1045	3050	puzzle_chest	item	-	687	4618.34	433.62	4108.97	-	-	none	-	-	(687) Puzzle Chest
+1046	3051	puzzle_chest	action	-	688	4678.01	418.15	3967.11	-	-	none	-	-	(688) Place Bomb Here
+1047	3052	puzzle_chest	action	other	688	4690.46	418.66	3961.62	-	-	none	-	-	(688) Detonate Bomb - Hit Here
+1048	3053	puzzle_chest	item	-	688	4676.88	416.44	3968.25	-	5.49	ambiguous	-	-	(688) Puzzle Chest
+1049	3054	puzzle_chest	action	-	689	4692.13	443.93	4019.55	-	-	none	-	-	(689) Pick Up
+1050	3055	puzzle_chest	action	-	689	4695.83	441.82	4003.40	-	-	none	-	-	(689) Hit Here
+1051	3056	puzzle_chest	action	-	689	4698.64	441.82	4004.79	-	-	none	-	-	(689) Interact
+1052	3057	puzzle_chest	item	-	689	4696.33	441.82	4006.93	-	28.69	none	-	-	(689) Puzzle Chest
+1053	3058	puzzle_chest	action	-	690	4741.36	427.47	3933.25	-	-	none	-	-	(690) Get Special Skill
+1054	3059	puzzle_chest	action	-	690	4737.78	428.19	3916.35	-	-	none	-	-	(690) Cut Seaweed
+1055	3060	puzzle_chest	item	-	690	4736.19	429.29	3930.18	-	5.48	ambiguous	-	-	(690) Puzzle Chest
+1056	3061	puzzle_chest	action	-	691	4764.28	433.64	3865.39	-	-	none	-	-	(691) Get Special Skill
+1057	3062	puzzle_chest	action	-	691	4768.16	428.40	3878.27	-	-	none	-	-	(691) Use Skill To Hit The Eel
+1058	3063	puzzle_chest	item	-	691	4773.31	428.42	3878.99	-	36.24	none	-	-	(691) Puzzle Chest
+1059	3064	puzzle_chest	action	-	692	4740.40	441.37	3854.96	-	-	none	-	-	(692) Pick Up
+1060	3065	puzzle_chest	action	-	692	4731.26	441.62	3864.42	-	-	none	-	-	(692) Pick Up
+1061	3066	puzzle_chest	action	-	692	4727.60	440.98	3877.07	-	-	none	-	-	(692) Pick Up
+1062	3067	puzzle_chest	action	-	692	4730.31	441.87	3864.01	-	-	none	-	-	(692) Stand Here
+1063	3068	puzzle_chest	item	-	692	4734.66	440.67	3868.79	-	4.27	ambiguous	-	-	(692) Puzzle Chest
+1064	3069	puzzle_chest	action	-	693	4806.38	447.76	3815.76	-	-	none	-	-	(693) Pick Up
+1065	3070	puzzle_chest	action	-	693	4813.13	439.58	3804.80	-	-	none	-	-	(693) Hit Here
+1066	3071	puzzle_chest	action	-	693	4808.67	440.24	3804.12	-	-	none	-	-	(693) Interact
+1067	3072	puzzle_chest	item	-	693	4811.79	442.09	3808.63	-	-	none	-	-	(693) Puzzle Chest
+1068	3073	puzzle_chest	action	other	694	4849.54	439.94	3690.82	-	-	none	-	-	(694) Pick Up - Stand Here
+1069	3074	puzzle_chest	action	-	694	4841.55	440.02	3692.06	-	-	none	-	-	(694) Move
+1070	3075	puzzle_chest	action	-	694	4880.92	439.99	3675.08	-	-	none	-	-	(694) Break This
+1071	3076	puzzle_chest	action	-	694	4901.81	440.00	3710.30	-	-	none	-	-	(694) Stand Here & Kill The Enemies
+1072	3077	puzzle_chest	action	-	694	4854.68	442.65	3735.12	-	-	none	-	-	(694) Stand Here & Kill The Enemies
+1073	3078	puzzle_chest	item	-	694	4863.50	439.06	3701.83	54017	10.41	sure	-	-	(694) Puzzle Chest
+1074	3079	puzzle_chest	action	-	695	4752.45	465.18	3693.89	-	-	none	-	-	(695) Break This
+1075	3080	puzzle_chest	item	-	695	4758.33	463.97	3690.69	-	-	none	-	-	(695) Puzzle Chest
+1076	3081	puzzle_chest	action	-	696	4658.79	493.86	3777.32	-	-	none	-	-	(696) Hit Here
+1077	3082	puzzle_chest	action	-	696	4634.57	494.42	3803.03	-	-	none	-	-	(696) Hit Here
+1078	3083	puzzle_chest	item	-	696	4642.67	498.94	3789.07	-	-	none	-	-	(696) Puzzle Chest
+1079	3084	puzzle_chest	action	-	697	4621.45	550.12	3757.03	-	-	none	-	-	(697) Hit Here With Hydro
+1080	3085	puzzle_chest	item	-	697	4609.82	548.52	3758.89	-	-	none	-	-	(697) Puzzle Chest
+1081	3086	puzzle_chest	action	other	698	4388.90	154.42	4608.56	-	-	none	-	-	(698) Investigate - Interact
+1082	3087	puzzle_chest	action	-	698	4384.15	154.43	4608.17	-	-	none	-	-	(698) Interact
+1083	3088	puzzle_chest	action	-	698	4381.67	154.43	4625.84	-	-	none	-	-	(698) Interact
+1084	3089	puzzle_chest	item	-	698	4381.62	153.49	4612.75	-	1.05	ambiguous	-	-	(698) Puzzle Chest
+1085	3090	puzzle_chest	action	-	699	4382.71	125.28	4537.14	-	-	none	-	-	(699) Hit Here
+1086	3091	puzzle_chest	item	-	699	4383.82	125.39	4536.61	-	4.53	ambiguous	-	-	(699) Puzzle Chest
+1087	3092	puzzle_chest	action	-	700	4410.98	121.62	4676.16	-	-	none	-	-	(700) Talk To NPC
+1088	3093	puzzle_chest	item	-	700	4289.53	97.90	4731.31	-	-	none	-	-	(700) Puzzle Chest
+1089	3094	puzzle_chest	action	-	701	4287.81	106.14	4735.15	-	-	none	-	-	(701) Talk To NPC
+1090	3095	puzzle_chest	item	-	701	4291.59	97.90	4734.22	-	-	none	-	-	(701) Puzzle Chest
+1091	3096	puzzle_chest	action	-	702	4472.33	12.82	4559.66	-	-	none	-	-	(702) 1
+1092	3097	puzzle_chest	action	-	702	4464.73	6.93	4568.62	-	-	none	-	-	(702) Interact
+1093	3098	puzzle_chest	item	other	702	4388.25	6.79	4635.63	-	24.18	none	-	-	(702) Investigate - Puzzle Chest
+1094	3099	puzzle_chest	action	-	703	4433.98	2.11	4642.71	-	-	none	-	-	(703) Investigate
+1095	3100	puzzle_chest	action	-	703	4446.03	2.08	4652.33	-	-	none	-	-	(703) Investigate
+1096	3101	puzzle_chest	action	-	703	4464.19	2.09	4632.84	-	-	none	-	-	(703) Investigate
+1097	3102	puzzle_chest	item	-	703	4441.87	5.95	4659.17	-	21.63	none	-	-	(703) Puzzle Chest
+1098	3103	puzzle_chest	action	-	704	4468.38	38.71	4557.48	-	-	none	-	-	(704) Pick Up
+1099	3104	puzzle_chest	action	other	704	4459.48	38.85	4560.25	-	-	none	-	-	(704) Place Here - 3
+1100	3105	puzzle_chest	action	-	704	4464.72	38.92	4568.42	-	-	none	-	-	(704) Interact
+1101	3106	puzzle_chest	action	-	704	4472.01	48.62	4555.27	-	-	none	-	-	(704) 1
+1102	3107	puzzle_chest	action	-	704	4452.94	38.85	4562.19	-	-	none	-	-	(704) 2
+1103	3108	puzzle_chest	action	-	704	4459.36	38.85	4561.20	-	-	none	-	-	(704) Pick Up
+1104	3109	puzzle_chest	action	-	704	4461.79	38.80	4564.17	-	-	none	-	-	(704) Place Here
+1105	3110	puzzle_chest	action	-	704	4463.50	38.71	4563.99	-	-	none	-	-	(704) Hit Here
+1106	3111	puzzle_chest	item	-	704	4465.21	38.71	4563.68	-	38.54	none	-	-	(704) Puzzle Chest
+1107	3112	puzzle_chest	action	-	705	4593.57	-46.91	4760.28	-	-	none	-	-	(705) Pick Up
+1108	3113	puzzle_chest	action	-	705	4505.22	-45.60	4701.93	-	-	none	-	-	(705) Place Here
+1109	3114	puzzle_chest	action	-	705	4505.97	-45.92	4703.83	-	-	none	-	-	(705) Hit Here
+1110	3115	puzzle_chest	item	-	705	4508.26	-45.82	4702.79	-	19.31	none	-	-	(705) Puzzle Chest
+1111	3116	puzzle_chest	action	other	-	4677.93	193.15	4511.81	-	-	none	-	-	Investigate - Stand Here & Kill The Enemies
+1112	3117	puzzle_chest	action	-	706	4578.48	168.01	4478.38	-	-	none	-	-	(706) Pick Up
+1113	3118	puzzle_chest	action	other	706	4620.14	201.14	4458.77	-	-	none	-	-	(706) Hit Here - 2
+1114	3119	puzzle_chest	action	-	706	4634.06	202.74	4512.48	-	-	none	-	-	(706) Pick Up
+1115	3120	puzzle_chest	action	other	706	4630.57	202.48	4504.38	-	-	none	-	-	(706) Place Here - 3
+1116	3121	puzzle_chest	action	-	706	4634.71	202.63	4515.19	-	-	none	-	-	(706) Interact
+1117	3122	puzzle_chest	action	-	706	4598.33	204.61	4467.41	-	-	none	-	-	(706) 1
+1118	3123	puzzle_chest	action	-	706	4631.86	202.48	4505.56	-	-	none	-	-	(706) Pick Up
+1119	3124	puzzle_chest	item	other	706	4669.98	211.10	4484.36	-	8.50	ambiguous	-	-	(706) Place Here - Interact - Puzzle Chest
+1120	3125	puzzle_chest	action	-	707	4946.06	371.26	4406.98	-	-	none	-	-	(707) Interact
+1121	3126	puzzle_chest	item	other	707	4947.95	370.87	4409.89	-	1.81	ambiguous	-	-	(707) Interact - Puzzle Chest
+1122	3127	puzzle_chest	action	-	-	4245.59	528.84	3961.57	-	-	none	-	-	Artifact
+1123	3128	puzzle_chest	action	-	708	3848.91	491.57	3586.52	-	-	none	-	-	(708) Break This
+1124	3129	puzzle_chest	item	-	708	3842.83	491.59	3579.97	-	-	none	-	-	(708) Puzzle Chest
+1125	3130	puzzle_chest	action	-	709	3971.94	524.08	3302.12	-	-	none	-	-	(709) Shoot Slimes
+1126	3131	puzzle_chest	action	-	709	3983.09	526.22	3303.82	-	-	none	-	-	(709) Activate The Monument
+1127	3132	puzzle_chest	action	-	709	3929.44	520.83	3283.02	-	-	none	-	-	(709) Activate The Monument
+1128	3133	puzzle_chest	action	-	709	3940.32	517.79	3312.42	-	-	none	-	-	(709) Activate The Monument
+1129	3134	puzzle_chest	action	-	709	3952.65	520.23	3303.11	-	-	none	-	-	(709) Light The Torches
+1130	3135	puzzle_chest	action	-	709	3948.66	523.94	3277.11	-	-	none	-	-	(709) Light The Torches
+1131	3136	puzzle_chest	action	-	709	3977.92	526.63	3294.75	-	-	none	-	-	(709) Light The Torches
+1132	3137	puzzle_chest	action	-	709	3958.27	522.22	3292.71	-	-	none	-	-	(709) Stand Here & Kill The Enemies
+1133	3138	puzzle_chest	action	wiii	709	3997.75	589.88	3279.33	-	-	none	-	-	(709) Wiii
+1134	3139	puzzle_chest	action	-	709	4010.20	578.72	3276.53	-	-	none	-	-	(709) Stand Here
+1135	3140	puzzle_chest	action	-	709	4033.55	598.88	3269.15	-	-	none	-	-	(709) Stand Here & Kill The Enemies
+1136	3141	puzzle_chest	item	-	709	4041.30	598.88	3266.58	-	-	none	-	-	(709) Puzzle Chest
+1137	3142	puzzle_chest	action	-	710	3958.76	534.39	3665.95	-	-	none	-	-	(710) Interact
+1138	3143	puzzle_chest	action	-	710	3957.72	534.15	3661.24	-	-	none	-	-	(710) Interact
+1139	3144	puzzle_chest	action	-	710	3936.86	532.23	3644.93	-	-	none	-	-	(710) Stand Here
+1140	3145	puzzle_chest	item	-	710	3937.36	532.02	3640.74	-	36.24	none	-	-	(710) Puzzle Chest
+1141	3146	puzzle_chest	action	other	711	3941.71	529.70	3689.58	-	-	none	-	-	(711) Hit Here - Break This
+1142	3147	puzzle_chest	item	-	711	3941.82	529.65	3688.08	55910	4.50	sure	-	-	(711) Puzzle Chest
+1143	3148	puzzle_chest	action	-	712	3902.09	498.93	3601.17	-	-	none	-	-	(712) Interact
+1144	3149	puzzle_chest	action	manual	712	3909.59	498.35	3590.90	-	-	none	-	-	(712) Skill Issue
+1145	3150	puzzle_chest	item	-	712	3896.07	494.49	3578.14	-	-	none	-	-	(712) Puzzle Chest
+1146	3151	puzzle_chest	action	-	713	3986.61	494.21	3513.24	-	-	none	-	-	(713) Interact
+1147	3152	puzzle_chest	action	-	713	4010.69	494.60	3515.95	-	-	none	-	-	(713) 1
+1148	3153	puzzle_chest	action	-	713	4012.03	494.13	3493.90	-	-	none	-	-	(713) 2
+1149	3154	puzzle_chest	item	-	713	3986.65	494.45	3518.71	-	-	none	-	-	(713) Puzzle Chest
+1150	3155	puzzle_chest	action	-	714	3568.18	538.22	3461.54	-	-	none	-	-	(714) Interact
+1151	3156	puzzle_chest	action	-	714	3563.18	537.90	3477.30	-	-	none	-	-	(714) Interact
+1152	3157	puzzle_chest	item	-	714	3548.92	538.36	3496.94	-	-	none	-	-	(714) Puzzle Chest
+1153	3158	puzzle_chest	action	-	715	3582.18	537.60	3454.47	-	-	none	-	-	(715) Pick Up
+1154	3159	puzzle_chest	action	-	715	3582.33	539.72	3443.06	-	-	none	-	-	(715) Hit Here
+1155	3160	puzzle_chest	item	-	715	3457.80	625.12	3372.49	-	-	none	-	-	(715) Puzzle Chest
+1156	3161	puzzle_chest	action	-	716	3648.82	521.56	3445.68	-	-	none	-	-	(716) Interact
+1157	3162	puzzle_chest	action	-	716	3678.10	523.06	3434.71	-	-	none	-	-	(716) Break This
+1158	3163	puzzle_chest	action	-	716	3651.87	522.54	3418.60	-	-	none	-	-	(716) Break This
+1159	3164	puzzle_chest	action	-	716	3673.47	512.11	3414.58	-	-	none	-	-	(716) Get Special Skill
+1160	3165	puzzle_chest	action	-	716	3665.01	517.99	3429.78	-	-	none	-	-	(716) Cut Seaweed
+1161	3161	puzzle_chest	action	-	716	3648.82	521.56	3445.68	-	-	none	-	-	(716) Interact
+1162	3166	puzzle_chest	action	manual	716	3638.81	531.86	3417.99	-	-	none	-	-	(716) Skill Issue
+1163	3167	puzzle_chest	item	-	716	3637.74	530.46	3421.53	-	36.89	none	-	-	(716) Puzzle Chest
+1164	3168	puzzle_chest	action	-	717	3766.00	550.49	3388.34	-	-	none	-	-	(717) Break Bubble When It's Here
+1165	3169	puzzle_chest	item	-	717	3772.86	546.53	3398.32	-	-	none	-	-	(717) Puzzle Chest
+1166	3170	puzzle_chest	action	-	718	3822.60	521.56	3447.98	-	-	none	-	-	(718) Pick Up
+1167	3171	puzzle_chest	action	-	718	3822.30	519.30	3451.49	-	-	none	-	-	(718) Stand Here
+1168	3172	puzzle_chest	action	-	718	3814.34	525.72	3450.47	-	-	none	-	-	(718) Interact
+1169	3173	puzzle_chest	action	-	718	3821.60	522.27	3460.11	-	-	none	-	-	(718) Hit Here
+1170	3174	puzzle_chest	action	-	718	3822.40	522.46	3458.75	-	-	none	-	-	(718) When 2 Lights Below Are Submerged, Hit Once More
+1171	3175	puzzle_chest	item	-	718	3817.27	520.06	3461.68	-	4.46	ambiguous	-	-	(718) Puzzle Chest
+1172	3176	puzzle_chest	action	-	719	3710.99	519.84	3502.78	-	-	none	-	-	(719) Pick Up
+1173	3177	puzzle_chest	action	-	719	3721.48	511.46	3500.40	-	-	none	-	-	(719) Hit Here
+1174	3176	puzzle_chest	action	-	719	3710.99	519.84	3502.78	-	-	none	-	-	(719) Pick Up
+1175	3178	puzzle_chest	action	-	719	3706.65	508.76	3508.08	-	-	none	-	-	(719) Hit Here
+1176	3179	puzzle_chest	item	-	719	3709.37	515.72	3506.03	-	-	none	-	-	(719) Puzzle Chest
+1177	3180	puzzle_chest	action	-	720	3491.75	518.52	3494.65	-	-	none	-	-	(720) Shoot Slimes
+1178	3181	puzzle_chest	action	-	720	3484.80	511.15	3510.65	-	-	none	-	-	(720) Interact
+1179	3182	puzzle_chest	action	manual	720	3491.07	513.16	3506.54	-	-	none	-	-	(720) Skill Issue
+1180	3183	puzzle_chest	action	manual	720	3455.81	513.18	3500.25	-	-	none	-	-	(720) Skill Issue
+1181	3184	puzzle_chest	item	-	720	3436.39	516.76	3490.66	-	-	none	-	-	(720) Puzzle Chest
+1182	3185	puzzle_chest	action	-	721	3437.88	522.32	3439.33	-	-	none	-	-	(721) Activate The Monument
+1183	3186	puzzle_chest	action	-	721	3431.41	522.02	3451.90	-	-	none	-	-	(721) Interact
+1184	3187	puzzle_chest	action	-	721	3444.61	536.71	3443.22	-	-	none	-	-	(721) 1
+1185	3188	puzzle_chest	item	-	721	3432.72	522.20	3437.75	-	-	none	-	-	(721) Puzzle Chest
+1186	3189	puzzle_chest	action	-	722	3389.74	541.44	3473.82	-	-	none	-	-	(722) Interact
+1187	3190	puzzle_chest	item	-	722	3366.74	541.38	3462.69	-	-	none	-	-	(722) Puzzle Chest
+1188	3191	puzzle_chest	action	other	723	3845.93	494.99	2970.35	-	-	none	-	-	(723) Turn Off Kill Aura - Interact
+1189	3192	puzzle_chest	item	-	723	3830.34	492.67	2982.33	-	13.40	ambiguous	-	-	(723) Puzzle Chest
+1190	3193	puzzle_chest	action	other	724	3880.88	439.17	2783.48	-	-	none	-	-	(724) Hit Here - Pick Up
+1191	3194	puzzle_chest	action	-	724	3854.60	439.23	2777.72	-	-	none	-	-	(724) Hit Here
+1192	3195	puzzle_chest	action	-	724	3828.72	445.73	2757.52	-	-	none	-	-	(724) Pick Up
+1193	3196	puzzle_chest	action	-	724	3854.63	439.65	2763.51	-	-	none	-	-	(724) Hit Here
+1194	3197	puzzle_chest	item	-	724	3853.44	439.92	2781.57	-	-	none	-	-	(724) Puzzle Chest
+1195	3198	puzzle_chest	action	-	725	3626.86	440.37	2844.35	-	-	none	-	-	(725) Interact
+1196	3199	puzzle_chest	action	-	725	3628.73	439.26	2855.99	-	-	none	-	-	(725) 1
+1197	3200	puzzle_chest	action	-	725	3640.29	439.20	2852.44	-	-	none	-	-	(725) 2
+1198	3201	puzzle_chest	item	-	725	3634.36	440.01	2843.11	-	31.06	none	-	-	(725) Puzzle Chest
+1199	3202	puzzle_chest	action	-	726	3822.11	440.45	3022.41	-	-	none	-	-	(726) Interact
+1200	3203	puzzle_chest	action	-	726	3781.45	444.52	2966.58	-	-	none	-	-	(726) Hit Here With Hydro
+1201	3204	puzzle_chest	action	-	726	3778.32	440.94	2938.17	-	-	none	-	-	(726) Hit Here With Hydro
+1202	3205	puzzle_chest	action	-	726	3758.58	442.99	2930.55	-	-	none	-	-	(726) Hit Here With Hydro
+1203	3206	puzzle_chest	action	-	726	3767.49	443.55	2919.22	-	-	none	-	-	(726) Hit Here With Hydro
+1204	3207	puzzle_chest	action	-	726	3775.45	440.10	2939.80	-	-	none	-	-	(726) Stand Here & Kill The Enemies
+1205	3208	puzzle_chest	item	-	726	3775.21	440.42	2955.53	-	5.99	ambiguous	-	-	(726) Puzzle Chest
+1206	3209	puzzle_chest	action	-	727	3765.43	478.27	2909.42	-	-	none	-	-	(727) Interact
+1207	3210	puzzle_chest	action	-	727	3773.28	480.06	2917.44	-	-	none	-	-	(727) Break This
+1208	3211	puzzle_chest	action	-	727	3794.53	479.69	2936.75	-	-	none	-	-	(727) Break This
+1209	3212	puzzle_chest	item	-	727	3816.86	475.88	3004.16	-	2.57	ambiguous	-	-	(727) Puzzle Chest
+1210	3213	puzzle_chest	action	-	728	3765.05	478.32	2910.16	-	-	none	-	-	(728) Interact
+1211	3214	puzzle_chest	action	manual	728	3755.34	476.05	2899.43	-	-	none	-	-	(728) Skill Issue
+1212	3215	puzzle_chest	item	-	728	3760.07	475.56	2899.01	62068	8.25	sure	-	-	(728) Puzzle Chest
+1213	3216	puzzle_chest	action	-	729	3740.91	456.20	2822.53	-	-	none	-	-	(729) Interact
+1214	3217	puzzle_chest	action	manual	729	3745.12	456.84	2821.91	-	-	none	-	-	(729) Skill Issue
+1215	3218	puzzle_chest	item	-	729	3745.29	456.65	2820.80	-	-	none	-	-	(729) Puzzle Chest
+1216	3219	puzzle_chest	action	-	730	3663.96	501.57	3027.24	-	-	none	-	-	(730) 1
+1217	3220	puzzle_chest	action	-	730	3686.95	508.11	3047.66	-	-	none	-	-	(730) 2
+1218	3221	puzzle_chest	action	-	730	3676.49	506.84	3029.71	-	-	none	-	-	(730) 3
+1219	3222	puzzle_chest	action	-	730	3709.36	513.73	3030.98	-	-	none	-	-	(730) 4
+1220	3223	puzzle_chest	action	wiii	730	3666.34	549.19	3063.64	-	-	none	-	-	(730) Wiii
+1221	3224	puzzle_chest	item	-	730	3667.21	561.48	3057.07	55915	1.29	sure	-	-	(730) Puzzle Chest
+1222	3225	puzzle_chest	action	-	731	3555.67	488.29	3263.42	-	-	none	-	-	(731) Interact
+1223	3226	puzzle_chest	action	manual	731	3545.58	488.15	3260.87	-	-	none	-	-	(731) Skill Issue
+1224	3227	puzzle_chest	item	-	731	3552.35	488.08	3263.40	-	-	none	-	-	(731) Puzzle Chest
+1225	3228	puzzle_chest	action	other	732	3509.33	474.76	3176.79	-	-	none	-	-	(732) Hit Here - Pick Up
+1226	3229	puzzle_chest	item	other	732	3523.25	469.96	3166.64	-	-	none	-	-	(732) Hit Here - Puzzle Chest
+1227	3230	puzzle_chest	action	-	733	3604.81	475.81	2888.98	-	-	none	-	-	(733) Interact
+1228	3231	puzzle_chest	action	manual	733	3600.54	474.92	2889.39	-	-	none	-	-	(733) Skill Issue
+1229	3232	puzzle_chest	item	-	733	3602.73	466.11	2915.34	-	-	none	-	-	(733) Puzzle Chest
+1230	3233	puzzle_chest	action	other	734	3461.48	439.66	2909.40	-	-	none	-	-	(734) Dig Up - Investigate
+1231	3234	puzzle_chest	action	-	734	3515.02	468.70	2930.41	-	-	none	-	-	(734) Investigate
+1232	3235	puzzle_chest	action	-	734	3496.23	440.80	2932.60	-	-	none	-	-	(734) Interact
+1233	3236	puzzle_chest	item	-	734	3502.26	441.50	2929.37	-	1.30	ambiguous	-	-	(734) Puzzle Chest
+1234	3237	puzzle_chest	action	-	735	3475.47	422.83	2759.56	-	-	none	-	-	(735) Get Special Skill
+1235	3238	puzzle_chest	action	-	735	3473.17	419.78	2778.94	-	-	none	-	-	(735) Use Skill To Hit The Eel
+1236	3239	puzzle_chest	item	-	735	3472.04	422.20	2788.20	-	-	none	-	-	(735) Puzzle Chest
+1237	3240	puzzle_chest	action	manual	736	3363.57	440.68	2951.15	-	-	none	-	-	(736) Skill Issue
+1238	3241	puzzle_chest	item	-	736	3367.90	440.46	2955.82	-	16.07	none	-	-	(736) Puzzle Chest
+1239	3242	puzzle_chest	action	-	737	3339.55	457.41	3028.09	-	-	none	-	-	(737) Interact
+1240	3243	puzzle_chest	action	manual	737	3339.91	456.83	3023.75	-	-	none	-	-	(737) Skill Issue
+1241	3244	puzzle_chest	item	-	737	3343.42	456.91	3023.09	-	6.54	ambiguous	-	-	(737) Puzzle Chest
+1242	3245	puzzle_chest	action	-	738	3288.98	430.36	2988.41	-	-	none	-	-	(738) Get Special Skill
+1243	3246	puzzle_chest	action	-	738	3261.86	420.30	3050.08	-	-	none	-	-	(738) Use Skill To Hit The Eel
+1244	3247	puzzle_chest	item	-	738	3248.01	418.32	3060.97	-	29.10	none	-	-	(738) Puzzle Chest
+1245	3248	puzzle_chest	action	-	739	3307.20	448.24	3104.41	-	-	none	-	-	(739) Q1: 3 | Q2: 3 | Q3: Romaritime Flower
+1246	3249	puzzle_chest	action	-	739	3310.84	449.68	3104.17	-	-	none	-	-	(739) Interact
+1247	3250	puzzle_chest	item	-	739	3363.68	438.03	3099.89	55893	3.64	sure	-	-	(739) Puzzle Chest
+1248	3251	waypoint	item	-	-	3370.27	438.41	3094.32	-	5.07	ambiguous	3	1063	Unlock Teleport Waypoint
+1249	3252	puzzle_chest	action	-	740	3325.83	356.57	2968.43	-	-	none	-	-	(740) Get Special Skill
+1250	3253	puzzle_chest	action	-	740	3325.18	353.33	2968.16	-	-	none	-	-	(740) Hit Here
+1251	3254	puzzle_chest	item	-	740	3359.28	439.91	2870.00	-	2.90	ambiguous	-	-	(740) Puzzle Chest
+1252	3255	puzzle_chest	action	-	741	3332.01	440.50	2769.10	-	-	none	-	-	(741) Interact
+1253	3256	puzzle_chest	action	manual	741	3331.52	442.56	2782.16	-	-	none	-	-	(741) Skill Issue
+1254	3257	puzzle_chest	item	-	741	3330.53	442.85	2783.79	-	-	none	-	-	(741) Puzzle Chest
+1255	1867	challenge	action	-	742	3109.21	414.26	3136.18	-	-	none	-	-	(742) Get Special Skill
+1256	3258	puzzle_chest	action	-	742	3059.70	420.90	3094.56	-	-	none	-	-	(742) Cut Seaweed
+1257	3259	puzzle_chest	action	-	742	3050.81	413.23	3088.33	-	-	none	-	-	(742) Pick Up
+1258	3260	puzzle_chest	item	other	742	3041.54	392.04	3146.61	-	-	none	-	-	(742) Hit Here - Puzzle Chest
+1259	3261	puzzle_chest	action	-	743	3038.70	398.68	3029.44	-	-	none	-	-	(743) Cut Seaweed
+1260	3262	puzzle_chest	action	-	743	3055.85	403.38	3027.34	-	-	none	-	-	(743) Get Special Skill
+1261	3263	puzzle_chest	action	manual	743	3037.97	405.91	3026.37	-	-	none	-	-	(743) Skill Issue
+1262	3264	puzzle_chest	item	-	743	3035.66	406.43	3022.46	-	-	none	-	-	(743) Puzzle Chest
+1263	3265	puzzle_chest	action	-	744	2828.55	422.55	3011.02	-	-	none	-	-	(744) Get Special Skill
+1264	3266	puzzle_chest	action	-	744	2770.59	434.11	2998.33	-	-	none	-	-	(744) Use Skill To Hit The Eel
+1265	3267	puzzle_chest	item	-	744	2768.49	432.18	3006.80	-	-	none	-	-	(744) Puzzle Chest
+1266	3268	puzzle_chest	action	-	745	3447.82	454.97	3385.10	-	-	none	-	-	(745) Get Special Skill
+1267	3269	puzzle_chest	action	-	745	3496.11	436.50	3357.51	-	-	none	-	-	(745) Cut Seaweed
+1268	3270	puzzle_chest	item	-	745	3502.64	436.75	3349.03	-	-	none	-	-	(745) Puzzle Chest
+1269	3271	puzzle_chest	action	-	746	3155.08	440.40	3481.98	-	-	none	-	-	(746) Interact
+1270	3272	puzzle_chest	action	-	746	3144.65	440.18	3459.25	-	-	none	-	-	(746) 1
+1271	3273	puzzle_chest	action	-	746	3130.92	442.19	3466.00	-	-	none	-	-	(746) 2
+1272	3274	puzzle_chest	item	-	746	3140.91	440.08	3463.84	-	-	none	-	-	(746) Puzzle Chest
+1273	3275	puzzle_chest	action	-	747	3072.98	415.05	3440.29	-	-	none	-	-	(747) Pick Up
+1274	3276	puzzle_chest	action	-	747	3090.16	417.77	3454.14	-	-	none	-	-	(747) Hit Here
+1275	3277	puzzle_chest	action	-	747	3082.88	417.23	3489.04	-	-	none	-	-	(747) Pick Up
+1276	3278	puzzle_chest	action	-	747	3087.87	411.48	3474.37	-	-	none	-	-	(747) Hit Here
+1277	3277	puzzle_chest	action	-	747	3082.88	417.23	3489.04	-	-	none	-	-	(747) Pick Up
+1278	3279	puzzle_chest	action	-	747	3098.89	409.55	3476.90	-	-	none	-	-	(747) Hit Here
+1279	3275	puzzle_chest	action	-	747	3072.98	415.05	3440.29	-	-	none	-	-	(747) Pick Up
+1280	3280	puzzle_chest	action	-	747	3093.02	405.78	3454.64	-	-	none	-	-	(747) Hit Here
+1281	3281	puzzle_chest	item	-	747	3088.41	408.28	3467.48	-	-	none	-	-	(747) Puzzle Chest
+1282	3282	puzzle_chest	action	-	748	3085.72	417.39	3480.99	-	-	none	-	-	(748) Get Special Skill
+1283	3283	puzzle_chest	action	-	748	3121.32	403.98	3338.54	-	-	none	-	-	(748) Hit Here
+1284	3284	puzzle_chest	item	-	748	3096.15	401.07	3315.98	-	-	none	-	-	(748) Puzzle Chest
+1285	3285	puzzle_chest	action	-	749	2907.74	417.51	3566.34	-	-	none	-	-	(749) Pick Up
+1286	3286	puzzle_chest	action	other	749	2936.62	417.51	3578.75	-	-	none	-	-	(749) Hit Here - Pick Up x2
+1287	3287	puzzle_chest	action	-	749	2927.74	424.46	3583.42	-	-	none	-	-	(749) Get Special Skill
+1288	3288	puzzle_chest	action	-	749	2927.49	420.14	3578.52	-	-	none	-	-	(749) Interact
+1289	3289	puzzle_chest	item	-	749	2902.84	418.27	3577.11	-	6.78	ambiguous	-	-	(749) Puzzle Chest
+1290	3290	puzzle_chest	action	-	750	3102.05	299.69	3698.20	-	-	none	-	-	(750) Get Special Skill
+1291	3291	puzzle_chest	action	-	750	3108.64	285.53	3702.04	-	-	none	-	-	(750) Cut Seaweed
+1292	3292	puzzle_chest	item	-	750	3113.11	285.73	3704.47	-	7.33	ambiguous	-	-	(750) Puzzle Chest
+1293	3293	puzzle_chest	action	-	751	3150.40	304.80	3688.62	-	-	none	-	-	(751) Pick Up
+1294	3294	puzzle_chest	action	-	751	3147.14	318.94	3691.17	-	-	none	-	-	(751) Hit Here
+1295	3295	puzzle_chest	action	-	751	3126.20	299.75	3721.91	-	-	none	-	-	(751) Pick Up
+1296	3296	puzzle_chest	action	-	751	3127.60	318.50	3721.43	-	-	none	-	-	(751) Hit Here
+1297	3297	puzzle_chest	item	-	751	3134.89	305.10	3705.55	-	16.32	none	-	-	(751) Puzzle Chest
+1298	3298	puzzle_chest	action	-	752	3123.71	311.25	3672.45	-	-	none	-	-	(752) Enter
+1299	3299	puzzle_chest	action	-	752	3119.81	263.90	3687.53	-	-	none	-	-	(752) Stand Here & Kill The Enemies
+1300	3300	puzzle_chest	action	-	752	3115.03	264.21	3696.55	-	-	none	-	-	(752) Enter
+1301	3301	puzzle_chest	item	-	752	3100.44	310.81	3706.91	-	2.89	ambiguous	-	-	(752) Puzzle Chest
+1302	3302	puzzle_chest	action	-	753	2985.34	445.52	3883.76	-	-	none	-	-	(753) Interact
+1303	3303	puzzle_chest	action	-	753	2994.01	445.59	3900.52	-	-	none	-	-	(753) Interact
+1304	3304	puzzle_chest	action	-	753	2997.58	446.57	3912.36	-	-	none	-	-	(753) Interact
+1305	3305	puzzle_chest	item	-	753	2987.20	448.26	3906.89	-	-	none	-	-	(753) Puzzle Chest
+1306	3306	puzzle_chest	action	-	754	2969.25	426.44	3776.56	-	-	none	-	-	(754) Pick Up x2
+1307	3307	puzzle_chest	action	-	754	2968.75	432.99	3774.44	-	-	none	-	-	(754) Hit Here
+1308	3308	puzzle_chest	action	-	754	2976.02	432.34	3746.99	-	-	none	-	-	(754) Get Special Skill
+1309	3309	puzzle_chest	action	-	754	2954.29	432.41	3772.37	-	-	none	-	-	(754) Interact
+1310	3307	puzzle_chest	action	-	754	2968.75	432.99	3774.44	-	-	none	-	-	(754) Hit Here
+1311	3309	puzzle_chest	action	-	754	2954.29	432.41	3772.37	-	-	none	-	-	(754) Interact
+1312	3310	puzzle_chest	action	-	754	2958.78	432.73	3775.43	-	-	none	-	-	(754) Interact
+1313	3311	puzzle_chest	item	-	754	2942.97	430.89	3759.05	-	-	none	-	-	(754) Puzzle Chest
+1314	3312	puzzle_chest	action	-	755	2961.21	426.15	3662.78	-	-	none	-	-	(755) Hit Here
+1315	3313	puzzle_chest	action	manual	755	2985.64	427.60	3653.20	-	-	none	-	-	(755) Skill Issue
+1316	3314	puzzle_chest	item	-	755	2943.14	428.52	3649.94	-	23.58	none	-	-	(755) Puzzle Chest
+1317	3315	puzzle_chest	action	-	756	2893.93	325.99	3659.01	-	-	none	-	-	(756) Pick Up
+1318	3316	puzzle_chest	action	-	756	2864.59	320.24	3652.99	-	-	none	-	-	(756) Hit Here
+1319	3317	puzzle_chest	action	-	756	2868.51	308.62	3657.98	-	-	none	-	-	(756) Pick Up
+1320	3318	puzzle_chest	action	-	756	2864.33	321.08	3663.90	-	-	none	-	-	(756) Hit Here
+1321	3319	puzzle_chest	item	-	756	2869.08	318.93	3657.74	-	-	none	-	-	(756) Puzzle Chest
+1322	3320	puzzle_chest	action	-	757	2742.50	385.15	3526.05	-	-	none	-	-	(757) Interact
+1323	3321	puzzle_chest	action	-	757	2743.75	385.45	3522.57	-	-	none	-	-	(757) Interact
+1324	3322	puzzle_chest	item	-	757	2732.20	385.08	3519.27	-	-	none	-	-	(757) Puzzle Chest
+1325	3323	puzzle_chest	action	-	758	2762.74	410.16	3492.19	-	-	none	-	-	(758) Interact
+1326	3324	puzzle_chest	action	-	758	2755.97	416.40	3499.91	-	-	none	-	-	(758) 1
+1327	3325	puzzle_chest	action	-	758	2749.56	428.15	3484.68	-	-	none	-	-	(758) 2
+1328	3326	puzzle_chest	item	-	758	2726.96	423.11	3498.07	-	-	none	-	-	(758) Puzzle Chest
+1329	3327	puzzle_chest	action	-	759	2561.97	390.43	3492.70	-	-	none	-	-	(759) Get Special Skill
+1330	3328	puzzle_chest	action	-	759	2541.19	394.50	3493.08	-	-	none	-	-	(759) Use Skill To Hit The Eel
+1331	3329	puzzle_chest	item	-	759	2528.81	397.12	3489.27	-	-	none	-	-	(759) Puzzle Chest
+1332	3330	puzzle_chest	item	other	760	2539.10	426.18	3443.83	-	9.16	ambiguous	-	-	(760) Hit Here - Puzzle Chest
+1333	3331	puzzle_chest	action	-	761	2471.56	392.84	3493.82	-	-	none	-	-	(761) Get Special Skill
+1334	3332	puzzle_chest	action	-	761	2432.02	421.04	3405.98	-	-	none	-	-	(761) Interact
+1335	3333	puzzle_chest	action	-	761	2421.35	412.42	3406.70	-	-	none	-	-	(761) Interact
+1336	3334	puzzle_chest	item	-	761	2415.46	403.12	3428.46	-	7.49	ambiguous	-	-	(761) Puzzle Chest
+1337	3335	puzzle_chest	action	-	762	2459.95	422.86	3393.89	-	-	none	-	-	(762) Get Special Skill
+1338	3336	puzzle_chest	action	-	762	2426.48	412.52	3398.17	-	-	none	-	-	(762) Cut Seaweed
+1339	3337	puzzle_chest	action	-	762	2430.72	404.93	3394.99	-	-	none	-	-	(762) Pick Up
+1340	3338	puzzle_chest	action	-	762	2457.99	415.81	3419.66	-	-	none	-	-	(762) Get Special Skill
+1341	3339	puzzle_chest	action	-	762	2448.69	412.28	3409.05	-	-	none	-	-	(762) Interact
+1342	3340	puzzle_chest	action	-	762	2436.40	411.84	3397.59	-	-	none	-	-	(762) Activate The Monument
+1343	3341	puzzle_chest	action	-	762	2442.53	406.74	3400.47	-	-	none	-	-	(762) Activate The Monument
+1344	3342	puzzle_chest	action	-	762	2434.61	402.97	3410.31	-	-	none	-	-	(762) Activate The Monument
+1345	3343	puzzle_chest	action	-	762	2433.67	400.66	3395.23	-	-	none	-	-	(762) Activate The Monument
+1346	3344	puzzle_chest	item	-	762	2451.07	412.96	3411.83	-	32.79	none	-	-	(762) Puzzle Chest
+1347	3345	puzzle_chest	action	-	763	2402.15	450.99	3371.09	-	-	none	-	-	(763) Pick Up
+1348	3346	puzzle_chest	item	other	763	2405.61	439.32	3360.16	-	37.68	none	-	-	(763) Hit Here - Puzzle Chest
+1349	3347	puzzle_chest	action	-	764	2390.21	440.17	3276.79	-	-	none	-	-	(764) Interact
+1350	3348	puzzle_chest	action	-	764	2421.81	439.53	3255.68	-	-	none	-	-	(764) Interact
+1351	3349	puzzle_chest	action	-	764	2394.43	439.90	3272.53	-	-	none	-	-	(764) Interact
+1352	3350	puzzle_chest	action	-	764	2364.19	439.65	3253.92	-	-	none	-	-	(764) Interact
+1353	3351	puzzle_chest	action	-	764	2394.97	439.23	3229.50	-	-	none	-	-	(764) Interact
+1354	3352	puzzle_chest	item	-	764	2385.32	439.08	3251.98	-	-	none	-	-	(764) Puzzle Chest
+1355	3353	puzzle_chest	action	-	765	2301.23	461.09	3394.41	-	-	none	-	-	(765) Interact
+1356	3354	puzzle_chest	action	-	765	2296.06	462.08	3397.98	-	-	none	-	-	(765) Interact
+1357	3355	puzzle_chest	action	-	765	2290.19	463.18	3400.96	-	-	none	-	-	(765) Interact
+1358	3356	puzzle_chest	item	-	765	2297.62	464.65	3402.82	-	-	none	-	-	(765) Puzzle Chest
+1359	3357	puzzle_chest	action	-	766	2314.53	441.82	3478.43	-	-	none	-	-	(766) Enter
+1360	3358	puzzle_chest	action	manual	766	2332.64	472.80	3474.24	-	-	none	-	-	(766) Skill Issue
+1361	3359	puzzle_chest	item	-	766	2298.42	452.92	3464.41	-	-	none	-	-	(766) Puzzle Chest
+1362	3360	puzzle_chest	action	-	767	2296.40	442.68	3532.28	-	-	none	-	-	(767) Interact
+1363	3361	puzzle_chest	action	manual	767	2292.70	439.56	3549.46	-	-	none	-	-	(767) Skill Issue
+1364	3362	puzzle_chest	action	-	767	2284.10	439.56	3548.69	-	-	none	-	-	(767) Interact
+1365	3363	puzzle_chest	item	-	767	2275.94	442.80	3538.60	-	-	none	-	-	(767) Puzzle Chest
+1366	3364	puzzle_chest	action	-	768	2387.82	395.74	3664.01	-	-	none	-	-	(768) Get Special Skill
+1367	3365	puzzle_chest	action	-	768	2388.27	375.11	3623.99	-	-	none	-	-	(768) Break This
+1368	3366	puzzle_chest	item	-	768	2389.26	368.54	3619.21	-	-	none	-	-	(768) Puzzle Chest
+1369	3367	puzzle_chest	action	-	769	2430.65	368.80	3591.81	-	-	none	-	-	(769) Pick Up
+1370	3368	puzzle_chest	action	-	769	2421.15	355.54	3566.46	-	-	none	-	-	(769) Pick Up
+1371	3369	puzzle_chest	action	-	769	2435.56	366.19	3576.96	-	-	none	-	-	(769) Get Special Skill
+1372	3370	puzzle_chest	action	-	769	2411.74	368.83	3589.49	-	-	none	-	-	(769) Interact
+1373	3371	puzzle_chest	action	-	769	2430.61	359.86	3583.94	-	-	none	-	-	(769) Interact
+1374	3372	puzzle_chest	action	-	769	2416.02	364.64	3609.10	-	-	none	-	-	(769) Interact
+1375	3373	puzzle_chest	item	-	769	2415.92	368.33	3633.37	-	-	none	-	-	(769) Puzzle Chest
+1376	3374	puzzle_chest	action	-	770	2441.90	331.28	3596.06	-	-	none	-	-	(770) Stand Here & Kill The Enemies
+1377	3375	puzzle_chest	action	other	770	2477.63	333.67	3593.67	-	-	none	-	-	(770) Interact - Wait For It To Fall Until It Stops
+1378	3376	puzzle_chest	action	-	770	2472.98	332.35	3591.76	-	-	none	-	-	(770) Hit Here
+1379	3375	puzzle_chest	action	other	770	2477.63	333.67	3593.67	-	-	none	-	-	(770) Interact - Wait For It To Fall Until It Stops
+1380	3377	puzzle_chest	item	-	770	2474.17	325.16	3605.33	-	-	none	-	-	(770) Puzzle Chest
+1381	3378	puzzle_chest	action	-	-	2365.91	323.03	3412.18	-	-	none	-	-	Interact
+1382	3379	puzzle_chest	action	-	771	2649.05	383.03	3627.18	-	-	none	-	-	(771) Get Special Skill
+1383	3380	puzzle_chest	action	-	771	2652.06	372.91	3641.33	-	-	none	-	-	(771) Push 2 Balloons Here
+1384	3381	puzzle_chest	item	-	771	2664.63	371.40	3646.41	-	14.68	ambiguous	-	-	(771) Puzzle Chest
+1385	3382	puzzle_chest	action	-	772	2630.19	416.76	3782.26	-	-	none	-	-	(772) Get Special Skill
+1386	3383	puzzle_chest	action	-	772	2622.53	427.15	3823.01	-	-	none	-	-	(772) Interact
+1387	3384	puzzle_chest	action	-	772	2624.31	421.36	3816.81	-	-	none	-	-	(772) Break This
+1388	3385	puzzle_chest	item	-	772	2628.21	412.92	3803.29	-	-	none	-	-	(772) Puzzle Chest
+1389	3386	puzzle_chest	action	-	773	2381.05	398.09	3939.28	-	-	none	-	-	(773) Get Special Skill
+1390	3387	puzzle_chest	action	-	773	2376.14	390.67	3934.06	-	-	none	-	-	(773) Pick Up
+1391	3388	puzzle_chest	action	other	773	2376.70	389.84	3940.23	-	-	none	-	-	(773) Place Here - Interact - Interact - Turn Left 4 Times
+1392	3389	puzzle_chest	item	-	773	2367.28	383.71	3971.61	-	28.13	none	-	-	(773) Puzzle Chest
+1393	3390	puzzle_chest	action	-	774	2372.22	382.60	3956.96	-	-	none	-	-	(774) Get Special Skill
+1394	3391	puzzle_chest	action	-	774	2374.63	374.43	3956.82	-	-	none	-	-	(774) Cut Seaweed
+1395	3392	puzzle_chest	action	-	774	2378.61	389.00	3940.85	-	-	none	-	-	(774) Go Up 2 Times
+1396	3393	puzzle_chest	action	-	774	2370.81	371.21	3966.65	-	-	none	-	-	(774) Pick Up
+1397	3394	puzzle_chest	action	-	774	2377.61	383.47	3944.29	-	-	none	-	-	(774) Hit Here
+1398	3395	puzzle_chest	action	-	774	2367.51	409.28	3982.61	-	-	none	-	-	(774) Pick Up
+1399	3396	puzzle_chest	action	-	774	2378.39	383.14	3950.35	-	-	none	-	-	(774) Hit Here
+1400	3397	puzzle_chest	item	-	774	2382.26	374.86	3952.72	-	4.62	ambiguous	-	-	(774) Puzzle Chest
+1401	3398	puzzle_chest	action	-	775	2268.07	448.52	3698.53	-	-	none	-	-	(775) Pick Up
+1402	3399	puzzle_chest	item	other	775	2267.48	439.22	3694.07	-	-	none	-	-	(775) Hit Here - Puzzle Chest
+1403	3400	puzzle_chest	action	-	776	2434.18	419.06	3732.24	-	-	none	-	-	(776) Get Special Skill
+1404	3401	puzzle_chest	action	-	776	2443.39	419.32	3747.69	-	-	none	-	-	(776) Break This
+1405	3402	puzzle_chest	action	-	776	2435.76	419.66	3753.53	-	-	none	-	-	(776) Pick Up
+1406	3403	puzzle_chest	action	-	776	2461.91	414.82	3734.87	-	-	none	-	-	(776) Hit Here
+1407	3404	puzzle_chest	action	-	776	2463.73	421.03	3742.79	-	-	none	-	-	(776) Get Special Skill
+1408	3405	puzzle_chest	action	-	776	2438.41	416.86	3747.67	-	-	none	-	-	(776) Interact
+1409	3406	puzzle_chest	item	-	776	2470.20	415.71	3731.89	-	-	none	-	-	(776) Puzzle Chest
+1410	3407	puzzle_chest	action	-	777	2495.80	359.94	3717.83	-	-	none	-	-	(777) Interact
+1411	3408	puzzle_chest	action	manual	777	2520.69	360.88	3704.04	-	-	none	-	-	(777) Skill Issue
+1412	3409	puzzle_chest	item	-	777	2506.66	359.87	3712.28	-	-	none	-	-	(777) Puzzle Chest
+1413	3410	puzzle_chest	action	-	778	2892.43	408.78	3346.22	-	-	none	-	-	(778) Stand On This Gear
+1414	3411	puzzle_chest	item	-	778	2888.87	412.01	3341.00	-	7.30	ambiguous	-	-	(778) Puzzle Chest
+1415	3412	puzzle_chest	action	-	779	2751.32	432.95	3894.86	-	-	none	-	-	(779) Get Special Skill
+1416	3413	puzzle_chest	action	-	779	2792.80	424.51	3882.26	-	-	none	-	-	(779) Interact
+1417	3414	puzzle_chest	action	manual	779	2798.94	428.03	3891.41	-	-	none	-	-	(779) Skill Issue
+1418	3415	puzzle_chest	item	-	779	2778.39	423.51	3857.78	-	25.47	none	-	-	(779) Puzzle Chest
+1419	3416	seelie	item	other	780	2751.72	434.47	3900.06	-	2.32	ambiguous	-	-	(780) Hit This - Seelie Location
+1420	3417	seelie	item	-	780	2764.28	403.95	3839.22	-	-	none	-	-	(780) Seelie Court
+1421	3418	seelie	item	-	780	2748.61	391.76	3809.96	-	7.78	ambiguous	-	-	(780) Seelie Location
+1422	3419	seelie	item	-	780	2763.31	403.97	3830.74	-	-	none	-	-	(780) Seelie Court
+1423	3420	seelie	item	-	780	2839.56	422.65	3807.13	-	7.58	ambiguous	-	-	(780) Seelie Location
+1424	3421	seelie	item	-	780	2771.19	403.95	3834.56	-	-	none	-	-	(780) Seelie Court
+1425	3422	puzzle_chest	item	-	780	2765.25	404.05	3833.41	-	5.43	ambiguous	-	-	(780) Puzzle Chest
+1426	3423	puzzle_chest	action	-	781	2793.72	395.81	3820.18	-	-	none	-	-	(781) Get Special Skill
+1427	3424	puzzle_chest	action	-	781	2756.56	391.76	3821.57	-	-	none	-	-	(781) Interact
+1428	3425	puzzle_chest	action	-	781	2777.11	394.83	3818.22	-	-	none	-	-	(781) Interact
+1429	3426	puzzle_chest	item	-	781	2769.23	391.87	3823.35	-	10.19	ambiguous	-	-	(781) Puzzle Chest
+1430	3427	puzzle_chest	action	-	782	2874.34	413.72	3802.59	-	-	none	-	-	(782) Get Special Skill
+1431	3428	puzzle_chest	action	-	782	2879.19	414.13	3814.44	-	-	none	-	-	(782) Use Skill To Hit The Eel
+1432	3429	puzzle_chest	item	-	782	2876.60	414.01	3822.68	-	-	none	-	-	(782) Puzzle Chest
+1433	3430	puzzle_chest	action	-	783	2661.86	484.07	3369.58	-	-	none	-	-	(783) Interact
+1434	3431	puzzle_chest	action	-	783	2659.04	480.66	3377.01	-	-	none	-	-	(783) Interact
+1435	3432	puzzle_chest	item	-	783	2649.50	500.33	3393.66	-	-	none	-	-	(783) Puzzle Chest
+1436	3433	puzzle_chest	action	-	784	2580.77	433.60	3197.77	-	-	none	-	-	(784) Get Special Skill
+1437	3434	puzzle_chest	action	-	784	2601.52	428.56	3189.28	-	-	none	-	-	(784) Break This
+1438	3435	puzzle_chest	item	-	784	2610.60	430.32	3187.00	-	-	none	-	-	(784) Puzzle Chest
+1439	3436	puzzle_chest	action	-	785	2854.38	491.71	3376.29	-	-	none	-	-	(785) Stand Here & Kill The Enemies
+1440	3437	puzzle_chest	action	-	785	2868.99	486.97	3372.74	-	-	none	-	-	(785) Interact
+1441	3438	puzzle_chest	action	-	785	2852.52	491.70	3378.14	-	-	none	-	-	(785) Interact
+1442	3439	puzzle_chest	action	-	785	2826.56	501.32	3383.14	-	-	none	-	-	(785) Interact
+1443	3440	puzzle_chest	action	-	785	2844.36	492.40	3381.79	-	-	none	-	-	(785) Pick Up
+1444	3441	puzzle_chest	action	-	785	2843.72	502.58	3382.91	-	-	none	-	-	(785) Hit Here
+1445	3442	puzzle_chest	item	-	785	2839.14	503.17	3378.67	-	39.84	none	-	-	(785) Puzzle Chest
+1446	3443	puzzle_chest	action	-	786	2835.02	488.58	3279.31	-	-	none	-	-	(786) Interact
+1447	3444	puzzle_chest	action	-	786	2848.52	477.31	3248.15	-	-	none	-	-	(786) Interact
+1448	3445	puzzle_chest	action	-	786	2848.72	490.20	3271.76	-	-	none	-	-	(786) Interact x2
+1449	3446	puzzle_chest	item	-	786	2849.92	490.13	3260.53	-	-	none	-	-	(786) Puzzle Chest
+1450	3447	puzzle_chest	action	-	787	2860.76	453.79	3203.33	-	-	none	-	-	(787) Break This
+1451	3448	puzzle_chest	action	-	787	2834.56	453.23	3199.00	-	-	none	-	-	(787) Break This
+1452	3449	puzzle_chest	item	-	787	2846.13	444.11	3196.12	-	-	none	-	-	(787) Puzzle Chest
+1453	3450	puzzle_chest	action	-	788	2961.68	441.40	3199.13	-	-	none	-	-	(788) Interact
+1454	3451	puzzle_chest	action	-	788	2952.34	444.45	3183.41	-	-	none	-	-	(788) Pick Up x2
+1455	3452	puzzle_chest	action	-	788	2970.88	441.09	3191.78	-	-	none	-	-	(788) Interact
+1456	3453	puzzle_chest	action	-	788	2958.19	450.53	3186.69	-	-	none	-	-	(788) Break This
+1457	3454	mora	item	-	788	2951.44	453.03	3176.72	56214	3.69	sure	-	-	(788) Mora Box
+1458	3455	puzzle_chest	item	-	788	2955.05	443.38	3193.21	-	-	none	-	-	(788) Puzzle Chest
+1459	3456	puzzle_chest	action	-	789	2965.71	441.77	3429.64	-	-	none	-	-	(789) Interact
+1460	3457	puzzle_chest	action	-	789	2971.86	441.83	3423.56	-	-	none	-	-	(789) Interact
+1461	3458	puzzle_chest	action	-	789	2966.06	442.26	3425.49	-	-	none	-	-	(789) Interact
+1462	3459	puzzle_chest	item	-	789	2966.98	443.44	3415.80	-	-	none	-	-	(789) Puzzle Chest
+1463	3460	puzzle_chest	action	other	-	2964.81	424.10	3654.06	-	-	none	-	-	Hit Here - Pick Up
+1464	3461	puzzle_chest	action	other	-	2937.15	342.61	3670.90	-	-	none	-	-	Hit Here - Pick Up
+1465	3462	puzzle_chest	action	other	-	2743.87	393.91	3847.80	-	-	none	-	-	Hit Here - Pick Up
+1466	3463	puzzle_chest	action	other	-	2391.37	433.05	3777.12	-	-	none	-	-	Hit Here - Pick Up
+1467	3464	puzzle_chest	action	other	-	2728.73	431.15	3470.67	-	-	none	-	-	Hit Here - Pick Up
+1468	3465	puzzle_chest	action	other	-	2589.62	287.03	3551.01	-	-	none	-	-	Hit Here - Pick Up
+1469	3466	puzzle_chest	action	other	-	2453.91	420.42	3395.18	-	-	none	-	-	Hit Here - Pick Up
+1470	3467	puzzle_chest	action	other	-	2586.23	429.18	3202.51	-	-	none	-	-	Hit Here - Pick Up
+1471	3468	puzzle_chest	item	other	790	3290.87	340.76	2753.28	71348	3.24	sure	-	-	(790) Dig Up - Puzzle Chest
+1472	3469	puzzle_chest	action	-	791	3278.26	441.12	3102.91	-	-	none	-	-	(791) Hit Here With Hydro
+1473	3470	puzzle_chest	action	-	791	3308.30	440.83	3114.74	-	-	none	-	-	(791) Hit Here With Pyro
+1474	3471	puzzle_chest	action	-	791	3331.78	443.86	3104.59	-	-	none	-	-	(791) Hit Here With Hydro
+1475	3472	puzzle_chest	item	-	791	3306.52	440.59	3114.90	-	-	none	-	-	(791) Puzzle Chest
+1476	3473	puzzle_chest	action	-	792	3745.94	505.59	2982.98	-	-	none	-	-	(792) Hit Here x3
+1477	3474	puzzle_chest	item	-	792	3748.69	504.45	2981.66	-	-	none	-	-	(792) Puzzle Chest
+1478	3475	puzzle_chest	action	-	793	3813.91	476.06	3007.88	-	-	none	-	-	(793) Interact
+1479	3476	puzzle_chest	action	-	793	3817.88	475.50	2991.56	-	-	none	-	-	(793) Interact
+1480	3477	puzzle_chest	action	-	793	3812.32	476.36	3000.77	-	-	none	-	-	(793) Interact
+1481	3478	puzzle_chest	action	-	793	3805.58	481.07	3003.76	-	-	none	-	-	(793) Interact
+1482	3479	puzzle_chest	item	-	793	3812.27	476.93	3013.59	-	12.29	ambiguous	-	-	(793) Puzzle Chest
+1483	3480	puzzle_chest	action	-	794	3719.32	439.30	2661.80	-	-	none	-	-	(794) Stand Here
+1484	3481	puzzle_chest	item	-	794	3726.66	439.37	2661.83	-	-	none	-	-	(794) Puzzle Chest
+1485	3158	puzzle_chest	action	-	795	3582.18	537.60	3454.47	-	-	none	-	-	(795) Interact
+1486	3159	puzzle_chest	action	-	795	3582.33	539.72	3443.06	-	-	none	-	-	(795) Hit Here
+1487	3482	puzzle_chest	action	-	795	3510.97	625.72	3403.87	-	-	none	-	-	(795) You Must Follow It For The Chest To Appear
+1488	3483	puzzle_chest	item	-	795	3725.77	534.69	3406.62	-	-	none	-	-	(795) Puzzle Chest
+1489	3484	puzzle_chest	action	-	796	2978.46	440.81	3077.41	-	-	none	-	-	(796) Stand Here & Kill The Enemies
+1490	3485	puzzle_chest	item	-	796	2975.87	441.54	3072.09	-	-	none	-	-	(796) Puzzle Chest
+1491	3486	puzzle_chest	item	-	797	2531.45	440.98	3134.14	-	-	none	-	-	(797) Puzzle Chest
+1492	3298	puzzle_chest	action	-	-	3123.71	311.25	3672.45	-	-	none	-	-	Enter
+1493	3487	puzzle_chest	action	-	-	3124.26	263.99	3690.11	-	-	none	-	-	Every Time You Enter, Notice The Goldfish Passing Through The Painting
+1494	3300	puzzle_chest	action	-	-	3115.03	264.21	3696.55	-	-	none	-	-	Enter
+1495	3488	puzzle_chest	action	-	-	2833.24	438.33	3340.85	-	-	none	-	-	Interact
+1496	3489	puzzle_chest	action	-	-	2842.78	431.49	3340.47	-	-	none	-	-	Interact
+1497	3490	puzzle_chest	action	-	-	2847.11	429.54	3344.72	-	-	none	-	-	Interact
+1498	3491	puzzle_chest	action	-	-	2856.06	426.67	3346.74	-	-	none	-	-	Interact
+1499	3492	puzzle_chest	action	-	-	2846.59	429.53	3357.15	-	-	none	-	-	Enter
+1500	3493	puzzle_chest	item	-	798	2837.79	402.91	3346.61	-	16.74	none	-	-	(798) Puzzle Chest
+1501	3494	puzzle_chest	action	-	-	2836.33	402.91	3347.15	-	-	none	-	-	Enter
+1502	3495	puzzle_chest	action	-	799	2853.80	441.21	3333.58	-	-	none	-	-	(799) Interact
+1503	3496	puzzle_chest	action	-	799	2852.27	441.21	3337.16	-	-	none	-	-	(799) Interact
+1504	3497	puzzle_chest	item	-	799	2853.32	441.21	3338.72	-	2.93	ambiguous	-	-	(799) Puzzle Chest
+1505	3498	puzzle_chest	action	-	-	2960.73	375.18	3319.94	-	-	none	-	-	Enter
+1506	3499	puzzle_chest	action	-	-	2943.56	350.35	3343.26	-	-	none	-	-	Enter
+1507	3500	puzzle_chest	item	-	800	2946.60	373.64	3338.37	-	5.82	ambiguous	-	-	(800) Puzzle Chest
+1508	3501	puzzle_chest	action	-	-	2632.28	255.85	3628.75	-	-	none	-	-	Enter
+1509	3502	puzzle_chest	item	-	801	2348.52	343.00	4009.51	-	-	none	-	-	(801) Puzzle Chest
+1510	3503	puzzle_chest	action	-	-	2332.71	342.96	4009.67	-	-	none	-	-	Enter
+1511	3504	puzzle_chest	action	-	-	2403.74	313.43	3472.27	-	-	none	-	-	Enter
+1512	3505	puzzle_chest	item	-	802	2404.01	283.52	3467.11	-	-	none	-	-	(802) Puzzle Chest
+1513	3506	puzzle_chest	action	-	-	2390.39	282.72	3461.35	-	-	none	-	-	Enter
+1514	3507	puzzle_chest	action	-	-	2329.96	381.65	4025.26	-	-	none	-	-	Enter
+1515	3508	puzzle_chest	action	-	-	2342.62	341.42	4046.98	-	-	none	-	-	Light The Torches x2
+1516	3509	puzzle_chest	action	-	-	2342.87	342.56	4050.39	-	-	none	-	-	Enter
+1517	3510	puzzle_chest	action	-	-	2383.70	-252.94	4843.00	-	-	none	-	-	Talk To NPC
+1518	3511	puzzle_chest	action	-	-	3848.13	496.32	2982.86	-	-	none	-	-	Interact
+1519	3512	puzzle_chest	action	-	-	3843.79	468.50	2860.11	-	-	none	-	-	Teleport Here To Trigger Quest
+1520	3513	puzzle_chest	action	-	-	3854.35	451.89	2838.26	-	-	none	-	-	Stand Here & Kill The Enemies
+1521	3514	puzzle_chest	action	-	-	3855.49	451.22	2835.37	-	-	none	-	-	Adjust Time To 20:00-21:00 Next Day
+1522	3515	puzzle_chest	action	-	-	3454.69	459.00	3089.19	-	-	none	-	-	Stand Here & Kill The Enemies
+1523	3516	puzzle_chest	action	-	-	3460.22	459.00	3090.66	-	-	none	-	-	Relog Game
+1524	3517	puzzle_chest	action	-	803	3451.08	459.06	3101.53	-	-	none	-	-	(803) Stand Here & Kill The Enemies
+1525	3518	puzzle_chest	item	-	803	3454.76	462.35	3080.11	55860	6.00	sure	-	-	(803) Puzzle Chest
+1526	3519	puzzle_chest	action	-	804	2706.00	441.06	3547.36	-	-	none	-	-	(804) Pick Up
+1527	3520	puzzle_chest	action	-	804	2708.23	441.05	3545.98	-	-	none	-	-	(804) Hit Here
+1528	3521	puzzle_chest	action	-	804	2627.09	642.04	3570.45	-	-	none	-	-	(804) Enter
+1529	3522	puzzle_chest	action	-	804	2626.93	698.44	3661.19	-	-	none	-	-	(804) Stand Here & Kill The Enemies
+1530	3523	puzzle_chest	item	-	804	2627.14	698.44	3655.62	-	4.76	ambiguous	-	-	(804) Puzzle Chest
+1531	3524	puzzle_chest	action	-	-	3596.12	506.54	4625.88	-	-	none	-	-	Open The Oculus File To Run
+1532	3525	statue	action	-	-	3598.15	507.14	4632.00	50054	4.33	sure	3	772	Offer All 271 Hydroculi
+1533	3526	puzzle_chest	action	-	-	3466.94	459.12	3667.86	-	-	none	-	-	Offer Hydro Sigil
+1534	3527	other	item	-	-	2712.25	526.57	5083.42	50959	7.29	sure	-	-	Shrine Of Depths
+1535	3528	other	item	-	-	2718.82	320.11	4469.25	-	10.65	ambiguous	-	-	Shrine Of Depths
+1536	3529	other	item	-	-	3892.35	471.84	4628.40	50960	10.23	sure	-	-	Shrine Of Depths
+1537	3530	other	item	-	-	4018.90	475.42	4035.88	50957	11.22	sure	-	-	Shrine Of Depths
+1538	3531	other	item	-	-	4628.39	411.96	4017.44	-	11.40	ambiguous	-	-	Shrine Of Depths
+1539	3532	other	item	-	-	4971.23	628.79	4175.37	54043	9.24	sure	-	-	Shrine Of Depths
+1540	3533	other	item	-	-	4183.69	603.02	3234.19	55942	9.47	sure	-	-	Shrine Of Depths
+1541	3534	other	item	-	-	3622.35	519.64	3127.86	55943	2.64	sure	-	-	Shrine Of Depths

@@ -1,0 +1,185 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Mondstadt Split Ver / 5. Puzzle Chest; from pxtk08/Electro-Cat-App-Data Data/Full Mondstadt Split Ver.zip (zip sha256 a6ae493f1806669a3ab53caa740022770c56b240c93f75d936e1478aa85da8e8); format: README.md
+0	8066	chest	action	-	443	1212.67	274.19	-1696.30	-	12.30	none	-	-	(443) This Chest Is In The Archon Quest
+1	8585	puzzle_chest	action	-	444	1744.87	271.85	-924.49	-	-	none	-	-	(444) This Chest Is In Kaeya's Story Quest
+2	8586	seelie	item	-	-	1518.93	352.93	-2067.58	375	2.88	sure	-	-	Seelie Location
+3	8587	seelie	item	-	-	1538.11	333.76	-2087.21	-	-	none	-	-	Seelie Court
+4	8588	seelie	item	-	-	1565.89	334.54	-2053.66	366	10.74	sure	-	-	Seelie Location
+5	8589	seelie	item	-	-	1545.51	333.45	-2069.83	-	-	none	-	-	Seelie Court
+6	8590	seelie	item	-	-	1637.92	345.50	-2125.92	363	6.84	sure	-	-	Seelie Location
+7	8591	seelie	item	-	-	1549.94	334.61	-2085.12	-	-	none	-	-	Seelie Court
+8	8592	puzzle_chest	action	-	445	1659.78	202.68	-2595.85	-	-	none	-	-	(445) Activate The Monument
+9	8593	puzzle_chest	item	-	445	1663.06	202.21	-2597.60	-	-	none	-	-	(445) Puzzle Chest
+10	8594	puzzle_chest	action	-	-	1365.84	235.96	-1545.01	-	-	none	-	-	Talk To NPC
+11	8595	puzzle_chest	action	other	-	1363.98	235.94	-1546.42	-	-	none	-	-	Exploration - Sword Cemetery
+12	8596	puzzle_chest	action	-	-	1266.11	259.44	-1689.60	-	-	none	-	-	Activate The Monument
+13	8597	puzzle_chest	action	-	-	1254.02	254.35	-1478.35	-	-	none	-	-	Activate The Monument
+14	8598	puzzle_chest	action	-	446	1416.49	235.70	-1471.81	-	-	none	-	-	(446) Light The Torches
+15	8599	puzzle_chest	item	-	446	1416.43	237.54	-1455.50	-	-	none	-	-	(446) Puzzle Chest
+16	8600	puzzle_chest	item	other	447	1460.45	268.28	-1628.41	-	9.70	ambiguous	-	-	(447) Hit With Pyro - Chest
+17	8601	puzzle_chest	action	-	448,449,450,451	1569.83	252.09	-1633.49	-	-	none	-	-	(448,449,450,451) Turn Off Kill Aura + Start The Challenge
+18	8602	puzzle_chest	item	-	448	1559.47	252.17	-1625.43	-	5.05	ambiguous	-	-	(448) Puzzle Chest
+19	8603	puzzle_chest	item	-	449	1547.24	252.19	-1644.54	-	12.32	ambiguous	-	-	(449) Puzzle Chest
+20	8604	puzzle_chest	item	-	450	1568.40	252.26	-1658.46	-	7.88	ambiguous	-	-	(450) Puzzle Chest
+21	8605	puzzle_chest	item	-	451	1579.95	252.25	-1634.58	-	6.46	ambiguous	-	-	(451) Puzzle Chest
+22	8606	puzzle_chest	action	-	-	1564.58	252.08	-1640.75	-	-	none	-	-	Activate The Monument
+23	8607	puzzle_chest	item	-	452	1373.39	236.20	-1569.49	429	3.95	sure	-	-	(452) Puzzle Chest
+24	8608	waypoint	item	-	-	1596.67	288.59	-1134.10	6538	2.89	sure	3	209	Unlock Teleport Waypoint
+25	8609	puzzle_chest	item	other	453	1248.23	312.25	-1296.81	-	-	none	-	-	(453) Kill Enemies Then Light 3 Torches - Puzzle Chest
+26	8610	puzzle_chest	item	other	454	1711.48	265.81	-1340.46	1015	11.68	sure	-	-	(454) Activate The Monument - Puzzle Chest
+27	8611	puzzle_chest	item	other	455	1719.91	273.56	-891.20	84727	6.79	sure	-	-	(455) Pick Carrots + Stand Here & Kill The Enemies - Puzzle Chest
+28	8612	puzzle_chest	action	-	456	1815.15	200.38	-1495.02	-	-	none	-	-	(456) Shoot Slimes
+29	8613	puzzle_chest	item	-	456	1835.24	194.71	-1509.08	-	24.23	none	-	-	(456) Puzzle Chest
+30	8614	puzzle_chest	item	other	457	1937.70	206.97	-1559.19	-	-	none	-	-	(457) Activate The Monument - Puzzle Chest
+31	8615	puzzle_chest	action	-	458	2024.52	229.02	-1579.38	-	-	none	-	-	(458) Activate The Monument
+32	8616	puzzle_chest	action	-	458	2028.50	221.42	-1572.55	-	-	none	-	-	(458) 1
+33	8617	puzzle_chest	action	-	458	2003.54	221.75	-1542.70	-	-	none	-	-	(458) 2
+34	8618	puzzle_chest	action	-	458	2000.94	222.14	-1574.84	-	-	none	-	-	(458) 3
+35	8619	puzzle_chest	action	-	458	1970.89	228.71	-1571.92	-	-	none	-	-	(458) 4
+36	8620	puzzle_chest	item	-	458	2000.94	221.38	-1567.54	-	26.28	none	-	-	(458) Puzzle Chest
+37	8621	puzzle_chest	item	other	459	2048.40	202.01	-1125.29	2751	4.15	sure	-	-	(459) Hit With Pyro - Chest
+38	8622	puzzle_chest	action	-	460	1876.71	201.95	-1246.12	-	-	none	-	-	(460) Activate The Monument
+39	8623	puzzle_chest	action	-	460	1857.03	199.53	-1239.93	-	-	none	-	-	(460) Activate The Monument
+40	8624	puzzle_chest	action	-	460	1858.56	196.33	-1260.80	-	-	none	-	-	(460) Activate The Monument
+41	8625	puzzle_chest	item	-	460	1861.25	199.54	-1235.71	-	36.95	none	-	-	(460) Chest
+42	8626	puzzle_chest	item	other	461	2098.31	207.38	-1221.72	2755	8.22	sure	-	-	(461) Hit Here With Pyro - Chest
+43	8627	puzzle_chest	item	other	462	2075.65	210.76	-1272.20	-	-	none	-	-	(462) Shoot Slimes - Puzzle Chest
+44	8628	puzzle_chest	item	other	463	2231.24	234.39	-1372.93	-	-	none	-	-	(463) Break This - Puzzle Chest
+45	8629	puzzle_chest	item	boom	464	2322.56	275.41	-1638.94	-	32.50	none	-	-	(464) Booooom - Chest
+46	8630	puzzle_chest	action	-	465,466	2346.58	283.91	-1728.12	-	-	none	-	-	(465,466) Kill The Guardian
+47	8631	puzzle_chest	action	-	465,466	2346.94	283.91	-1730.08	-	-	none	-	-	(465,466) If You Just Finished The Archon Quest, Wait Until The Next Day
+48	8632	puzzle_chest	action	-	465,466	2346.96	283.90	-1731.94	-	-	none	-	-	(465,466) Note: There Are 2 Identical Chests Here, 1 From The Archon Quest, 1 From The Map
+49	8633	puzzle_chest	item	-	465,466	2346.96	283.90	-1733.94	-	30.54	none	-	-	(465,466) 2 Chests
+50	8634	puzzle_chest	action	-	467	2403.72	312.41	-1787.52	-	-	none	-	-	(467) Activate The Monument
+51	8635	puzzle_chest	action	-	467	2364.20	301.60	-1790.40	-	-	none	-	-	(467) Activate The Monument
+52	8636	puzzle_chest	action	-	467	2326.82	300.46	-1752.51	-	-	none	-	-	(467) Activate The Monument
+53	8637	puzzle_chest	item	-	467	2324.13	300.49	-1747.38	-	21.06	none	-	-	(467) Puzzle Chest
+54	8638	puzzle_chest	action	-	468	2311.09	293.34	-1750.11	-	-	none	-	-	(468) Break This
+55	8639	puzzle_chest	action	-	468	2320.41	287.51	-1745.83	-	-	none	-	-	(468) Break This
+56	8640	puzzle_chest	action	-	468	2322.43	293.29	-1769.19	-	-	none	-	-	(468) Break This
+57	8641	puzzle_chest	item	-	468	2320.23	286.97	-1754.73	-	19.63	none	-	-	(468) Puzzle Chest
+58	8642	puzzle_chest	action	-	469	2338.86	252.92	-1339.12	-	-	none	-	-	(469) Light The Torches
+59	8643	puzzle_chest	item	-	469	2341.17	252.50	-1333.64	-	-	none	-	-	(469) Puzzle Chest
+60	8644	puzzle_chest	action	-	470	2517.19	271.01	-1472.91	-	-	none	-	-	(470) Pick Sunsettia
+61	8645	puzzle_chest	item	-	470	2518.59	268.14	-1459.25	-	21.06	none	-	-	(470) Puzzle Chest
+62	8646	puzzle_chest	action	-	471	2515.88	267.21	-1435.91	-	-	none	-	-	(471) Set On Fire
+63	8647	puzzle_chest	item	-	471	2514.94	267.64	-1430.98	-	8.48	ambiguous	-	-	(471) Puzzle Chest
+64	8648	puzzle_chest	action	-	-	2601.49	196.41	-2354.75	-	-	none	-	-	Rock Pile
+65	8649	puzzle_chest	action	other	-	2601.24	196.55	-2356.21	-	-	none	-	-	Pick Up The Diary - Accept The Quest
+66	8650	puzzle_chest	action	other	-	2627.23	202.52	-2371.70	-	-	none	-	-	Set Time To 2:00 - 5:00
+67	8651	puzzle_chest	action	other	-	2624.26	199.80	-2401.94	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+68	8652	puzzle_chest	action	-	-	2621.09	199.81	-2402.15	-	-	none	-	-	If You Followed All The Steps But Still Don't See The Balloon To Blow Away
+69	8653	puzzle_chest	action	-	-	2618.88	199.80	-2400.99	-	-	none	-	-	Return To The Diary Spot, Pick Up The Diary Once More
+70	8654	puzzle_chest	action	other	-	2611.16	220.70	-2367.69	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+71	8655	puzzle_chest	action	-	-	2558.64	194.71	-2301.36	-	-	none	-	-	Use Kaeya To Freeze The Water To Cross
+72	8656	puzzle_chest	action	other	-	2549.24	195.82	-2297.57	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+73	8657	puzzle_chest	action	other	-	2692.53	195.28	-2304.63	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+74	8658	puzzle_chest	action	other	-	2630.11	200.21	-2357.81	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+75	8659	puzzle_chest	action	other	-	2177.19	259.60	-1739.34	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+76	8660	puzzle_chest	action	other	-	2179.05	260.27	-1744.52	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+77	8661	puzzle_chest	action	other	-	2183.64	260.21	-1742.32	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+78	8662	puzzle_chest	action	other	-	2183.03	259.39	-1734.07	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+79	8663	puzzle_chest	action	other	-	2181.76	259.78	-1737.65	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+80	8664	puzzle_chest	action	-	-	2192.20	259.70	-1728.22	-	-	none	-	-	Talk To NPC
+81	8665	puzzle_chest	item	other	472	2411.05	208.55	-1186.93	-	15.78	none	-	-	(472) Pick Enemies And Fight Carrots - Puzzle Chest
+82	8666	puzzle_chest	action	-	473	2500.58	203.22	-1133.15	-	-	none	-	-	(473) Activate The Monument
+83	8667	puzzle_chest	item	-	473	2502.30	203.19	-1137.03	-	33.98	none	-	-	(473) Puzzle Chest
+84	8668	puzzle_chest	item	other	474	2444.20	207.58	-1148.71	-	-	none	-	-	(474) Shoot Slimes - Puzzle Chest
+85	8669	puzzle_chest	item	other	475	2427.72	210.64	-1109.90	-	-	none	-	-	(475) Pick Carrots And Fight Enemies - Puzzle Chest
+86	8670	puzzle_chest	action	-	476	2293.42	209.83	-1123.56	-	-	none	-	-	(476) This Chest Is In The Archon Quest
+87	8671	puzzle_chest	item	other	477	2194.05	209.14	-1049.65	2761	8.07	sure	-	-	(477) Hit Here With Pyro - Chest
+88	8672	puzzle_chest	action	-	478	2843.46	264.20	-1870.58	-	-	none	-	-	(478) Shoot Slimes
+89	8673	puzzle_chest	item	-	478	2848.76	259.95	-1863.76	726	9.20	sure	-	-	(478) Puzzle Chest
+90	8674	puzzle_chest	item	other	479	2856.17	274.87	-1555.26	-	23.09	none	-	-	(479) Break This - Puzzle Chest
+91	8675	puzzle_chest	action	-	480	2886.66	272.20	-1549.28	-	-	none	-	-	(480) Shoot Slimes
+92	8676	puzzle_chest	item	-	480	2915.04	262.06	-1562.08	-	31.74	none	-	-	(480) Puzzle Chest
+93	8677	puzzle_chest	item	other	481	2708.38	249.08	-1226.40	-	24.61	none	-	-	(481) Pick Carrots - Puzzle Chest
+94	8678	puzzle_chest	action	-	482	2725.72	260.20	-1207.74	-	-	none	-	-	(482) Light The Torches
+95	8679	puzzle_chest	item	-	482	2727.01	260.21	-1211.97	-	3.63	ambiguous	-	-	(482) Puzzle Chest
+96	8680	puzzle_chest	action	-	483	2364.21	252.03	-755.55	-	-	none	-	-	(483) Challenge
+97	8681	puzzle_chest	item	-	483	2294.23	250.00	-717.07	-	25.13	none	-	-	(483) Chest
+98	8682	puzzle_chest	action	-	-	1689.02	257.01	-725.94	-	-	none	-	-	Rock Pile
+99	8683	puzzle_chest	action	-	484	1602.07	282.78	-731.50	-	-	none	-	-	(484) Activate The Monument
+100	8684	puzzle_chest	action	-	484	1594.15	284.08	-759.95	-	-	none	-	-	(484) Activate The Monument
+101	8685	puzzle_chest	action	-	484	1557.62	269.93	-732.50	-	-	none	-	-	(484) Activate The Monument
+102	8686	puzzle_chest	item	-	484	1584.49	277.23	-747.19	-	-	none	-	-	(484) Chest
+103	8687	puzzle_chest	item	other	485	1886.46	253.88	-533.14	-	-	none	-	-	(485) Shoot Bloatty Floatty - Puzzle Chest
+104	8688	puzzle_chest	item	other	486	1995.49	268.47	-543.38	-	8.41	ambiguous	-	-	(486) Hit Here With Pyro - Chest
+105	8689	puzzle_chest	action	-	487	2223.94	213.63	-473.55	-	-	none	-	-	(487) Light The Torches
+106	8690	puzzle_chest	item	-	487	2223.77	213.96	-466.22	-	14.22	ambiguous	-	-	(487) Chest
+107	8691	puzzle_chest	item	other	488	2145.85	219.53	-494.51	-	21.05	none	-	-	(488) Pick Carrots - Puzzle Chest
+108	8692	puzzle_chest	item	other	489	2196.89	245.82	-418.59	-	28.86	none	-	-	(489) Break Rocks Then Fight Enemies - Puzzle Chest
+109	8693	puzzle_chest	action	-	490	2053.79	266.27	-375.34	-	-	none	-	-	(490) Activate The Monument
+110	8694	puzzle_chest	action	-	490	2031.01	262.13	-352.73	-	-	none	-	-	(490) Activate The Monument
+111	8695	puzzle_chest	action	-	490	2032.41	259.62	-384.97	-	-	none	-	-	(490) Activate The Monument
+112	8696	puzzle_chest	action	-	490	2000.15	261.08	-361.37	-	-	none	-	-	(490) Activate The Monument
+113	8697	puzzle_chest	item	-	490	2031.37	261.81	-369.44	-	39.74	none	-	-	(490) Chest
+114	8698	puzzle_chest	action	-	491	2091.45	274.64	-200.59	-	-	none	-	-	(491) Step Here
+115	8699	puzzle_chest	action	-	491	2107.21	275.33	-191.60	-	-	none	-	-	(491) Step Here
+116	8700	puzzle_chest	action	-	491	2105.13	275.62	-208.41	-	-	none	-	-	(491) Step Here
+117	8701	puzzle_chest	item	other	491	2104.84	274.79	-199.00	-	-	none	-	-	(491) Stand Here & Kill The Enemies - Puzzle Chest
+118	8702	puzzle_chest	action	-	-	2264.09	270.46	-263.78	-	-	none	-	-	Break This
+119	8703	seelie	item	-	-	2287.51	270.81	-271.59	-	3.56	ambiguous	-	-	Seelie Location
+120	8704	seelie	item	-	-	2251.93	270.56	-256.88	-	-	none	-	-	Seelie Court
+121	8705	puzzle_chest	action	-	-	2228.49	270.62	-255.89	-	-	none	-	-	Activate The Monument
+122	8706	seelie	item	-	-	2251.91	270.21	-263.26	-	-	none	-	-	Seelie Court
+123	8707	puzzle_chest	action	-	-	2293.54	272.06	-239.01	-	-	none	-	-	Rock Pile
+124	8708	seelie	item	-	-	2262.39	270.16	-254.97	-	-	none	-	-	Seelie Court
+125	8709	puzzle_chest	action	-	-	2258.94	270.30	-258.69	-	-	none	-	-	Activate The Monument
+126	8710	other	item	-	-	2257.10	273.27	-239.34	7092	10.16	sure	-	-	Unlock Domain
+127	8711	puzzle_chest	item	other	492	2279.54	271.83	-239.91	-	-	none	-	-	(492) Pick Carrots - Puzzle Chest
+128	8712	puzzle_chest	item	other	493	2379.57	295.74	-317.26	-	24.55	none	-	-	(493) Pick Carrots - Puzzle Chest
+129	8713	puzzle_chest	action	-	494	2334.37	284.10	-259.97	-	-	none	-	-	(494) Shoot Slimes
+130	8714	puzzle_chest	item	-	494	2334.89	284.44	-249.41	-	24.32	none	-	-	(494) Chest
+131	8715	puzzle_chest	item	other	495	2374.61	290.61	-195.29	28644	8.02	sure	-	-	(495) Hit Here With Pyro - Chest
+132	8716	puzzle_chest	item	other	496	2115.84	211.37	-34.10	-	34.93	none	-	-	(496) Pick Carrots - Puzzle Chest
+133	8717	puzzle_chest	item	other	497	2235.86	254.68	-436.53	-	35.87	none	-	-	(497) Shoot Slimes - Puzzle Chest
+134	8718	puzzle_chest	action	-	498	2559.88	257.90	-430.87	-	-	none	-	-	(498) Step Here
+135	8719	puzzle_chest	action	-	498	2557.11	255.59	-412.90	-	-	none	-	-	(498) Step Here
+136	8720	puzzle_chest	action	-	498	2544.76	254.74	-425.14	-	-	none	-	-	(498) Step Here
+137	8721	puzzle_chest	item	-	498	2554.29	256.43	-428.55	-	-	none	-	-	(498) Puzzle Chest
+138	8722	puzzle_chest	item	other	499	2477.61	211.55	-418.17	-	17.26	none	-	-	(499) Pick Carrots - Puzzle Chest
+139	8723	puzzle_chest	action	-	500	2713.80	296.32	-408.54	-	-	none	-	-	(500) Light This Torch
+140	8724	puzzle_chest	item	-	500	2711.50	295.32	-405.47	-	19.92	none	-	-	(500) Chest
+141	8725	puzzle_chest	item	other	501	2690.44	251.83	-373.04	-	38.97	none	-	-	(501) Light The Torches - Puzzle Chest
+142	8726	puzzle_chest	action	-	502	2665.27	282.89	-362.73	-	-	none	-	-	(502) Shoot Slimes
+143	8727	puzzle_chest	item	-	502	2664.78	262.99	-363.00	-	-	none	-	-	(502) Puzzle Chest
+144	8728	puzzle_chest	item	other	503	2640.80	230.10	24.55	2763	7.90	sure	-	-	(503) Hit Here With Pyro - Chest
+145	8729	puzzle_chest	item	other	504	2933.78	213.65	176.60	-	-	none	-	-	(504) Pick Carrots - Puzzle Chest
+146	8730	puzzle_chest	item	other	505	2797.83	208.92	157.97	-	-	none	-	-	(505) Pick Carrots - Puzzle Chest
+147	8731	puzzle_chest	item	other	506	2565.74	201.27	367.26	-	-	none	-	-	(506) Pick Carrots - Puzzle Chest
+148	8732	other	item	-	507	2871.34	287.65	-1192.32	330	13.71	sure	-	-	(507) Shrine Of Depths
+149	8733	other	item	-	508	2591.54	262.31	-1676.33	331	11.95	sure	-	-	(508) Shrine Of Depths
+150	8734	other	item	-	509	1593.27	280.22	-1509.82	324	1.63	sure	-	-	(509) Shrine Of Depths
+151	8735	other	item	-	510	1375.09	313.60	-1288.33	323	13.68	sure	-	-	(510) Shrine Of Depths
+152	8736	other	item	-	511	1707.77	267.50	-1201.20	325	11.93	sure	-	-	(511) Shrine Of Depths
+153	8737	other	item	-	512	1982.82	226.18	-991.05	326	4.46	sure	-	-	(512) Shrine Of Depths
+154	8738	other	item	-	513	1989.49	237.63	-626.57	327	6.87	sure	-	-	(513) Shrine Of Depths
+155	8739	other	item	-	514	1582.59	235.14	-197.40	332	14.75	sure	-	-	(514) Shrine Of Depths
+156	8740	other	item	-	515	2151.30	280.05	-280.50	328	9.12	sure	-	-	(515) Shrine Of Depths
+157	8741	other	item	-	516	2749.88	251.45	-532.78	-	17.06	none	-	-	(516) Shrine Of Depths
+158	8742	puzzle_chest	action	-	517	1515.17	237.92	43.26	-	-	none	-	-	(517) Activate The Monument
+159	8743	puzzle_chest	action	-	517	1532.28	233.47	45.90	-	-	none	-	-	(517) Activate The Monument
+160	8744	puzzle_chest	item	-	517	1516.76	237.82	45.83	-	35.58	none	-	-	(517) Puzzle Chest
+161	8745	puzzle_chest	action	-	518	619.43	258.71	-372.44	-	-	none	-	-	(518) Activate The Monument
+162	8746	puzzle_chest	action	-	518	617.79	257.38	-380.48	-	-	none	-	-	(518) Activate The Monument
+163	8747	puzzle_chest	action	-	518	627.21	259.91	-373.95	-	-	none	-	-	(518) Activate The Monument
+164	8748	puzzle_chest	item	-	518	621.47	258.54	-376.47	-	-	none	-	-	(518) Puzzle Chest
+165	8749	puzzle_chest	action	-	519	282.22	216.50	604.54	-	-	none	-	-	(519) Activate The Monument
+166	8750	puzzle_chest	action	-	519	291.02	214.66	609.66	-	-	none	-	-	(519) Activate The Monument
+167	8751	puzzle_chest	action	-	519	294.58	214.89	599.39	-	-	none	-	-	(519) Activate The Monument
+168	8752	puzzle_chest	item	-	519	290.06	215.39	603.71	-	23.91	none	-	-	(519) Puzzle Chest
+169	8753	puzzle_chest	item	other	520	1123.95	207.90	956.66	-	23.23	none	-	-	(520) Activate The Monument - Puzzle Chest
+170	8754	puzzle_chest	item	other	521	698.58	409.54	1893.06	-	-	none	-	-	(521) Activate The Monument - Puzzle Chest
+171	8755	puzzle_chest	item	other	522	849.44	245.01	1657.38	-	-	none	-	-	(522) Activate The Monument - Puzzle Chest
+172	8756	puzzle_chest	action	-	523	772.01	227.12	1329.80	-	-	none	-	-	(523) Activate The Monument
+173	8757	puzzle_chest	action	-	523	776.44	227.66	1319.04	-	-	none	-	-	(523) Activate The Monument
+174	8758	puzzle_chest	action	-	523	767.91	226.07	1306.50	-	-	none	-	-	(523) Activate The Monument
+175	8759	puzzle_chest	item	-	523	771.70	228.12	1305.12	-	39.14	none	-	-	(523) Puzzle Chest
+176	8760	puzzle_chest	action	-	524	725.04	192.90	1077.71	-	-	none	-	-	(524) Activate The Monument
+177	8761	puzzle_chest	action	-	524	721.17	197.58	1058.17	-	-	none	-	-	(524) 1
+178	8762	puzzle_chest	action	-	524	713.37	195.26	1067.77	-	-	none	-	-	(524) 2
+179	8763	puzzle_chest	action	-	524	722.77	193.38	1077.47	-	-	none	-	-	(524) 3
+180	8764	puzzle_chest	item	-	524	721.60	194.71	1068.79	1927	11.49	sure	-	-	(524) Puzzle Chest
+181	8765	puzzle_chest	action	-	525	683.71	206.55	890.23	-	-	none	-	-	(525) Activate The Monument
+182	8766	puzzle_chest	item	-	525	673.22	206.49	892.61	-	-	none	-	-	(525) Chest

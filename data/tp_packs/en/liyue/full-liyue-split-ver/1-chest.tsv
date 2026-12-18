@@ -1,0 +1,418 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Liyue Split Ver / 1. Chest; from pxtk08/Electro-Cat-App-Data Data/Full Liyue Split Ver.zip (zip sha256 cbfe6e79abe49c6a74cff3f1870e5030325990865fe4e85a79e2cd8968d0a900); format: README.md
+0	6179	chest	item	other	1	1605.81	250.94	172.38	-	8.16	ambiguous	-	-	(1) Hit Here With Pyro - Chest
+1	6180	chest	item	wiii	2	1530.03	269.69	152.21	-	26.77	none	-	-	(2) Wiiiii - Chest
+2	6181	chest	item	-	3	1547.53	258.57	134.78	1525	7.65	sure	-	-	(3) Chest
+3	6182	chest	item	other	4	1490.39	236.08	110.78	-	14.08	none	-	-	(4) Hit Here With Pyro - Chest
+4	6183	chest	item	-	5	1551.58	221.96	39.90	-	8.28	ambiguous	-	-	(5) Chest
+5	6184	chest	item	other	6	1568.80	227.39	16.86	-	23.61	none	-	-	(6) Rock Pile - Chest
+6	6185	chest	item	-	7	1517.09	263.65	-116.73	-	6.63	ambiguous	-	-	(7) Rock-Encased Chest
+7	6186	chest	item	other	8	1460.45	209.45	-88.72	-	37.35	none	-	-	(8) Rock Pile - Chest
+8	6187	chest	item	-	9	1616.99	229.83	146.30	-	8.98	ambiguous	-	-	(9) Chest
+9	6188	chest	item	other	10	1604.75	232.70	133.71	2777	8.87	sure	-	-	(10) Hit Here With Pyro - Chest
+10	6189	chest	item	other	11	1645.93	200.70	210.40	-	-	none	-	-	(11) Rock Pile - Chest
+11	6190	chest	item	-	12	1652.13	200.14	140.51	1510	5.25	sure	-	-	(12) Chest
+12	6191	chest	item	-	13	1688.92	204.57	81.73	-	6.11	ambiguous	-	-	(13) Chest
+13	6192	chest	item	other	14	1689.47	201.19	83.74	-	4.27	ambiguous	-	-	(14) Hit Here With Pyro - Chest
+14	6193	chest	item	-	15	1763.72	202.20	46.78	3918	6.12	sure	-	-	(15) Chest
+15	6194	chest	item	other	16	1755.44	208.93	41.27	-	15.10	none	-	-	(16) Rock Pile - Chest
+16	6195	chest	item	other	17	1751.45	229.17	-49.51	-	7.30	ambiguous	-	-	(17) Hit Here With Pyro - Chest
+17	6196	chest	item	other	18	1687.87	224.02	23.31	-	10.36	none	-	-	(18) Hit Here With Pyro - Chest
+18	6197	chest	item	-	19	1670.45	225.41	-39.31	-	14.67	none	-	-	(19) Chest
+19	6198	chest	item	other	20	1651.62	248.05	41.77	-	19.87	none	-	-	(20) Dig Up - Chest
+20	6199	chest	item	boom	21	1599.44	251.88	-25.50	-	37.64	none	-	-	(21) Booooooom!! - Chest
+21	6200	chest	item	-	22	1732.36	265.04	-86.94	3913	7.51	sure	-	-	(22) Chest
+22	6201	chest	item	other	23	1519.57	212.12	169.89	-	9.01	ambiguous	-	-	(23) Rock Pile - Chest
+23	6202	chest	item	other	24	1423.60	208.77	123.60	-	-	none	-	-	(24) Rock Pile - Chest
+24	6203	chest	item	-	25	1563.62	218.76	264.74	-	10.35	none	-	-	(25) Chest
+25	6204	chest	item	-	26	1492.57	200.09	270.32	1491	8.96	sure	-	-	(26) Chest
+26	6205	chest	item	-	27	1179.35	201.63	-198.72	14498	9.07	sure	-	-	(27) Rock-Encased Chest
+27	6206	chest	item	other	28	1218.25	200.16	-216.84	14499	9.99	sure	-	-	(28) Hit Here With Pyro - Chest
+28	6207	chest	item	other	29	1235.03	204.21	-73.42	11932	7.24	sure	-	-	(29) Hit Here With Pyro - Chest
+29	6208	chest	item	-	30	1239.22	199.72	-32.58	-	6.77	ambiguous	-	-	(30) Chest
+30	6209	chest	item	-	31	1250.27	199.38	-18.11	-	10.35	none	-	-	(31) Chest
+31	6210	chest	item	-	32	1240.49	200.18	50.39	-	11.35	none	-	-	(32) Chest
+32	6211	chest	item	-	33	1007.44	244.86	-140.52	4821	8.25	sure	-	-	(33) Chest
+33	6212	chest	item	-	34	1095.82	206.72	74.54	-	10.58	none	-	-	(34) Chest
+34	6213	chest	item	other	35	1060.25	224.00	-169.66	-	-	none	-	-	(35) Rock Pile - Chest
+35	6214	chest	item	-	36	1088.99	250.69	-234.86	-	18.23	none	-	-	(36) Chest
+36	6215	chest	item	-	37	953.12	245.94	-237.68	2100	6.80	sure	-	-	(37) Chest
+37	6216	chest	item	-	38	919.85	254.96	-235.85	-	11.37	none	-	-	(38) Chest
+38	6217	chest	item	-	39	849.85	253.40	-285.08	1246	5.78	sure	-	-	(39) Chest
+39	6218	chest	item	other	40	868.56	244.22	-87.55	6333	9.33	sure	-	-	(40) Hit Here With Pyro - Chest
+40	6219	chest	item	other	41	802.03	213.28	-73.72	-	10.35	none	-	-	(41) Hit Here With Pyro - Chest
+41	6220	chest	item	-	42	820.38	246.52	-110.38	-	12.52	none	-	-	(42) Chest
+42	6221	chest	item	-	43	744.37	239.57	-187.25	-	13.71	none	-	-	(43) Rock-Encased Chest
+43	6222	chest	item	-	44	682.53	262.16	-102.19	-	11.16	none	-	-	(44) Chest
+44	6223	chest	item	-	45	693.48	243.06	-80.56	-	17.97	none	-	-	(45) Chest
+45	6224	chest	item	-	46	746.32	231.15	-62.17	-	12.90	none	-	-	(46) Chest
+46	6225	chest	item	-	47	636.15	199.42	1.62	4843	9.32	sure	-	-	(47) Chest
+47	6226	chest	item	-	48	654.65	205.71	50.18	4736	9.66	sure	-	-	(48) Chest
+48	6227	chest	item	other	49	658.78	201.20	99.03	-	10.63	none	-	-	(49) Hit Here With Pyro - Chest
+49	6228	chest	item	-	50	648.99	202.44	206.16	1298	4.34	sure	-	-	(50) Chest
+50	6229	chest	item	-	51	609.35	200.13	133.98	1191	5.30	sure	-	-	(51) Chest
+51	6230	chest	item	-	52	494.46	201.78	107.86	6332	9.30	sure	-	-	(52) Rock-Encased Chest
+52	6231	chest	item	-	53	630.01	329.95	-265.44	-	9.10	ambiguous	-	-	(53) Chest
+53	6232	chest	item	-	54	666.02	261.80	-256.85	-	13.92	none	-	-	(54) Rock-Encased Chest
+54	6233	chest	item	-	55	635.42	308.54	-242.95	-	8.14	ambiguous	-	-	(55) Rock-Encased Chest
+55	6234	chest	item	-	56	670.72	243.43	-235.91	-	8.52	ambiguous	-	-	(56) Chest
+56	6235	chest	item	-	57	676.43	233.81	-242.62	-	10.57	none	-	-	(57) Chest
+57	6236	chest	item	-	58	686.56	237.88	-206.34	-	15.38	none	-	-	(58) Chest
+58	6237	chest	action	boom	59	693.38	215.90	-246.44	-	-	none	-	-	(59) Booooom!!
+59	6238	chest	item	-	59	681.94	216.71	-247.99	-	9.84	ambiguous	-	-	(59) Chest
+60	6239	chest	item	-	60	622.39	293.63	-338.02	-	7.87	ambiguous	-	-	(60) Rock-Encased Chest
+61	6240	chest	item	other	61	606.48	289.58	-319.02	6336	7.81	sure	-	-	(61) Hit Here With Pyro - Chest
+62	6241	chest	item	-	62	661.65	249.58	-440.02	-	10.51	none	-	-	(62) Rock-Encased Chest
+63	6242	chest	item	other	63	679.79	248.74	-418.81	6337	7.85	sure	-	-	(63) Hit Here With Pyro - Chest
+64	6243	chest	item	-	64	662.65	240.56	-508.13	-	11.08	none	-	-	(64) Chest
+65	6244	chest	item	-	65	633.70	223.44	-447.96	4747	9.82	sure	-	-	(65) Chest
+66	6245	chest	item	-	66	612.34	201.14	-570.90	-	6.55	ambiguous	-	-	(66) Chest
+67	6246	chest	item	-	67	608.99	200.34	-575.24	-	10.01	none	-	-	(67) Chest
+68	6247	chest	item	other	68	612.79	200.49	-578.76	-	8.48	ambiguous	-	-	(68) Shoot Pyro Here - Chest
+69	6248	chest	item	-	69	611.14	316.62	-232.26	-	11.21	none	-	-	(69) Chest
+70	6249	chest	item	-	70	613.80	294.61	-244.63	-	9.48	ambiguous	-	-	(70) Rock-Encased Chest
+71	6250	chest	item	-	71	609.91	302.37	-269.09	-	10.69	none	-	-	(71) Chest
+72	6251	chest	item	-	72	564.40	233.50	-293.66	-	10.75	none	-	-	(72) Chest
+73	6252	chest	item	other	73	641.29	273.40	-179.40	15822	3.40	sure	-	-	(73) Hit Here With Pyro - Chest
+74	6253	chest	item	-	74	607.63	252.26	-139.24	-	14.52	none	-	-	(74) Chest
+75	6254	chest	item	-	75	553.56	205.75	-111.84	-	7.88	ambiguous	-	-	(75) Rock-Encased Chest
+76	6255	chest	item	-	76	522.99	229.62	-97.44	4842	7.60	sure	-	-	(76) Chest
+77	6256	chest	item	-	77	416.72	209.30	-54.60	-	11.36	none	-	-	(77) Chest
+78	6257	chest	item	-	78	365.20	200.24	-203.01	-	14.93	none	-	-	(78) Chest
+79	6258	chest	item	-	79	422.36	199.60	-188.05	-	13.36	none	-	-	(79) Chest
+80	6259	chest	item	-	80	511.54	199.50	-343.91	-	12.63	none	-	-	(80) Chest
+81	6260	chest	item	-	81	380.30	200.63	-354.04	2097	4.85	sure	-	-	(81) Chest
+82	6261	chest	item	-	82	266.42	199.73	-284.38	-	10.49	none	-	-	(82) Chest
+83	6262	chest	item	-	83	-131.47	200.21	-682.15	-	12.58	none	-	-	(83) Rock-Encased Chest
+84	6263	chest	item	-	84	-112.28	199.66	-487.03	465	5.03	sure	-	-	(84) Chest
+85	6264	chest	item	-	85	-121.98	200.11	-414.58	-	10.42	none	-	-	(85) Chest
+86	6265	chest	item	-	86	-111.87	220.30	-908.77	4830	6.94	sure	-	-	(86) Chest
+87	6266	chest	item	-	87	-296.99	212.27	-935.59	2095	2.12	sure	-	-	(87) Chest
+88	6267	chest	item	-	88	-312.24	231.92	-610.41	-	8.31	ambiguous	-	-	(88) Chest
+89	6268	chest	item	-	89	-322.83	223.11	-741.36	4735	7.25	sure	-	-	(89) Chest
+90	6269	chest	item	-	90	-241.04	251.72	-931.38	6323	0.81	sure	-	-	(90) Rock-Encased Chest
+91	6270	chest	item	-	91	-375.94	239.80	-1156.85	-	13.49	none	-	-	(91) Chest
+92	6271	chest	item	-	92,93,94	-381.00	215.34	-1151.84	-	13.36	none	-	-	(92,93,94) 3 Chests
+93	6272	chest	item	-	95	-604.07	290.43	483.21	590	6.62	sure	-	-	(95) Chest
+94	6273	chest	item	-	96	-583.70	264.24	476.14	-	4.63	ambiguous	-	-	(96) Chest
+95	6274	chest	item	-	97	-579.14	264.06	470.47	-	8.72	ambiguous	-	-	(97) Chest
+96	6275	chest	item	-	98	-585.78	251.43	481.92	-	6.26	ambiguous	-	-	(98) Chest
+97	6276	chest	item	-	99	-538.86	255.41	420.57	2137	8.52	sure	-	-	(99) Chest
+98	6277	chest	item	-	100	-556.78	250.29	404.24	551	7.12	sure	-	-	(100) Chest
+99	6278	chest	item	-	101	-576.73	249.54	376.41	-	10.98	none	-	-	(101) Chest
+100	6279	chest	item	-	102	-593.23	237.71	354.05	-	8.62	ambiguous	-	-	(102) Chest
+101	6280	chest	item	-	103	-628.49	247.01	363.69	420	7.13	sure	-	-	(103) Chest
+102	6281	chest	item	-	104	-611.37	233.69	330.43	-	1.76	ambiguous	-	-	(104) Chest
+103	6282	chest	item	-	105	-620.77	226.67	338.89	-	3.29	ambiguous	-	-	(105) Chest
+104	6283	chest	item	-	106	-625.93	222.51	322.24	-	6.71	ambiguous	-	-	(106) Chest
+105	6284	chest	item	-	107	-639.72	221.73	291.09	417	1.02	sure	-	-	(107) Chest
+106	6285	chest	item	-	108	-674.60	225.62	237.78	411	5.78	sure	-	-	(108) Chest
+107	6286	chest	item	-	109	-644.11	225.73	227.19	-	10.10	none	-	-	(109) Chest
+108	6287	chest	item	-	110	-627.42	223.21	220.86	-	4.45	ambiguous	-	-	(110) Chest
+109	6288	chest	item	-	111	-691.21	227.20	132.94	2113	8.27	sure	-	-	(111) Chest
+110	6289	chest	item	-	112	-730.05	205.09	142.50	410	7.99	sure	-	-	(112) Chest
+111	6290	chest	item	-	113	-693.23	207.79	98.21	-	6.98	ambiguous	-	-	(113) Chest
+112	6291	chest	item	-	114	-714.36	216.54	86.47	-	6.98	ambiguous	-	-	(114) Chest
+113	6292	chest	item	-	115	-715.75	229.36	82.88	-	7.67	ambiguous	-	-	(115) Chest
+114	6293	chest	action	-	116,117	-656.56	210.58	41.62	-	-	none	-	-	(116,117) This Is A Random Chest On The Large Ship
+115	6294	chest	action	-	116,117	-658.46	210.58	41.52	-	-	none	-	-	(116,117) If No Ship After Teleporting, Mark Location
+116	6295	chest	action	-	116,117	-658.51	210.58	39.80	-	-	none	-	-	(116,117) Ship Resets Every 1-2 Days, May Be Missing Or Small
+117	6296	chest	action	-	116,117	-656.33	210.58	39.82	-	-	none	-	-	(116,117) Or A Large Ship Containing 2 Chests
+118	6297	chest	action	-	116,117	-656.61	207.81	8.20	-	-	none	-	-	(116,117) Second Random Chest On Large Ship
+119	6298	chest	item	-	118	-649.52	210.90	-184.10	-	13.32	none	-	-	(118) Chest
+120	6299	chest	item	-	119	-631.23	218.68	-162.57	2093	8.78	sure	-	-	(119) Chest
+121	6300	chest	item	-	120	-612.67	212.07	-129.64	-	16.97	none	-	-	(120) Chest
+122	6301	chest	item	-	121	-523.31	227.98	349.98	-	10.05	none	-	-	(121) Chest
+123	6302	chest	item	-	122	-504.75	203.25	332.82	-	10.31	none	-	-	(122) Chest
+124	6303	chest	item	-	123	-491.09	203.53	253.15	4726	8.22	sure	-	-	(123) Chest
+125	6304	chest	item	-	124	-467.53	224.16	449.87	-	6.42	ambiguous	-	-	(124) Chest
+126	6305	chest	item	-	125	-453.41	209.97	457.89	-	3.78	ambiguous	-	-	(125) Chest
+127	6306	chest	item	-	126	-466.84	209.69	416.48	676	5.17	sure	-	-	(126) Chest
+128	6307	chest	action	-	-	-584.99	244.33	347.65	-	-	none	-	-	(UC) Enter Northland Bank
+129	6308	chest	item	-	-	8.65	6.62	-11.66	-	-	none	-	-	(UC) Chest
+130	6309	chest	item	-	127	-917.44	263.36	220.81	-	9.04	ambiguous	-	-	(127) Chest
+131	6310	chest	item	-	128	-919.36	271.33	230.74	5223	9.79	sure	-	-	(128) Chest
+132	6311	chest	item	-	129	-868.45	244.40	326.43	5222	9.89	sure	-	-	(129) Chest
+133	6312	chest	item	-	130	-706.63	217.61	650.89	-	11.84	none	-	-	(130) Chest
+134	6313	chest	item	other	131	-530.32	359.84	644.41	-	-	none	-	-	(131) Rock Pile - Chest
+135	6314	chest	item	other	132	-510.07	354.09	593.97	-	38.45	none	-	-	(132) Rock Pile - Chest
+136	6315	chest	item	-	133	-566.31	426.48	546.49	-	-	none	-	-	(133) Chest
+137	6316	chest	item	-	134	-278.88	365.53	519.55	-	11.89	none	-	-	(134) Chest
+138	6317	chest	item	-	135	-467.39	310.63	714.15	11935	5.19	sure	-	-	(135) Rock-Encased Chest
+139	6318	chest	item	-	136	-486.24	269.98	680.17	-	10.66	none	-	-	(136) Rock-Encased Chest
+140	6319	chest	item	-	137	-430.47	279.71	658.24	-	8.69	ambiguous	-	-	(137) Chest
+141	6320	chest	item	other	138	-429.02	273.35	650.42	-	8.82	ambiguous	-	-	(138) Hit Here With Pyro - Chest
+142	6321	chest	item	-	139,140,141	-427.66	273.58	648.14	-	7.37	ambiguous	-	-	(139,140,141) 3 Rock-Encased Chests
+143	6322	chest	item	-	142	-338.25	276.12	630.71	4875	9.42	sure	-	-	(142) Chest
+144	6323	chest	item	-	143	-380.18	295.08	657.06	-	8.90	ambiguous	-	-	(143) Chest
+145	6324	chest	item	-	144,145,146,147	-377.81	285.80	657.25	-	6.55	ambiguous	-	-	(144,145,146,147) 4 Rock-Encased Chests
+146	6325	chest	item	-	148	-358.67	255.64	673.46	-	7.01	ambiguous	-	-	(148) Chest
+147	6326	chest	item	-	149	-291.08	288.32	663.40	-	10.37	none	-	-	(149) Chest
+148	6327	chest	item	other	150	-91.66	398.72	329.92	2795	9.77	sure	-	-	(150) Hit Here With Pyro - Chest
+149	6328	chest	item	-	151	-86.68	370.69	387.59	-	12.62	none	-	-	(151) Rock-Encased Chest
+150	6329	chest	item	other	152	-124.74	360.53	250.00	-	6.26	ambiguous	-	-	(152) Hit Here With Pyro - Chest
+151	6330	chest	item	other	153	-108.98	293.14	232.88	-	12.00	none	-	-	(153) Hit Here With Pyro - Chest
+152	6331	chest	item	other	154	-122.42	292.24	586.71	-	-	none	-	-	(154) Rock Pile - Chest
+153	6332	chest	item	other	155	0.95	202.35	608.86	-	-	none	-	-	(155) Rock Pile - Chest
+154	6333	chest	item	-	156	-22.29	242.43	673.36	-	3.03	ambiguous	-	-	(156) Chest
+155	6334	chest	item	-	157	-31.36	249.18	694.27	2802	6.59	sure	-	-	(157) Rock-Encased Chest
+156	6335	chest	item	-	158	-86.47	261.89	715.35	-	10.15	none	-	-	(158) Rock-Encased Chest
+157	6336	chest	item	-	159,160	13.38	223.95	754.74	-	4.27	ambiguous	-	-	(159,160) 2 Chests
+158	6337	chest	item	other	161	-6.88	292.33	795.68	2808	6.56	sure	-	-	(161) Hit Here With Pyro - Chest
+159	6338	chest	item	other	162	-27.30	307.42	812.01	-	32.42	none	-	-	(162) Rock Pile - Chest
+160	6339	chest	item	other	163	-11.31	290.68	917.49	-	11.90	none	-	-	(163) Hit Here With Pyro - Chest
+161	6340	chest	item	other	164	33.88	285.36	906.80	2789	6.14	sure	-	-	(164) Hit Here With Pyro - Chest
+162	6341	chest	item	other	165	124.36	241.37	911.97	6331	7.19	sure	-	-	(165) Hit Here With Pyro - Chest
+163	6342	chest	item	other	166	197.17	203.39	839.16	-	-	none	-	-	(166) Rock Pile - Chest
+164	6343	chest	item	other	167	131.38	275.65	323.44	2827	3.99	sure	-	-	(167) Hit Here With Pyro - Chest
+165	6344	chest	item	other	168	208.06	219.75	346.31	-	-	none	-	-	(168) Rock Pile - Chest
+166	6345	chest	action	boom	169	107.83	199.59	397.88	-	-	none	-	-	(169) Boooooom!!!
+167	6346	chest	item	-	169	107.27	200.13	387.71	-	-	none	-	-	(169) Chest
+168	6347	chest	item	-	170	-51.36	282.62	228.76	-	10.49	none	-	-	(170) Chest
+169	6348	chest	item	-	171	48.06	269.44	375.54	4860	5.05	sure	-	-	(171) Chest
+170	6349	chest	item	other	172	27.38	248.36	413.09	2823	4.73	sure	-	-	(172) Hit Here With Pyro - Chest
+171	6350	chest	item	-	173	-83.40	230.79	-128.54	-	12.93	none	-	-	(173) Chest
+172	6351	chest	item	other	174	-69.54	199.41	-76.07	-	10.02	none	-	-	(174) Hit Here With Pyro - Chest
+173	6352	chest	item	-	175	-94.91	214.52	-188.82	-	11.24	none	-	-	(175) Chest
+174	6353	chest	item	-	176	-165.67	241.04	-96.69	-	10.75	none	-	-	(176) Chest
+175	6354	chest	item	other	177	-237.92	253.40	-43.51	-	12.46	none	-	-	(177) Hit Here With Pyro - Chest
+176	6355	chest	item	-	178	-230.41	239.12	-19.51	-	12.31	none	-	-	(178) Chest
+177	6356	chest	item	other	179	-211.61	278.31	120.13	-	10.45	none	-	-	(179) Hit Here With Pyro - Chest
+178	6357	chest	action	wiii	180	-206.40	263.40	157.50	-	-	none	-	-	(180) Wiiii
+179	6358	chest	item	other	181	-224.25	235.17	168.60	-	11.60	none	-	-	(181) Hit Here With Pyro - Chest
+180	6359	chest	item	other	182	-214.15	275.25	212.87	2812	5.70	sure	-	-	(182) Hit Here With Pyro - Chest
+181	6360	chest	item	-	183	-331.20	215.87	236.74	6671	9.19	sure	-	-	(183) Chest
+182	6361	chest	action	-	184	-303.52	200.88	333.70	-	-	none	-	-	(184) Rock Pile
+183	6362	chest	item	-	184	-298.95	204.10	338.50	-	-	none	-	-	(184) Chest
+184	6363	chest	item	-	185	125.06	293.31	67.44	-	10.42	none	-	-	(185) Rock-Encased Chest
+185	6364	chest	item	other	186	88.80	248.39	131.38	2828	5.39	sure	-	-	(186) Hit Here With Pyro - Chest
+186	6365	chest	item	-	187	95.93	245.07	153.52	-	3.98	ambiguous	-	-	(187) Chest
+187	6366	chest	item	-	188	92.63	254.70	151.56	-	5.50	ambiguous	-	-	(188) Chest
+188	6367	chest	item	-	189	56.75	261.05	87.91	-	10.20	none	-	-	(189) Chest
+189	6368	chest	item	other	190	22.91	272.27	200.48	24675	6.81	sure	-	-	(190) Hit Here With Pyro - Chest
+190	6369	chest	item	-	191	55.58	269.34	225.59	-	10.35	none	-	-	(191) Rock-Encased Chest
+191	6370	chest	item	-	192	139.49	240.81	192.60	-	13.29	none	-	-	(192) Chest
+192	6371	chest	item	-	193	258.36	211.83	-84.80	966	8.49	sure	-	-	(193) Chest
+193	6372	chest	item	-	194	196.29	200.09	-140.01	-	12.24	none	-	-	(194) Chest
+194	6373	chest	item	-	195	360.93	217.45	151.96	-	10.73	none	-	-	(195) Rock-Encased Chest
+195	6374	chest	item	-	196	259.25	219.10	450.93	-	7.22	ambiguous	-	-	(196) Rock-Encased Chest
+196	6375	chest	item	other	197	219.15	204.58	504.49	2821	8.03	sure	-	-	(197) Hit Here With Pyro - Chest
+197	6376	chest	item	other	198	268.65	204.85	524.05	-	34.21	none	-	-	(198) Rock Pile - Chest
+198	6377	chest	item	-	199	274.90	227.90	383.79	1063	1.30	sure	-	-	(199) Chest
+199	6378	chest	item	-	200	255.61	210.25	327.92	866	5.12	sure	-	-	(200) Chest
+200	6379	chest	item	-	201	276.08	214.56	280.67	1039	7.81	sure	-	-	(201) Chest
+201	6380	chest	item	-	202	547.46	206.95	357.42	1016	7.07	sure	-	-	(202) Chest
+202	6381	chest	item	wiii	203	707.34	212.38	428.11	-	-	none	-	-	(203) Wiiii - Chest
+203	6382	chest	item	other	204	632.96	204.52	503.86	-	10.37	none	-	-	(204) Hit Here With Pyro - Chest
+204	6383	chest	item	other	205	469.64	207.66	498.43	-	-	none	-	-	(205) Rock Pile - Chest
+205	6384	chest	item	other	206	457.32	214.21	413.92	2800	2.23	sure	-	-	(206) Hit Here With Pyro - Chest
+206	6385	chest	item	-	207	895.76	276.25	342.58	-	5.31	ambiguous	-	-	(207) Chest
+207	6386	chest	item	-	208	897.62	267.33	351.57	-	8.23	ambiguous	-	-	(208) Chest
+208	6387	chest	item	-	209	879.30	248.33	344.49	-	7.55	ambiguous	-	-	(209) Chest
+209	6388	chest	item	-	210	895.02	238.08	342.71	-	6.06	ambiguous	-	-	(210) Chest
+210	6389	chest	item	-	211	883.64	222.80	381.15	1425	3.62	sure	-	-	(211) Chest
+211	6390	chest	item	-	212	920.07	200.89	357.72	-	6.21	ambiguous	-	-	(212) Chest
+212	6391	chest	item	other	213	962.20	200.40	310.95	2799	8.79	sure	-	-	(213) Hit Here With Pyro - Chest
+213	6392	chest	item	-	214	930.74	201.85	261.95	-	13.66	none	-	-	(214) Chest
+214	6393	chest	item	-	215	885.21	215.52	346.97	-	5.01	ambiguous	-	-	(215) Chest
+215	6394	chest	item	-	216	767.87	200.52	313.72	-	7.65	ambiguous	-	-	(216) Rock-Encased Chest
+216	6395	chest	item	-	217	744.41	201.68	312.48	-	13.85	none	-	-	(217) Chest
+217	6396	chest	item	-	218	710.31	204.68	317.35	-	13.19	none	-	-	(218) Chest
+218	6397	chest	item	-	219	777.18	200.49	142.43	1107	7.19	sure	-	-	(219) Chest
+219	6398	chest	item	-	220	843.11	201.00	172.02	1207	5.72	sure	-	-	(220) Chest
+220	6399	chest	item	-	221	1235.60	200.99	347.05	-	9.21	ambiguous	-	-	(221) Chest
+221	6400	chest	item	-	222	1233.53	200.16	399.82	2035	5.62	sure	-	-	(222) Chest
+222	6401	chest	item	other	223	1045.49	205.40	411.77	2796	4.77	sure	-	-	(223) Hit Here With Pyro - Chest
+223	6402	chest	item	-	224	1167.80	184.84	543.55	-	9.67	ambiguous	-	-	(224) Chest
+224	6403	chest	item	other	225	1144.75	201.91	266.35	-	26.09	none	-	-	(225) Rock Pile - Chest
+225	6404	chest	item	-	226	1137.48	199.75	242.11	-	7.20	ambiguous	-	-	(226) Chest
+226	6405	chest	item	-	227	1421.77	217.53	488.51	1631	6.00	sure	-	-	(227) Chest
+227	6406	chest	item	-	228	1462.82	229.03	501.69	62834	5.67	sure	-	-	(228) Chest
+228	6407	chest	item	-	229	1484.17	231.73	535.14	-	8.54	ambiguous	-	-	(229) Chest
+229	6408	chest	item	-	230	1499.14	218.61	530.61	-	7.36	ambiguous	-	-	(230) Chest
+230	6409	chest	item	other	231	1488.57	222.17	546.23	-	11.48	none	-	-	(231) Dig Up - Chest
+231	6410	chest	item	-	232	1527.82	232.30	517.67	2102	9.32	sure	-	-	(232) Chest
+232	6411	chest	item	other	233	1517.49	222.90	587.48	2624	8.52	sure	-	-	(233) Dig Up - Chest
+233	6412	chest	item	other	234	1481.08	220.73	580.71	2622	6.92	sure	-	-	(234) Dig Up - Chest
+234	6413	chest	item	-	235	1466.83	225.08	612.35	-	4.66	ambiguous	-	-	(235) Chest
+235	6414	chest	item	-	236	1460.37	214.01	606.03	-	6.61	ambiguous	-	-	(236) Chest
+236	6415	chest	item	-	237	1431.90	245.27	588.22	-	9.44	ambiguous	-	-	(237) Chest
+237	6416	chest	item	-	238	1413.72	224.36	585.74	3945	8.91	sure	-	-	(238) Chest
+238	6417	chest	item	-	239	1381.08	206.49	618.56	1651	2.21	sure	-	-	(239) Chest
+239	6418	chest	item	-	240	1368.34	205.09	646.22	1652	3.59	sure	-	-	(240) Chest
+240	6419	chest	item	-	241	1409.15	200.87	758.81	-	9.71	ambiguous	-	-	(241) Chest
+241	6420	chest	item	-	242	1388.62	200.43	698.92	3948	5.39	sure	-	-	(242) Chest
+242	6421	chest	item	-	243	1431.26	200.13	720.40	1618	3.09	sure	-	-	(243) Chest
+243	6422	chest	item	-	244	1467.58	200.05	761.14	1545	3.19	sure	-	-	(244) Chest
+244	6423	chest	item	-	245	1326.07	201.51	513.15	2036	7.13	sure	-	-	(245) Chest
+245	6424	chest	item	-	246	1396.23	207.04	432.40	-	1.99	ambiguous	-	-	(246) Chest
+246	6425	chest	item	-	247	1390.18	206.21	429.71	-	4.96	ambiguous	-	-	(247) Chest
+247	6426	chest	item	other	248	1405.16	200.02	366.44	18263	8.58	sure	-	-	(248) Hit Here With Pyro - Chest
+248	6427	chest	item	-	249	1357.95	200.58	403.75	-	7.62	ambiguous	-	-	(249) Chest
+249	6428	chest	item	-	250	1445.78	201.32	329.68	1532	8.99	sure	-	-	(250) Chest
+250	6429	chest	item	-	251	1419.91	200.06	301.27	11625	9.46	sure	-	-	(251) Chest
+251	6430	chest	item	-	252	1521.52	249.42	438.72	2038	9.58	sure	-	-	(252) Chest
+252	6431	chest	item	-	253	1523.67	255.14	390.17	1509	6.30	sure	-	-	(253) Chest
+253	6432	chest	item	-	254	1559.03	255.51	413.46	1009	2.45	sure	-	-	(254) Chest
+254	6433	chest	item	-	255	1682.88	281.29	317.42	-	8.49	ambiguous	-	-	(255) Chest
+255	6434	chest	item	-	256	1695.72	281.81	326.43	-	7.49	ambiguous	-	-	(256) Chest
+256	6435	chest	item	-	257	1628.33	317.09	426.97	1520	8.62	sure	-	-	(257) Chest
+257	6436	chest	item	other	258	1561.83	259.24	343.10	-	-	none	-	-	(258) Rock Pile - Chest
+258	6437	chest	item	-	259	1606.10	252.81	292.24	-	7.43	ambiguous	-	-	(259) Rock-Encased Chest
+259	6438	chest	item	wiii	260	1764.67	268.32	159.96	-	-	none	-	-	(260) Wiiii - Chest
+260	6439	chest	item	-	261	1684.57	219.88	273.28	-	17.99	none	-	-	(261) Rock-Encased Chest
+261	6440	chest	item	other	262	1560.96	230.48	726.25	2621	8.09	sure	-	-	(262) Dig Up - Chest
+262	6441	chest	item	-	263	1662.45	207.69	850.59	1499	7.85	sure	-	-	(263) Chest
+263	6442	chest	item	other	264	1714.93	210.20	829.04	2765	2.71	sure	-	-	(264) Hit Here With Pyro - Chest
+264	6443	chest	item	other	265	1728.46	210.55	854.41	2781	2.91	sure	-	-	(265) Hit Here With Pyro - Chest
+265	6444	chest	item	-	266	1738.45	221.43	875.06	1269	8.30	sure	-	-	(266) Chest
+266	6445	chest	item	other	267	1800.87	213.88	790.86	-	34.48	none	-	-	(267) Rock Pile - Chest
+267	6446	chest	item	other	268	1823.75	205.82	793.02	-	11.54	none	-	-	(268) Dig Up - Chest
+268	6447	chest	item	other	269	1816.00	205.84	857.97	2620	4.66	sure	-	-	(269) Dig Up - Chest
+269	6448	chest	item	-	270	1968.38	209.21	855.70	18262	6.15	sure	-	-	(270) Chest
+270	6449	chest	item	-	271	1911.61	270.04	812.39	3936	7.63	sure	-	-	(271) Chest
+271	6450	chest	item	-	272	1793.50	234.50	538.89	-	10.67	none	-	-	(272) Chest
+272	6451	chest	item	-	273	1741.36	256.36	512.59	-	10.12	none	-	-	(273) Chest
+273	6452	chest	item	-	274	1719.16	247.03	576.71	-	11.12	none	-	-	(274) Chest
+274	6453	chest	item	-	275	1698.67	247.83	593.69	-	12.61	none	-	-	(275) Chest
+275	6454	chest	item	-	276	1728.09	237.03	690.80	1465	9.29	sure	-	-	(276) Chest
+276	6455	chest	item	-	277	1696.94	398.72	509.53	-	7.80	ambiguous	-	-	(277) Chest
+277	6456	chest	item	-	278	2038.01	200.57	795.24	-	13.29	none	-	-	(278) Chest
+278	6457	chest	item	-	279	2128.55	186.09	744.35	-	8.02	ambiguous	-	-	(279) Chest
+279	6458	chest	item	-	280	2155.04	186.49	739.90	-	5.30	ambiguous	-	-	(280) Chest
+280	6459	chest	item	-	281	2145.22	185.33	734.77	-	8.00	ambiguous	-	-	(281) Chest
+281	6460	chest	item	-	282	2133.71	185.28	726.77	-	1.96	ambiguous	-	-	(282) Chest
+282	6461	chest	item	-	283,284	2130.69	185.34	729.98	-	6.31	ambiguous	-	-	(283,284) 2 Chests
+283	6462	chest	item	-	285	2036.67	217.20	864.02	3931	8.56	sure	-	-	(285) Chest
+284	6463	chest	item	-	286	1465.97	255.81	1443.88	4740	9.84	sure	-	-	(286) Chest
+285	6464	chest	item	other	287	1365.97	228.62	1373.35	-	-	none	-	-	(287) Rock Pile - Chest
+286	6465	chest	item	-	288	1471.73	227.12	1241.43	-	13.46	none	-	-	(288) Chest
+287	6466	chest	item	-	289	1484.39	207.00	1174.10	1830	4.70	sure	-	-	(289) Chest
+288	6467	chest	item	other	290	1206.90	249.43	1190.65	-	13.62	none	-	-	(290) Dig Up - Chest
+289	6468	chest	item	other	291	1246.92	256.72	1190.34	-	26.85	none	-	-	(291) Rock Pile - Chest
+290	6469	chest	item	-	292	1300.24	267.57	1274.86	6324	7.44	sure	-	-	(292) Rock-Encased Chest
+291	6470	chest	item	-	293	1179.51	260.88	1309.75	-	12.34	none	-	-	(293) Rock-Encased Chest
+292	6471	chest	item	other	294	1201.61	255.67	1226.96	-	-	none	-	-	(294) Rock Pile - Chest
+293	6472	chest	item	-	295	1144.50	265.29	1211.95	-	11.02	none	-	-	(295) Rock-Encased Chest
+294	6473	chest	item	other	296	1253.32	213.66	1040.52	-	-	none	-	-	(296) Rock Pile - Chest
+295	6474	chest	item	-	297	1139.75	214.19	965.48	1848	6.41	sure	-	-	(297) Chest
+296	6475	chest	item	-	298	1146.82	210.03	946.17	-	8.23	ambiguous	-	-	(298) Chest
+297	6476	chest	item	-	299	1054.56	210.36	926.55	-	13.46	none	-	-	(299) Rock-Encased Chest
+298	6477	chest	item	-	300	1063.88	215.62	855.17	1857	8.90	sure	-	-	(300) Chest
+299	6478	chest	item	other	301	929.39	227.80	896.06	-	12.16	none	-	-	(301) Hit Here With Pyro - Chest
+300	6479	chest	item	-	302	756.97	261.52	939.63	-	4.31	ambiguous	-	-	(302) Chest
+301	6480	chest	item	-	303	853.16	268.14	854.49	4756	9.68	sure	-	-	(303) Chest
+302	6481	chest	item	-	304	843.20	253.44	940.84	-	8.14	ambiguous	-	-	(304) Chest
+303	6482	chest	item	-	305	956.97	211.33	675.37	-	14.25	none	-	-	(305) Chest
+304	6483	chest	item	-	306	933.96	199.37	562.15	4757	7.89	sure	-	-	(306) Chest
+305	6484	chest	item	-	307	773.22	200.71	521.72	-	13.58	none	-	-	(307) Chest
+306	6485	chest	item	other	308	787.74	233.45	671.33	-	-	none	-	-	(308) Rock Pile - Chest
+307	6486	chest	item	-	309	838.95	212.25	657.51	1932	9.29	sure	-	-	(309) Chest
+308	6487	chest	item	other	310	855.39	228.12	746.80	-	6.12	ambiguous	-	-	(310) Hit Here With Pyro - Chest
+309	6488	chest	item	other	311	746.55	229.22	885.11	-	11.98	none	-	-	(311) Hit Here With Pyro - Chest
+310	6489	chest	item	other	312	711.71	215.47	891.19	-	-	none	-	-	(312) Rock Pile - Chest
+311	6490	chest	item	-	313	655.26	242.03	929.73	6329	7.07	sure	-	-	(313) Rock-Encased Chest
+312	6491	chest	item	-	314	570.63	205.22	962.87	-	13.30	none	-	-	(314) Rock-Encased Chest
+313	6492	chest	item	other	315	624.91	188.43	1135.87	-	27.68	none	-	-	(315) Rock Pile - Chest
+314	6493	chest	item	-	316	713.28	153.03	1156.86	-	14.07	none	-	-	(316) Chest
+315	6494	chest	item	other	317	683.60	164.08	1103.78	-	10.04	none	-	-	(317) Dig Up - Chest
+316	6495	chest	item	-	318	683.96	232.02	1051.72	-	11.95	none	-	-	(318) Rock-Encased Chest
+317	6496	chest	item	-	319	648.09	152.52	1271.54	-	18.51	none	-	-	(319) Rock-Encased Chest
+318	6497	chest	item	-	320	697.49	152.44	1273.43	1811	3.29	sure	-	-	(320) Chest
+319	6498	chest	item	-	321	717.76	157.46	1257.74	-	13.75	none	-	-	(321) Rock-Encased Chest
+320	6499	chest	item	other	322	788.02	232.70	1299.35	-	30.82	none	-	-	(322) Rock Pile - Chest
+321	6500	chest	item	other	323	777.78	239.16	1277.66	-	12.13	none	-	-	(323) Dig Up - Chest
+322	6501	chest	item	-	324	811.12	258.83	1282.68	-	10.63	none	-	-	(324) Chest
+323	6502	chest	item	other	325	754.72	280.14	1375.51	-	-	none	-	-	(325) Rock Pile - Chest
+324	6503	chest	item	other	326	803.10	322.92	1424.34	-	17.50	none	-	-	(326) Rock Pile - Chest
+325	6504	chest	item	other	327	754.71	324.35	1464.32	2643	6.20	sure	-	-	(327) Dig Up - Chest
+326	6505	chest	item	-	328	698.53	340.23	1426.42	2750	4.54	sure	-	-	(328) Rock-Encased Chest
+327	6506	chest	item	other	329	681.63	324.14	1458.48	-	-	none	-	-	(329) Rock Pile - Chest
+328	6507	chest	item	other	330	674.36	294.33	1421.70	-	11.64	none	-	-	(330) Hit Here With Pyro - Chest
+329	6508	chest	item	-	331	823.10	387.61	1406.46	15828	9.32	sure	-	-	(331) Rock-Encased Chest
+330	6509	chest	item	-	332	802.27	354.06	1444.29	2752	7.14	sure	-	-	(332) Rock-Encased Chest
+331	6510	chest	item	-	333	813.16	356.45	1468.28	-	10.18	none	-	-	(333) Rock-Encased Chest
+332	6511	chest	item	-	334	838.20	480.13	1427.23	-	4.27	ambiguous	-	-	(334) Chest
+333	6512	chest	item	-	335,336,337	834.36	542.91	1431.18	-	3.51	ambiguous	-	-	(335,336,337) 3 Chests
+334	6513	chest	item	other	338	860.26	356.80	1468.50	-	37.16	none	-	-	(338) Rock Pile - Chest
+335	6514	chest	item	other	339	919.94	353.86	1536.26	-	6.94	ambiguous	-	-	(339) Dig Up - Chest
+336	6515	chest	item	other	340	851.71	320.56	1294.94	-	32.14	none	-	-	(340) Rock Pile - Chest
+337	6516	chest	item	other	341	996.52	329.27	1505.97	-	35.96	none	-	-	(341) Rock Pile - Chest
+338	6517	chest	item	-	342	1059.57	423.21	1605.25	43492	7.24	sure	-	-	(342) Rock-Encased Chest
+339	6518	chest	item	other	343	1154.67	349.57	1611.91	2766	7.95	sure	-	-	(343) Hit Here With Pyro - Chest
+340	6519	chest	item	-	344	1085.01	232.71	1620.20	15832	7.29	sure	-	-	(344) Rock-Encased Chest
+341	6520	chest	item	other	345	1034.40	363.82	1584.16	-	39.89	none	-	-	(345) Rock Pile - Chest
+342	6521	chest	item	other	346	1008.45	269.40	1413.54	-	32.67	none	-	-	(346) Rock Pile - Chest
+343	6522	chest	item	-	347	967.52	284.94	1145.07	6593	8.50	sure	-	-	(347) Chest
+344	6523	chest	item	-	348	913.11	296.13	1137.24	-	14.19	none	-	-	(348) Rock-Encased Chest
+345	6524	chest	item	other	349	1047.77	310.55	1260.26	-	11.46	none	-	-	(349) Rock Pile - Chest
+346	6525	chest	item	wiii	350	1035.00	307.76	1239.30	-	25.00	none	-	-	(350) Wiiii - Chest
+347	6526	chest	item	-	351	1045.66	302.77	1257.40	-	11.63	none	-	-	(351) Chest
+348	6527	chest	item	-	352	1039.93	311.43	1162.60	-	14.80	none	-	-	(352) Rock-Encased Chest
+349	6528	chest	item	wiii	353	1038.29	277.60	1474.10	-	-	none	-	-	(353) Wiiii - Chest
+350	6529	chest	item	other	354	932.61	248.35	1635.51	-	22.92	none	-	-	(354) Rock Pile - Chest
+351	6530	chest	item	-	355	750.05	234.59	1634.26	6328	7.18	sure	-	-	(355) Rock-Encased Chest
+352	6531	chest	item	-	356	884.53	305.42	1679.66	1828	7.37	sure	-	-	(356) Chest
+353	6532	chest	item	-	357	913.78	252.15	1735.33	-	6.91	ambiguous	-	-	(357) Chest
+354	6533	chest	item	-	358	771.00	315.93	1773.34	-	14.93	none	-	-	(358) Chest
+355	6534	chest	item	-	359	829.83	277.14	1829.18	15829	6.71	sure	-	-	(359) Rock-Encased Chest
+356	6535	chest	item	-	360	893.46	233.12	1812.90	2758	5.00	sure	-	-	(360) Rock-Encased Chest
+357	6536	chest	item	other	361	515.08	232.79	1690.83	2748	8.35	sure	-	-	(361) Hit Here With Pyro - Chest
+358	6537	chest	item	other	362	545.34	249.67	1530.56	-	21.65	none	-	-	(362) Rock Pile - Chest
+359	6538	chest	item	other	363	372.16	236.62	1741.29	2640	9.71	sure	-	-	(363) Dig Up - Chest
+360	6539	chest	item	other	364	256.42	240.65	1699.19	-	-	none	-	-	(364) Rock Pile - Chest
+361	6540	chest	item	-	365	305.88	193.60	1543.30	-	9.76	ambiguous	-	-	(365) Rock-Encased Chest
+362	6541	chest	item	-	366	314.47	188.07	1468.77	-	9.40	ambiguous	-	-	(366) Chest
+363	6542	chest	item	wiii	367	401.93	326.69	1461.79	-	-	none	-	-	(367) Wiiii - Chest
+364	6543	chest	item	-	368	351.94	286.55	1462.62	4901	8.16	sure	-	-	(368) Chest
+365	6544	chest	item	-	369	456.67	215.94	1053.61	-	12.24	none	-	-	(369) Rock-Encased Chest
+366	6545	chest	item	-	370	552.53	217.56	799.84	-	5.02	ambiguous	-	-	(370) Rock-Encased Chest
+367	6546	chest	item	-	371	500.14	216.33	756.94	4746	8.10	sure	-	-	(371) Chest
+368	6547	chest	item	other	372	402.62	192.54	958.56	-	5.06	ambiguous	-	-	(372) Rock Pile - Chest
+369	6548	chest	item	wiii	373	314.14	219.07	1021.80	-	29.98	none	-	-	(373) Wiiii - Chest
+370	6549	chest	item	other	374	310.92	212.03	1009.51	-	39.54	none	-	-	(374) Rock Pile - Chest
+371	6550	chest	item	other	375	283.09	202.18	1317.50	-	-	none	-	-	(375) Rock Pile - Chest
+372	6551	chest	item	other	376	395.83	233.78	732.63	-	13.33	none	-	-	(376) Hit Here With Pyro - Chest
+373	6552	chest	item	-	377	370.13	218.33	750.64	2117	7.84	sure	-	-	(377) Chest
+374	6553	chest	item	other	378	279.29	199.40	586.07	-	10.19	none	-	-	(378) Hit Here With Pyro - Chest
+375	6554	chest	item	other	379	41.97	232.73	1104.29	-	12.27	none	-	-	(379) Dig Up - Chest
+376	6555	chest	item	-	380	111.57	213.20	1406.70	-	9.99	ambiguous	-	-	(380) Chest
+377	6556	chest	item	-	381	157.94	227.61	1448.36	-	13.05	none	-	-	(381) Chest
+378	6557	chest	item	-	382	-34.98	235.67	1021.12	4861	5.62	sure	-	-	(382) Chest
+379	6558	chest	item	other	383	-309.13	249.40	1052.46	-	13.12	none	-	-	(383) Hit Here With Pyro - Chest
+380	6559	chest	item	-	384	-365.20	220.76	1102.43	4880	8.77	sure	-	-	(384) Chest
+381	6560	chest	item	-	385	-339.45	227.83	1179.21	-	6.49	ambiguous	-	-	(385) Chest
+382	6561	chest	item	-	386	-240.89	203.59	1130.38	4748	5.62	sure	-	-	(386) Chest
+383	6562	chest	item	-	387	-272.44	189.93	954.17	-	10.76	none	-	-	(387) Chest
+384	6563	chest	item	-	388	-268.21	189.85	970.48	-	8.44	ambiguous	-	-	(388) Chest
+385	6564	chest	item	-	389	-284.99	205.29	862.94	-	6.26	ambiguous	-	-	(389) Chest
+386	6565	chest	item	-	390	-221.21	202.59	925.08	-	1.23	ambiguous	-	-	(390) Chest
+387	6566	chest	item	-	391	-390.46	237.96	996.22	-	4.36	ambiguous	-	-	(391) Rock-Encased Chest
+388	6567	chest	item	-	392	-542.10	195.59	1063.02	4848	5.68	sure	-	-	(392) Chest
+389	6568	chest	item	-	393	-530.51	181.90	1188.73	4876	5.92	sure	-	-	(393) Chest
+390	6569	chest	item	-	394	-397.85	183.35	1160.17	4881	5.80	sure	-	-	(394) Chest
+391	6570	chest	item	-	395	-485.73	186.47	960.54	527	3.52	sure	-	-	(395) Chest
+392	6571	chest	item	-	396	-729.44	166.68	874.94	484	2.88	sure	-	-	(396) Chest
+393	6572	chest	item	-	397	-653.81	147.37	892.67	497	6.46	sure	-	-	(397) Chest
+394	6573	chest	item	-	398	-616.41	302.12	804.33	509	5.94	sure	-	-	(398) Chest
+395	6574	chest	item	-	399	-744.68	169.15	800.03	2768	7.93	sure	-	-	(399) Rock-Encased Chest
+396	6575	chest	item	-	400	-866.03	212.79	822.56	384	6.53	sure	-	-	(400) Chest
+397	6576	chest	item	-	401	-976.67	202.95	858.56	364	3.27	sure	-	-	(401) Chest
+398	6577	chest	item	-	402	-882.54	216.98	722.57	386	5.78	sure	-	-	(402) Chest
+399	6578	chest	item	-	403	-919.88	224.68	707.36	-	10.71	none	-	-	(403) Chest
+400	6579	chest	item	-	404	-909.53	227.67	672.68	-	3.80	ambiguous	-	-	(404) Chest
+401	6580	chest	item	-	405	-1043.89	252.54	1085.35	361	3.57	sure	-	-	(405) Chest
+402	6581	chest	item	other	406	-861.79	183.38	936.63	-	30.80	none	-	-	(406) Rock Pile - Chest
+403	6582	chest	item	-	407	-796.10	180.93	1136.74	6674	7.43	sure	-	-	(407) Chest
+404	6583	chest	item	wiii	408	-897.00	206.16	1115.81	-	-	none	-	-	(408) Wiiii - Chest
+405	6584	chest	item	-	409	-885.85	157.17	1240.54	4850	5.88	sure	-	-	(409) Chest
+406	6585	chest	item	-	410	-876.93	173.43	1280.78	-	4.08	ambiguous	-	-	(410) Chest
+407	6586	chest	item	-	411	-874.80	195.80	1268.07	-	5.64	ambiguous	-	-	(411) Chest
+408	6587	chest	item	-	412	-889.19	223.83	1297.09	-	4.45	ambiguous	-	-	(412) Chest
+409	6588	chest	item	other	413	890.81	280.97	-331.73	7464	7.24	sure	-	-	(413) Dig Up - Chest
+410	6589	chest	item	-	414	1135.68	245.07	-297.10	7500	8.08	sure	-	-	(414) Chest
+411	6590	chest	item	-	415	-128.70	200.57	-852.75	-	29.48	none	-	-	(415) Chest In Zhongli's Story Quest
+412	6591	chest	item	-	416	1394.36	173.74	-189.32	11569	7.20	sure	-	-	(416) Rock-Encased Chest
+413	6592	chest	item	-	417	1405.21	161.72	-248.51	11511	8.37	sure	-	-	(417) Chest
+414	6593	chest	item	-	418	-582.89	265.82	941.00	-	-	none	-	-	(418) Chest In Childe's Story Quest
+415	6594	chest	item	-	419	-233.76	235.21	1224.87	4863	9.14	sure	-	-	(419) Chest

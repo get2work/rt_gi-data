@@ -1,0 +1,81 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Inazuma Split Ver / 2. Chests (5 Islands); from pxtk08/Electro-Cat-App-Data Data/Full Inazuma Split Ver.zip (zip sha256 119b4cd7f624433a52cde023c3161dbbe7f07adb703e24318e348e17fa45c23c); format: README.md
+0	3988	chest	item	other	1	-2620.61	201.20	-4090.15	-	39.60	none	-	-	(1) Hit Here With Pyro - Chest
+1	3989	chest	item	-	2	-2718.19	202.19	-4022.85	12317	3.85	sure	-	-	(2) Chest
+2	3990	chest	item	-	3	-2769.57	200.04	-3998.01	13371	2.81	sure	-	-	(3) Chest
+3	3991	chest	item	-	4	-2797.09	192.97	-4090.89	-	6.92	ambiguous	-	-	(4) Chest
+4	3992	chest	item	-	5	-2793.82	187.93	-4099.40	-	4.70	ambiguous	-	-	(5) Chest
+5	3993	chest	item	-	6	-2806.46	189.50	-4060.19	-	2.73	ambiguous	-	-	(6) Chest
+6	3994	chest	item	-	7	-2834.15	196.93	-4090.17	-	2.86	ambiguous	-	-	(7) Chest
+7	3995	chest	action	-	8	-2839.87	197.85	-4077.67	-	-	none	-	-	(8) Open Door
+8	3996	chest	item	-	8	-2853.95	198.73	-4081.02	13374	2.48	sure	-	-	(8) Chest
+9	3997	chest	item	-	9	-2817.66	217.64	-4043.44	-	1.27	ambiguous	-	-	(9) Chest
+10	3998	chest	item	-	10	-2831.94	205.25	-4117.63	13373	3.63	sure	-	-	(10) Chest
+11	3999	chest	item	other	11	-2802.83	206.95	-4256.55	-	-	none	-	-	(11) Hit Here With Pyro - Chest
+12	4000	chest	item	-	12	-3097.39	243.67	-4377.39	-	3.60	ambiguous	-	-	(12) Chest
+13	4001	chest	item	-	13	-3153.85	248.41	-4403.34	12354	2.16	sure	-	-	(13) Chest
+14	4002	chest	item	-	14	-3100.11	247.91	-4449.55	12488	3.42	sure	-	-	(14) Chest
+15	4003	chest	item	-	15	-3057.23	237.18	-4440.17	12494	3.92	sure	-	-	(15) Chest
+16	4004	chest	item	-	16	-3032.66	218.57	-4427.39	12351	4.40	sure	-	-	(16) Chest
+17	4005	chest	item	-	17	-3317.26	268.42	-4457.23	13375	2.69	sure	-	-	(17) Chest
+18	4006	chest	item	-	18	-3244.07	271.11	-4562.69	12359	3.81	sure	-	-	(18) Chest
+19	4007	chest	item	-	19	-3275.80	267.45	-4517.02	12363	4.10	sure	-	-	(19) Chest
+20	4008	chest	item	-	20	-3355.61	293.92	-4531.25	12478	1.22	sure	-	-	(20) Chest
+21	4009	chest	item	-	21	-3279.86	294.66	-4600.03	12484	4.67	sure	-	-	(21) Chest
+22	4010	chest	item	-	22	-3390.96	282.23	-4511.31	12366	3.98	sure	-	-	(22) Chest
+23	4011	chest	item	-	23	-3424.83	340.38	-4610.41	12624	2.66	sure	-	-	(23) Chest
+24	4012	chest	item	other	24	-3372.53	200.26	-4286.44	13857	1.63	sure	-	-	(24) Dig Up - Chest
+25	4013	chest	item	other	25	-3336.86	204.67	-4259.72	13288	2.04	sure	-	-	(25) Dig Up - Chest
+26	4014	chest	item	-	26	-2678.36	242.49	-4360.43	-	2.46	ambiguous	-	-	(26) Chest
+27	4015	chest	item	-	27	-2670.73	242.89	-4357.55	-	3.81	ambiguous	-	-	(27) Chest
+28	4016	chest	item	-	28	-2672.66	243.86	-4365.52	-	4.55	ambiguous	-	-	(28) Chest
+29	4017	chest	item	other	29	-2572.25	241.92	-4305.04	-	-	none	-	-	(29) Hit Here With Pyro - Chest
+30	4018	chest	action	-	30	-2289.35	225.14	-4246.38	-	-	none	-	-	(30) Stand Here & Kill The Enemies
+31	4019	chest	item	-	30	-2294.33	227.16	-4251.18	12590	7.61	sure	-	-	(30) Chest
+32	4020	chest	item	-	31	-2333.66	225.30	-4236.69	-	14.14	none	-	-	(31) Chest
+33	4021	chest	item	-	32	-2323.67	220.02	-4256.01	-	2.94	ambiguous	-	-	(32) Chest
+34	4022	chest	item	-	33	-2342.44	200.39	-4257.83	-	2.07	ambiguous	-	-	(33) Chest
+35	4023	chest	item	-	34	-2338.73	211.48	-4248.59	-	1.81	ambiguous	-	-	(34) Chest
+36	4024	chest	item	-	35	-2349.80	190.71	-4251.29	-	6.04	ambiguous	-	-	(35) Chest
+37	4025	chest	item	-	36	-2364.63	190.83	-4229.48	-	2.71	ambiguous	-	-	(36) Chest
+38	4026	chest	item	-	37	-2486.96	442.77	-4394.60	-	2.02	ambiguous	-	-	(37) Chest
+39	4027	chest	item	-	38	-2249.23	200.28	-4844.69	-	3.91	ambiguous	-	-	(38) Chest
+40	4028	chest	item	-	39	-1752.18	200.64	-4106.12	14516	3.91	sure	-	-	(39) Chest
+41	4029	chest	item	-	40	-2239.50	154.15	-4845.61	-	2.11	ambiguous	-	-	(40) Chest
+42	4030	chest	item	-	41	-2222.14	155.19	-4923.37	-	2.33	ambiguous	-	-	(41) Chest
+43	4031	chest	action	-	-	-3114.86	246.71	-4385.05	-	-	none	-	-	(UC) Enter Komore Teahouse
+44	4032	chest	item	-	-	10.36	-0.04	-6.45	-	-	none	-	-	(UC) Chest
+45	4033	chest	action	-	-	11.56	-0.05	6.57	-	-	none	-	-	(UC) Exit Komore Teahouse
+46	4034	chest	item	-	42	-3114.19	226.50	-4365.58	13496	3.42	sure	-	-	(42) Chest
+47	4035	chest	item	-	43	-3167.44	200.66	-3456.94	13763	3.85	sure	-	-	(43) Chest
+48	4036	chest	item	-	44	-3253.16	224.07	-3473.94	13501	5.46	sure	-	-	(44) Chest
+49	4037	chest	item	-	45	-3444.38	199.62	-3409.94	-	2.82	ambiguous	-	-	(45) Chest
+50	4038	chest	item	-	46	-3486.61	201.16	-3215.29	13754	5.29	sure	-	-	(46) Chest
+51	4039	chest	item	-	47	-3465.33	205.65	-2634.52	12209	0.93	sure	-	-	(47) Chest
+52	4040	chest	item	other	48	-3589.42	242.13	-3115.14	-	35.07	none	-	-	(48) Hit Here With Pyro - Chest
+53	4041	chest	item	-	49	-3542.80	208.11	-3045.36	-	5.15	ambiguous	-	-	(49) Chest
+54	4042	chest	item	-	50	-3896.18	365.14	-3158.31	12668	5.15	sure	-	-	(50) Chest
+55	4043	chest	item	-	51	-3870.56	240.54	-2999.00	13761	6.79	sure	-	-	(51) Chest
+56	4044	chest	item	-	52	-3662.00	278.12	-3034.03	-	3.08	ambiguous	-	-	(52) Chest
+57	4045	chest	item	-	53	-3832.19	254.20	-3145.65	-	7.95	ambiguous	-	-	(53) Chest
+58	4046	chest	item	other	54	-3813.38	217.83	-3244.22	-	25.06	none	-	-	(54) Hit Here With Pyro - Chest
+59	4047	chest	item	-	55	-3612.12	228.13	-3198.29	-	0.67	ambiguous	-	-	(55) Chest
+60	4048	chest	item	-	56	-3721.11	288.40	-3159.82	-	5.44	ambiguous	-	-	(56) Chest
+61	4049	chest	item	other	57	-3961.94	200.77	-2469.19	-	34.80	none	-	-	(57) Rock Pile - Chest
+62	4050	chest	item	other	58	-3514.01	205.48	-2283.02	-	-	none	-	-	(58) Hit Here With Pyro - Chest
+63	4051	chest	item	-	59	-3594.38	250.17	-2081.52	13878	1.30	sure	-	-	(59) Chest
+64	4052	chest	item	other	60	-3693.61	246.37	-2319.70	-	38.08	none	-	-	(60) Hit Here With Pyro - Chest
+65	4053	chest	item	-	61	-3990.56	223.01	-2505.71	13880	0.99	sure	-	-	(61) Chest
+66	4054	chest	item	other	62	-3895.70	261.81	-2458.62	-	23.80	none	-	-	(62) Hit Here With Pyro - Chest
+67	4055	chest	item	other	63	-4003.67	236.43	-2456.67	-	-	none	-	-	(63) Hit Here With Pyro - Chest
+68	4056	chest	item	-	64	-3941.77	243.76	-2240.14	13883	1.34	sure	-	-	(64) Chest
+69	4057	chest	item	other	65	-3892.84	325.59	-2409.15	-	-	none	-	-	(65) Hit Here With Pyro - Chest
+70	4058	chest	item	other	66	-3588.61	201.02	-1777.82	-	4.03	ambiguous	-	-	(66) Dig Up - Chest
+71	4059	chest	item	-	67	-3861.64	255.50	-2252.15	13884	2.24	sure	-	-	(67) Chest
+72	4060	chest	item	-	68	-4019.47	208.29	-993.92	15958	2.41	sure	-	-	(68) Chest
+73	4061	chest	item	other	69	-3770.04	149.16	-1070.27	-	-	none	-	-	(69) Rock Pile - Chest
+74	4062	chest	item	-	70	-4439.01	223.70	-4541.44	16164	1.11	sure	-	-	(70) Chest
+75	4063	chest	item	-	71	-4968.82	202.96	-4635.85	17293	2.53	sure	-	-	(71) Chest
+76	4064	chest	item	-	72	-4707.60	203.48	-4205.88	16304	3.77	sure	-	-	(72) Chest
+77	4065	chest	item	-	73	-4544.77	198.85	-4141.79	17236	0.96	sure	-	-	(73) Chest
+78	4066	chest	item	-	74	-4661.03	199.42	-4053.97	16301	3.04	sure	-	-	(74) Chest

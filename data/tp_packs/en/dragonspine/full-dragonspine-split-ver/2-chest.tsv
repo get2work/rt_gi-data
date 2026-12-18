@@ -1,0 +1,78 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Dragonspine Split Ver / 2. Chest; from pxtk08/Electro-Cat-App-Data Data/Full Dragonspine Split Ver.zip (zip sha256 d84eb797f9dc150ca444f901ae71930b2098042760ed75a3031faee0bd4ef140); format: README.md
+0	287	chest	item	-	1	1500.50	271.51	-1030.11	-	5.38	ambiguous	-	-	(1) Chest
+1	288	chest	item	other	2	1483.90	266.47	-1025.47	-	10.37	none	-	-	(2) Hit Here With Pyro - Chest
+2	289	chest	item	other	3	1343.91	269.96	-1117.66	81227	6.44	sure	-	-	(3) Hit Here With Pyro - Chest
+3	290	chest	item	-	4	1388.96	267.67	-1156.36	-	12.21	none	-	-	(4) Chest
+4	291	chest	item	-	5	1389.80	272.11	-1185.59	-	18.25	none	-	-	(5) Chest
+5	292	chest	item	-	6	1338.60	291.41	-985.06	-	6.83	ambiguous	-	-	(6) Chest
+6	293	chest	item	other	7	1285.84	313.29	-1004.93	7517	3.82	sure	-	-	(7) Hit Here With Pyro - Chest
+7	294	chest	item	other	8	1249.71	332.89	-1116.63	7141	9.71	sure	-	-	(8) Hit Here With Pyro - Chest
+8	295	chest	item	other	9	1314.12	361.52	-889.78	-	4.80	ambiguous	-	-	(9) Hit Here With Pyro - Chest
+9	296	chest	item	-	10	1329.31	350.01	-978.61	7501	4.99	sure	-	-	(10) Chest
+10	297	chest	item	-	11	1255.49	414.83	-939.54	7272	0.64	sure	-	-	(11) Chest
+11	298	chest	item	other	12	1351.94	412.21	-885.47	7516	4.14	sure	-	-	(12) Hit Here With Pyro - Chest
+12	299	chest	item	other	13	1517.43	273.08	-952.32	7515	5.25	sure	-	-	(13) Hit Here With Pyro - Chest
+13	300	chest	item	other	14	1561.39	266.42	-873.74	7629	6.23	sure	-	-	(14) Hit Here With Pyro - Chest
+14	301	chest	item	-	15	1534.27	272.14	-821.07	-	7.96	ambiguous	-	-	(15) Chest
+15	302	chest	item	other	16	1535.04	266.02	-822.81	-	7.03	ambiguous	-	-	(16) Hit Here With Pyro - Chest
+16	303	chest	item	-	17	1430.22	291.51	-769.07	7498	5.89	sure	-	-	(17) Chest
+17	304	chest	item	-	18	1505.24	266.47	-695.97	7386	9.18	sure	-	-	(18) Chest
+18	305	chest	item	other	19	1286.75	341.40	-825.56	7463	4.65	sure	-	-	(19) Hit Here With Pyro - Chest
+19	306	chest	item	-	20	1367.05	291.91	-740.38	6480	6.59	sure	-	-	(20) Chest
+20	307	chest	item	-	21	1486.19	265.99	-640.28	7497	5.98	sure	-	-	(21) Chest
+21	308	chest	item	-	22	1363.63	266.74	-631.35	-	11.71	none	-	-	(22) Chest
+22	309	chest	item	-	23	1355.08	270.57	-520.11	7385	8.13	sure	-	-	(23) Chest
+23	310	chest	item	-	24	1326.92	272.71	-507.98	6450	9.81	sure	-	-	(24) Chest
+24	311	chest	item	-	25	1394.72	238.96	-318.56	7499	5.82	sure	-	-	(25) Chest
+25	312	chest	item	-	26	843.97	326.68	-492.48	-	5.99	ambiguous	-	-	(26) Chest
+26	313	chest	item	other	27	828.36	328.81	-504.08	7626	8.90	sure	-	-	(27) Hit Here With Pyro - Chest
+27	314	chest	item	-	28	829.87	402.36	-623.41	7452	5.34	sure	-	-	(28) Chest
+28	315	chest	item	other	29	925.13	344.54	-529.16	-	11.47	none	-	-	(29) Hit Here With Pyro - Chest
+29	316	chest	item	-	30	960.26	291.79	-413.42	6465	8.20	sure	-	-	(30) Chest
+30	317	chest	item	-	31	950.95	284.47	-378.70	7601	9.32	sure	-	-	(31) Chest
+31	318	chest	item	-	32	848.12	292.69	-395.87	-	11.49	none	-	-	(32) Chest
+32	319	chest	item	other	33	1143.52	295.61	-516.77	7471	8.12	sure	-	-	(33) Hit Here With Pyro - Chest
+33	320	chest	item	other	34	1142.23	324.69	-491.88	7470	9.33	sure	-	-	(34) Hit Here With Pyro - Chest
+34	321	chest	item	other	35	1078.42	339.23	-513.95	-	12.44	none	-	-	(35) Dig Up - Chest
+35	322	chest	item	-	36	1035.33	318.13	-422.46	7502	9.65	sure	-	-	(36) Chest
+36	323	chest	item	-	37	1130.37	271.33	-386.64	6446	9.46	sure	-	-	(37) Chest
+37	324	chest	item	-	38	1215.29	392.79	-757.41	7589	8.04	sure	-	-	(38) Chest
+38	325	chest	item	-	39	1194.23	417.48	-683.87	6478	6.52	sure	-	-	(39) Chest
+39	326	chest	item	-	40	1151.35	401.39	-722.56	-	11.94	none	-	-	(40) Chest
+40	327	chest	item	-	41	1071.93	380.35	-628.29	7503	6.18	sure	-	-	(41) Chest
+41	328	chest	item	-	42	1029.38	379.06	-569.13	7504	7.24	sure	-	-	(42) Chest
+42	329	chest	item	other	43	1045.04	367.00	-577.79	-	6.96	ambiguous	-	-	(43) Hit Here With Pyro - Chest
+43	330	chest	item	-	44	1006.64	378.20	-670.31	-	11.49	none	-	-	(44) Chest
+44	331	chest	item	-	45	1029.89	348.59	-658.56	-	2.60	ambiguous	-	-	(45) Chest
+45	332	chest	item	other	46	871.09	359.14	-677.16	7522	8.29	sure	-	-	(46) Hit Here With Pyro - Chest
+46	333	chest	item	other	47	914.22	386.16	-728.78	7525	4.53	sure	-	-	(47) Dig Up - Chest
+47	334	chest	item	other	48	936.79	341.38	-832.99	7327	7.82	sure	-	-	(48) Dig Up - Chest
+48	335	chest	item	-	49	824.42	298.99	-954.55	7510	7.26	sure	-	-	(49) Chest
+49	336	chest	item	-	50	935.24	391.46	-856.12	6650	9.36	sure	-	-	(50) Chest
+50	337	chest	item	-	51	968.37	398.98	-953.45	6655	6.87	sure	-	-	(51) Chest
+51	338	chest	item	-	52	901.57	445.17	-771.04	7449	9.71	sure	-	-	(52) Chest
+52	158	puzzle_chest	action	-	53	891.27	416.53	-787.31	-	-	none	-	-	(53) Break This
+53	339	chest	item	other	53	897.23	418.15	-795.50	-	25.52	none	-	-	(53) Hit Here - Chest
+54	340	chest	item	-	54	898.01	457.10	-909.13	-	11.73	none	-	-	(54) Chest
+55	341	chest	item	-	55	850.66	382.67	-866.89	7509	4.49	sure	-	-	(55) Chest
+56	342	chest	item	-	56	858.01	347.57	-789.96	-	7.84	ambiguous	-	-	(56) Chest
+57	343	chest	item	-	57	870.36	348.08	-784.98	-	4.59	ambiguous	-	-	(57) Chest
+58	344	chest	item	-	58	1044.63	465.81	-880.11	-	9.78	ambiguous	-	-	(58) Chest
+59	345	chest	item	-	59	1060.09	466.04	-887.11	-	2.79	ambiguous	-	-	(59) Chest
+60	346	chest	item	-	60	944.59	204.97	-1143.76	7439	8.86	sure	-	-	(60) Chest
+61	347	chest	item	other	61	946.10	201.61	-1213.64	7167	7.54	sure	-	-	(61) Hit Here With Pyro - Chest
+62	348	chest	item	-	62	827.68	198.81	-1291.62	7512	5.64	sure	-	-	(62) Chest
+63	349	chest	action	-	63	584.88	200.34	-1206.19	-	-	none	-	-	(63) Dig Up
+64	350	chest	item	-	64	653.72	199.72	-1055.15	7511	8.43	sure	-	-	(64) Chest
+65	351	chest	item	-	65	711.05	267.53	-1114.99	6484	8.04	sure	-	-	(65) Chest
+66	352	chest	item	other	66	731.46	201.48	-1017.49	7523	1.30	sure	-	-	(66) Hit Here With Pyro - Chest
+67	353	chest	item	-	67	642.64	200.84	-868.37	-	2.41	ambiguous	-	-	(67) Chest
+68	354	chest	item	-	68	1157.84	407.76	-981.65	7438	5.14	sure	-	-	(68) Chest
+69	355	chest	item	other	69	1153.21	429.97	-958.06	7518	3.65	sure	-	-	(69) Hit Here With Pyro - Chest
+70	356	chest	item	-	70	1101.87	386.86	-1006.27	7387	7.15	sure	-	-	(70) Chest
+71	357	chest	item	-	71	1108.69	409.87	-1035.89	7506	7.71	sure	-	-	(71) Chest
+72	358	chest	item	other	72	1092.07	345.88	-1081.14	7519	7.02	sure	-	-	(72) Hit Here With Pyro - Chest
+73	359	chest	item	other	73	1202.65	198.79	-1209.09	7143	1.11	sure	-	-	(73) Hit Here With Pyro - Chest
+74	360	chest	item	other	74	1098.96	202.43	-1146.95	7150	8.17	sure	-	-	(74) Hit Here With Pyro - Chest
+75	361	chest	item	-	75	1047.50	201.13	-1260.28	7590	5.14	sure	-	-	(75) Chest

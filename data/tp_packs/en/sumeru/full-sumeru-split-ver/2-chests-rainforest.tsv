@@ -1,0 +1,123 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Sumeru Split Ver / 2. Chests (Rainforest); from pxtk08/Electro-Cat-App-Data Data/Full Sumeru Split Ver.zip (zip sha256 ae555096e297811cc2621b7ab224e2dfe910e70b5f4c05ca765e0be203335c02); format: README.md
+0	16435	chest	item	-	1	-826.78	213.60	2471.49	28920	1.30	sure	-	-	(1) Chest
+1	16436	chest	item	-	2	-387.41	149.73	2417.89	-	13.73	none	-	-	(2) Chest
+2	15447	chest	item	-	3Q	-1142.54	262.56	2500.24	-	-	none	-	-	(3Q) Chest
+3	16437	chest	item	other	4	-601.40	311.58	2172.06	29142	0.62	sure	-	-	(4) Dig Up - Chest
+4	14789	chest	item	-	5Q	-89.61	229.77	2109.26	-	-	none	-	-	(5Q) Chest
+5	15000	chest	item	-	6Q	520.68	97.66	2492.35	-	-	none	-	-	(6Q) Chest
+6	14954	chest	item	-	7	115.62	94.91	2972.09	-	28.26	none	-	-	(7) Chest
+7	16438	chest	item	-	8	-484.77	209.24	2785.37	-	1.36	ambiguous	-	-	(8) Chest
+8	16439	chest	item	-	9	-504.75	202.33	2784.05	28824	3.34	sure	-	-	(9) Chest
+9	16440	chest	item	-	10	-479.86	237.68	2745.22	28823	3.32	sure	-	-	(10) Chest
+10	16441	chest	item	-	11	-506.62	232.98	2739.59	28822	3.74	sure	-	-	(11) Chest
+11	16442	chest	item	-	12	-358.60	237.83	2784.78	28827	7.88	sure	-	-	(12) Chest
+12	16443	chest	item	-	13	-366.98	237.83	2808.97	-	2.52	ambiguous	-	-	(13) Chest
+13	16444	chest	item	-	14	-300.43	244.52	2817.88	28826	2.62	sure	-	-	(14) Chest
+14	16445	chest	item	-	15	-202.91	198.33	2933.61	28820	4.98	sure	-	-	(15) Chest
+15	16446	chest	item	-	16	-388.21	254.15	2735.50	28764	7.77	sure	-	-	(16) Chest
+16	16447	chest	item	-	17	-443.84	240.30	2691.96	28821	2.83	sure	-	-	(17) Chest
+17	16448	chest	item	-	18	-363.99	416.96	2925.03	-	4.03	ambiguous	-	-	(18) Chest
+18	16449	chest	item	-	19	-371.75	339.17	2912.65	-	4.19	ambiguous	-	-	(19) Chest
+19	16450	chest	item	-	20	-401.75	306.94	2872.69	28830	1.53	sure	-	-	(20) Chest
+20	16451	chest	item	-	21	-370.67	332.47	2889.18	28763	1.42	sure	-	-	(21) Chest
+21	16452	chest	item	-	22	-365.86	314.73	2831.62	28829	4.27	sure	-	-	(22) Chest
+22	16453	chest	item	-	23	-384.09	274.61	2807.67	-	5.05	ambiguous	-	-	(23) Chest
+23	16454	chest	item	-	24	-401.44	274.61	2813.71	28923	2.03	sure	-	-	(24) Chest
+24	15231	chest	item	-	25Q	-303.39	192.08	3301.46	-	31.16	none	-	-	(25Q) Chest
+25	16455	chest	action	-	26	-183.22	235.54	3473.19	-	-	none	-	-	(26) Switch Back To Reality To Continue Picking Up Chests
+26	16456	chest	item	-	26	-52.29	270.78	3441.24	28789	8.73	sure	-	-	(26) Chest
+27	14625	chest	item	-	27Q	-206.57	226.32	3520.54	-	34.38	none	-	-	(27Q) Chest
+28	16457	chest	item	-	28	-85.19	55.03	3874.83	-	2.90	ambiguous	-	-	(28) Chest
+29	15265	chest	item	-	29Q	-376.97	122.40	3936.33	-	17.22	none	-	-	(29Q) Chest
+30	16458	chest	item	-	30	-431.19	126.81	3945.52	-	5.52	ambiguous	-	-	(30) Chest
+31	16459	chest	item	other	31	-1079.54	208.39	3491.66	33001	7.04	sure	-	-	(31) Dig Up - Chest
+32	16460	chest	item	other	32	-1182.53	215.58	3788.64	-	5.69	ambiguous	-	-	(32) Dig Up - Chest
+33	16461	chest	item	other	33	-1437.83	247.87	3811.17	-	3.24	ambiguous	-	-	(33) Dig Up - Chest
+34	16462	chest	item	-	34	-683.52	241.86	3712.74	28780	1.80	sure	-	-	(34) Chest
+35	16463	chest	item	-	35	-913.37	250.79	3568.00	28865	8.97	sure	-	-	(35) Chest
+36	16464	chest	item	-	36	-906.35	246.18	2831.91	31130	6.59	sure	-	-	(36) Chest
+37	15126	chest	item	-	37Q	-1347.15	177.37	2876.48	-	12.04	none	-	-	(37Q) Chest
+38	16465	chest	item	-	38	-1318.54	99.07	2836.37	-	6.43	ambiguous	-	-	(38) Chest
+39	15071	chest	item	-	39Q	-627.90	31.44	3728.35	-	15.02	none	-	-	(39Q) Chest
+40	16466	chest	item	-	40	-630.51	-40.55	3741.22	-	2.33	ambiguous	-	-	(40) Chest
+41	15037	chest	item	-	41Q	-765.15	103.75	3402.51	-	3.23	ambiguous	-	-	(41Q) Chest
+42	16467	chest	item	-	42	-1577.10	261.30	2345.63	-	7.58	ambiguous	-	-	(42) Chest
+43	16468	chest	item	-	43	-1547.95	271.54	2302.20	-	1.91	ambiguous	-	-	(43) Chest
+44	14689	chest	item	-	44Q	-1674.41	96.87	2117.49	-	-	none	-	-	(44Q) Chest
+45	14675	chest	item	-	45Q	-1055.21	172.79	2188.96	-	6.90	ambiguous	-	-	(45Q) Chest
+46	16469	chest	item	-	46	-1177.17	178.48	2091.10	-	10.26	none	-	-	(46) Chest
+47	14663	chest	item	-	47Q	-1105.05	199.13	2109.45	-	-	none	-	-	(47Q) Chest
+48	14813	chest	item	-	48Q	-1302.03	254.36	1862.67	-	-	none	-	-	(48Q) Chest
+49	16470	chest	item	-	49	-1450.36	274.24	2220.59	28910	0.75	sure	-	-	(49) Chest
+50	16471	chest	item	-	50	-1907.95	243.26	2477.42	28967	4.17	sure	-	-	(50) Chest
+51	16472	chest	item	-	51	-1865.72	247.94	2503.40	33501	0.99	sure	-	-	(51) Chest
+52	16473	chest	item	-	52	-1891.52	237.52	2509.51	28778	4.67	sure	-	-	(52) Chest
+53	16474	chest	item	-	53	-1951.89	225.92	2430.01	28907	0.68	sure	-	-	(53) Chest
+54	16475	chest	item	-	54	-2042.96	205.59	2549.26	28777	2.72	sure	-	-	(54) Chest
+55	16476	chest	item	-	55	-1909.99	213.95	2704.19	32786	5.04	sure	-	-	(55) Chest
+56	16477	chest	item	other	56	-1246.98	211.38	3092.01	32791	5.65	sure	-	-	(56) Dig Up - Chest
+57	16478	chest	item	-	57	-1237.89	187.44	3439.36	-	3.40	ambiguous	-	-	(57) Chest
+58	16479	chest	item	other	58	-1236.43	187.45	3445.63	-	9.72	ambiguous	-	-	(58) Dig Up - Chest
+59	16480	chest	item	-	59	-1196.51	88.35	3795.29	-	5.54	ambiguous	-	-	(59) Chest
+60	14768	chest	item	-	60Q	-1116.12	82.26	3852.62	-	-	none	-	-	(60Q) Chest
+61	16481	chest	item	-	61	-1493.40	127.74	3372.71	-	10.31	none	-	-	(61) Chest
+62	16482	chest	item	other	62	-1312.87	201.65	3207.32	29137	5.26	sure	-	-	(62) Dig Up - Chest
+63	16483	chest	item	-	63	-1693.90	137.55	3386.98	31145	1.79	sure	-	-	(63) Chest
+64	16484	chest	item	-	64	-1920.17	200.36	3127.14	31142	7.51	sure	-	-	(64) Chest
+65	16485	chest	item	-	65	-1867.30	181.47	3147.50	31143	1.62	sure	-	-	(65) Chest
+66	16486	chest	item	-	66	-1815.45	126.49	3329.19	28888	2.44	sure	-	-	(66) Chest
+67	16487	chest	item	-	67	-1901.07	271.44	3226.47	-	3.18	ambiguous	-	-	(67) Chest
+68	16488	chest	item	-	68	-1611.21	162.97	3165.84	28897	9.99	sure	-	-	(68) Chest
+69	16489	chest	item	-	69	-1899.23	53.48	3186.84	-	5.79	ambiguous	-	-	(69) Chest
+70	16490	chest	item	other	70	-1586.73	278.33	3648.78	33002	6.49	sure	-	-	(70) Dig Up - Chest
+71	16491	chest	item	other	71	-1938.08	440.17	3557.43	29134	5.13	sure	-	-	(71) Dig Up - Chest
+72	16492	chest	item	other	72	-1826.17	356.37	3558.96	-	1.58	ambiguous	-	-	(72) Dig Up - Chest
+73	16493	chest	item	-	73	-793.20	13.98	3189.22	-	24.55	none	-	-	(73) Chest
+74	15138	chest	item	other	74Q	-108.37	249.11	3433.98	-	13.04	none	-	-	(74Q) Dig Up - Chest
+75	15140	chest	item	other	75Q	-1732.89	125.36	3315.93	29139	1.29	sure	-	-	(75Q) Dig - Chest
+76	15141	chest	item	other	76Q	-1827.52	-3.18	3296.97	-	8.44	ambiguous	-	-	(76Q) Dig - Chest
+77	15142	chest	item	other	77Q	117.33	250.83	2505.20	29145	2.41	sure	-	-	(77Q) Dig - Chest
+78	15143	chest	item	other	78Q	-559.30	102.76	2272.34	-	5.86	ambiguous	-	-	(78Q) Dig - Chest
+79	15144	chest	item	other	79Q	350.26	182.75	2262.17	-	10.41	none	-	-	(79Q) Dig - Chest
+80	15145	chest	item	other	80Q	-1183.31	182.85	2483.49	-	3.45	ambiguous	-	-	(80Q) Dig - Chest
+81	15146	chest	item	other	81Q	-1472.17	156.64	2606.29	-	8.35	ambiguous	-	-	(81Q) Dig - Chest
+82	15374	chest	item	-	82Q	-1912.33	366.23	3502.68	-	-	none	-	-	(82Q) Chest
+83	15379	chest	item	-	83Q	-1863.37	253.32	2917.94	-	-	none	-	-	(83Q) Chest
+84	15341	chest	item	-	84Q	-1662.24	332.24	2347.56	-	-	none	-	-	(84Q) Chest
+85	15338	chest	item	-	85Q	-1495.65	200.43	2731.88	-	-	none	-	-	(85Q) Chest
+86	15333	chest	item	-	86Q	-1458.30	266.59	2876.51	-	32.40	none	-	-	(86Q) Chest
+87	15366	chest	item	-	87Q	-1338.56	197.80	3203.77	-	28.02	none	-	-	(87Q) Chest
+88	15363	chest	item	-	88Q	-1150.24	232.44	3499.40	-	-	none	-	-	(88Q) Chest
+89	15352	chest	item	-	89Q	-295.90	251.01	3889.58	-	38.69	none	-	-	(89Q) Chest
+90	15355	chest	item	-	90Q	-536.05	226.23	3172.86	-	-	none	-	-	(90Q) Chest
+91	15360	chest	item	-	91Q	-767.52	222.41	3007.44	-	-	none	-	-	(91Q) Chest
+92	15344	chest	item	-	92Q	-247.22	302.32	2114.86	-	-	none	-	-	(92Q) Chest
+93	15325	chest	item	-	93Q	378.00	252.47	2314.89	-	-	none	-	-	(93Q) Chest
+94	15467	chest	item	-	94Q	-271.33	196.51	3222.28	-	0.97	ambiguous	-	-	(94Q) Chest
+95	15468	chest	item	-	95Q	-275.39	193.69	3220.90	-	3.46	ambiguous	-	-	(95Q) Chest
+96	15469	chest	item	-	96Q	-274.95	197.19	3214.31	-	2.57	ambiguous	-	-	(96Q) Chest
+97	15470	chest	item	-	97Q	-279.69	195.92	3210.97	-	3.05	ambiguous	-	-	(97Q) Chest
+98	15471	chest	item	-	98Q	-284.28	194.70	3210.07	-	1.33	ambiguous	-	-	(98Q) Chest
+99	15472	chest	item	-	99Q	-285.41	194.50	3217.79	-	2.54	ambiguous	-	-	(99Q) Chest
+100	15473	chest	item	-	100Q	-288.64	193.41	3219.10	-	2.07	ambiguous	-	-	(100Q) Chest
+101	15474	chest	item	-	101Q	-289.15	193.29	3221.36	-	0.99	ambiguous	-	-	(101Q) Chest
+102	15475	chest	item	-	102Q	-283.04	192.78	3223.66	-	2.58	ambiguous	-	-	(102Q) Chest
+103	15476	chest	item	-	103Q	-291.72	193.46	3222.54	-	2.57	ambiguous	-	-	(103Q) Chest
+104	15477	chest	item	-	104Q	-299.63	197.06	3220.17	-	2.04	ambiguous	-	-	(104Q) Chest
+105	15478	chest	item	-	105Q	-289.97	193.37	3226.89	-	0.33	ambiguous	-	-	(105Q) Chest
+106	15479	chest	item	-	106Q	-294.10	194.67	3230.58	-	3.37	ambiguous	-	-	(106Q) Chest
+107	15480	chest	item	-	107Q	-284.83	193.10	3230.76	-	0.70	ambiguous	-	-	(107Q) Chest
+108	15481	chest	item	-	108Q	-283.80	193.95	3236.84	-	2.64	ambiguous	-	-	(108Q) Chest
+109	15243	chest	item	-	109Q	-659.83	217.17	2410.75	-	-	none	-	-	(109Q) Chest
+110	15244	chest	item	-	110Q	-984.85	225.95	2506.62	-	-	none	-	-	(110Q) Chest
+111	15245	chest	item	-	111Q	-735.05	221.15	3033.49	-	-	none	-	-	(111Q) Chest
+112	15236	chest	item	-	112Q	-298.43	292.17	3313.58	-	-	none	-	-	(112Q) Chest
+113	15235	chest	item	-	113Q	-249.90	286.34	3683.80	-	-	none	-	-	(113Q) Chest
+114	15237	chest	item	-	114Q	-910.15	196.43	3622.37	-	-	none	-	-	(114Q) Chest
+115	15239	chest	item	-	115Q	-1233.86	225.46	3798.42	-	39.11	none	-	-	(115Q) Chest
+116	15238	chest	item	-	116Q	-1376.30	326.21	3659.48	-	38.29	none	-	-	(116Q) Chest
+117	15246	chest	item	-	117Q	-1149.42	265.71	3330.26	-	-	none	-	-	(117Q) Chest
+118	15242	chest	item	-	118Q	-1651.91	219.88	2913.84	-	-	none	-	-	(118Q) Chest
+119	15240	chest	item	-	119Q	-1707.56	321.16	2370.49	-	-	none	-	-	(119Q) Chest
+120	15241	chest	item	-	120Q	-1472.75	354.19	2103.54	-	-	none	-	-	(120Q) Chest

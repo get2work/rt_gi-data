@@ -1,0 +1,1227 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Snezhnaya Unsplit Ver / Full Snezhnaya Chest File; from pxtk08/Electro-Cat-App-Data Data/Full Snezhnaya Unsplit Ver.zip (zip sha256 2671ca56c02c944003e01f062a89968403cb6d557b9ff6f4a889fb180d64636f); format: README.md
+0	13358	chest	item	-	1	7189.99	208.01	8576.25	-	-	none	-	-	(1) Chest
+1	13359	chest	item	-	2	7521.27	233.39	8156.37	104433	5.18	sure	-	-	(2) Chest
+2	13360	chest	item	-	3	7610.21	223.10	8321.87	-	10.20	none	-	-	(3) Chest
+3	13361	chest	item	other	4	7579.29	210.03	8351.80	-	36.73	none	-	-	(4) Break Ice - Chest
+4	13362	chest	item	-	5	7542.51	202.30	8336.39	-	4.18	ambiguous	-	-	(5) Chest
+5	13363	chest	item	-	6	7499.12	202.66	8340.19	-	0.58	ambiguous	-	-	(6) Chest
+6	13364	chest	item	-	7	7509.82	167.43	8395.31	-	7.38	ambiguous	-	-	(7) Chest
+7	13572	combat_chest	item	-	8	7666.34	200.97	8018.67	104497	6.69	sure	-	-	(8) Combat Chest
+8	13573	combat_chest	action	-	9	7787.08	189.41	7972.60	-	-	none	-	-	(9) Stand Here & Kill The Enemies
+9	13574	combat_chest	item	-	9	7799.13	189.53	7973.24	104436	10.82	sure	-	-	(9) Combat Chest
+10	13831	puzzle_chest	action	-	10	7821.15	189.41	7983.26	-	-	none	-	-	(10) Jack Frost
+11	13832	puzzle_chest	item	-	10	8002.44	197.57	7845.44	-	-	none	-	-	(10) Puzzle Chest
+12	13575	combat_chest	action	-	11	8093.31	197.01	7821.09	-	-	none	-	-	(11) Stand Here & Kill The Enemies
+13	13576	combat_chest	action	-	11	8098.61	197.01	7837.54	-	-	none	-	-	(11) Stand Here & Kill The Enemies
+14	13577	combat_chest	item	-	11	8102.27	197.01	7823.42	104500	5.39	sure	-	-	(11) Combat Chest
+15	13833	puzzle_chest	action	-	12	8115.78	198.24	7943.73	-	-	none	-	-	(12) Jack Frost
+16	13365	chest	item	-	13	8119.03	199.99	7882.16	104581	1.85	sure	-	-	(13) Chest
+17	13366	chest	item	-	14	8084.98	199.29	7905.79	-	-	none	-	-	(14) Chest
+18	13367	chest	item	-	15	8125.92	208.62	7987.57	-	-	none	-	-	(15) Chest
+19	13834	puzzle_chest	item	-	12	8115.93	197.60	7938.36	-	-	none	-	-	(12) Puzzle Chest
+20	13578	combat_chest	item	-	16	8450.94	188.59	8165.35	104502	1.86	sure	-	-	(16) Combat Chest
+21	13579	combat_chest	item	-	17	8177.25	208.17	8114.46	104432	5.16	sure	-	-	(17) Combat Chest
+22	13368	chest	item	-	18	7890.08	172.31	8103.96	-	3.93	ambiguous	-	-	(18) Chest
+23	13369	chest	item	-	19	7690.75	236.36	7729.09	104579	6.61	sure	-	-	(19) Chest
+24	13580	combat_chest	item	-	20	7829.79	197.33	7794.39	104501	3.26	sure	-	-	(20) Combat Chest
+25	13835	puzzle_chest	action	-	21	8033.24	197.67	7625.07	-	-	none	-	-	(21) Investigate
+26	13836	puzzle_chest	item	-	21	8030.79	197.06	7624.78	-	-	none	-	-	(21) Puzzle Chest
+27	13370	chest	item	-	22	7593.02	201.31	7522.67	104580	2.62	sure	-	-	(22) Chest
+28	13581	combat_chest	action	-	23	7730.78	199.52	7354.32	-	-	none	-	-	(23) Stand Here & Kill The Enemies
+29	13582	combat_chest	item	-	23	7732.12	200.17	7341.04	-	15.93	none	-	-	(23) Combat Chest
+30	13371	chest	item	other	24	7731.74	200.37	7252.61	-	-	none	-	-	(24) Break Ice - Chest
+31	13372	chest	item	-	25	7729.47	200.15	7306.25	-	29.37	none	-	-	(25) Chest
+32	13837	puzzle_chest	action	-	-	7878.04	164.59	8049.84	-	-	none	-	-	Open
+33	13838	puzzle_chest	action	-	-	7875.87	165.48	8048.12	-	-	none	-	-	Receive Weapon Blueprint
+34	13839	puzzle_chest	action	-	26,27	7808.09	197.36	7695.45	-	-	none	-	-	(26,27) Quickly Jump Onto The Front Cart, Then Whistle
+35	13840	puzzle_chest	action	-	26,27	7805.42	197.66	7694.28	-	-	none	-	-	(26,27) Talk To NPC
+36	13841	puzzle_chest	item	-	26,27	7943.39	197.02	7483.17	-	-	none	-	-	(26,27) Puzzle Chest
+37	13842	puzzle_chest	action	other	28	7972.62	196.92	7475.50	-	-	none	-	-	(28) Break All The Ice On The Lake - U Can Use Amber Burst
+38	13843	puzzle_chest	item	-	28	7963.18	197.53	7472.08	-	-	none	-	-	(28) Puzzle Chest
+39	13844	puzzle_chest	action	-	29,30,31	7878.96	197.10	7402.21	-	-	none	-	-	(29,30,31) Jack Frost
+40	13844	puzzle_chest	action	-	29,30,31	7878.96	197.10	7402.21	-	-	none	-	-	(29,30,31) Jack Frost
+41	13844	puzzle_chest	action	-	29,30,31	7878.96	197.10	7402.21	-	-	none	-	-	(29,30,31) Jack Frost
+42	13845	puzzle_chest	item	-	29,30,31	7870.26	199.14	7399.49	-	-	none	-	-	(29,30,31) Puzzle Chest
+43	13583	combat_chest	action	other	32	8061.94	199.65	7408.52	-	-	none	-	-	(32) Place Pyro Here And Wait For It To Melt - Kill Enemies
+44	13584	combat_chest	item	-	32	8056.17	198.65	7409.44	-	-	none	-	-	(32) Combat Chest
+45	13846	puzzle_chest	action	-	33	8060.33	197.13	7305.79	-	-	none	-	-	(33) Place Pyro Here
+46	13847	puzzle_chest	action	-	33	8062.06	197.07	7301.63	-	-	none	-	-	(33) Investigate
+47	13848	puzzle_chest	item	-	33	8064.89	197.43	7302.65	-	-	none	-	-	(33) Puzzle Chest
+48	13849	puzzle_chest	action	other	34	8063.68	197.93	7299.19	-	-	none	-	-	(34) Come Back Here - Remember To Delete The Heat Source
+49	13850	puzzle_chest	action	-	34	8059.07	197.01	7314.11	-	-	none	-	-	(34) Walk Over Here And Check If The Jack Frost Is Happy
+50	13851	puzzle_chest	item	-	34	8067.53	197.73	7322.60	-	-	none	-	-	(34) Puzzle Chest
+51	13852	puzzle_chest	action	-	35	8112.05	202.04	7245.62	-	-	none	-	-	(35) Jack Frost
+52	13853	puzzle_chest	action	-	35	8112.06	201.82	7240.36	-	-	none	-	-	(35) Enter
+53	13854	puzzle_chest	item	-	35	7971.42	208.52	7162.54	-	10.63	ambiguous	-	-	(35) Puzzle Chest
+54	13373	chest	item	-	36	7959.79	208.32	7157.83	104446	4.24	sure	-	-	(36) Chest
+55	13585	combat_chest	action	-	37	7963.31	208.51	7175.88	-	-	none	-	-	(37) Stand Here & Kill The Enemies
+56	13586	combat_chest	item	-	37	7966.91	206.37	7188.05	104514	5.06	sure	-	-	(37) Combat Chest
+57	13855	puzzle_chest	action	-	38	8068.94	258.34	7084.77	-	-	none	-	-	(38) Jack Frost
+58	13856	puzzle_chest	action	-	38	8053.52	261.19	7076.59	-	-	none	-	-	(38) Place Pyro Here
+59	13857	puzzle_chest	action	-	38	8043.41	260.65	7081.58	-	-	none	-	-	(38) Place Grappling Gun Here
+60	13858	puzzle_chest	action	-	38	8088.14	256.48	7086.59	-	-	none	-	-	(38) Place Ice Block Here
+61	13859	puzzle_chest	item	-	38	8067.58	258.42	7084.52	-	21.24	none	-	-	(38) Puzzle Chest
+62	13374	chest	item	-	39	8061.35	260.47	7062.27	104584	2.64	sure	-	-	(39) Chest
+63	13860	puzzle_chest	action	-	40	8151.17	250.65	7105.35	-	-	none	-	-	(40) Jack Frost
+64	13861	puzzle_chest	item	-	40	8152.83	251.56	7102.52	-	-	none	-	-	(40) Puzzle Chest
+65	13587	combat_chest	item	-	41	8199.37	201.57	7223.08	104515	4.71	sure	-	-	(41) Combat Chest
+66	13375	chest	item	-	42	8211.52	197.88	7303.20	104447	2.53	sure	-	-	(42) Chest
+67	13862	puzzle_chest	action	-	43	8213.94	203.65	7328.08	-	-	none	-	-	(43) Jack Frost
+68	13863	puzzle_chest	action	-	43	8237.01	197.01	7356.99	-	-	none	-	-	(43) Place Link Mechanism And Play Normally
+69	13864	puzzle_chest	action	-	43	8217.44	239.22	7314.93	-	-	none	-	-	(43) Teleport Up Here For Faster
+70	13865	puzzle_chest	item	-	43	8211.74	203.51	7327.12	-	26.21	none	-	-	(43) Puzzle Chest
+71	13588	combat_chest	item	-	44	8280.16	211.97	7186.90	104516	12.19	sure	-	-	(44) Combat Chest
+72	13589	combat_chest	action	-	45	8311.09	218.90	7070.09	-	-	none	-	-	(45) Stand Here & Kill The Enemies
+73	13590	combat_chest	item	-	45	8314.78	220.93	7061.23	104448	5.61	sure	-	-	(45) Combat Chest
+74	13591	combat_chest	action	-	46	8413.08	197.79	7460.65	-	-	none	-	-	(46) Stand Here & Kill The Enemies
+75	13592	combat_chest	item	-	46	8428.61	198.72	7477.85	104583	5.99	sure	-	-	(46) Combat Chest
+76	13866	puzzle_chest	action	-	47	8261.95	197.22	7572.31	-	-	none	-	-	(47) Place Pyro Here
+77	13867	puzzle_chest	item	-	47	8264.59	198.19	7574.38	-	-	none	-	-	(47) Puzzle Chest
+78	13593	combat_chest	item	-	48	8216.67	197.01	7709.60	104513	7.42	sure	-	-	(48) Combat Chest
+79	13868	puzzle_chest	action	-	49,50	8283.22	197.01	7853.21	-	-	none	-	-	(49,50) Jack Frost
+80	13869	puzzle_chest	action	-	49,50	8292.56	197.73	7832.23	-	-	none	-	-	(49,50) Hit This Jack Frost Into The House
+81	13870	puzzle_chest	action	-	49,50	8280.71	197.01	7861.56	-	-	none	-	-	(49,50) Break This
+82	13871	puzzle_chest	action	-	49,50	8285.12	197.29	7864.51	-	-	none	-	-	(49,50) Hit This Jack Frost Into The House
+83	13872	puzzle_chest	action	-	49,50	8299.20	208.36	7851.76	-	-	none	-	-	(49,50) Break The Snowball To Spawn Jack Frost
+84	13873	puzzle_chest	item	-	49,50	8288.03	197.01	7857.86	-	-	none	-	-	(49,50) Puzzle Chest
+85	13874	puzzle_chest	action	-	51	8284.89	197.25	7759.47	-	-	none	-	-	(51) Jack Frost
+86	13875	puzzle_chest	item	-	51	8594.87	189.14	7392.54	-	-	none	-	-	(51) Puzzle Chest
+87	13594	combat_chest	item	-	52	8530.66	186.93	7328.81	104518	2.06	sure	-	-	(52) Combat Chest
+88	13876	puzzle_chest	action	-	53	8561.97	187.66	7262.92	-	-	none	-	-	(53) Place Pyro Here, Align It With The Ice Block On The Other Side
+89	13877	puzzle_chest	action	-	53	8565.76	187.38	7269.77	-	-	none	-	-	(53) Place Pyro Here, Align It With The Ice Block On The Other Side
+90	13878	puzzle_chest	action	-	53	8562.06	187.70	7268.76	-	-	none	-	-	(53) Place Ice Block Here
+91	13879	puzzle_chest	item	-	53	8568.97	187.44	7271.87	-	-	none	-	-	(53) Puzzle Chest
+92	13880	puzzle_chest	action	-	54	8615.96	196.48	7218.47	-	-	none	-	-	(54) Jack Frost
+93	13881	puzzle_chest	action	-	54	8635.03	210.61	7232.48	-	-	none	-	-	(54) Align The Top Of The Arc With The Target To Win
+94	13882	puzzle_chest	item	-	54	8616.17	196.46	7216.96	-	-	none	-	-	(54) Puzzle Chest
+95	13376	chest	item	-	55	8743.29	184.13	7294.84	-	-	none	-	-	(55) Chest
+96	13595	combat_chest	item	-	56	8775.54	167.62	7379.61	104462	2.92	sure	-	-	(56) Combat Chest
+97	13377	chest	item	-	57	8891.74	74.68	7304.68	104562	4.41	sure	-	-	(57) Chest
+98	13596	combat_chest	item	-	58	8539.88	72.41	7633.80	104520	8.33	sure	-	-	(58) Combat Chest
+99	13883	puzzle_chest	action	-	59,60	8539.88	72.41	7610.76	-	-	none	-	-	(59,60) Aim Straight At The Jack Frost Gate
+100	13884	puzzle_chest	item	-	59	8547.55	96.04	7540.07	-	1.62	ambiguous	-	-	(59) Puzzle Chest
+101	13885	puzzle_chest	item	-	60	8542.67	96.11	7538.16	-	4.68	ambiguous	-	-	(60) Puzzle Chest
+102	13886	puzzle_chest	action	-	61	8584.82	76.13	7534.48	-	-	none	-	-	(61) Jack Frost
+103	13887	puzzle_chest	item	-	61	8664.12	72.62	7462.67	-	-	none	-	-	(61) Puzzle Chest
+104	13378	chest	item	-	62	8692.60	72.92	7420.89	104460	9.02	sure	-	-	(62) Chest
+105	13597	combat_chest	action	-	63	8714.16	72.90	7433.37	-	-	none	-	-	(63) Stand Here & Kill The Enemies
+106	13598	combat_chest	item	-	63	8719.21	76.29	7417.12	-	12.05	ambiguous	-	-	(63) Combat Chest
+107	13379	chest	item	-	64	8720.70	76.32	7421.53	-	9.17	ambiguous	-	-	(64) Chest
+108	13888	puzzle_chest	action	-	-	7895.88	164.58	8048.69	-	-	none	-	-	Open
+109	13889	puzzle_chest	action	-	-	7899.00	165.42	8044.66	-	-	none	-	-	Receive Weapon Blueprint
+110	13890	puzzle_chest	item	-	65	7911.84	164.20	8035.35	-	5.65	ambiguous	-	-	(65) Puzzle Chest
+111	13891	puzzle_chest	action	-	66	8325.45	197.01	7443.75	-	-	none	-	-	(66) Jack Frost
+112	13892	puzzle_chest	item	-	66	8484.66	200.68	7279.00	-	-	none	-	-	(66) Puzzle Chest
+113	13380	chest	item	-	67	8446.28	194.47	7246.97	104449	8.66	sure	-	-	(67) Chest
+114	13893	puzzle_chest	action	-	68	8483.38	203.88	7221.46	-	-	none	-	-	(68) Jack Frost
+115	13894	puzzle_chest	action	-	68	8489.73	203.50	7225.26	-	-	none	-	-	(68) Pick Up Temporary Blueprint
+116	13895	puzzle_chest	action	-	68	8485.69	204.33	7235.01	-	-	none	-	-	(68) Place Here
+117	13896	puzzle_chest	action	-	68	8477.33	205.30	7221.40	-	-	none	-	-	(68) Pick Up Temporary Blueprint
+118	13897	puzzle_chest	action	-	68	8490.67	204.14	7235.36	-	-	none	-	-	(68) Place Here
+119	13898	puzzle_chest	action	-	68	8469.57	205.90	7229.33	-	-	none	-	-	(68) Place Here
+120	13899	puzzle_chest	action	-	68	8475.66	204.87	7215.93	-	-	none	-	-	(68) Pick Up Temporary Blueprint
+121	13900	puzzle_chest	action	-	68	8470.98	206.00	7233.27	-	-	none	-	-	(68) Place Here
+122	13901	puzzle_chest	item	-	68	8481.00	204.31	7220.51	-	35.83	none	-	-	(68) Puzzle Chest
+123	13599	combat_chest	action	-	69	8409.21	200.16	7160.36	-	-	none	-	-	(69) Stand Here & Kill The Enemies
+124	13600	combat_chest	item	-	69	8400.29	199.10	7171.35	104517	3.79	sure	-	-	(69) Combat Chest
+125	13902	puzzle_chest	action	other	70	8505.59	225.94	7080.66	-	-	none	-	-	(70) Jack Frost - Might Auto Solve Due To Kill Aura
+126	13903	puzzle_chest	item	-	70	8505.59	224.37	7094.81	-	-	none	-	-	(70) Puzzle Chest
+127	13601	combat_chest	item	-	71	8566.20	213.85	7004.26	104451	5.05	sure	-	-	(71) Combat Chest
+128	13904	seelie	action	-	72	8496.64	233.54	7000.95	-	-	none	-	-	(72) Break Ice
+129	13905	seelie	action	-	72	8436.00	259.72	6984.56	-	-	none	-	-	(72) Break Ice
+130	13906	seelie	item	-	72	8435.09	259.84	6987.40	-	-	none	-	-	(72) Seelie Court + Puzzle Chest
+131	13907	puzzle_chest	action	-	73	8401.06	309.14	6899.44	-	-	none	-	-	(73) Jack Frost
+132	13908	puzzle_chest	item	-	73	8741.65	194.73	7049.08	-	-	none	-	-	(73) Puzzle Chest
+133	13381	chest	item	-	74	8808.94	221.49	7015.39	104453	4.97	sure	-	-	(74) Chest
+134	13909	puzzle_chest	action	other	75	8750.85	203.30	7047.33	-	-	none	-	-	(75) Jack Frost - Fly Straight Through All 6 Rings
+135	13910	puzzle_chest	item	-	75	8748.95	203.28	7048.65	-	-	none	-	-	(75) Puzzle Chest
+136	13911	puzzle_chest	action	-	76,77	8891.50	198.48	7058.46	-	-	none	-	-	(76,77) Jack Frost
+137	13912	puzzle_chest	action	-	76,77	8885.84	197.36	7066.26	-	-	none	-	-	(76,77) Ready
+138	13913	puzzle_chest	item	-	76	8804.15	226.00	6870.39	-	-	none	-	-	(76) Puzzle Chest
+139	13914	puzzle_chest	item	-	77	8796.91	225.43	6867.53	-	-	none	-	-	(77) Puzzle Chest
+140	13915	puzzle_chest	action	-	78	8867.84	237.86	6893.10	-	-	none	-	-	(78) Talk To NPC
+141	13916	puzzle_chest	action	-	78	8868.97	237.97	6889.79	-	-	none	-	-	(78) Receive Temporary Blueprint
+142	13917	puzzle_chest	action	-	78	8865.22	238.08	6887.29	-	-	none	-	-	(78) Place Here
+143	13918	puzzle_chest	action	-	78	8872.86	237.97	6892.77	-	-	none	-	-	(78) Receive Temporary Blueprint
+144	13919	puzzle_chest	action	-	78	8869.29	237.61	6900.98	-	-	none	-	-	(78) Place Here
+145	13920	puzzle_chest	action	-	78	8871.10	237.90	6897.54	-	-	none	-	-	(78) Receive Temporary Blueprint
+146	13921	puzzle_chest	action	-	78	8874.45	238.13	6887.92	-	-	none	-	-	(78) Place Here
+147	13922	puzzle_chest	item	-	78	8866.05	237.95	6890.55	-	-	none	-	-	(78) Puzzle Chest
+148	13602	combat_chest	item	-	79	8644.54	232.24	6985.68	104452	2.98	sure	-	-	(79) Combat Chest
+149	13603	combat_chest	action	-	80	8680.57	269.01	6767.52	-	-	none	-	-	(80) Stand Here & Kill The Enemies
+150	13604	combat_chest	item	-	80	8690.26	270.33	6770.25	104521	1.87	sure	-	-	(80) Combat Chest
+151	13605	combat_chest	item	-	81	8759.04	256.56	6800.81	104454	2.01	sure	-	-	(81) Combat Chest
+152	13382	chest	item	-	82	8844.12	212.26	6775.98	-	-	none	-	-	(82) Chest
+153	13383	chest	item	-	83	8835.43	223.90	6746.06	-	-	none	-	-	(83) Chest
+154	13384	chest	item	-	84	8827.64	220.51	6583.26	-	-	none	-	-	(84) Chest
+155	13385	chest	item	-	85	9062.94	204.13	6671.57	104470	3.96	sure	-	-	(85) Chest
+156	13386	chest	item	-	86	9052.38	203.89	6672.82	-	13.27	none	-	-	(86) Chest
+157	13387	chest	item	-	87	9041.87	215.43	6774.55	-	18.69	none	-	-	(87) Chest
+158	13923	puzzle_chest	action	-	-	7916.03	164.59	8040.89	-	-	none	-	-	Open
+159	13924	puzzle_chest	action	-	-	7918.66	165.53	8043.21	-	-	none	-	-	Receive Weapon Blueprint
+160	13388	chest	item	other	88	8720.22	301.08	6519.41	104692	6.22	sure	-	-	(88) Dig Up - Chest
+161	13606	combat_chest	item	-	89	8769.85	236.07	6314.75	104471	7.79	sure	-	-	(89) Combat Chest
+162	13925	puzzle_chest	action	-	90	8648.89	301.03	6465.88	-	-	none	-	-	(90) Talk To NPC
+163	13926	puzzle_chest	action	-	90	8639.07	301.24	6465.91	-	-	none	-	-	(90) Break This
+164	13927	puzzle_chest	action	-	90	8645.05	301.13	6468.33	-	-	none	-	-	(90) Break This
+165	13928	puzzle_chest	item	-	90	8649.34	301.28	6462.20	-	-	none	-	-	(90) Puzzle Chest
+166	13389	chest	item	-	91	8603.51	263.61	6530.76	104591	0.72	sure	-	-	(91) Chest
+167	13929	puzzle_chest	action	-	92,93	8600.64	241.39	6487.36	-	-	none	-	-	(92,93) Talk To NPC
+168	13930	puzzle_chest	action	-	92,93	8603.15	241.53	6491.49	-	-	none	-	-	(92,93) Place Ice Block Here
+169	13931	puzzle_chest	item	-	92,93	8601.35	241.38	6487.61	-	16.58	none	-	-	(92,93) Puzzle Chest
+170	13932	puzzle_chest	action	-	94	8615.19	237.16	6423.54	-	-	none	-	-	(94) Jack Frost
+171	13933	puzzle_chest	item	-	94	8740.02	226.36	6656.83	-	-	none	-	-	(94) Puzzle Chest
+172	13934	puzzle_chest	action	-	95	8630.86	250.68	6565.69	-	-	none	-	-	(95) Talk To NPC
+173	13935	puzzle_chest	action	-	95	8623.13	252.77	6568.78	-	-	none	-	-	(95) Place Ice Block Here
+174	13936	puzzle_chest	item	-	95	8629.90	250.89	6570.16	-	-	none	-	-	(95) Puzzle Chest
+175	13937	puzzle_chest	action	-	96	8619.31	242.08	6527.26	-	-	none	-	-	(96) Pick Up Balloon
+176	13938	puzzle_chest	item	-	96	8614.30	236.71	6510.09	-	17.88	none	-	-	(96) Puzzle Chest
+177	13939	puzzle_chest	action	-	97	8367.59	320.01	6630.45	-	-	none	-	-	(97) Diona/Place Ice Block Beside To Activate The Monument
+178	13940	puzzle_chest	item	-	97	8375.32	320.01	6631.06	-	-	none	-	-	(97) Puzzle Chest
+179	13607	combat_chest	action	-	98	8426.55	318.11	6622.75	-	-	none	-	-	(98) Stand Here & Kill The Enemies
+180	13608	combat_chest	item	-	98	8423.40	318.11	6614.22	104473	4.33	sure	-	-	(98) Combat Chest
+181	13941	puzzle_chest	action	-	99	8284.23	381.77	6573.17	-	-	none	-	-	(99) Talk To NPC
+182	13942	puzzle_chest	action	-	99	8284.46	381.64	6570.76	-	-	none	-	-	(99) Pick Up Hot Tea
+183	13943	puzzle_chest	action	-	99	8253.38	397.84	6507.10	-	-	none	-	-	(99) Serve Hot Tea
+184	13944	puzzle_chest	item	-	99	8255.49	397.33	6507.91	-	-	none	-	-	(99) Puzzle Chest
+185	13945	puzzle_chest	action	-	100	8202.78	382.91	6412.29	-	-	none	-	-	(100) Serve Hot Tea
+186	13946	puzzle_chest	item	-	100	8202.52	382.55	6409.73	-	-	none	-	-	(100) Puzzle Chest
+187	13947	puzzle_chest	action	-	101	8350.75	385.28	6418.24	-	-	none	-	-	(101) Serve Hot Tea
+188	13948	puzzle_chest	item	-	101	8350.67	385.63	6417.02	-	-	none	-	-	(101) Puzzle Chest
+189	13941	puzzle_chest	action	-	102	8284.23	381.77	6573.17	-	-	none	-	-	(102) Talk To NPC
+190	13949	puzzle_chest	item	-	102	8289.33	380.39	6576.19	-	-	none	-	-	(102) Puzzle Chest
+191	13609	combat_chest	item	-	103	8391.79	259.92	6235.57	-	3.93	ambiguous	-	-	(103) Combat Chest
+192	13390	chest	item	-	104	8241.90	366.29	6641.21	104476	3.68	sure	-	-	(104) Chest
+193	13610	combat_chest	item	-	105	8174.62	359.67	6661.68	-	34.06	none	-	-	(105) Combat Chest
+194	13391	chest	item	-	106	8140.12	366.75	6673.46	104474	2.58	sure	-	-	(106) Chest
+195	13392	chest	action	-	107	8138.06	359.57	6686.30	-	-	none	-	-	(107) Break Ice
+196	13393	chest	item	-	107	8135.56	359.74	6690.26	-	19.59	none	-	-	(107) Chest
+197	13611	combat_chest	item	-	108	8193.65	362.25	6748.71	104540	6.73	sure	-	-	(108) Combat Chest
+198	13394	chest	item	-	109	8233.92	362.27	6684.07	104574	3.68	sure	-	-	(109) Chest
+199	13395	chest	item	-	110	8230.53	506.83	6815.70	104472	2.96	sure	-	-	(110) Chest
+200	13612	combat_chest	item	-	111	8302.00	436.87	6764.28	104539	5.42	sure	-	-	(111) Combat Chest
+201	13613	combat_chest	item	-	112	8166.25	453.88	6597.46	104475	1.58	sure	-	-	(112) Combat Chest
+202	13950	seelie	item	-	113	7924.24	200.28	6635.02	104624	0.92	sure	-	-	(113) Seelie Location
+203	13951	seelie	action	-	113	7976.68	200.10	6580.03	-	-	none	-	-	(113) Pick Up Temporary Blueprint
+204	13952	seelie	action	-	113	7971.19	200.11	6587.22	-	-	none	-	-	(113) Place Here
+205	13953	seelie	item	-	113	7978.47	200.08	6577.85	-	-	none	-	-	(113) Seelie Court + Puzzle Chest
+206	13396	chest	item	-	114	8302.47	492.29	6315.83	-	-	none	-	-	(114) Chest
+207	13397	chest	item	-	115	8400.80	487.50	6293.59	104477	3.40	sure	-	-	(115) Chest
+208	13398	chest	item	-	116	8361.90	442.82	6233.24	104494	2.64	sure	-	-	(116) Chest
+209	13399	chest	item	-	117	8374.88	444.33	6214.79	-	2.14	ambiguous	-	-	(117) Chest
+210	13400	chest	item	-	118	8390.52	447.90	6217.06	-	12.88	none	-	-	(118) Chest
+211	13401	chest	item	-	119	8387.89	437.30	6207.66	-	3.11	ambiguous	-	-	(119) Chest
+212	13954	puzzle_chest	action	other	120	8319.81	487.37	6246.30	-	-	none	-	-	(120) Break Ice - Pick Up x4
+213	13955	puzzle_chest	action	other	120	8317.59	487.37	6223.45	-	-	none	-	-	(120) Spam F - Open Door
+214	13956	puzzle_chest	action	-	-	8310.70	487.42	6215.61	-	-	none	-	-	Pick Up
+215	13957	puzzle_chest	item	-	120	8321.66	487.35	6244.51	-	-	none	-	-	(120) Puzzle Chest
+216	13958	puzzle_chest	action	-	121	8288.10	490.37	6194.51	-	-	none	-	-	(121) Press F If The Hats Overlap
+217	13959	puzzle_chest	item	-	121	8292.39	490.37	6195.13	-	15.87	none	-	-	(121) Puzzle Chest
+218	13960	puzzle_chest	action	-	122	8270.47	490.35	6203.37	-	-	none	-	-	(122) Jack Frost
+219	13961	puzzle_chest	action	-	122	8234.07	490.42	6201.62	-	-	none	-	-	(122) Place Grappling Gun Here
+220	13962	puzzle_chest	action	-	122	8276.64	490.37	6179.16	-	-	none	-	-	(122) Break Ice
+221	13963	puzzle_chest	action	-	122	8252.78	490.37	6170.27	-	-	none	-	-	(122) Break This
+222	13964	puzzle_chest	item	-	122	8269.62	490.37	6205.26	-	30.33	none	-	-	(122) Puzzle Chest
+223	13965	puzzle_chest	action	-	123	8215.56	490.39	6174.31	-	-	none	-	-	(123) Jack Frost
+224	13966	puzzle_chest	item	-	123	8217.68	490.40	6171.52	-	-	none	-	-	(123) Puzzle Chest
+225	13967	puzzle_chest	action	-	124,125,126	8239.50	490.37	6201.15	-	-	none	-	-	(124,125,126) Turn Off Auto Dialogs
+226	13968	puzzle_chest	action	-	124,125,126	8239.92	490.37	6205.48	-	-	none	-	-	(124,125,126) First Time Answer: 3
+227	13969	puzzle_chest	action	-	124,125,126	8241.16	490.37	6205.10	-	-	none	-	-	(124,125,126) Second Time Answer: 5
+228	13970	puzzle_chest	action	other	124,125,126	8241.11	490.37	6206.31	-	-	none	-	-	(124,125,126) Third Time Answer: Random - Red Beetroot
+229	13971	puzzle_chest	item	-	124,125,126	8242.83	490.37	6207.51	-	-	none	-	-	(124,125,126) Puzzle Chest
+230	13972	puzzle_chest	action	-	-	8267.13	496.35	6224.61	-	-	none	-	-	Jack Frost
+231	13973	puzzle_chest	action	-	-	8267.92	496.35	6226.91	-	-	none	-	-	Sit Down
+232	13974	puzzle_chest	action	-	-	8265.52	496.33	6224.54	-	-	none	-	-	Pick Up
+233	13975	puzzle_chest	action	-	127	8226.24	511.33	6162.40	-	-	none	-	-	(127) Rotate Statue Facing Here
+234	13976	puzzle_chest	action	-	127	8217.97	511.33	6173.29	-	-	none	-	-	(127) Rotate Statue Facing Here
+235	13977	puzzle_chest	item	-	127	8218.12	511.33	6164.50	-	39.01	none	-	-	(127) Puzzle Chest
+236	13978	puzzle_chest	action	-	-	8237.26	511.33	6213.97	-	-	none	-	-	Talk To NPC
+237	13979	puzzle_chest	action	-	-	8265.39	511.33	6234.92	-	-	none	-	-	Pick Up
+238	13980	puzzle_chest	action	-	-	8224.12	511.32	6212.50	-	-	none	-	-	Talk To NPC
+239	13981	puzzle_chest	action	-	128	8221.20	511.33	6223.62	-	-	none	-	-	(128) Jack Frost
+240	13982	puzzle_chest	item	-	128	8220.96	511.33	6226.04	-	-	none	-	-	(128) Puzzle Chest
+241	13983	puzzle_chest	action	-	129	8213.43	511.33	6234.25	-	-	none	-	-	(129) Pick Up Temporary Blueprint
+242	13984	puzzle_chest	action	-	129	8205.23	511.35	6213.91	-	-	none	-	-	(129) Place Here
+243	13985	puzzle_chest	action	-	129	8209.55	511.36	6215.17	-	-	none	-	-	(129) Talk To NPC
+244	13986	puzzle_chest	item	-	129	8209.61	511.36	6216.36	-	32.00	none	-	-	(129) Puzzle Chest
+245	13987	puzzle_chest	action	-	130	8212.08	511.33	6225.44	-	-	none	-	-	(130) Talk To NPC
+246	13988	puzzle_chest	action	-	130	8188.08	511.33	6206.77	-	-	none	-	-	(130) Place 2 Ice Blocks On The Table
+247	13989	puzzle_chest	item	-	130	8204.60	511.33	6226.90	-	25.39	none	-	-	(130) Puzzle Chest
+248	13990	puzzle_chest	action	-	131	8214.30	511.33	6220.98	-	-	none	-	-	(131) I Forgot, You Should Turn Off Auto-Dialogs
+249	13991	puzzle_chest	action	-	131	8203.29	511.33	6226.39	-	-	none	-	-	(131) This NPC Moves Inside Room
+250	13992	puzzle_chest	action	-	131	8209.00	511.33	6227.64	-	-	none	-	-	(131) This NPC Moves To Lobby
+251	13993	puzzle_chest	action	-	131	8215.43	511.34	6224.26	-	-	none	-	-	(131) This NPC Moves To Lobby
+252	13994	puzzle_chest	action	-	131	8218.25	511.33	6228.05	-	-	none	-	-	(131) This NPC Moves Inside Room
+253	13987	puzzle_chest	action	-	131	8212.08	511.33	6225.44	-	-	none	-	-	(131) Talk To NPC
+254	13995	puzzle_chest	item	-	131	8212.38	511.36	6227.56	-	33.17	none	-	-	(131) Puzzle Chest
+255	13996	puzzle_chest	action	-	132	8195.37	512.16	6175.48	-	-	none	-	-	(132) Rotate 2 Times
+256	13997	puzzle_chest	action	-	132	8192.29	514.89	6173.65	-	-	none	-	-	(132) Rotate 2 Times
+257	13998	puzzle_chest	action	-	132	8180.74	515.41	6183.69	-	-	none	-	-	(132) Rotate 1 Time
+258	13999	puzzle_chest	action	-	132	8184.59	511.33	6189.42	-	-	none	-	-	(132) Place Ice Block Here
+259	14000	puzzle_chest	item	-	132	8185.49	511.34	6187.89	-	9.31	ambiguous	-	-	(132) Puzzle Chest
+260	14001	puzzle_chest	item	-	133	8176.01	511.33	6196.96	-	2.72	ambiguous	-	-	(133) Puzzle Chest
+261	14002	puzzle_chest	item	-	134	8172.26	512.15	6198.20	-	2.38	ambiguous	-	-	(134) Puzzle Chest
+262	14003	puzzle_chest	action	-	-	8173.39	511.33	6200.57	-	-	none	-	-	Pick Up
+263	14004	puzzle_chest	action	-	135	8261.49	527.03	6137.79	-	-	none	-	-	(135) Place Grappling Gun Here
+264	14005	puzzle_chest	action	-	135	8269.69	527.03	6143.72	-	-	none	-	-	(135) Place Launching Platform Here
+265	14006	puzzle_chest	action	-	135	8272.66	527.03	6153.56	-	-	none	-	-	(135) Place Pyro Here
+266	14007	puzzle_chest	action	-	135	8267.19	527.02	6146.53	-	-	none	-	-	(135) If Nothing Appears, Break Everything And Set It Up Again
+267	14008	puzzle_chest	item	-	135	8262.91	527.02	6146.28	-	14.04	ambiguous	-	-	(135) Puzzle Chest
+268	14009	puzzle_chest	item	-	136	8263.06	527.02	6161.90	-	5.81	ambiguous	-	-	(136) Puzzle Chest
+269	14010	puzzle_chest	action	-	-	8275.27	530.01	6178.28	-	-	none	-	-	Break Ice
+270	13402	chest	item	-	137	8310.68	544.64	6098.47	-	2.85	ambiguous	-	-	(137) Chest
+271	14011	puzzle_chest	action	-	138	8341.81	496.32	6196.96	-	-	none	-	-	(138) Break Ice
+272	14012	puzzle_chest	action	-	138	8352.99	505.49	6171.01	-	-	none	-	-	(138) Break Ice
+273	14013	puzzle_chest	action	-	138	8326.82	511.55	6137.34	-	-	none	-	-	(138) Break Ice
+274	14014	puzzle_chest	item	-	138	8325.56	511.35	6137.68	-	18.24	none	-	-	(138) Puzzle Chest
+275	13403	chest	item	-	139	8290.64	502.33	6177.06	-	4.16	ambiguous	-	-	(139) Chest
+276	13404	chest	item	-	140	8280.94	502.35	6127.22	-	4.77	ambiguous	-	-	(140) Chest
+277	14015	puzzle_chest	action	-	-	8286.64	502.95	6128.23	-	-	none	-	-	Pick Up
+278	13405	chest	item	-	141	8289.33	490.53	6157.32	-	4.84	ambiguous	-	-	(141) Chest
+279	14016	puzzle_chest	action	other	142	8315.99	514.75	6231.07	-	-	none	-	-	(142) 1 - Activate The Monuments (Use Cryo/Diona) In Order
+280	14017	puzzle_chest	action	-	142	8315.01	514.73	6228.42	-	-	none	-	-	(142) 2
+281	14018	puzzle_chest	action	-	142	8317.09	514.73	6229.59	-	-	none	-	-	(142) 3
+282	14019	puzzle_chest	action	-	142	8314.07	514.75	6229.87	-	-	none	-	-	(142) 4
+283	14020	puzzle_chest	item	-	142	8293.99	518.17	6207.34	-	6.02	ambiguous	-	-	(142) Puzzle Chest
+284	14021	puzzle_chest	item	-	143	8327.26	523.42	6171.64	-	2.76	ambiguous	-	-	(143) Puzzle Chest
+285	14022	puzzle_chest	action	other	144	8332.38	523.40	6165.83	-	-	none	-	-	(144) Break The Glass Cage - Turn Off Auto Seelie
+286	14023	oculus	action	-	144	8332.11	523.41	6168.56	-	4.86	ambiguous	-	-	(144) Place Launching Platform Here
+287	14024	seelie	item	-	144	8366.14	537.76	6166.16	-	-	none	-	-	(144) Seelie Court
+288	14025	puzzle_chest	item	-	144	8376.09	537.76	6172.46	-	34.05	none	-	-	(144) Puzzle Chest
+289	13406	chest	item	-	145	8304.23	578.93	6131.41	-	4.50	ambiguous	-	-	(145) Chest
+290	13614	combat_chest	item	-	146	8260.32	577.99	6173.17	-	4.02	ambiguous	-	-	(146) Combat Chest
+291	14026	waypoint	item	-	-	8254.56	505.35	6115.16	100703	2.77	sure	3	2140	Unlock Teleport Waypoint
+292	13407	chest	item	-	147	8175.88	582.33	6226.17	-	3.31	ambiguous	-	-	(147) Chest
+293	14027	puzzle_chest	action	-	-	8173.72	582.17	6224.21	-	-	none	-	-	Break Ice
+294	14028	puzzle_chest	action	-	-	8165.23	569.84	6221.15	-	-	none	-	-	Knock
+295	14029	puzzle_chest	action	-	-	8179.12	570.01	6228.15	-	-	none	-	-	Knock
+296	14030	puzzle_chest	action	-	-	8172.98	569.75	6223.38	-	-	none	-	-	Activate The Monument
+297	14031	puzzle_chest	action	-	-	8165.89	582.81	6223.69	-	-	none	-	-	Forgot This: Ring The Bell Here To Get Achievement
+298	14032	puzzle_chest	action	-	-	8170.80	570.48	6236.79	-	-	none	-	-	Guide Seelie
+299	14033	puzzle_chest	action	-	-	8187.61	569.86	6223.23	-	-	none	-	-	Guide Seelie
+300	14034	puzzle_chest	action	-	-	8170.73	558.69	6216.35	-	-	none	-	-	Knock
+301	14035	puzzle_chest	action	-	-	8168.48	558.20	6221.53	-	-	none	-	-	Activate The Monument
+302	14036	puzzle_chest	action	-	-	8164.18	558.43	6228.29	-	-	none	-	-	Knock
+303	14037	puzzle_chest	action	-	-	8179.42	558.58	6228.59	-	-	none	-	-	Knock
+304	14038	puzzle_chest	action	-	-	8173.36	558.26	6228.77	-	-	none	-	-	Activate The Monument
+305	14039	puzzle_chest	action	-	-	8172.85	548.16	6224.65	-	-	none	-	-	Guide Seelie
+306	14040	puzzle_chest	action	-	-	8165.81	548.07	6227.03	-	-	none	-	-	Lead Seelie Forward
+307	14041	puzzle_chest	item	-	148	8163.57	548.07	6225.78	-	3.16	ambiguous	-	-	(148) Puzzle Chest
+308	14042	puzzle_chest	action	other	-	8163.05	533.24	6229.29	-	-	none	-	-	Knock - Teleport Immediately
+309	14043	puzzle_chest	action	-	-	8179.80	533.24	6228.23	-	-	none	-	-	Hit It Right Away When The Seelie Is Halfway There
+310	14044	puzzle_chest	action	-	-	8172.39	532.87	6224.89	-	-	none	-	-	Activate The Monument
+311	14045	puzzle_chest	action	-	-	8171.12	532.94	6222.02	-	-	none	-	-	Guide Seelie To Court
+312	14046	puzzle_chest	action	-	-	8182.93	532.98	6217.82	-	-	none	-	-	Pick Up
+313	14047	puzzle_chest	item	-	149	8181.53	534.05	6217.29	-	9.41	ambiguous	-	-	(149) Puzzle Chest
+314	14048	puzzle_chest	item	-	150,151	8161.09	532.97	6218.62	-	10.07	ambiguous	-	-	(150,151) Puzzle Chest
+315	13615	combat_chest	action	-	152	8172.81	533.21	6251.49	-	-	none	-	-	(152) Stand Here & Kill The Enemies
+316	13616	combat_chest	item	-	152	8165.53	536.36	6266.68	-	39.55	none	-	-	(152) Combat Chest
+317	13408	chest	item	-	153	8237.28	1229.49	6135.11	-	5.69	ambiguous	-	-	(153) Chest
+318	14049	puzzle_chest	action	-	-	8235.39	499.24	6176.05	-	-	none	-	-	Open Door
+319	14050	puzzle_chest	item	-	154	8212.64	500.70	6161.07	-	-	none	-	-	(154) Puzzle Chest
+320	14051	puzzle_chest	item	-	155,156	8214.60	499.24	6170.16	-	-	none	-	-	(155,156) Puzzle Chest
+321	14052	puzzle_chest	item	-	157	8221.22	499.27	6159.22	-	32.98	none	-	-	(157) Puzzle Chest
+322	13617	combat_chest	action	other	158	8666.61	243.71	6032.97	-	-	none	-	-	(158) Talk To NPC - Fight 3 Times
+323	13618	combat_chest	item	-	158	8665.65	243.56	6033.74	-	-	none	-	-	(158) Combat Chest
+324	14053	puzzle_chest	item	-	159	9085.79	270.10	6102.36	-	21.64	none	-	-	(159) Puzzle Chest
+325	13409	chest	item	-	160	9095.05	272.12	6085.51	104594	2.48	sure	-	-	(160) Chest
+326	13410	chest	item	-	161	9077.76	279.86	6062.03	104479	1.16	sure	-	-	(161) Chest
+327	13411	chest	item	-	162	9047.34	254.45	6069.08	104593	4.32	sure	-	-	(162) Chest
+328	14054	puzzle_chest	action	-	163	9094.27	269.61	6128.81	-	-	none	-	-	(163) Jack Frost
+329	14055	puzzle_chest	action	-	163	9089.09	268.69	6128.63	-	-	none	-	-	(163) Choose This One
+330	14056	puzzle_chest	item	-	163	9091.15	269.00	6128.08	-	-	none	-	-	(163) Puzzle Chest
+331	14057	puzzle_chest	action	-	-	9074.02	266.48	6159.04	-	-	none	-	-	Jack Frost
+332	14058	puzzle_chest	action	-	-	9072.06	266.48	6160.44	-	-	none	-	-	Break Ice
+333	14059	puzzle_chest	item	-	164,165	9063.72	242.64	6166.75	-	-	none	-	-	(164,165) Puzzle Chest
+334	14060	puzzle_chest	item	-	166	9070.57	245.28	6172.08	-	-	none	-	-	(166) Puzzle Chest
+335	14061	puzzle_chest	action	-	-	9071.43	241.67	6169.12	-	-	none	-	-	Pick Up
+336	14062	puzzle_chest	action	-	-	9070.47	266.55	6158.48	-	-	none	-	-	Return The Hat To Jack Frost
+337	13412	chest	item	-	167	9009.04	273.68	6155.64	104478	4.16	sure	-	-	(167) Chest
+338	13619	combat_chest	action	-	168	8868.12	240.59	6224.27	-	-	none	-	-	(168) Stand Here & Kill The Enemies
+339	13620	combat_chest	item	-	168	8885.98	241.52	6236.76	104542	2.74	sure	-	-	(168) Combat Chest
+340	13621	combat_chest	item	-	169	8948.25	82.94	7184.20	104530	4.35	sure	-	-	(169) Combat Chest
+341	14063	puzzle_chest	action	-	170	9032.76	71.35	7113.15	-	-	none	-	-	(170) Jack Frost
+342	14064	puzzle_chest	item	-	170	9062.96	79.37	6986.46	-	-	none	-	-	(170) Puzzle Chest
+343	13413	chest	item	-	171	9085.66	72.54	6959.38	104523	6.02	sure	-	-	(171) Chest
+344	14065	puzzle_chest	action	-	172	8923.88	182.38	7344.65	-	-	none	-	-	(172) Place Ice Block
+345	14066	puzzle_chest	action	-	172	8928.43	183.06	7336.74	-	-	none	-	-	(172) Place Ice Block
+346	14067	puzzle_chest	action	-	172	8926.13	182.07	7337.98	-	-	none	-	-	(172) Light The Torches
+347	14068	puzzle_chest	action	-	172	8923.88	182.11	7341.99	-	-	none	-	-	(172) Pick Up Temporary Blueprint
+348	14069	puzzle_chest	action	-	172	8927.92	182.08	7340.52	-	-	none	-	-	(172) Place Here
+349	14070	puzzle_chest	action	-	172	8925.98	182.09	7335.97	-	-	none	-	-	(172) Light The Torches
+350	14071	puzzle_chest	action	-	172	8924.09	187.11	7344.09	-	-	none	-	-	(172) Pick Up Temporary Blueprint
+351	14072	puzzle_chest	action	other	172	8925.80	182.07	7342.89	-	-	none	-	-	(172) Place On The Table - Break It Immediately
+352	14073	puzzle_chest	item	-	172	8925.99	182.04	7341.52	-	-	none	-	-	(172) Puzzle Chest
+353	14074	puzzle_chest	action	-	173	8924.76	182.10	7337.16	-	-	none	-	-	(173) Light The Torches
+354	14075	seelie	item	-	173	8920.85	231.18	7324.58	-	-	none	-	-	(173) Seelie Court
+355	14076	puzzle_chest	item	-	173	8927.10	182.12	7342.57	-	-	none	-	-	(173) Puzzle Chest
+356	14077	puzzle_chest	action	-	174	8943.36	170.05	7430.54	-	-	none	-	-	(174) Jack Frost
+357	14078	puzzle_chest	item	-	174	9189.24	71.96	7247.78	-	-	none	-	-	(174) Puzzle Chest
+358	13622	combat_chest	action	-	175	9140.12	79.88	7255.29	-	-	none	-	-	(175) Investigate
+359	13623	combat_chest	item	-	175	9139.95	80.60	7247.81	104532	2.73	sure	-	-	(175) Combat Chest
+360	13624	combat_chest	item	-	176	9058.21	79.35	7209.40	104531	10.73	sure	-	-	(176) Combat Chest
+361	14079	puzzle_chest	action	other	177,178,179	9100.26	87.16	7140.18	-	-	none	-	-	(177,178,179) Turn Off Kill Aura - Place Ice Block Between The 2 Gaps
+362	14080	puzzle_chest	action	-	177,178,179	9099.85	87.77	7130.04	-	-	none	-	-	(177,178,179) If It Still Does Not Work Speak To The NPC
+363	14081	puzzle_chest	action	-	177,178,179	9100.49	87.77	7128.38	-	-	none	-	-	(177,178,179) If It Still Does Not Work, Try Entering The House
+364	14082	puzzle_chest	item	-	177	9106.83	86.44	7143.90	-	-	none	-	-	(177) Puzzle Chest
+365	14083	puzzle_chest	item	-	178	9112.52	86.44	7145.13	-	-	none	-	-	(178) Puzzle Chest
+366	14084	puzzle_chest	item	-	179	9115.39	86.44	7145.20	-	-	none	-	-	(179) Puzzle Chest
+367	14085	puzzle_chest	action	-	180	9121.47	88.51	7149.03	-	-	none	-	-	(180) Talk To NPC
+368	14086	puzzle_chest	action	-	180	9072.04	95.79	7070.25	-	-	none	-	-	(180) Place Grappling Gun Here To Catch Jack Frost
+369	14087	puzzle_chest	action	-	180	9120.92	88.51	7147.54	-	-	none	-	-	(180) Return The Clothes
+370	14088	puzzle_chest	item	-	180	9125.40	88.54	7141.35	-	-	none	-	-	(180) Puzzle Chest
+371	13414	chest	item	-	181	9234.62	73.57	7189.37	104464	3.93	sure	-	-	(181) Chest
+372	13625	combat_chest	action	-	182	8861.05	169.76	7547.19	-	-	none	-	-	(182) Stand Here & Kill The Enemies
+373	13626	combat_chest	action	-	182	8853.31	169.71	7542.05	-	-	none	-	-	(182) Stand Here & Kill The Enemies
+374	13627	combat_chest	item	-	182	8870.40	169.40	7542.77	104528	12.37	sure	-	-	(182) Combat Chest
+375	14089	seelie	action	-	183	8871.50	188.59	7629.70	-	-	none	-	-	(183) Break Ice
+376	14090	seelie	item	-	183	8953.33	194.76	7542.35	-	-	none	-	-	(183) Seelie Court + Puzzle Chest
+377	13628	combat_chest	action	-	184	8926.39	177.45	7640.39	-	-	none	-	-	(184) Stand Here & Kill The Enemies
+378	13629	combat_chest	action	-	184	8936.99	177.41	7632.68	-	-	none	-	-	(184) Stand Here & Kill The Enemies
+379	13630	combat_chest	item	-	184	8922.04	177.25	7633.40	104529	5.71	sure	-	-	(184) Combat Chest
+380	14091	puzzle_chest	action	-	185	9020.47	187.84	7596.23	-	-	none	-	-	(185) Jack Frost
+381	14092	puzzle_chest	action	-	185	9011.42	188.28	7588.90	-	-	none	-	-	(185) Place Ice Block Here #1
+382	14093	puzzle_chest	action	-	185	9017.14	188.24	7596.18	-	-	none	-	-	(185) Place Ice Block Here #2
+383	14094	puzzle_chest	action	-	185	9014.36	188.26	7592.56	-	-	none	-	-	(185) Place Ice Block Here #3
+384	14095	puzzle_chest	item	-	185	9021.00	187.80	7594.04	-	-	none	-	-	(185) Puzzle Chest
+385	14096	puzzle_chest	action	-	-	9012.61	184.71	7567.93	-	-	none	-	-	Lead Seelie Forward
+386	14097	seelie	item	-	-	8978.59	194.05	7546.21	-	-	none	-	-	Seelie Court
+387	14098	puzzle_chest	action	-	186	9032.96	209.57	7494.83	-	-	none	-	-	(186) Pick Up Temporary Blueprint
+388	14099	puzzle_chest	action	-	186	9043.07	211.01	7496.65	-	-	none	-	-	(186) Place Here
+389	14100	puzzle_chest	action	-	186	9037.13	209.03	7501.84	-	-	none	-	-	(186) Pick Up Temporary Blueprint
+390	14101	puzzle_chest	action	-	186	9057.70	209.92	7509.42	-	-	none	-	-	(186) Place Here
+391	14102	puzzle_chest	action	other	186	9038.00	209.49	7499.55	-	-	none	-	-	(186) Puzzle Chest - Remember To Watch Seelie Guys
+392	13631	combat_chest	action	-	187	8991.10	208.32	7492.15	-	-	none	-	-	(187) Stand Here & Kill The Enemies
+393	13632	combat_chest	action	-	187	8986.32	210.56	7480.29	-	-	none	-	-	(187) Stand Here & Kill The Enemies
+394	13633	combat_chest	item	-	187	8986.37	209.46	7484.98	-	-	none	-	-	(187) Combat Chest
+395	14103	seelie	item	-	-	8968.30	195.09	7535.88	-	-	none	-	-	Seelie Court
+396	14104	puzzle_chest	item	-	188	8964.26	194.31	7539.26	-	-	none	-	-	(188) Puzzle Chest
+397	13415	chest	item	-	189	9222.70	211.10	7584.28	-	16.43	none	-	-	(189) Chest
+398	13416	chest	item	-	190	9091.67	229.05	7441.29	104533	2.54	sure	-	-	(190) Chest
+399	13417	chest	item	-	191	9098.00	211.25	7513.08	-	-	none	-	-	(191) Chest
+400	13634	combat_chest	action	-	192	9143.48	217.06	7497.42	-	-	none	-	-	(192) Stand Here & Kill The Enemies
+401	13635	combat_chest	item	-	192	9137.67	216.86	7495.90	104465	3.33	sure	-	-	(192) Combat Chest
+402	13418	chest	item	-	193	9203.01	212.83	7587.75	104467	3.57	sure	-	-	(193) Chest
+403	13636	combat_chest	item	-	194	9152.34	196.81	7575.66	104466	2.60	sure	-	-	(194) Combat Chest
+404	14105	puzzle_chest	action	-	195	9164.34	211.33	7538.23	-	-	none	-	-	(195) Jack Frost
+405	14106	puzzle_chest	item	-	195	9162.37	209.71	7533.01	-	-	none	-	-	(195) Puzzle Chest
+406	13419	chest	item	-	196	9264.90	205.58	7544.97	104534	0.50	sure	-	-	(196) Chest
+407	12975	chest	item	-	197Q	9263.81	216.26	7494.89	-	-	none	-	-	(197Q) Chest
+408	13637	combat_chest	action	-	198	9196.17	174.37	7376.90	-	-	none	-	-	(198) Stand Here & Kill The Enemies
+409	13638	combat_chest	item	-	198	9192.57	178.09	7367.32	104819	11.12	sure	-	-	(198) Combat Chest
+410	13420	chest	item	-	199	9322.46	227.52	7541.02	104535	4.13	sure	-	-	(199) Chest
+411	13421	chest	item	-	200	9348.30	213.51	7497.63	104536	5.06	sure	-	-	(200) Chest
+412	13639	combat_chest	action	-	201	9336.47	232.07	7431.36	-	-	none	-	-	(201) Stand Here & Kill The Enemies
+413	13640	combat_chest	item	-	201	9325.55	232.06	7431.11	-	16.12	none	-	-	(201) Combat Chest
+414	14107	seelie	item	-	202	9381.93	243.22	7437.48	104625	2.00	sure	-	-	(202) Seelie Location
+415	14108	seelie	item	-	202	9393.46	261.19	7503.92	-	-	none	-	-	(202) Seelie Court + Puzzle Chest
+416	14109	puzzle_chest	action	other	203	9474.74	251.67	7522.22	-	-	none	-	-	(203) Teleport Here - Turn Off Auto Dialogs
+417	14110	puzzle_chest	action	-	203	9474.93	251.88	7528.85	-	-	none	-	-	(203) Teleport Here
+418	14111	puzzle_chest	action	-	203	9476.58	251.67	7521.87	-	-	none	-	-	(203) First Time Answer Is 16
+419	14110	puzzle_chest	action	-	203	9474.93	251.88	7528.85	-	-	none	-	-	(203) Teleport Here
+420	14112	puzzle_chest	action	-	203	9474.63	251.66	7520.44	-	-	none	-	-	(203) Second Time Answer Is 5
+421	14113	puzzle_chest	item	-	203	9481.11	251.66	7514.19	-	-	none	-	-	(203) Trapped Chest
+422	14114	puzzle_chest	action	-	203	9478.94	251.66	7513.56	-	-	none	-	-	(203) Wait A Mins And You'll Get A Real Chest
+423	14115	puzzle_chest	action	-	204	9402.90	274.77	7577.79	-	-	none	-	-	(204) Jack Frost
+424	14116	puzzle_chest	item	-	204	9303.42	345.87	7660.28	-	-	none	-	-	(204) Puzzle Chest
+425	14117	puzzle_chest	action	-	205	9376.82	237.13	7755.55	-	-	none	-	-	(205) Enter
+426	14118	puzzle_chest	item	-	205	9291.29	195.32	7891.42	-	-	none	-	-	(205) Puzzle Chest
+427	13422	chest	item	-	206	9697.33	214.44	7531.39	104588	1.19	sure	-	-	(206) Chest
+428	13423	chest	item	-	207	9651.01	231.72	7605.26	104589	4.72	sure	-	-	(207) Chest
+429	13424	chest	item	-	208	9663.58	225.97	7639.28	104537	2.97	sure	-	-	(208) Chest
+430	14119	puzzle_chest	action	-	209,210	9721.37	201.89	7610.51	-	-	none	-	-	(209,210) Stand Here & Talk To NPC
+431	14120	puzzle_chest	action	-	209,210	9728.12	203.20	7603.11	-	-	none	-	-	(209,210) U Can Place Ice Block Anywhere, Start Challenge Then Stand On
+432	14121	puzzle_chest	action	-	209,210	9725.88	203.20	7600.23	-	-	none	-	-	(209,210) Start Challenge, Stand On The Ice Block
+433	14122	puzzle_chest	item	-	209,210	9722.25	201.89	7608.87	-	34.34	none	-	-	(209,210) Puzzle Chest
+434	13425	chest	item	-	211	9738.44	201.17	7638.02	104590	2.04	sure	-	-	(211) Chest
+435	13426	chest	item	-	212	9851.30	200.32	7624.12	-	-	none	-	-	(212) Chest
+436	13641	combat_chest	action	-	213	9869.44	199.99	7675.17	-	-	none	-	-	(213) Stand Here & Kill The Enemies
+437	13642	combat_chest	item	-	213	9866.15	200.10	7672.86	-	-	none	-	-	(213) Combat Chest
+438	13427	chest	item	-	214	9844.68	199.96	7685.11	-	-	none	-	-	(214) Chest
+439	13428	chest	item	-	215	7569.72	199.90	6564.23	-	-	none	-	-	(215) Chest
+440	13429	chest	item	-	216	8530.33	211.61	7827.25	104585	2.91	sure	-	-	(216) Chest
+441	13430	chest	item	-	217	8506.63	231.08	7808.17	104586	4.12	sure	-	-	(217) Chest
+442	14123	puzzle_chest	action	-	218	8560.51	223.82	7854.37	-	-	none	-	-	(218) Place Ice Block On Top Of This Box
+443	14124	puzzle_chest	item	-	218	8555.03	223.82	7854.03	-	33.58	none	-	-	(218) Puzzle Chest
+444	14125	puzzle_chest	action	-	219	8589.47	223.56	7859.98	-	-	none	-	-	(219) Enter
+445	14126	puzzle_chest	item	-	219	8667.35	201.55	7916.44	-	-	none	-	-	(219) Puzzle Chest
+446	13643	combat_chest	action	-	220	8743.03	199.99	7955.44	-	-	none	-	-	(220) Stand Here & Kill The Enemies
+447	13644	combat_chest	action	-	220	8759.04	200.00	7958.58	-	-	none	-	-	(220) Stand Here & Kill The Enemies
+448	13645	combat_chest	item	-	220	8751.39	200.12	7934.79	104525	3.48	sure	-	-	(220) Combat Chest
+449	14127	puzzle_chest	action	-	221	8740.90	172.26	7872.49	-	-	none	-	-	(221) Jack Frost
+450	14128	puzzle_chest	item	-	221	8764.11	172.56	7754.69	-	-	none	-	-	(221) Puzzle Chest
+451	14129	puzzle_chest	action	-	222,223	8657.47	72.58	7748.39	-	-	none	-	-	(222,223) Break This
+452	14130	puzzle_chest	action	-	222,223	8682.87	70.98	7756.26	-	-	none	-	-	(222,223) Place Pyro Here
+453	14131	puzzle_chest	action	-	222,223	8677.32	71.98	7758.23	-	-	none	-	-	(222,223) Talk To NPC
+454	14132	puzzle_chest	action	-	222,223	8684.52	70.93	7754.86	-	-	none	-	-	(222,223) Sit Down
+455	14131	puzzle_chest	action	-	222,223	8677.32	71.98	7758.23	-	-	none	-	-	(222,223) Talk To NPC
+456	14132	puzzle_chest	action	-	222,223	8684.52	70.93	7754.86	-	-	none	-	-	(222,223) Sit Down
+457	14133	puzzle_chest	item	-	222,223	8673.89	71.91	7756.82	-	-	none	-	-	(222,223) Puzzle Chest
+458	13431	chest	item	-	224	8678.92	159.40	8271.29	-	5.94	ambiguous	-	-	(224) Chest
+459	13432	chest	item	-	225	8695.88	183.59	8175.06	-	-	none	-	-	(225) Chest
+460	13433	chest	item	-	226	8771.07	199.14	8238.02	-	4.36	ambiguous	-	-	(226) Chest
+461	13646	combat_chest	item	-	227	8899.43	204.96	7917.24	104456	3.22	sure	-	-	(227) Combat Chest
+462	14134	puzzle_chest	action	-	228	8795.39	217.97	7922.58	-	-	none	-	-	(228) Break This
+463	14135	puzzle_chest	item	-	228	8790.47	218.46	7919.41	-	39.07	none	-	-	(228) Puzzle Chest
+464	13647	combat_chest	item	-	229	8821.04	175.01	7780.32	104459	7.91	sure	-	-	(229) Combat Chest
+465	14136	puzzle_chest	action	other	230	8758.62	166.13	7722.79	-	-	none	-	-	(230) Place Pyro Here - Take Heat Source
+466	14137	puzzle_chest	action	-	230	8762.24	166.11	7722.42	-	-	none	-	-	(230) Melt The Ice Block To Match The Lower Two Ice Blocks
+467	14138	puzzle_chest	action	-	230	8768.39	169.58	7730.06	-	-	none	-	-	(230) Place Ice Block Beside
+468	14139	puzzle_chest	item	-	230	8750.90	166.10	7720.19	-	-	none	-	-	(230) Puzzle Chest
+469	13648	combat_chest	action	-	231	8752.31	164.65	7644.29	-	-	none	-	-	(231) Stand Here & Kill The Enemies
+470	13649	combat_chest	item	-	231	8752.54	165.01	7651.20	104526	2.91	sure	-	-	(231) Combat Chest
+471	14140	puzzle_chest	action	-	232	8719.60	166.74	7677.55	-	-	none	-	-	(232) Jack Frost
+472	14141	puzzle_chest	item	-	232	8736.70	165.32	7587.17	-	-	none	-	-	(232) Puzzle Chest
+473	14142	puzzle_chest	action	-	233,234	8780.68	165.25	7519.05	-	-	none	-	-	(233,234) Jack Frost
+474	14143	puzzle_chest	item	-	233,234	8783.82	165.32	7515.09	-	-	none	-	-	(233,234) Puzzle Chest
+475	13650	combat_chest	item	-	235	8917.86	175.18	7699.35	104463	6.60	sure	-	-	(235) Combat Chest
+476	14144	puzzle_chest	action	-	236	9044.19	203.39	7809.83	-	-	none	-	-	(236) Jack Frost
+477	14145	puzzle_chest	action	-	236	9059.76	205.19	7805.39	-	-	none	-	-	(236) Break Ice
+478	14146	puzzle_chest	action	-	236	9056.49	205.19	7803.06	-	-	none	-	-	(236) Open Door
+479	14147	puzzle_chest	action	-	236	9062.34	205.32	7799.88	-	-	none	-	-	(236) Hit Jack Frost Outward
+480	14148	puzzle_chest	action	-	236	9064.58	205.19	7804.44	-	-	none	-	-	(236) Hit Jack Frost Outward
+481	14149	puzzle_chest	item	-	236	9047.49	203.95	7808.48	-	-	none	-	-	(236) Puzzle Chest
+482	13651	combat_chest	action	-	237	9004.11	175.07	7777.93	-	-	none	-	-	(237) Stand Here & Kill The Enemies
+483	13652	combat_chest	item	-	237	8995.54	175.58	7783.46	104458	2.86	sure	-	-	(237) Combat Chest
+484	14150	puzzle_chest	action	-	238	8967.54	182.82	7740.01	-	-	none	-	-	(238) Jack Frost
+485	14151	puzzle_chest	item	-	238	9115.78	175.01	7776.41	-	-	none	-	-	(238) Puzzle Chest
+486	13653	combat_chest	action	-	239	9131.21	182.26	7807.40	-	-	none	-	-	(239) Stand Here & Kill The Enemies
+487	13654	combat_chest	action	-	239	9141.79	183.19	7802.22	-	-	none	-	-	(239) Stand Here & Kill The Enemies
+488	13655	combat_chest	action	-	239	9149.39	175.01	7822.27	-	-	none	-	-	(239) Stand Here & Kill The Enemies
+489	13656	combat_chest	action	-	239	9140.25	175.01	7815.27	-	-	none	-	-	(239) Stand Here & Kill The Enemies
+490	13657	combat_chest	item	-	239	9153.19	175.10	7834.15	104561	2.58	sure	-	-	(239) Combat Chest
+491	13434	chest	item	-	240	9150.15	187.15	7795.50	104457	2.86	sure	-	-	(240) Chest
+492	14152	puzzle_chest	action	-	241	8941.17	191.22	7920.34	-	-	none	-	-	(241) Jack Frost
+493	14153	puzzle_chest	item	-	241	9164.32	175.94	7900.88	-	-	none	-	-	(241) Puzzle Chest
+494	13435	chest	item	-	242	9224.91	178.09	7914.25	104524	4.34	sure	-	-	(242) Chest
+495	13436	chest	item	-	243	9182.09	180.97	8075.63	-	6.87	ambiguous	-	-	(243) Chest
+496	13437	chest	item	-	244	9155.18	144.97	8157.96	-	1.73	ambiguous	-	-	(244) Chest
+497	14154	puzzle_chest	action	-	-	7901.00	164.59	8027.62	-	-	none	-	-	Open Door
+498	14155	puzzle_chest	action	-	-	7898.29	165.53	8025.23	-	-	none	-	-	Receive Weapon Blueprint
+499	13438	chest	item	-	245	9013.50	94.64	8302.06	104438	5.58	sure	-	-	(245) Chest
+500	13658	combat_chest	action	-	246	9050.25	59.32	8336.01	-	-	none	-	-	(246) Stand Here & Kill The Enemies
+501	13659	combat_chest	item	-	246	9061.45	62.04	8333.03	-	-	none	-	-	(246) Combat Chest
+502	13660	combat_chest	action	-	247	9058.12	55.78	8402.69	-	-	none	-	-	(247) Stand Here & Kill The Enemies
+503	13661	combat_chest	item	-	247	9043.43	56.92	8402.14	-	-	none	-	-	(247) Combat Chest
+504	13439	chest	item	-	248	9119.17	13.60	8440.93	-	3.78	ambiguous	-	-	(248) Chest
+505	13440	chest	item	-	249	9109.12	5.57	8444.09	-	3.17	ambiguous	-	-	(249) Chest
+506	13441	chest	item	-	250	9089.98	-9.84	8468.01	-	9.28	ambiguous	-	-	(250) Chest
+507	13442	chest	item	-	251	9082.19	-10.19	8505.63	-	4.98	ambiguous	-	-	(251) Chest
+508	13443	chest	item	-	252	9061.98	5.70	8473.06	-	4.58	ambiguous	-	-	(252) Chest
+509	14156	puzzle_chest	action	-	-	9058.86	5.67	8465.69	-	-	none	-	-	Receive Weapon Blueprint
+510	13444	chest	item	-	253	9055.02	9.57	8437.23	-	8.71	ambiguous	-	-	(253) Chest
+511	13445	chest	item	-	254	9026.90	59.56	8498.33	104441	3.44	sure	-	-	(254) Chest
+512	13662	combat_chest	item	-	255	8944.57	41.46	8500.91	104509	3.01	sure	-	-	(255) Combat Chest
+513	13446	chest	action	-	256	8962.70	46.33	8531.88	-	-	none	-	-	(256) Break Ice
+514	13447	chest	item	-	256	8958.91	47.10	8533.53	-	24.72	none	-	-	(256) Chest
+515	13448	chest	item	-	257	8977.95	54.76	8546.54	104442	6.86	sure	-	-	(257) Chest
+516	14157	puzzle_chest	action	-	258	8960.15	56.76	8554.56	-	-	none	-	-	(258) Break The Wooden Crates Blocking The Door
+517	14158	puzzle_chest	action	-	258	8957.23	56.77	8550.51	-	-	none	-	-	(258) Open Door
+518	14159	puzzle_chest	action	-	258	8959.17	56.77	8555.62	-	-	none	-	-	(258) Talk To NPC
+519	14160	puzzle_chest	action	-	258	8961.59	56.80	8562.58	-	-	none	-	-	(258) Investigate
+520	14159	puzzle_chest	action	-	258	8959.17	56.77	8555.62	-	-	none	-	-	(258) Talk To NPC
+521	14161	puzzle_chest	action	-	258	8964.66	56.76	8562.24	-	-	none	-	-	(258) Break This
+522	14162	puzzle_chest	item	-	258	8961.73	56.77	8559.12	-	2.39	ambiguous	-	-	(258) Puzzle Chest
+523	13449	chest	item	-	259	8957.22	57.92	8559.06	104443	2.44	sure	-	-	(259) Chest
+524	13663	combat_chest	action	-	260	8888.92	46.35	8568.90	-	-	none	-	-	(260) Stand Here & Kill The Enemies
+525	13664	combat_chest	item	-	260	8880.48	46.46	8564.30	-	-	none	-	-	(260) Combat Chest
+526	14163	seelie	action	-	261	8900.44	31.24	8528.56	-	-	none	-	-	(261) Investigate
+527	14164	seelie	item	-	261	8881.04	31.01	8522.77	-	33.94	none	-	-	(261) Seelie Court + Puzzle Chest
+528	13665	combat_chest	action	-	262	8834.71	30.75	8481.21	-	-	none	-	-	(262) Stand Here & Kill The Enemies
+529	13666	combat_chest	action	-	262	8848.84	30.72	8487.11	-	-	none	-	-	(262) Stand Here & Kill The Enemies
+530	13667	combat_chest	item	-	262	8840.81	30.67	8478.99	104510	13.22	sure	-	-	(262) Combat Chest
+531	14165	puzzle_chest	action	-	-	8869.15	30.78	8501.05	-	-	none	-	-	Guide Seelie
+532	14166	seelie	item	-	-	8877.61	31.03	8520.00	-	-	none	-	-	Seelie Court
+533	14167	seelie	item	-	263	8858.51	30.81	8553.03	104623	4.79	sure	-	-	(263) Seelie Location
+534	14168	seelie	item	-	263	8876.76	31.03	8525.87	-	28.91	none	-	-	(263) Seelie Court + Puzzle Chest
+535	14169	puzzle_chest	item	-	264	8875.86	31.02	8522.44	-	29.23	none	-	-	(264) Puzzle Chest
+536	13450	chest	item	-	265	8843.03	41.02	8531.63	104444	6.41	sure	-	-	(265) Chest
+537	13451	chest	item	-	266	8824.02	28.25	8556.57	-	4.86	ambiguous	-	-	(266) Chest
+538	13452	chest	item	-	267	8838.64	35.43	8579.96	-	3.32	ambiguous	-	-	(267) Chest
+539	13668	combat_chest	item	-	268	8922.97	48.47	8459.08	-	5.64	ambiguous	-	-	(268) Combat Chest
+540	14170	puzzle_chest	action	-	269	8975.98	50.31	8474.30	-	-	none	-	-	(269) Shoot This Mannequin
+541	14171	puzzle_chest	item	-	269	8969.54	52.10	8457.42	-	-	none	-	-	(269) Puzzle Chest
+542	13453	chest	item	-	270	8925.12	72.68	8439.75	-	10.21	none	-	-	(270) Chest
+543	13669	combat_chest	action	-	271	8990.76	93.28	8335.15	-	-	none	-	-	(271) Stand Here & Kill The Enemies
+544	13670	combat_chest	item	-	271	8983.60	94.01	8335.92	-	38.60	none	-	-	(271) Combat Chest
+545	13454	chest	item	-	272	8970.99	93.17	8295.86	104439	3.90	sure	-	-	(272) Chest
+546	13455	chest	item	-	273	8775.48	87.29	8497.48	-	6.94	ambiguous	-	-	(273) Chest
+547	13456	chest	item	-	274	8759.80	87.26	8509.19	-	4.84	ambiguous	-	-	(274) Chest
+548	13457	chest	item	-	275	8733.28	111.47	8506.69	-	6.58	ambiguous	-	-	(275) Chest
+549	13458	chest	item	-	276	8768.26	112.69	8503.59	-	5.00	ambiguous	-	-	(276) Chest
+550	13459	chest	item	-	277	8715.71	90.32	8520.15	-	8.45	ambiguous	-	-	(277) Chest
+551	13460	chest	item	-	278	8651.93	153.43	8580.48	-	5.77	ambiguous	-	-	(278) Chest
+552	13461	chest	item	-	279	10186.28	200.43	7333.57	-	-	none	-	-	(279) Chest
+553	14172	puzzle_chest	action	-	280	9518.94	372.36	6779.21	-	-	none	-	-	(280) Talk To NPC
+554	14173	puzzle_chest	action	-	280	9535.64	372.39	6776.36	-	-	none	-	-	(280) Teleport Here
+555	14174	puzzle_chest	action	-	280	9575.28	356.25	6784.56	-	-	none	-	-	(280) Teleport Here
+556	14175	puzzle_chest	action	-	280	9616.00	349.30	6796.87	-	-	none	-	-	(280) Teleport Here
+557	14176	puzzle_chest	action	-	280	9648.16	350.77	6807.53	-	-	none	-	-	(280) Teleport Here
+558	14177	puzzle_chest	action	-	280	9655.95	355.83	6825.24	-	-	none	-	-	(280) Teleport Here
+559	14178	puzzle_chest	action	-	280	9666.31	355.53	6842.48	-	-	none	-	-	(280) Teleport Here
+560	14179	puzzle_chest	action	-	280	9688.96	350.02	6861.92	-	-	none	-	-	(280) Teleport Here
+561	14180	puzzle_chest	action	-	280	9705.19	349.11	6873.62	-	-	none	-	-	(280) Teleport Here
+562	14181	puzzle_chest	item	-	280	9708.73	346.76	6876.86	-	-	none	-	-	(280) Puzzle Chest
+563	14182	puzzle_chest	action	-	-	9611.74	315.58	6839.06	-	-	none	-	-	Investigate
+564	14183	puzzle_chest	action	-	281,282,283	9648.19	307.25	6858.78	-	-	none	-	-	(281,282,283) Talk To NPC x3
+565	14184	puzzle_chest	item	-	281,282,283	9644.89	306.96	6859.39	-	2.05	ambiguous	-	-	(281,282,283) Puzzle Chest
+566	14185	puzzle_chest	action	-	284	9543.12	390.98	6702.02	-	-	none	-	-	(284) Teleport Here
+567	14186	puzzle_chest	action	-	284	9558.68	396.64	6703.74	-	-	none	-	-	(284) Teleport Here
+568	14187	puzzle_chest	action	-	284	9566.17	401.51	6721.75	-	-	none	-	-	(284) Teleport Here
+569	14188	puzzle_chest	action	-	284	9579.07	408.55	6743.87	-	-	none	-	-	(284) Teleport Here
+570	14189	puzzle_chest	action	-	284	9595.97	413.10	6735.40	-	-	none	-	-	(284) Teleport Here
+571	14190	puzzle_chest	action	-	284	9605.97	423.14	6740.45	-	-	none	-	-	(284) Teleport Here
+572	14191	puzzle_chest	action	-	284	9633.37	422.80	6746.51	-	-	none	-	-	(284) Teleport Here
+573	14192	puzzle_chest	action	-	284	9649.83	424.12	6752.95	-	-	none	-	-	(284) Teleport Here
+574	14193	puzzle_chest	item	-	284	9654.82	422.21	6755.71	-	-	none	-	-	(284) Puzzle Chest
+575	14194	puzzle_chest	action	-	285	9656.28	395.04	6687.44	-	-	none	-	-	(285) Turn Off Auto Dialogs
+576	14195	puzzle_chest	action	other	285	9655.37	395.24	6696.48	-	-	none	-	-	(285) Talk To NPC - Answer Is 9
+577	14196	puzzle_chest	item	-	285	9658.76	395.23	6695.78	104606	1.72	sure	-	-	(285) Puzzle Chest
+578	14197	puzzle_chest	action	-	286	9382.93	379.24	6460.27	-	-	none	-	-	(286) Teleport Here
+579	14198	puzzle_chest	action	-	286	9387.15	392.43	6442.09	-	-	none	-	-	(286) Teleport Here
+580	14199	puzzle_chest	action	-	286	9359.81	405.64	6449.10	-	-	none	-	-	(286) Teleport Here
+581	14200	puzzle_chest	action	-	286	9342.27	422.79	6454.84	-	-	none	-	-	(286) Teleport Here
+582	14201	puzzle_chest	action	-	286	9344.80	434.30	6473.38	-	-	none	-	-	(286) Teleport Here
+583	14202	puzzle_chest	action	-	286	9343.74	441.07	6500.73	-	-	none	-	-	(286) Teleport Here
+584	14203	puzzle_chest	action	-	286	9297.03	423.55	6500.77	-	-	none	-	-	(286) Teleport Here
+585	14204	puzzle_chest	action	-	286	9284.41	403.60	6531.25	-	-	none	-	-	(286) Teleport Here
+586	14205	puzzle_chest	item	-	286	9280.43	389.43	6540.31	-	-	none	-	-	(286) Puzzle Chest
+587	13462	chest	item	-	287	9064.18	266.73	6372.17	104592	4.59	sure	-	-	(287) Chest
+588	14206	puzzle_chest	action	-	288	9642.31	395.04	6576.47	-	-	none	-	-	(288) Fastest Way To Beat The Upcoming Gacha Challenge Is
+589	14207	puzzle_chest	action	other	288	9642.86	395.04	6574.80	-	-	none	-	-	(288) Choose The Cross Formation - Read The NPC Dialogue For Context
+590	14208	puzzle_chest	action	-	288	9648.03	395.04	6578.97	-	-	none	-	-	(288) Like This #1
+591	14209	puzzle_chest	action	-	288	9649.79	395.04	6580.29	-	-	none	-	-	(288) #2
+592	14210	puzzle_chest	action	-	288	9646.24	395.04	6577.40	-	-	none	-	-	(288) #3
+593	14211	puzzle_chest	action	-	288	9649.48	395.04	6576.95	-	-	none	-	-	(288) #4
+594	14212	puzzle_chest	action	-	288	9646.33	395.04	6581.22	-	-	none	-	-	(288) #5
+595	14213	puzzle_chest	action	other	288	9647.42	395.27	6566.70	-	-	none	-	-	(288) Talk To NPC - Random Gacha
+596	14214	puzzle_chest	item	-	288	9646.14	395.26	6562.15	104605	6.99	sure	-	-	(288) Puzzle Chest
+597	14215	puzzle_chest	action	-	289	9738.07	402.52	6632.66	-	-	none	-	-	(289) Talk To NPC x4
+598	14216	puzzle_chest	item	-	289	9740.97	402.52	6633.27	104595	1.77	sure	-	-	(289) Puzzle Chest
+599	14217	puzzle_chest	action	-	-	9806.94	719.91	6480.77	-	-	none	-	-	Get The Achievement
+600	13463	chest	item	-	290	9873.26	372.72	6741.43	104480	2.47	sure	-	-	(290) Chest
+601	14218	puzzle_chest	action	-	291	10042.29	422.20	6423.75	-	-	none	-	-	(291) Turn Off Auto Loot
+602	14219	puzzle_chest	action	-	291	10093.52	424.02	6374.82	-	-	none	-	-	(291) Look Around For Pyro Crystalfly And Touch It
+603	14220	puzzle_chest	action	-	291	10105.25	426.97	6351.92	-	-	none	-	-	(291) Touch It
+604	14221	puzzle_chest	action	-	291	10111.84	431.43	6339.58	-	-	none	-	-	(291) Teleport Here
+605	14222	puzzle_chest	item	-	291	10113.50	432.44	6336.06	-	-	none	-	-	(291) Puzzle Chest
+606	13464	chest	action	-	292	9873.39	246.34	6494.88	-	-	none	-	-	(292) Rock Pile
+607	13465	chest	item	-	292	9874.52	246.11	6498.56	-	-	none	-	-	(292) Chest
+608	13466	chest	item	-	293	10035.35	243.51	6774.98	-	4.04	ambiguous	-	-	(293) Chest
+609	13467	chest	item	-	294	10032.23	232.11	6770.43	-	1.47	ambiguous	-	-	(294) Chest
+610	13468	chest	item	-	295	9998.76	228.15	6803.57	-	3.85	ambiguous	-	-	(295) Chest
+611	13469	chest	item	-	296	10024.95	212.44	6780.06	-	5.09	ambiguous	-	-	(296) Chest
+612	13470	chest	item	-	297	10030.42	210.19	6792.56	-	6.74	ambiguous	-	-	(297) Chest
+613	13471	chest	item	-	298	10037.32	213.07	6810.94	-	6.80	ambiguous	-	-	(298) Chest
+614	13472	chest	item	-	299	10082.58	221.54	6793.85	104596	1.59	sure	-	-	(299) Chest
+615	13671	combat_chest	item	-	300	10089.55	205.95	6892.13	104543	6.78	sure	-	-	(300) Combat Chest
+616	14223	puzzle_chest	action	-	-	7926.73	164.77	8028.62	-	-	none	-	-	Open Door
+617	14224	puzzle_chest	action	-	-	7928.90	165.53	8030.78	-	-	none	-	-	Receive Weapon Blueprint
+618	13672	combat_chest	action	-	301	9358.49	382.29	6009.51	-	-	none	-	-	(301) Stand Here & Kill The Enemies
+619	13673	combat_chest	item	-	301	9366.27	384.14	6007.55	104522	6.31	sure	-	-	(301) Combat Chest
+620	14225	puzzle_chest	action	-	302	9371.11	393.08	5945.66	-	-	none	-	-	(302) Place Pyro Here
+621	14226	puzzle_chest	item	-	302	9368.41	393.71	5945.08	-	-	none	-	-	(302) Puzzle Chest
+622	13473	chest	item	-	303	9296.97	385.76	5893.59	-	4.80	ambiguous	-	-	(303) Chest
+623	13674	combat_chest	item	-	304	9301.83	385.93	5877.72	-	4.33	ambiguous	-	-	(304) Combat Chest
+624	13675	combat_chest	item	-	305	9514.05	370.65	5811.66	104545	4.42	sure	-	-	(305) Combat Chest
+625	13474	chest	item	-	306	9544.72	386.97	5791.93	104483	2.95	sure	-	-	(306) Chest
+626	13475	chest	item	-	307	9589.19	367.37	5774.94	104484	4.44	sure	-	-	(307) Chest
+627	14227	seelie	item	-	308	9709.64	381.53	5683.98	-	25.20	none	-	-	(308) Seelie Location
+628	14228	seelie	item	-	308	9748.54	393.09	5738.97	-	23.11	none	-	-	(308) Seelie Court + Puzzle Chest
+629	14229	puzzle_chest	action	-	-	9719.76	395.74	5712.75	-	-	none	-	-	Sit Down
+630	14230	puzzle_chest	action	-	-	9749.13	393.10	5740.67	-	-	none	-	-	Break Ice
+631	13676	combat_chest	item	-	309	9743.23	383.85	5762.17	104546	5.04	sure	-	-	(309) Combat Chest
+632	14231	puzzle_chest	action	-	-	9737.93	377.87	5752.64	-	-	none	-	-	Open Door
+633	13476	chest	item	-	310	9809.00	407.66	5733.70	104565	2.33	sure	-	-	(310) Chest
+634	13477	chest	item	-	311	9766.33	393.13	5745.04	104485	5.62	sure	-	-	(311) Chest
+635	13478	chest	item	-	312	9792.67	386.94	5620.92	104547	3.76	sure	-	-	(312) Chest
+636	13677	combat_chest	action	-	313	10126.55	442.86	5571.37	-	-	none	-	-	(313) Stand Here & Kill The Enemies
+637	13678	combat_chest	item	-	313	10136.81	451.10	5577.82	104548	2.00	sure	-	-	(313) Combat Chest
+638	13479	chest	item	-	314	10163.86	449.04	5554.51	104486	2.86	sure	-	-	(314) Chest
+639	14232	puzzle_chest	action	other	315	10144.95	448.69	5510.04	-	-	none	-	-	(315) Activate Monument - Frost Bullets Fail? Use E And Shoot
+640	14233	puzzle_chest	action	other	315	10158.52	448.58	5485.43	-	-	none	-	-	(315) Activate Monument - Frost Bullets Fail? Use E And Shoot
+641	14234	puzzle_chest	action	other	315	10124.45	460.02	5505.33	-	-	none	-	-	(315) Activate Monument - Frost Bullets Fail? Use E And Shoot
+642	14235	puzzle_chest	item	-	315	10156.11	448.94	5498.63	-	-	none	-	-	(315) Puzzle Chest
+643	14236	puzzle_chest	action	-	316	10268.81	463.74	5509.84	-	-	none	-	-	(316) Shoot The Lamp
+644	14237	puzzle_chest	item	-	316	10314.78	462.67	5530.20	-	1.35	ambiguous	-	-	(316) Puzzle Chest
+645	13480	chest	item	-	317	10301.48	466.49	5557.43	-	2.77	ambiguous	-	-	(317) Chest
+646	14238	puzzle_chest	action	-	318	10316.68	472.19	5534.35	-	-	none	-	-	(318) Shoot The Lamp
+647	14239	puzzle_chest	action	-	318	10247.63	472.45	5544.04	-	-	none	-	-	(318) Break Ice
+648	14240	puzzle_chest	item	-	318	10240.14	474.68	5544.91	-	31.57	none	-	-	(318) Puzzle Chest
+649	14241	puzzle_chest	action	-	319	10353.51	472.45	5535.45	-	-	none	-	-	(319) Destroy Ice Pillar
+650	14242	puzzle_chest	item	-	319	10351.92	472.62	5533.72	-	37.08	none	-	-	(319) Puzzle Chest
+651	14243	puzzle_chest	action	-	320	10318.47	472.45	5534.58	-	-	none	-	-	(320) Shoot The Lamp
+652	14244	puzzle_chest	item	-	320	10313.69	472.07	5490.81	-	37.95	none	-	-	(320) Puzzle Chest
+653	13679	combat_chest	item	-	321	10241.15	472.52	5484.46	-	2.79	ambiguous	-	-	(321) Combat Chest
+654	13481	chest	item	-	322	10356.43	476.38	5470.47	-	1.78	ambiguous	-	-	(322) Chest
+655	14245	puzzle_chest	action	-	-	10352.56	469.41	5500.79	-	-	none	-	-	Receive Weapon Blueprint
+656	13482	chest	item	-	323	10369.88	472.52	5500.65	-	3.21	ambiguous	-	-	(323) Chest
+657	13483	chest	item	-	324	10456.03	450.14	5484.89	-	2.01	ambiguous	-	-	(324) Chest
+658	13484	chest	item	-	325	10509.02	492.69	5517.86	-	5.02	ambiguous	-	-	(325) Chest
+659	13680	combat_chest	action	-	326	10370.29	524.33	5498.23	-	-	none	-	-	(326) Stand Here & Kill The Enemies
+660	13681	combat_chest	item	-	326	10369.26	526.97	5488.25	-	7.54	ambiguous	-	-	(326) Combat Chest
+661	14246	puzzle_chest	action	-	-	10369.98	526.97	5484.27	-	-	none	-	-	Collect Artifact
+662	13682	combat_chest	action	-	327	10274.87	524.09	5509.29	-	-	none	-	-	(327) Break Ice
+663	13683	combat_chest	action	-	327	10270.58	524.12	5510.96	-	-	none	-	-	(327) Open Door
+664	13684	combat_chest	action	-	327	10257.74	524.10	5512.03	-	-	none	-	-	(327) Stand Here & Kill The Enemies
+665	13685	combat_chest	item	-	327	10246.85	524.17	5504.03	-	18.02	none	-	-	(327) Combat Chest
+666	14247	puzzle_chest	action	-	-	10246.53	525.16	5501.81	-	-	none	-	-	Collect Artifact
+667	13485	chest	item	-	328	10270.23	528.36	5536.05	-	1.24	ambiguous	-	-	(328) Chest
+668	13486	chest	item	-	329	10320.98	528.39	5599.66	-	0.37	ambiguous	-	-	(329) Chest
+669	14248	puzzle_chest	action	-	-	10324.65	527.60	5598.30	-	-	none	-	-	Collect Artifact
+670	14249	puzzle_chest	action	-	330	10405.64	564.28	5522.82	-	-	none	-	-	(330) Rotate
+671	14250	puzzle_chest	action	-	330	10424.76	564.33	5515.21	-	-	none	-	-	(330) Shoot The Lamp
+672	14251	puzzle_chest	action	-	330	10486.66	564.34	5456.81	-	-	none	-	-	(330) Place Ice Block
+673	14252	puzzle_chest	item	-	330	10496.96	563.20	5448.40	-	-	none	-	-	(330) Puzzle Chest
+674	13487	chest	item	-	331	10437.70	592.90	5406.85	-	-	none	-	-	(331) Chest
+675	14253	puzzle_chest	action	-	332	10462.96	590.03	5542.26	-	-	none	-	-	(332) Pull Them So That Both Touch Their Respective Square
+676	14254	puzzle_chest	action	-	332	10472.89	590.04	5539.82	-	-	none	-	-	(332) Pull
+677	14255	puzzle_chest	item	-	332	10450.34	640.72	5581.12	-	-	none	-	-	(332) Puzzle Chest
+678	14256	puzzle_chest	action	-	-	10446.60	640.74	5583.30	-	-	none	-	-	Collect Artifact
+679	13488	chest	item	-	333	10353.63	642.01	5454.75	-	2.27	ambiguous	-	-	(333) Chest
+680	13489	chest	item	other	334	10335.78	644.26	5468.01	-	22.38	none	-	-	(334) Break Ice - Chest
+681	13490	chest	item	-	335	10310.80	646.86	5479.38	-	33.97	none	-	-	(335) Chest
+682	13491	chest	item	-	336	10297.34	641.15	5459.30	-	15.03	none	-	-	(336) Chest
+683	13492	chest	item	-	337	10282.20	641.67	5459.58	-	1.15	ambiguous	-	-	(337) Chest
+684	14257	puzzle_chest	action	-	-	10301.13	656.52	5428.42	-	-	none	-	-	Receive Weapon Blueprint
+685	13493	chest	item	-	338	10289.43	656.54	5430.52	-	3.28	ambiguous	-	-	(338) Chest
+686	14258	puzzle_chest	action	-	-	10334.45	659.45	5388.55	-	-	none	-	-	Collect Artifact
+687	13494	chest	item	-	339,340	10342.42	659.45	5384.77	-	2.91	ambiguous	-	-	(339,340) Chest
+688	14259	puzzle_chest	action	-	341	10320.02	765.40	5455.91	-	-	none	-	-	(341) Stand Here
+689	14260	puzzle_chest	item	-	341	10491.03	664.10	5545.68	-	37.66	none	-	-	(341) Puzzle Chest
+690	13495	chest	item	-	1	9525.33	220.37	4370.35	106870	5.82	sure	-	-	(1) Chest
+691	13496	chest	item	-	2	9569.35	225.12	4360.02	106902	6.18	sure	-	-	(2) Chest
+692	13497	chest	item	-	3	9514.05	194.43	4200.73	106871	4.41	sure	-	-	(3) Chest
+693	13498	chest	item	-	4	9564.78	186.10	4126.57	106847	3.82	sure	-	-	(4) Chest
+694	14261	waypoint	item	-	-	9040.26	211.87	3463.81	106204	1.48	sure	3	2021	Unlock Teleport Waypoint
+695	14262	puzzle_chest	action	-	5	9062.65	223.19	3450.42	-	-	none	-	-	(5) Jack Frost
+696	14263	puzzle_chest	item	-	5	9110.95	211.75	3446.37	-	-	none	-	-	(5) Jack Frost Chest
+697	13740	challenge	action	-	6	9035.98	202.86	3403.15	-	-	none	-	-	(6) Challenge
+698	13741	challenge	item	-	6	8934.69	213.07	3453.83	-	30.02	none	-	-	(6) Challenge Chest
+699	14264	puzzle_chest	action	-	7	8960.29	203.83	3442.98	-	-	none	-	-	(7) Talk To NPC
+700	14265	puzzle_chest	item	-	7	8962.02	203.85	3442.91	106861	1.57	sure	-	-	(7) Puzzle Chest
+701	13686	combat_chest	item	-	8	8873.06	205.81	3589.94	106928	0.42	sure	-	-	(8) Combat Chest
+702	14266	waypoint	item	-	-	8919.21	122.78	3701.75	-	0.70	ambiguous	3	2353	Unlock Teleport Waypoint
+703	14267	waypoint	item	-	-	8893.92	209.07	3408.02	106205	3.85	sure	3	2022	Unlock Teleport Waypoint
+704	14268	puzzle_chest	action	-	9	8937.29	203.96	3392.39	-	-	none	-	-	(9) Break The Snowball
+705	14269	puzzle_chest	action	-	9	8919.37	211.28	3385.17	-	-	none	-	-	(9) Break The Snowball
+706	14270	puzzle_chest	item	-	9	8912.56	210.25	3387.32	-	-	none	-	-	(9) Puzzle Chest
+707	13499	chest	item	-	10	8882.16	215.28	3456.22	106900	2.74	sure	-	-	(10) Chest
+708	14271	waypoint	item	-	-	8791.93	224.95	3393.12	106206	3.92	sure	3	2023	Unlock Teleport Waypoint
+709	14272	puzzle_chest	action	-	-	8866.13	209.71	3353.18	-	-	none	-	-	Talk To NPC
+710	14273	puzzle_chest	action	-	-	8858.74	209.76	3350.96	-	-	none	-	-	Interact
+711	14274	puzzle_chest	action	-	-	8863.51	209.76	3353.96	-	-	none	-	-	Interact
+712	14275	puzzle_chest	action	-	-	8857.80	209.75	3351.96	-	-	none	-	-	Break This
+713	14276	puzzle_chest	action	-	-	8856.18	209.75	3354.62	-	-	none	-	-	Interact
+714	14274	puzzle_chest	action	-	-	8863.51	209.76	3353.96	-	-	none	-	-	Interact
+715	14277	puzzle_chest	action	-	-	8855.24	209.75	3355.88	-	-	none	-	-	Break This
+716	14278	puzzle_chest	action	-	-	8861.64	209.74	3347.61	-	-	none	-	-	Interact
+717	14274	puzzle_chest	action	-	-	8863.51	209.76	3353.96	-	-	none	-	-	Interact
+718	14279	puzzle_chest	action	-	-	8862.29	209.76	3346.44	-	-	none	-	-	Break This
+719	14273	puzzle_chest	action	-	-	8858.74	209.76	3350.96	-	-	none	-	-	Interact
+720	14274	puzzle_chest	action	-	-	8863.51	209.76	3353.96	-	-	none	-	-	Interact
+721	14275	puzzle_chest	action	-	-	8857.80	209.75	3351.96	-	-	none	-	-	Break This
+722	14280	puzzle_chest	action	-	-	8854.51	209.75	3344.37	-	-	none	-	-	Stand Here
+723	14274	puzzle_chest	action	-	-	8863.51	209.76	3353.96	-	-	none	-	-	Interact
+724	14281	puzzle_chest	action	-	-	8858.94	209.76	3344.84	-	-	none	-	-	Break This
+725	14282	puzzle_chest	action	-	-	8855.27	209.75	3347.73	-	-	none	-	-	Break This
+726	14283	puzzle_chest	action	-	-	8853.31	209.76	3352.46	-	-	none	-	-	Break This
+727	14284	puzzle_chest	action	-	-	8865.68	209.69	3351.09	-	-	none	-	-	Stand Here
+728	14285	puzzle_chest	item	-	11	8858.18	209.76	3354.20	-	-	none	-	-	(11) Puzzle Chest
+729	14286	puzzle_chest	item	-	12	8862.33	209.75	3354.28	-	-	none	-	-	(12) Puzzle Chest
+730	13687	combat_chest	action	-	13	8810.15	243.42	3291.86	-	-	none	-	-	(13) Stand Here & Kill The Enemies
+731	13688	combat_chest	action	-	13	8798.61	244.49	3282.76	-	-	none	-	-	(13) Stand Here & Kill The Enemies
+732	13687	combat_chest	action	-	13	8810.15	243.42	3291.86	-	-	none	-	-	(13) Stand Here & Kill The Enemies
+733	13689	combat_chest	item	-	13	8821.28	244.48	3290.02	106933	2.69	sure	-	-	(13) Combat Chest
+734	14287	puzzle_chest	action	-	14	8770.97	205.67	3158.56	-	-	none	-	-	(14) Break This
+735	14288	puzzle_chest	action	-	14	8770.61	205.69	3161.45	-	-	none	-	-	(14) Break This
+736	14289	puzzle_chest	action	-	14	8770.93	205.67	3164.84	-	-	none	-	-	(14) Break This
+737	14290	puzzle_chest	action	-	14	8769.58	205.69	3169.36	-	-	none	-	-	(14) Break This
+738	14291	puzzle_chest	item	-	14	8771.67	206.61	3175.43	-	-	none	-	-	(14) Puzzle Chest
+739	14292	waypoint	item	-	-	8725.12	205.63	3101.83	106208	2.15	sure	3	2352	Unlock Teleport Waypoint
+740	14293	puzzle_chest	action	-	15	8729.89	203.75	3142.67	-	-	none	-	-	(15) Place Grappling Gun Here
+741	14294	puzzle_chest	item	-	15	8728.62	203.50	3129.25	-	-	none	-	-	(15) Puzzle Chest
+742	14295	puzzle_chest	action	-	16	8716.32	205.61	3105.24	-	-	none	-	-	(16) Place Grappling Gun Here
+743	14296	puzzle_chest	action	-	16	8723.49	205.61	3104.55	-	-	none	-	-	(16) Interact
+744	14297	puzzle_chest	item	-	16	8714.53	205.63	3099.53	-	-	none	-	-	(16) Puzzle Chest
+745	13690	combat_chest	item	-	17	8734.29	228.71	2964.38	106926	3.92	sure	-	-	(17) Combat Chest
+746	13691	combat_chest	action	-	18	8786.70	237.03	2916.27	-	-	none	-	-	(18) Stand Here & Kill The Enemies
+747	13692	combat_chest	item	-	18	8783.27	235.20	2927.86	106927	1.77	sure	-	-	(18) Combat Chest
+748	14298	waypoint	item	-	-	8852.84	212.24	3201.55	106207	1.09	sure	3	2024	Unlock Teleport Waypoint
+749	13693	combat_chest	action	-	19	8884.51	210.14	3203.68	-	-	none	-	-	(19) Stand Here & Kill The Enemies
+750	13694	combat_chest	item	-	19	8892.97	210.41	3207.98	106899	1.41	sure	-	-	(19) Combat Chest
+751	14299	puzzle_chest	action	-	20	8868.52	212.01	3141.75	-	-	none	-	-	(20) Stand Here & Kill The Enemies
+752	14300	puzzle_chest	item	-	20	8900.56	212.25	3136.64	-	-	none	-	-	(20) Puzzle Chest
+753	13695	combat_chest	item	-	21	8963.94	203.84	3205.06	106901	3.13	sure	-	-	(21) Combat Chest
+754	13500	chest	item	-	22	9973.24	-310.38	4558.85	-	4.37	ambiguous	-	-	(22) Chest
+755	14301	puzzle_chest	action	-	23	9887.26	-335.69	4586.81	-	-	none	-	-	(23) Jack Frost
+756	14302	puzzle_chest	action	-	23	9866.51	-337.27	4587.08	-	-	none	-	-	(23) Stand Here
+757	14303	puzzle_chest	action	-	23	9832.65	-427.14	4546.52	-	-	none	-	-	(23) Stand Here
+758	14304	puzzle_chest	action	-	23	9783.48	-452.17	4465.27	-	-	none	-	-	(23) Stand Here
+759	14305	puzzle_chest	action	-	23	9830.79	-452.21	4293.49	-	-	none	-	-	(23) Stand Here
+760	14306	puzzle_chest	item	-	23	9828.73	-449.82	4283.60	-	-	none	-	-	(23) Jack Frost Chest
+761	13696	combat_chest	item	-	24	9847.69	-425.77	4581.51	-	2.51	ambiguous	-	-	(24) Combat Chest
+762	13697	combat_chest	item	-	25	9860.43	-432.99	4434.43	-	3.95	ambiguous	-	-	(25) Combat Chest
+763	13698	combat_chest	item	-	26	9733.63	-442.93	4409.42	-	4.70	ambiguous	-	-	(26) Combat Chest
+764	14307	puzzle_chest	action	-	27	9899.99	-324.97	4407.20	-	-	none	-	-	(27) Talk To NPC
+765	14308	puzzle_chest	action	-	27	9909.49	-324.10	4383.83	-	-	none	-	-	(27) Stand Here
+766	14309	puzzle_chest	action	-	27	9935.28	-337.29	4366.71	-	-	none	-	-	(27) Stand Here
+767	14310	puzzle_chest	action	-	27	9971.13	-339.66	4271.53	-	-	none	-	-	(27) Stand Here
+768	14311	puzzle_chest	action	-	27	9866.89	-322.90	4250.26	-	-	none	-	-	(27) Stand Here
+769	14312	puzzle_chest	action	-	27	9842.38	-440.66	4247.12	-	-	none	-	-	(27) Talk To NPC
+770	14313	puzzle_chest	item	-	27	9899.08	-324.97	4404.56	-	-	none	-	-	(27) Puzzle Chest
+771	14314	puzzle_chest	action	-	28	9955.89	-315.61	4469.08	-	-	none	-	-	(28) Talk To NPC
+772	14315	puzzle_chest	item	-	28	9954.59	-315.61	4471.90	-	-	none	-	-	(28) Puzzle Chest
+773	14316	puzzle_chest	action	-	29	9990.36	-317.01	4417.41	-	-	none	-	-	(29) Break The Pickaxe In The NPC's Hand
+774	14317	puzzle_chest	item	-	29	9989.08	-316.85	4415.83	-	-	none	-	-	(29) Puzzle Chest
+775	14318	puzzle_chest	action	-	-	10017.20	-311.64	4422.52	-	-	none	-	-	Talk To NPC
+776	14319	puzzle_chest	action	-	-	10014.02	-311.64	4427.96	-	-	none	-	-	Interact
+777	14320	puzzle_chest	action	-	-	10018.58	-311.63	4426.89	-	-	none	-	-	Interact
+778	14321	puzzle_chest	action	-	-	10013.88	-311.64	4429.29	-	-	none	-	-	Break This
+779	14319	puzzle_chest	action	-	-	10014.02	-311.64	4427.96	-	-	none	-	-	Interact
+780	14320	puzzle_chest	action	-	-	10018.58	-311.63	4426.89	-	-	none	-	-	Interact
+781	14321	puzzle_chest	action	-	-	10013.88	-311.64	4429.29	-	-	none	-	-	Break This
+782	14322	puzzle_chest	action	-	-	10019.20	-311.64	4432.40	-	-	none	-	-	Interact
+783	14323	puzzle_chest	action	-	-	10015.87	-311.64	4426.81	-	-	none	-	-	Interact
+784	14324	puzzle_chest	item	-	30,31,32	10022.92	-311.64	4429.87	-	30.75	none	-	-	(30,31,32) Puzzle Chest
+785	13501	chest	item	-	33	10041.43	-308.22	4408.64	-	1.92	ambiguous	-	-	(33) Chest
+786	13502	chest	item	-	34	10295.80	-306.45	4520.64	-	2.33	ambiguous	-	-	(34) Chest
+787	14325	puzzle_chest	action	-	-	9874.56	-318.51	4184.18	-	-	none	-	-	This Puzzle Is Also Bugged, But You Don't Need To Exit The Tool
+788	14326	puzzle_chest	action	-	-	9873.22	-318.51	4185.97	-	-	none	-	-	After Solving The Puzzle, Press The Next Teleport In The File To Fix The Bug
+789	14327	puzzle_chest	action	-	-	9865.91	-318.29	4183.10	-	-	none	-	-	Talk To NPC
+790	14328	puzzle_chest	action	-	-	10028.85	-308.22	4411.04	-	-	none	-	-	Teleport Here To Fix Bug
+791	14327	puzzle_chest	action	-	-	9865.91	-318.29	4183.10	-	-	none	-	-	Talk To NPC
+792	14328	puzzle_chest	action	-	-	10028.85	-308.22	4411.04	-	-	none	-	-	Teleport Here To Fix Bug
+793	14327	puzzle_chest	action	-	-	9865.91	-318.29	4183.10	-	-	none	-	-	Talk To NPC
+794	14328	puzzle_chest	action	-	-	10028.85	-308.22	4411.04	-	-	none	-	-	Teleport Here To Fix Bug
+795	14329	puzzle_chest	item	-	35,36,37	9870.46	-318.47	4178.19	-	1.46	ambiguous	-	-	(35,36,37) Puzzle Chest
+796	14330	puzzle_chest	action	-	-	9862.88	-321.37	4217.26	-	-	none	-	-	Talk To NPC x3
+797	14331	puzzle_chest	item	-	38,39,40	9863.33	-321.32	4212.36	-	0.57	ambiguous	-	-	(38,39,40) Puzzle Chest
+798	13503	chest	item	-	41	9901.56	-324.09	4243.27	-	2.68	ambiguous	-	-	(41) Chest
+799	13699	combat_chest	item	-	42	9971.26	-403.32	4327.77	-	1.39	ambiguous	-	-	(42) Combat Chest
+800	14332	puzzle_chest	item	-	43	9661.83	-324.26	4353.82	-	5.00	ambiguous	-	-	(43) Puzzle Chest
+801	13504	chest	item	-	44	9847.02	-442.27	4179.59	-	22.09	none	-	-	(44) Chest
+802	14333	puzzle_chest	action	-	-	9839.47	-445.75	4120.21	-	-	none	-	-	Place Pickaxe Here
+803	14334	puzzle_chest	item	other	45	9832.64	-446.22	4125.38	-	-	none	-	-	(45) Use Pickaxe To Hit Here - Puzzle Chest
+804	14335	puzzle_chest	item	other	46	9857.20	-435.76	4100.10	-	-	none	-	-	(46) Use Pickaxe To Hit Here - Puzzle Chest
+805	14336	puzzle_chest	item	other	47	9823.77	-443.67	4114.24	-	-	none	-	-	(47) Use Pickaxe To Hit Here - Puzzle Chest
+806	13505	chest	item	-	48	9824.94	-462.12	4068.53	-	1.42	ambiguous	-	-	(48) Chest
+807	13506	chest	item	-	49	9822.29	-487.08	4035.67	-	34.10	none	-	-	(49) Chest
+808	13507	chest	item	-	50	10497.41	-32.49	3795.33	-	-	none	-	-	(50) Chest
+809	13508	chest	item	-	51	10428.30	-29.83	3763.11	-	3.04	ambiguous	-	-	(51) Chest
+810	14337	puzzle_chest	action	other	52	10507.66	-83.63	3939.83	-	-	none	-	-	(52) Place Luminous Lamp Crystal Here - Take Luminous Lamp Crystal
+811	14338	puzzle_chest	action	other	52	10509.94	-83.95	3938.06	-	-	none	-	-	(52) Interact - Interact
+812	14339	puzzle_chest	action	-	52	10535.36	-88.89	3956.72	-	-	none	-	-	(52) Illuminate Here
+813	14340	puzzle_chest	action	-	52	10525.87	-86.68	3955.35	-	-	none	-	-	(52) Receive Temporary Blueprint
+814	14341	puzzle_chest	action	other	52	10523.71	-87.13	3947.69	-	-	none	-	-	(52) Place Here - Interact
+815	14342	puzzle_chest	action	-	52	10530.77	-85.78	3977.56	-	-	none	-	-	(52) Interact
+816	14343	puzzle_chest	item	-	52	10500.12	-82.46	3993.09	-	-	none	-	-	(52) Puzzle Chest
+817	14344	puzzle_chest	action	-	53	10485.08	-82.98	3991.47	-	-	none	-	-	(53) Place Luminous Lamp Crystal Here
+818	14345	puzzle_chest	action	-	53	10482.75	-82.80	3990.74	-	-	none	-	-	(53) Investigate
+819	14346	puzzle_chest	action	-	53	10503.24	-86.36	4028.00	-	-	none	-	-	(53) Stand Here
+820	14347	puzzle_chest	action	-	53	10515.84	-89.80	4021.55	-	-	none	-	-	(53) Investigate
+821	14348	puzzle_chest	action	-	53	10506.08	-84.87	4020.71	-	-	none	-	-	(53) Investigate
+822	14349	puzzle_chest	action	-	53	10510.65	-89.97	4049.27	-	-	none	-	-	(53) Investigate
+823	14350	puzzle_chest	action	other	53	10500.09	-84.14	4020.92	-	-	none	-	-	(53) Place Luminous Lamp Crystal Here - Take Luminous Lamp Crystal
+824	14351	puzzle_chest	action	-	53	10513.90	-89.34	4024.25	-	-	none	-	-	(53) Stand Here
+825	14352	puzzle_chest	action	-	53	10509.08	-85.35	4022.59	-	-	none	-	-	(53) Interact
+826	14353	puzzle_chest	action	-	53	10531.83	-91.22	4048.92	-	-	none	-	-	(53) Stand Here
+827	14354	puzzle_chest	action	-	53	10511.23	-89.82	4043.70	-	-	none	-	-	(53) Interact
+828	14355	puzzle_chest	item	-	53	10508.10	-88.66	4039.43	-	-	none	-	-	(53) Puzzle Chest
+829	13509	chest	item	-	54	10539.72	-128.17	3999.69	-	3.69	ambiguous	-	-	(54) Chest
+830	14356	puzzle_chest	action	other	55	10632.03	-92.86	3995.24	-	-	none	-	-	(55) Place Luminous Lamp Crystal Here - Take Luminous Lamp Crystal
+831	14357	puzzle_chest	action	-	55	10634.42	-93.78	3982.21	-	-	none	-	-	(55) Stand Here
+832	14358	puzzle_chest	action	-	55	10640.20	-92.36	3989.10	-	-	none	-	-	(55) Interact
+833	14359	puzzle_chest	action	-	55	10619.72	-92.67	3988.98	-	-	none	-	-	(55) Stand Here
+834	14360	puzzle_chest	action	-	55	10623.37	-91.71	3986.52	-	-	none	-	-	(55) Interact
+835	14361	puzzle_chest	item	-	55	10636.94	-91.33	3997.79	-	-	none	-	-	(55) Puzzle Chest
+836	13742	challenge	action	-	56	10655.09	-90.76	3975.92	-	-	none	-	-	(56) Challenge
+837	13743	challenge	item	-	56	10688.47	-87.98	3988.59	-	-	none	-	-	(56) Challenge Chest
+838	13700	combat_chest	item	-	57	10655.98	-66.41	3945.92	-	3.93	ambiguous	-	-	(57) Combat Chest
+839	13701	combat_chest	action	-	58	10636.08	-92.86	4062.81	-	-	none	-	-	(58) Stand Here & Kill The Enemies
+840	13702	combat_chest	item	-	58	10629.65	-92.27	4052.76	-	4.06	ambiguous	-	-	(58) Combat Chest
+841	13703	combat_chest	action	-	59	10610.90	-91.33	4131.48	-	-	none	-	-	(59) Stand Here & Kill The Enemies
+842	13704	combat_chest	item	-	59	10586.98	-90.28	4125.22	-	3.82	ambiguous	-	-	(59) Combat Chest
+843	14362	puzzle_chest	action	-	60	10548.44	-108.51	4188.09	-	-	none	-	-	(60) Place Grappling Gun Here
+844	14363	puzzle_chest	action	other	60	10548.31	-108.72	4185.13	-	-	none	-	-	(60) Place Luminous Lamp Crystal Here - Take Luminous Lamp Crystal
+845	14364	puzzle_chest	action	-	60	10555.62	-108.45	4185.93	-	-	none	-	-	(60) Stand Here
+846	14365	puzzle_chest	action	-	60	10540.08	-107.81	4189.33	-	-	none	-	-	(60) Interact
+847	14366	puzzle_chest	item	-	60	10548.42	-108.42	4182.68	-	-	none	-	-	(60) Puzzle Chest
+848	13705	combat_chest	item	-	61	10512.70	-106.60	4209.08	-	2.68	ambiguous	-	-	(61) Combat Chest
+849	13706	combat_chest	action	-	62	10611.82	-93.26	4216.72	-	-	none	-	-	(62) Stand Here & Kill The Enemies
+850	13775	seelie	action	-	63	10655.84	-90.67	4040.42	-	-	none	-	-	(63) Stand Here
+851	13776	seelie	action	-	63	10670.88	-91.43	4070.16	-	-	none	-	-	(63) Guide Seelie
+852	13777	seelie	item	-	63	10660.03	-91.36	4122.13	-	-	none	-	-	(63) Seelie Court
+853	13707	combat_chest	item	-	62	10613.46	-93.33	4226.05	-	0.37	ambiguous	-	-	(62) Combat Chest
+854	13778	seelie	item	-	63	10609.41	-93.33	4228.53	-	2.49	ambiguous	-	-	(63) Seelie Location
+855	13779	seelie	item	-	63	10653.61	-89.40	4138.10	-	-	none	-	-	(63) Seelie Court
+856	13780	seelie	item	-	63	10579.82	-75.57	4076.35	-	5.85	ambiguous	-	-	(63) Seelie Location
+857	13781	seelie	item	-	63	10657.22	-90.29	4132.61	-	-	none	-	-	(63) Seelie Court
+858	13782	seelie	item	-	63	10648.85	-90.82	4141.65	-	-	none	-	-	(63) Seelie Chest
+859	14367	puzzle_chest	action	other	64	10656.31	-93.03	4185.85	-	-	none	-	-	(64) Place Luminous Lamp Crystal Here - Take Luminous Lamp Crystal
+860	14368	puzzle_chest	action	-	64	10663.36	-88.52	4173.80	-	-	none	-	-	(64) Stand Here
+861	14369	puzzle_chest	action	-	64	10662.04	-92.69	4177.77	-	-	none	-	-	(64) Interact
+862	14370	puzzle_chest	action	-	64	10665.10	-92.72	4189.57	-	-	none	-	-	(64) Stand Here
+863	14371	puzzle_chest	action	-	64	10668.48	-92.90	4190.20	-	-	none	-	-	(64) Interact
+864	14372	puzzle_chest	action	-	64	10693.07	-92.93	4181.52	-	-	none	-	-	(64) Stand Here
+865	14373	puzzle_chest	action	-	64	10688.63	-93.04	4184.80	-	-	none	-	-	(64) Interact
+866	14374	puzzle_chest	item	-	64	10692.90	-89.86	4192.81	-	-	none	-	-	(64) Puzzle Chest
+867	13708	combat_chest	item	-	65	10733.68	-86.78	4188.81	-	4.43	ambiguous	-	-	(65) Combat Chest
+868	13510	chest	item	-	66	10752.48	-71.19	4152.34	-	4.82	ambiguous	-	-	(66) Chest
+869	13709	combat_chest	action	other	67	10730.77	-62.83	4092.57	-	-	none	-	-	(67) Place Luminous Lamp Crystal Here - Take Luminous Lamp Crystal
+870	13710	combat_chest	action	-	67	10707.19	-65.28	4103.18	-	-	none	-	-	(67) Interact
+871	13711	combat_chest	action	-	67	10705.34	-63.12	4130.63	-	-	none	-	-	(67) Stand Here
+872	13712	combat_chest	action	-	67	10720.02	-63.39	4124.55	-	-	none	-	-	(67) Interact
+873	13713	combat_chest	action	-	67	10710.14	-62.73	4131.57	-	-	none	-	-	(67) Stand Here & Kill The Enemies
+874	13714	combat_chest	item	-	67	10715.92	-62.02	4134.80	-	-	none	-	-	(67) Combat Chest
+875	13783	seelie	item	-	68	10695.40	-66.43	4082.56	-	10.02	ambiguous	-	-	(68) Seelie Location
+876	13784	seelie	item	-	68	10721.81	-68.29	4056.98	-	-	none	-	-	(68) Seelie Court
+877	13785	seelie	item	-	68	10711.79	-67.26	4063.67	-	-	none	-	-	(68) Seelie Chest
+878	13511	chest	item	-	69	10781.78	-51.69	4106.19	-	17.28	none	-	-	(69) Chest
+879	13512	chest	item	-	70	10784.04	-44.97	4124.98	-	3.94	ambiguous	-	-	(70) Chest
+880	13715	combat_chest	action	-	71	10986.15	-40.70	4248.21	-	-	none	-	-	(71) Stand Here & Kill The Enemies
+881	13716	combat_chest	action	-	71	11002.89	-35.32	4266.61	-	-	none	-	-	(71) Stand Here & Kill The Enemies
+882	13717	combat_chest	action	-	71	11014.59	-33.40	4278.63	-	-	none	-	-	(71) Stand Here & Kill The Enemies
+883	13718	combat_chest	action	-	71	11011.06	-32.60	4304.60	-	-	none	-	-	(71) Stand Here & Kill The Enemies
+884	13719	combat_chest	action	-	71	11005.54	-32.10	4315.99	-	-	none	-	-	(71) Stand Here & Kill The Enemies
+885	13720	combat_chest	action	-	71	11005.60	-42.69	4325.74	-	-	none	-	-	(71) Stand Here & Kill The Enemies
+886	13721	combat_chest	action	-	71	10988.39	-43.23	4294.79	-	-	none	-	-	(71) Stand Here & Kill The Enemies
+887	13722	combat_chest	action	-	71	10978.33	-35.24	4288.70	-	-	none	-	-	(71) Defeat Enemies Chest (Wait A Moment For It To Appear)
+888	13513	chest	item	-	72	10983.89	-42.81	4283.83	-	2.47	ambiguous	-	-	(72) Chest
+889	13514	chest	item	-	73	10987.11	-43.18	4271.03	-	1.55	ambiguous	-	-	(73) Chest
+890	13723	combat_chest	item	-	74	10960.24	-54.41	4317.97	-	2.46	ambiguous	-	-	(74) Combat Chest
+891	13515	chest	item	-	75	10865.41	-53.37	4264.55	-	38.50	none	-	-	(75) Chest
+892	13516	chest	item	-	76	10879.79	-56.60	4231.19	-	2.98	ambiguous	-	-	(76) Chest
+893	13786	seelie	item	-	77	10884.64	-97.94	4201.67	-	2.44	ambiguous	-	-	(77) Seelie Location
+894	13787	seelie	item	-	77	10832.08	-125.04	4262.87	-	-	none	-	-	(77) Seelie Court
+895	13788	seelie	item	-	77	10840.39	-125.69	4273.42	-	1.56	ambiguous	-	-	(77) Seelie Location
+896	13789	seelie	item	-	77	10831.62	-125.48	4253.87	-	-	none	-	-	(77) Seelie Court
+897	13790	seelie	item	-	77	10832.85	-125.74	4266.35	-	-	none	-	-	(77) Seelie Chest
+898	14375	puzzle_chest	action	-	78	10830.62	-56.59	4219.25	-	-	none	-	-	(78) Place Luminous Lamp Crystal Here
+899	14376	puzzle_chest	action	-	78	10828.57	-56.68	4219.26	-	-	none	-	-	(78) Investigate
+900	14377	puzzle_chest	action	-	78	10831.88	-56.52	4219.24	-	-	none	-	-	(78) Take Luminous Lamp Crystal
+901	14378	puzzle_chest	action	-	78	10840.07	-56.04	4212.61	-	-	none	-	-	(78) Stand Here
+902	14379	puzzle_chest	action	-	78	10836.97	-64.83	4251.16	-	-	none	-	-	(78) Interact
+903	14380	puzzle_chest	item	-	78	10831.29	-66.34	4257.52	-	-	none	-	-	(78) Puzzle Chest
+904	13517	chest	item	-	79	10835.90	-60.57	4460.40	-	2.05	ambiguous	-	-	(79) Chest
+905	14381	puzzle_chest	action	-	80	10820.13	-60.35	4454.77	-	-	none	-	-	(80) Place Luminous Lamp Crystal Here
+906	14382	puzzle_chest	action	-	80	10819.32	-60.23	4452.60	-	-	none	-	-	(80) Investigate
+907	14383	puzzle_chest	action	-	80	10820.41	-60.18	4455.71	-	-	none	-	-	(80) Take Luminous Lamp Crystal
+908	14384	puzzle_chest	action	-	80	10819.17	-49.38	4424.87	-	-	none	-	-	(80) Stand Here
+909	14385	puzzle_chest	action	-	80	10799.84	-64.68	4432.26	-	-	none	-	-	(80) Interact
+910	14386	puzzle_chest	item	-	80	10796.01	-64.27	4430.56	-	18.48	none	-	-	(80) Puzzle Chest
+911	14387	puzzle_chest	action	-	81	10828.04	-56.46	4463.71	-	-	none	-	-	(81) Stand Here
+912	14388	puzzle_chest	action	-	81	10809.18	-64.43	4433.52	-	-	none	-	-	(81) Interact
+913	14389	puzzle_chest	item	-	81	10809.70	-64.13	4439.31	-	3.28	ambiguous	-	-	(81) Puzzle Chest
+914	13518	chest	item	-	82	10778.80	-92.02	4331.42	-	3.66	ambiguous	-	-	(82) Chest
+915	13791	seelie	item	-	83	10775.09	-93.14	4403.92	-	5.39	ambiguous	-	-	(83) Seelie Location
+916	13792	seelie	item	-	83	10712.96	-90.34	4292.32	-	-	none	-	-	(83) Seelie Court
+917	13793	seelie	item	-	83	10707.54	-90.08	4286.09	-	28.23	none	-	-	(83) Seelie Chest
+918	13724	combat_chest	item	-	84	10684.25	-79.97	4306.34	-	2.62	ambiguous	-	-	(84) Combat Chest
+919	14390	puzzle_chest	action	-	85	10562.73	-82.34	4173.39	-	-	none	-	-	(85) Stand Here
+920	14391	puzzle_chest	item	-	85	10560.72	-80.46	4195.49	-	-	none	-	-	(85) Puzzle Chest
+921	13744	challenge	action	other	86	10532.75	-129.32	4087.96	-	-	none	-	-	(86) Place Luminous Lamp Crystal Here - Take Luminous Lamp Crystal
+922	13745	challenge	action	-	86	10535.85	-129.28	4085.18	-	-	none	-	-	(86) Challenge
+923	13746	challenge	action	-	86	10520.82	-129.39	4112.44	-	-	none	-	-	(86) Stand Here
+924	13747	challenge	action	-	86	10536.18	-129.12	4106.50	-	-	none	-	-	(86) Interact
+925	13748	challenge	action	-	86	10542.02	-129.99	4095.95	-	-	none	-	-	(86) Stand Here
+926	13749	challenge	action	-	86	10562.49	-129.41	4091.33	-	-	none	-	-	(86) Interact
+927	13750	challenge	action	-	86	10567.77	-130.01	4067.58	-	-	none	-	-	(86) Stand Here
+928	13751	challenge	action	-	86	10559.84	-124.09	4005.78	-	-	none	-	-	(86) Stand Here
+929	13752	challenge	action	-	86	10570.53	-128.74	4071.98	-	-	none	-	-	(86) Interact
+930	13753	challenge	item	-	86	10539.43	-129.44	4088.26	-	-	none	-	-	(86) Challenge Chest
+931	13754	challenge	action	-	87	10438.85	-131.14	4148.75	-	-	none	-	-	(87) Challenge
+932	13755	challenge	item	-	87	10397.46	-155.99	4164.42	-	-	none	-	-	(87) Challenge Chest
+933	13756	challenge	action	-	88	10227.00	-196.41	4323.73	-	-	none	-	-	(88) Challenge
+934	13757	challenge	item	-	88	9976.40	-315.49	4458.75	-	-	none	-	-	(88) Challenge Chest
+935	14392	puzzle_chest	action	-	89	9883.82	-335.62	4622.25	-	-	none	-	-	(89) Place Grappling Gun Here
+936	14393	puzzle_chest	item	-	89	9884.74	-335.62	4624.51	-	-	none	-	-	(89) Puzzle Chest
+937	13725	combat_chest	action	-	90	10590.75	-92.41	3935.51	-	-	none	-	-	(90) Stand Here & Kill The Enemies
+938	13726	combat_chest	item	-	90	10599.23	-92.38	3941.80	-	3.46	ambiguous	-	-	(90) Combat Chest
+939	14394	puzzle_chest	action	-	-	9536.41	-681.13	3912.33	-	-	none	-	-	Receive Weapon Blueprint
+940	13519	chest	item	-	91	9521.88	-700.03	3759.36	-	1.35	ambiguous	-	-	(91) Chest
+941	13520	chest	item	-	92	9496.93	-664.25	3773.31	-	1.60	ambiguous	-	-	(92) Chest
+942	13521	chest	item	-	93	9494.75	-661.48	3802.08	-	2.71	ambiguous	-	-	(93) Chest
+943	13727	combat_chest	item	-	1	10092.76	159.74	4020.05	106907	2.33	sure	-	-	(1) Combat Chest
+944	13758	challenge	action	-	2	10132.18	163.36	3893.00	-	-	none	-	-	(2) Challenge
+945	13759	challenge	action	-	2	10121.53	162.65	3869.49	-	-	none	-	-	(2) Stand Here
+946	13760	challenge	action	-	2	10109.56	161.63	3890.02	-	-	none	-	-	(2) Stand Here
+947	13761	challenge	action	-	2	10117.30	163.05	3919.72	-	-	none	-	-	(2) Stand Here
+948	13762	challenge	action	-	2	10139.34	165.94	3932.99	-	-	none	-	-	(2) Stand Here
+949	13763	challenge	action	-	2	10138.13	165.88	3970.85	-	-	none	-	-	(2) Stand Here
+950	13764	challenge	action	-	2	10206.96	174.39	3963.22	-	-	none	-	-	(2) Stand Here
+951	13765	challenge	action	-	2	10215.53	175.47	3927.33	-	-	none	-	-	(2) Stand Here
+952	13766	challenge	item	-	2	10212.26	174.98	3923.42	-	36.06	none	-	-	(2) Challenge Chest
+953	13522	chest	item	-	3	10250.98	197.65	3846.18	106874	2.96	sure	-	-	(3) Chest
+954	13728	combat_chest	item	-	4	10201.62	169.02	3730.42	106873	5.39	sure	-	-	(4) Combat Chest
+955	13523	chest	item	-	5	10146.50	177.13	3740.15	106872	4.62	sure	-	-	(5) Chest
+956	14395	puzzle_chest	action	-	6	10165.47	165.82	3773.26	-	-	none	-	-	(6) Interact
+957	14396	puzzle_chest	action	-	6	10160.91	165.82	3780.08	-	-	none	-	-	(6) Interact
+958	14397	puzzle_chest	action	-	6	10162.29	165.82	3775.44	-	-	none	-	-	(6) Interact
+959	14398	puzzle_chest	item	-	6	10164.26	165.82	3778.21	-	38.92	none	-	-	(6) Puzzle Chest
+960	14399	puzzle_chest	action	-	7	10117.24	161.77	3966.31	-	-	none	-	-	(7) Find And Break The Snowball Here
+961	14400	puzzle_chest	action	-	7	10137.54	175.59	3935.87	-	-	none	-	-	(7) Find And Break The Snowball Here
+962	14401	puzzle_chest	action	-	7	10228.30	176.47	3846.60	-	-	none	-	-	(7) Find And Break The Snowball Here
+963	14402	puzzle_chest	item	-	7	10089.08	164.37	3808.86	-	32.20	none	-	-	(7) Puzzle Chest
+964	14403	puzzle_chest	action	-	8	10108.57	162.27	3831.45	-	-	none	-	-	(8) Jack Frost
+965	14404	puzzle_chest	item	-	8	10162.71	159.24	3818.38	-	-	none	-	-	(8) Jack Frost Chest
+966	14405	puzzle_chest	action	other	9	10065.65	161.21	3863.38	-	-	none	-	-	(9) Turn Off Auto Dialogs - Answer Is 11
+967	14406	puzzle_chest	item	-	9	10066.76	161.20	3861.17	-	-	none	-	-	(9) Puzzle Chest
+968	14407	puzzle_chest	action	-	10	10074.13	179.79	3765.72	-	-	none	-	-	(10) Place Pickaxe Here
+969	14408	puzzle_chest	item	other	10	10070.02	185.04	3773.29	-	4.06	ambiguous	-	-	(10) Use Pickaxe To Hit Here - Puzzle Chest
+970	14409	puzzle_chest	action	-	11	10107.95	170.69	3725.26	-	-	none	-	-	(11) Pick Up
+971	14410	puzzle_chest	action	-	11	10208.48	176.57	3892.53	-	-	none	-	-	(11) Talk To NPC
+972	14411	puzzle_chest	action	-	11	10189.31	172.85	3855.33	-	-	none	-	-	(11) Interact
+973	14412	puzzle_chest	item	-	11	10205.50	176.56	3887.34	-	34.55	none	-	-	(11) Puzzle Chest
+974	13524	chest	item	-	12	10405.21	-10.71	3683.06	-	2.54	ambiguous	-	-	(12) Chest
+975	13525	chest	item	-	13	9904.92	-498.32	3994.70	-	-	none	-	-	(13) Chest
+976	14413	puzzle_chest	action	-	14	9884.45	-514.60	3954.11	-	-	none	-	-	(14) Place Pickaxe Here
+977	14414	puzzle_chest	action	-	14	9874.07	-513.17	3960.59	-	-	none	-	-	(14) Use Pickaxe To Hit Here
+978	14415	puzzle_chest	item	-	14	9877.08	-515.28	3963.52	-	-	none	-	-	(14) Puzzle Chest
+979	14416	puzzle_chest	action	-	15	9921.18	-509.62	3968.48	-	-	none	-	-	(15) Use Pickaxe To Hit Here
+980	14417	puzzle_chest	item	-	15	9896.67	-516.30	3929.74	-	-	none	-	-	(15) Puzzle Chest
+981	14418	puzzle_chest	item	other	16	9922.05	-523.48	3951.04	-	-	none	-	-	(16) Hold E - Use Pickaxe To Hit Here - Puzzle Chest
+982	13526	chest	item	-	17	9877.30	-504.56	3914.17	-	-	none	-	-	(17) Chest
+983	13794	seelie	item	-	18	9898.63	-506.36	3911.04	-	1.36	ambiguous	-	-	(18) Seelie Location
+984	13795	seelie	item	-	18	9948.08	-518.77	3952.66	-	-	none	-	-	(18) Seelie Court + Chest
+985	14419	puzzle_chest	item	other	19	9974.48	-516.08	3975.30	-	-	none	-	-	(19) Use Pickaxe To Hit Here - Puzzle Chest
+986	14420	puzzle_chest	action	other	20,21	9996.36	-507.35	3970.66	-	-	none	-	-	(20,21) Use Pickaxe To Hit Here - Pick Up
+987	14421	puzzle_chest	action	-	20,21	9988.28	-516.91	3967.64	-	-	none	-	-	(20,21) Interact
+988	14422	puzzle_chest	item	-	20,21	9991.74	-516.79	3970.86	-	-	none	-	-	(20,21) Chest
+989	13729	combat_chest	item	-	22	9956.57	-531.48	3911.82	-	1.54	ambiguous	-	-	(22) Combat Chest
+990	14423	puzzle_chest	item	other	23	9966.87	-514.32	3894.64	-	18.92	none	-	-	(23) Use Pickaxe To Hit Here - Puzzle Chest
+991	14424	puzzle_chest	item	other	24	9987.16	-523.25	3895.10	-	33.38	none	-	-	(24) Use Pickaxe To Hit Here - Puzzle Chest
+992	13796	seelie	action	-	25	10049.60	-500.55	3953.78	-	-	none	-	-	(25) Use Pickaxe To Hit Here
+993	13797	seelie	action	-	25	10049.47	-503.88	3963.95	-	-	none	-	-	(25) Use Pickaxe To Hit Here
+994	13798	seelie	item	-	25	10041.67	-503.52	3962.34	-	0.61	ambiguous	-	-	(25) Seelie Location
+995	13799	seelie	item	-	25	10049.19	-503.93	3956.29	-	-	none	-	-	(25) Seelie Court
+996	13800	seelie	item	-	25	10057.12	-487.88	3970.14	-	1.42	ambiguous	-	-	(25) Seelie Location
+997	13801	seelie	item	-	25	10051.96	-503.94	3953.70	-	-	none	-	-	(25) Seelie Court
+998	13802	seelie	action	-	25	10057.90	-504.32	3948.80	-	-	none	-	-	(25) Use Pickaxe To Hit Here
+999	13803	seelie	item	-	25	10062.53	-503.61	3945.18	-	0.41	ambiguous	-	-	(25) Seelie Location
+1000	13804	seelie	item	-	25	10049.39	-504.15	3951.12	-	-	none	-	-	(25) Seelie Court
+1001	13805	seelie	action	-	25	10060.75	-501.88	3957.22	-	-	none	-	-	(25) Use Pickaxe To Hit Here
+1002	13806	seelie	item	-	25	10058.62	-501.16	3967.82	-	0.91	ambiguous	-	-	(25) Seelie Location
+1003	13807	seelie	item	-	25	10046.57	-504.02	3954.15	-	-	none	-	-	(25) Seelie Court
+1004	13808	seelie	item	-	25	10048.90	-504.07	3953.56	-	-	none	-	-	(25) Seelie Chest
+1005	13527	chest	item	-	26	9966.10	-516.27	3853.20	-	-	none	-	-	(26) Chest
+1006	13528	chest	item	-	27	10005.55	-505.15	3877.39	-	-	none	-	-	(27) Chest
+1007	14425	puzzle_chest	action	-	28	10011.46	-500.15	3857.47	-	-	none	-	-	(28) Place Pickaxe Here
+1008	14426	puzzle_chest	action	-	28	10030.44	-495.84	3849.67	-	-	none	-	-	(28) Use Pickaxe To Hit Here
+1009	14427	puzzle_chest	action	-	28	10018.26	-494.13	3840.91	-	-	none	-	-	(28) Use Pickaxe To Hit Here
+1010	14428	puzzle_chest	item	-	28	10020.31	-498.70	3850.06	-	36.93	none	-	-	(28) Puzzle Chest
+1011	14429	puzzle_chest	action	-	29	10032.44	-479.89	3839.94	-	-	none	-	-	(29) Throw Pickaxe Up Here
+1012	14430	puzzle_chest	item	-	29	10023.65	-498.14	3846.85	-	37.00	none	-	-	(29) Puzzle Chest
+1013	13529	chest	item	-	30	9986.74	-517.06	3824.17	-	9.57	ambiguous	-	-	(30) Chest
+1014	14431	puzzle_chest	item	other	31	9911.76	-512.52	3862.68	-	-	none	-	-	(31) Hold E - Use Pickaxe To Hit Here - Puzzle Chest
+1015	13530	chest	item	-	32	9767.75	166.47	3887.89	-	34.83	none	-	-	(32) Chest
+1016	13531	chest	item	-	33	9762.58	166.64	3865.54	-	25.24	none	-	-	(33) Chest
+1017	14432	puzzle_chest	action	-	34	9824.99	207.34	3943.85	-	-	none	-	-	(34) Jack Frost
+1018	14433	puzzle_chest	item	-	34	9700.16	183.66	3787.89	-	28.24	none	-	-	(34) Jack Frost Chest
+1019	14434	puzzle_chest	action	-	35	9700.03	183.29	3784.08	-	-	none	-	-	(35) Place Pickaxe Here
+1020	14435	puzzle_chest	action	-	35	9696.21	182.85	3772.02	-	-	none	-	-	(35) Use Pickaxe To Hit Here
+1021	14436	puzzle_chest	action	-	36	9691.11	182.62	3767.52	-	-	none	-	-	(36) Interact
+1022	14437	puzzle_chest	action	-	35	9700.65	182.77	3776.52	-	-	none	-	-	(35) Use Pickaxe To Hit Here
+1023	14438	puzzle_chest	action	-	35	9703.03	182.37	3769.17	-	-	none	-	-	(35) Use Pickaxe To Hit Here
+1024	14439	puzzle_chest	action	-	35	9705.05	182.24	3768.80	-	-	none	-	-	(35) Interact
+1025	14440	puzzle_chest	item	-	35	9701.35	183.28	3783.77	-	32.31	none	-	-	(35) Puzzle Chest
+1026	14441	puzzle_chest	item	-	36,37	9696.58	183.63	3786.02	-	30.49	none	-	-	(36,37) Puzzle Chest
+1027	13730	combat_chest	item	-	38	9735.46	196.95	3871.87	106887	2.88	sure	-	-	(38) Combat Chest
+1028	13731	combat_chest	action	-	39	9694.78	202.20	3823.14	-	-	none	-	-	(39) Stand Here & Kill The Enemies
+1029	13732	combat_chest	item	-	39	9697.53	201.98	3815.56	106858	4.23	sure	-	-	(39) Combat Chest
+1030	14442	puzzle_chest	action	-	40	9843.94	195.80	3859.06	-	-	none	-	-	(40) Break This
+1031	14443	puzzle_chest	action	-	40	9845.42	195.67	3860.79	-	-	none	-	-	(40) Receive Temporary Blueprint
+1032	14444	puzzle_chest	action	-	40	9837.93	194.89	3863.08	-	-	none	-	-	(40) Place Here
+1033	14445	puzzle_chest	item	-	40	9837.01	194.80	3867.59	-	-	none	-	-	(40) Puzzle Chest
+1034	13532	chest	item	-	41	9774.32	184.34	3812.47	-	-	none	-	-	(41) Chest
+1035	14446	puzzle_chest	action	-	42	9776.77	181.79	3765.52	-	-	none	-	-	(42) Break This
+1036	14447	puzzle_chest	action	-	42	9776.03	181.79	3749.86	-	-	none	-	-	(42) Break This
+1037	14448	puzzle_chest	action	-	42	9783.34	181.98	3755.26	-	-	none	-	-	(42) Break This
+1038	14449	puzzle_chest	item	-	42	9776.17	181.79	3755.73	-	-	none	-	-	(42) Puzzle Chest
+1039	13809	seelie	item	other	43	9809.07	181.22	3809.63	106630	6.68	sure	-	-	(43) Break This - Seelie Location
+1040	13810	seelie	item	-	43	9798.36	172.45	3789.63	-	36.60	none	-	-	(43) Seelie Court + Chest
+1041	14450	puzzle_chest	action	-	44	9817.81	164.35	3747.17	-	-	none	-	-	(44) Interact
+1042	14451	puzzle_chest	action	-	44	9812.64	163.46	3746.35	-	-	none	-	-	(44) Place Pickaxe Here
+1043	14452	puzzle_chest	action	-	44	9818.53	165.04	3742.86	-	-	none	-	-	(44) Use Pickaxe To Hit Here
+1044	14453	puzzle_chest	item	other	44	9817.99	165.80	3741.02	-	-	none	-	-	(44) Investigate - Puzzle Chest
+1045	14454	puzzle_chest	action	other	45	9801.39	164.66	3776.26	-	-	none	-	-	(45) Use Pickaxe To Hit Here - Investigate
+1046	14455	puzzle_chest	action	-	45	9827.57	165.93	3749.39	-	-	none	-	-	(45) Use Pickaxe To Hit Here
+1047	14456	puzzle_chest	action	-	45	9829.60	167.00	3750.40	-	-	none	-	-	(45) Investigate
+1048	14457	puzzle_chest	item	-	45	9830.84	159.74	3787.91	106860	4.02	sure	-	-	(45) Puzzle Chest
+1049	14458	puzzle_chest	action	-	46	9833.12	174.42	3750.62	-	-	none	-	-	(46) Use Pickaxe To Hit Here
+1050	14459	puzzle_chest	item	-	46	9835.07	166.73	3749.99	-	36.84	none	-	-	(46) Puzzle Chest
+1051	14460	puzzle_chest	item	other	47	9799.72	162.52	3775.19	-	37.25	none	-	-	(47) Break This - Puzzle Chest
+1052	13533	chest	item	-	48,49	9821.73	191.92	3727.22	-	-	none	-	-	(48,49) Chest
+1053	14461	puzzle_chest	action	-	50	9859.97	191.19	3764.83	-	-	none	-	-	(50) Receive Temporary Blueprint
+1054	14462	puzzle_chest	action	-	50	9863.23	186.21	3760.30	-	-	none	-	-	(50) Place Here
+1055	14463	puzzle_chest	item	-	50	9859.76	186.45	3758.82	-	37.20	none	-	-	(50) Puzzle Chest
+1056	13733	combat_chest	item	-	51	9864.34	184.94	3797.38	106916	4.24	sure	-	-	(51) Combat Chest
+1057	13811	seelie	item	-	52	9841.36	184.24	3781.32	-	22.80	none	-	-	(52) Seelie Location
+1058	13812	seelie	item	-	52	9826.39	165.58	3755.34	-	32.69	none	-	-	(52) Seelie Court + Chest
+1059	14464	puzzle_chest	action	-	53	9825.32	171.75	3679.36	-	-	none	-	-	(53) Use Pickaxe To Hit Here
+1060	14465	puzzle_chest	action	-	54	9841.00	172.54	3676.58	-	-	none	-	-	(54) Use Pickaxe To Hit Here
+1061	13534	chest	item	-	55	9830.99	177.91	3647.13	106859	1.50	sure	-	-	(55) Chest
+1062	13535	chest	item	-	56	9818.83	168.23	3678.76	-	34.54	none	-	-	(56) Chest
+1063	13536	chest	item	-	57	9873.06	176.15	3684.85	-	-	none	-	-	(57) Chest
+1064	14466	puzzle_chest	action	-	58	9889.80	176.99	3684.94	-	-	none	-	-	(58) Use Pickaxe To Hit Here
+1065	14467	puzzle_chest	action	-	58	9886.32	177.52	3683.11	-	-	none	-	-	(58) Throw Pickaxe Up There
+1066	14468	puzzle_chest	action	-	58	9891.76	176.71	3686.06	-	-	none	-	-	(58) Interact
+1067	14469	puzzle_chest	action	-	58	9887.97	170.81	3674.82	-	-	none	-	-	(58) Use Pickaxe To Hit Here
+1068	14470	puzzle_chest	action	-	58	9905.67	174.97	3680.61	-	-	none	-	-	(58) Throw Pickaxe Up There
+1069	14471	puzzle_chest	action	-	58	9905.31	175.01	3683.10	-	-	none	-	-	(58) Use Pickaxe To Hit Here
+1070	14468	puzzle_chest	action	-	58	9891.76	176.71	3686.06	-	-	none	-	-	(58) Interact
+1071	14472	puzzle_chest	item	-	58	9919.56	176.25	3684.36	-	-	none	-	-	(58) Puzzle Chest
+1072	14473	puzzle_chest	item	other	59	9913.41	174.64	3676.60	-	-	none	-	-	(59) Use Pickaxe To Hit Here - Puzzle Chest
+1073	14474	puzzle_chest	item	other	60	9887.07	169.05	3672.21	-	-	none	-	-	(60) Use Pickaxe To Hit Here - Puzzle Chest
+1074	13767	challenge	action	-	61	9931.73	177.42	3687.12	-	-	none	-	-	(61) Challenge
+1075	13768	challenge	item	-	61	10070.82	179.69	3764.82	-	8.73	ambiguous	-	-	(61) Challenge Chest
+1076	13537	chest	item	-	62	9992.86	197.78	3821.56	-	3.30	ambiguous	-	-	(62) Chest
+1077	14475	puzzle_chest	action	-	63	9909.86	197.32	3904.74	-	-	none	-	-	(63) Interact
+1078	14476	puzzle_chest	action	-	63	9913.88	200.34	3920.15	-	-	none	-	-	(63) Stand Here
+1079	14477	puzzle_chest	item	-	63	9918.39	201.21	3927.28	-	-	none	-	-	(63) Puzzle Chest
+1080	13813	seelie	item	-	64	9849.43	185.65	3725.42	106624	4.84	sure	-	-	(64) Seelie Location
+1081	13814	seelie	item	-	64	9884.20	178.43	3685.22	-	-	none	-	-	(64) Seelie Court + Chest
+1082	13538	chest	item	-	65	9638.81	36.69	3107.34	-	1.35	ambiguous	-	-	(65) Chest
+1083	13539	chest	item	-	66	9725.88	67.87	3179.26	-	3.36	ambiguous	-	-	(66) Chest
+1084	13540	chest	item	-	67	9402.31	169.62	2969.71	-	-	none	-	-	(67) Chest
+1085	13541	chest	item	-	68	9375.90	186.65	2849.46	-	3.52	ambiguous	-	-	(68) Chest
+1086	13542	chest	item	-	69	9461.05	270.25	2691.13	106920	4.24	sure	-	-	(69) Chest
+1087	13543	chest	item	-	70	9465.74	287.72	2656.63	-	33.47	none	-	-	(70) Chest
+1088	13544	chest	item	-	71	9450.35	277.79	2714.44	-	28.44	none	-	-	(71) Chest
+1089	14478	puzzle_chest	action	-	72,73,74	9431.21	281.98	2641.21	-	-	none	-	-	(72,73,74) Break This
+1090	14479	puzzle_chest	action	-	72,73,74	9426.36	281.97	2641.35	-	-	none	-	-	(72,73,74) Break This
+1091	14480	puzzle_chest	action	-	72,73,74	9421.81	282.00	2633.57	-	-	none	-	-	(72,73,74) Break This
+1092	14481	puzzle_chest	action	-	72,73,74	9426.43	281.97	2636.49	-	-	none	-	-	(72,73,74) Stand Here & Kill The Enemies
+1093	14482	puzzle_chest	item	-	72,73,74	9430.29	281.96	2633.67	-	-	none	-	-	(72,73,74) Chest
+1094	14483	puzzle_chest	action	-	75	9409.21	271.64	2712.93	-	-	none	-	-	(75) Break This
+1095	14484	puzzle_chest	action	-	75	9401.94	272.86	2723.29	-	-	none	-	-	(75) Break This
+1096	14485	puzzle_chest	action	-	75	9391.83	273.67	2716.91	-	-	none	-	-	(75) Break This
+1097	14486	puzzle_chest	action	-	75	9397.49	272.75	2712.40	-	-	none	-	-	(75) Break This
+1098	14487	puzzle_chest	action	-	75	9399.32	274.54	2707.42	-	-	none	-	-	(75) Break This
+1099	14488	puzzle_chest	item	-	75	9404.83	271.67	2712.91	-	-	none	-	-	(75) Puzzle Chest
+1100	13815	seelie	item	other	76	9359.90	268.70	2763.84	-	5.79	ambiguous	-	-	(76) Break This - Seelie Location
+1101	13816	seelie	item	-	76	9377.68	275.09	2783.18	-	3.18	ambiguous	-	-	(76) Seelie Location
+1102	13817	seelie	item	-	76	9397.69	264.61	2751.17	106627	5.77	sure	-	-	(76) Seelie Location
+1103	13818	seelie	item	-	76	9398.55	264.54	2752.93	-	-	none	-	-	(76) Seelie Court x2
+1104	13819	seelie	item	-	76	9401.50	264.41	2761.92	-	-	none	-	-	(76) Seelie Court
+1105	13820	seelie	item	-	76	9402.26	264.44	2758.60	-	34.09	none	-	-	(76) Seelie Chest
+1106	13545	chest	item	-	77	9365.18	268.65	2765.05	106889	3.67	sure	-	-	(77) Chest
+1107	13769	challenge	action	-	78	9339.55	282.98	2720.22	-	-	none	-	-	(78) Challenge
+1108	13770	challenge	item	-	78	9387.63	298.84	2695.64	-	31.90	none	-	-	(78) Challenge Chest
+1109	14489	puzzle_chest	action	-	79	9375.10	303.04	2678.53	-	-	none	-	-	(79) Interact
+1110	14490	puzzle_chest	item	other	79	9381.27	303.19	2686.86	-	21.16	none	-	-	(79) Stand Here - Puzzle Chest
+1111	13546	chest	item	-	80	9368.29	303.07	2667.87	106890	3.84	sure	-	-	(80) Chest
+1112	13734	combat_chest	item	other	81	9337.55	303.05	2675.28	-	20.25	none	-	-	(81) Stand Here & Kill The Enemies - Combat Chest
+1113	13547	chest	item	-	82	9316.83	307.39	2681.94	-	9.63	ambiguous	-	-	(82) Chest
+1114	13548	chest	item	-	83	9318.96	304.11	2688.83	-	4.05	ambiguous	-	-	(83) Chest
+1115	13821	seelie	action	other	84	9318.14	320.39	2650.53	-	-	none	-	-	(84) Break This - Seelie Location x2
+1116	13822	seelie	item	-	84	9322.79	334.31	2636.05	-	-	none	-	-	(84) Seelie Court x2 + Chest
+1117	13549	chest	item	-	85	9459.31	252.18	2769.35	-	-	none	-	-	(85) Chest
+1118	13823	seelie	item	-	86	9421.08	336.08	2570.31	106631	5.63	sure	-	-	(86) Seelie Location
+1119	13824	seelie	item	-	86	9419.87	337.24	2533.88	-	24.56	none	-	-	(86) Seelie Court + Chest
+1120	13825	seelie	item	-	87	9411.78	347.06	2512.19	106632	7.36	sure	-	-	(87) Seelie Location
+1121	13826	seelie	item	-	87	9412.91	337.22	2529.36	-	23.73	none	-	-	(87) Seelie Court + Chest
+1122	13771	challenge	action	-	88	9397.15	333.19	2551.68	-	-	none	-	-	(88) Challenge
+1123	13772	challenge	item	-	88	9395.80	333.20	2548.28	106864	6.04	sure	-	-	(88) Challenge Chest
+1124	13550	chest	item	-	89	9363.57	385.47	2462.24	106892	7.12	sure	-	-	(89) Chest
+1125	13551	chest	item	-	90	9264.89	421.51	2419.18	106921	4.30	sure	-	-	(90) Chest
+1126	13552	chest	item	-	91	9288.41	437.99	2443.79	106922	4.18	sure	-	-	(91) Chest
+1127	13553	chest	item	-	92,93,94	9280.62	469.60	2469.47	-	29.94	none	-	-	(92,93,94) Chest
+1128	14491	puzzle_chest	action	-	95	9321.12	411.89	2325.61	-	-	none	-	-	(95) Break This
+1129	14492	puzzle_chest	item	-	95	9323.91	410.73	2330.18	-	39.35	none	-	-	(95) Puzzle Chest
+1130	14493	puzzle_chest	action	-	96	9308.73	419.41	2294.33	-	-	none	-	-	(96) Place Luminous Lamp Crystal Here
+1131	14494	puzzle_chest	item	-	96	9309.56	419.79	2292.66	-	3.71	ambiguous	-	-	(96) Puzzle Chest
+1132	14495	puzzle_chest	action	-	-	9329.87	418.02	2253.87	-	-	none	-	-	Challenge x3
+1133	14496	puzzle_chest	item	-	97	9332.18	418.90	2256.58	-	8.10	ambiguous	-	-	(97) Puzzle Chest
+1134	14497	puzzle_chest	item	-	98	9336.56	419.01	2254.09	-	4.82	ambiguous	-	-	(98) Puzzle Chest
+1135	14498	puzzle_chest	item	-	99	9332.85	418.50	2254.16	-	5.66	ambiguous	-	-	(99) Puzzle Chest
+1136	14499	puzzle_chest	item	-	100	9332.36	418.33	2251.73	-	4.20	ambiguous	-	-	(100) Puzzle Chest
+1137	13554	chest	item	-	101	9299.11	421.67	2194.40	-	3.29	ambiguous	-	-	(101) Chest
+1138	14500	puzzle_chest	action	other	102	9310.08	421.16	2195.79	-	-	none	-	-	(102) Place Luminous Lamp Crystal Here - Take Luminous Lamp Crystal
+1139	14501	puzzle_chest	item	-	102	9300.67	409.52	2220.93	-	5.70	ambiguous	-	-	(102) Puzzle Chest
+1140	13555	chest	item	-	103	9387.92	412.52	2139.93	-	-	none	-	-	(103) Chest
+1141	14502	puzzle_chest	item	-	104	9360.99	405.90	2081.60	-	2.62	ambiguous	-	-	(104) Puzzle Chest
+1142	13556	chest	item	-	105	9408.24	441.07	2046.48	-	-	none	-	-	(105) Chest
+1143	14503	puzzle_chest	action	other	106	9345.99	478.19	1993.86	-	-	none	-	-	(106) Place Luminous Lamp Crystal Here - Take Luminous Lamp Crystal
+1144	14504	puzzle_chest	item	-	106	9348.86	478.18	1994.79	-	3.29	ambiguous	-	-	(106) Puzzle Chest
+1145	13827	seelie	item	-	107	9312.97	480.58	2007.75	-	-	none	-	-	(107) Seelie Location
+1146	13828	seelie	item	-	107	9314.48	490.41	2005.78	-	2.01	ambiguous	-	-	(107) Seelie Court + Chest
+1147	14505	puzzle_chest	item	-	108	9376.28	501.90	2092.00	-	1.87	ambiguous	-	-	(108) Puzzle Chest
+1148	13557	chest	item	-	109,110,111	9402.34	513.81	2119.56	-	39.74	none	-	-	(109,110,111) Chest
+1149	13558	chest	item	-	112	9414.49	522.93	2110.25	-	-	none	-	-	(112) Chest
+1150	13773	challenge	action	-	113	9376.25	549.61	2010.94	-	-	none	-	-	(113) Challenge
+1151	13774	challenge	item	-	113	9388.80	534.41	2010.74	-	-	none	-	-	(113) Challenge Chest
+1152	13559	chest	item	-	114	9272.47	658.70	2086.30	106893	3.32	sure	-	-	(114) Chest
+1153	13560	chest	item	-	115	9324.27	711.00	2028.31	106924	5.76	sure	-	-	(115) Chest
+1154	13561	chest	item	-	116	9529.18	830.21	1955.55	-	-	none	-	-	(116) Chest
+1155	13562	chest	item	-	117	9636.84	-764.27	2616.26	-	-	none	-	-	(117) Chest
+1156	13563	chest	item	-	118	9667.57	-727.45	2416.04	-	-	none	-	-	(118) Chest
+1157	13564	chest	item	-	119	9891.30	258.38	2550.31	-	3.55	ambiguous	-	-	(119) Chest
+1158	13565	chest	item	-	120	9848.96	256.47	2582.54	-	3.53	ambiguous	-	-	(120) Chest
+1159	13566	chest	item	-	121	10056.93	159.52	2605.60	-	3.79	ambiguous	-	-	(121) Chest
+1160	13567	chest	item	-	122	10033.56	160.83	2590.38	-	3.38	ambiguous	-	-	(122) Chest
+1161	13829	seelie	item	-	123	10043.12	159.50	2619.62	-	6.21	ambiguous	-	-	(123) Seelie Location
+1162	13830	seelie	item	-	123	10032.65	160.84	2591.94	-	4.39	ambiguous	-	-	(123) Seelie Court + Chest
+1163	13568	chest	item	-	124,125	9926.76	239.86	2742.96	-	-	none	-	-	(124,125) Chest
+1164	13569	chest	item	-	126	9516.76	-730.71	2411.32	-	-	none	-	-	(126) Chest
+1165	13735	combat_chest	action	-	127	10356.15	-136.84	4121.16	-	-	none	-	-	(127) Stand Here & Kill The Enemies
+1166	13736	combat_chest	item	-	127	10349.52	-136.82	4114.18	-	0.60	ambiguous	-	-	(127) Combat Chest
+1167	13570	chest	item	-	128	9556.50	-253.56	3644.42	-	-	none	-	-	(128) Chest
+1168	14506	puzzle_chest	action	-	129	8861.21	218.67	3383.03	-	-	none	-	-	(129) Break The Snowball
+1169	14507	puzzle_chest	item	-	129	8861.67	210.94	3385.77	-	-	none	-	-	(129) Puzzle Chest
+1170	14508	puzzle_chest	action	-	130	9909.25	-330.94	4506.58	-	-	none	-	-	(130) Talk To NPC
+1171	14509	puzzle_chest	action	-	130	9931.10	-309.94	4523.54	-	-	none	-	-	(130) Stand Here
+1172	14510	puzzle_chest	action	-	130	9963.53	-264.08	4558.09	-	-	none	-	-	(130) Stand Here
+1173	14511	puzzle_chest	action	-	130	9985.90	-247.69	4581.69	-	-	none	-	-	(130) Stand Here
+1174	14512	puzzle_chest	action	-	130	10060.92	-224.77	4610.83	-	-	none	-	-	(130) Stand Here
+1175	14513	puzzle_chest	action	-	130	10077.21	-206.80	4580.49	-	-	none	-	-	(130) Stand Here
+1176	14514	puzzle_chest	action	-	130	10087.85	-158.80	4555.42	-	-	none	-	-	(130) Stand Here
+1177	14515	puzzle_chest	item	-	130	10084.96	-206.77	4548.40	-	-	none	-	-	(130) Puzzle Chest
+1178	14516	puzzle_chest	action	-	-	10032.50	-311.07	4602.86	-	-	none	-	-	Talk To NPC
+1179	14517	puzzle_chest	action	other	-	10028.57	-312.03	4597.03	-	-	none	-	-	Place Luminous Lamp Crystal Here - Take Luminous Lamp Crystal
+1180	14518	puzzle_chest	action	other	-	10021.27	-301.17	4625.11	-	-	none	-	-	Talk To NPC - Interact
+1181	14519	puzzle_chest	action	-	-	10046.99	-305.50	4583.56	-	-	none	-	-	Stand Here
+1182	14520	puzzle_chest	action	-	-	10037.41	-311.99	4594.49	-	-	none	-	-	Interact
+1183	14521	puzzle_chest	action	-	-	10001.87	-301.17	4623.19	-	-	none	-	-	Talk To NPC
+1184	14522	puzzle_chest	action	-	-	10005.93	-311.95	4584.28	-	-	none	-	-	Interact
+1185	14523	puzzle_chest	action	-	-	10032.50	-301.01	4556.77	-	-	none	-	-	Talk To NPC
+1186	14524	puzzle_chest	action	-	-	10025.78	-311.93	4570.56	-	-	none	-	-	Interact
+1187	13571	chest	item	-	131,132,133	10024.53	-311.81	4591.06	-	-	none	-	-	(131,132,133) Chest
+1188	14525	puzzle_chest	action	-	134	10194.53	172.27	3942.20	-	-	none	-	-	(134) Interact
+1189	14526	puzzle_chest	action	-	134	10205.55	172.99	3943.53	-	-	none	-	-	(134) Interact
+1190	14527	puzzle_chest	action	-	134	10200.65	172.14	3953.35	-	-	none	-	-	(134) Interact
+1191	14528	puzzle_chest	item	-	134	10201.23	171.76	3946.53	-	36.56	none	-	-	(134) Puzzle Chest
+1192	13737	combat_chest	action	-	135	10409.47	196.97	4031.32	-	-	none	-	-	(135) Stand Here & Kill The Enemies
+1193	13738	combat_chest	action	-	135	10420.76	198.30	4049.00	-	-	none	-	-	(135) Stand Here & Kill The Enemies
+1194	13739	combat_chest	item	-	135	10427.15	201.11	4047.24	-	2.69	ambiguous	-	-	(135) Combat Chest
+1195	14529	puzzle_chest	action	-	136	10169.70	170.67	3916.85	-	-	none	-	-	(136) Set Time To Night
+1196	14530	puzzle_chest	action	other	136	10171.72	171.11	3915.21	-	-	none	-	-	(136) Place Luminous Lamp Crystal Here - Take Luminous Lamp Crystal
+1197	14531	puzzle_chest	action	-	136	10165.43	171.91	3915.45	-	-	none	-	-	(136) Interact
+1198	14532	puzzle_chest	item	-	136	10162.92	169.24	3916.43	107302	13.69	sure	-	-	(136) Puzzle Chest
+1199	14533	puzzle_chest	action	-	-	9379.34	327.24	2579.73	-	-	none	-	-	Receive Weapon Blueprint
+1200	14534	waypoint	action	-	-	9481.59	381.16	6754.24	-	-	none	-	-	Offer All 230 Oculi
+1201	14535	puzzle_chest	action	-	-	9342.29	379.12	6498.60	-	-	none	-	-	Enter
+1202	14536	puzzle_chest	action	other	-	73.19	-4.15	-463.17	-	-	none	-	-	Build The Meeting Point - Remember Claim Rewards In WQ Tab.
+1203	13009	puzzle_chest	action	-	-	-0.14	0.09	-346.78	-	-	none	-	-	Exit
+1204	14537	puzzle_chest	action	-	-	7918.09	168.86	8079.85	-	-	none	-	-	Build The Meeting Point
+1205	14538	puzzle_chest	action	-	-	8054.52	95.77	6480.75	-	-	none	-	-	Build The Meeting Point
+1206	13347	puzzle_chest	action	-	-	9617.03	-323.13	4352.52	-	-	none	-	-	Enter
+1207	14539	puzzle_chest	action	-	-	85.11	10.53	110.07	-	-	none	-	-	Build The Meeting Point
+1208	13348	puzzle_chest	action	-	-	104.86	10.51	126.75	-	-	none	-	-	Exit
+1209	14540	puzzle_chest	action	-	-	10126.39	164.48	3781.03	-	-	none	-	-	Build The Meeting Point
+1210	14541	other	item	-	-	9010.83	109.51	8243.01	104651	2.11	sure	-	-	Shrine Of Depths
+1211	14542	other	item	-	-	8603.62	303.83	6846.19	104652	6.06	sure	-	-	Shrine Of Depths
+1212	14543	other	item	-	-	8172.75	540.88	6286.26	104654	7.32	sure	-	-	Shrine Of Depths
+1213	14544	other	item	-	-	9567.85	367.88	5715.57	104653	10.22	sure	-	-	Shrine Of Depths
+1214	14545	other	item	-	-	10626.87	-76.35	4314.14	-	6.81	ambiguous	-	-	Shrine Of Depths
+1215	14546	other	item	-	-	9994.45	195.18	3758.51	106750	4.26	sure	-	-	Shrine Of Depths
+1216	14547	other	item	-	-	9358.76	334.83	2577.13	106751	5.93	sure	-	-	Shrine Of Depths
+1217	14548	puzzle_chest	action	-	-	9560.00	229.44	7529.41	-	-	none	-	-	Shadow Realm Treasure
+1218	14549	puzzle_chest	action	-	-	8612.10	200.09	6496.14	-	-	none	-	-	Shadow Realm Treasure
+1219	14550	puzzle_chest	action	-	-	9758.99	382.55	5606.60	-	-	none	-	-	Shadow Realm Treasure
+1220	14551	puzzle_chest	action	-	-	10057.43	162.56	3816.36	-	-	none	-	-	Shadow Realm Treasure
+1221	14552	puzzle_chest	action	-	-	10156.02	-321.55	4496.45	-	-	none	-	-	Shadow Realm Treasure
+1222	14553	puzzle_chest	action	other	-	9306.86	281.68	6887.69	-	-	none	-	-	Call Train - Wait Until It Stops
+1223	14554	puzzle_chest	action	-	-	9319.68	282.59	6872.62	-	-	none	-	-	Shadow Realm Analyzer
+1224	14555	puzzle_chest	action	-	-	9083.19	269.83	6101.94	-	-	none	-	-	You Can Exchange Full Gear Here

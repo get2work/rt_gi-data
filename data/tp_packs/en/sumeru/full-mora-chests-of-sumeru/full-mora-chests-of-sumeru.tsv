@@ -1,0 +1,580 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Mora Chests Of Sumeru / Full Mora Chests Of Sumeru; from pxtk08/Electro-Cat-App-Data Data/Full Mora Chests Of Sumeru.zip (zip sha256 12b04bc92df6dc954c2b9f37cdaf086a2ba05c99e5c2e22b76659206309636d0); format: README.md
+0	28044	mora	item	-	1	-1378.64	272.27	1950.24	32885	2.43	sure	-	-	(1) Stone Pile Mora Chest
+1	28045	mora	item	-	2	-1234.74	209.27	2141.10	-	3.34	ambiguous	-	-	(2) Stone Pile Mora Chest (Puzzle)
+2	28046	mora	item	-	3	-1232.95	208.07	2156.42	-	9.95	ambiguous	-	-	(3) Stone Pile Mora Chest
+3	28047	mora	item	-	4	-1122.88	151.07	2245.49	-	7.06	ambiguous	-	-	(4) Stone Pile Mora Chest
+4	28048	mora	item	-	5	-1200.09	182.91	2225.88	-	9.34	ambiguous	-	-	(5) Stone Pile Mora Chest
+5	28049	mora	item	-	6	-1395.12	190.13	2263.15	-	12.69	none	-	-	(6) Stone Pile Mora Chest
+6	28050	mora	item	-	7	-1471.22	202.44	2276.37	30673	6.07	sure	-	-	(7) Stone Pile Mora Chest (Puzzle)
+7	28051	mora	item	-	8	-1512.99	207.57	2339.93	30566	3.32	sure	-	-	(8) Stone Pile Mora Chest
+8	28052	mora	item	-	9	-1568.94	265.26	2312.58	-	8.70	ambiguous	-	-	(9) Stone Pile Mora Chest
+9	28053	mora	item	-	10	-1523.96	135.98	2198.72	-	2.82	ambiguous	-	-	(10) Stone Pile Mora Chest (Puzzle)
+10	28054	mora	item	-	11	-1593.06	91.33	2179.74	-	6.05	ambiguous	-	-	(11) Stone Pile Mora Chest
+11	28055	mora	item	-	12	-1653.22	176.22	2161.63	-	0.82	ambiguous	-	-	(12) Stone Pile Mora Chest
+12	28056	mora	item	-	13	-1622.25	128.91	2080.44	-	4.45	ambiguous	-	-	(13) Stone Pile Mora Chest
+13	28057	mora	item	-	14	-1729.60	197.52	2091.77	-	4.37	ambiguous	-	-	(14) Stone Pile Mora Chest
+14	28058	mora	item	-	15,16	-2012.79	198.85	2410.76	-	3.67	ambiguous	-	-	(15,16) Wooden Mora Chest
+15	28059	mora	item	-	17	-2019.68	198.85	2441.39	33153	3.80	sure	-	-	(17) Wooden Mora Chest
+16	28060	mora	item	-	18	-1930.37	203.06	2647.54	32931	2.52	sure	-	-	(18) Stone Pile Mora Chest
+17	28061	mora	item	-	19	-1857.54	198.84	2566.84	32933	1.94	sure	-	-	(19) Wooden Mora Chest
+18	28062	mora	item	-	20	-1867.28	199.47	2536.91	32932	2.51	sure	-	-	(20) Wooden Mora Chest
+19	28063	mora	item	-	21	-1822.31	198.86	2542.63	33095	0.96	sure	-	-	(21) Wooden Mora Chest
+20	28064	mora	item	-	22	-1798.04	198.85	2538.78	33094	1.58	sure	-	-	(22) Wooden Mora Chest
+21	28065	mora	item	-	23	-1822.50	198.83	2577.30	32934	2.02	sure	-	-	(23) Wooden Mora Chest
+22	28066	mora	item	-	24	-1805.88	198.85	2598.35	32935	1.59	sure	-	-	(24) Wooden Mora Chest
+23	28067	mora	item	-	25	-1793.17	198.84	2651.14	-	3.88	ambiguous	-	-	(25) Wooden Mora Chest
+24	28068	mora	item	-	26	-1778.65	198.85	2651.23	-	0.56	ambiguous	-	-	(26) Wooden Mora Chest
+25	28069	mora	item	-	27	-1712.93	198.86	2648.11	-	1.51	ambiguous	-	-	(27) Wooden Mora Chest
+26	28070	mora	item	-	28	-1697.89	198.83	2656.52	-	1.45	ambiguous	-	-	(28) Wooden Mora Chest
+27	28071	mora	item	-	29	-1859.77	111.70	2924.19	-	3.54	ambiguous	-	-	(29) Stone Pile Mora Chest
+28	28072	mora	item	-	30	-1920.55	209.76	2895.27	30654	0.75	sure	-	-	(30) Stone Pile Mora Chest
+29	28073	mora	item	-	31	-1900.51	216.54	2913.59	30653	2.46	sure	-	-	(31) Stone Pile Mora Chest
+30	28074	mora	item	-	32	-1880.42	100.49	2922.60	-	2.29	ambiguous	-	-	(32) Stone Pile Mora Chest
+31	28075	mora	item	-	33	-1709.20	231.47	2935.98	30650	2.05	sure	-	-	(33) Stone Pile Mora Chest
+32	28076	mora	item	-	34	-1600.59	212.12	2772.66	-	15.61	none	-	-	(34) Stone Pile Mora Chest (Puzzle)
+33	28077	mora	item	-	35	-1630.15	203.16	2716.97	30645	1.48	sure	-	-	(35) Stone Pile Mora Chest
+34	28078	mora	item	-	36	-1605.67	198.80	2704.79	-	1.52	ambiguous	-	-	(36) Wooden Mora Chest
+35	28079	mora	item	-	37	-1595.90	198.83	2703.53	-	5.88	ambiguous	-	-	(37) Wooden Mora Chest
+36	28080	mora	item	-	38	-1412.34	198.84	2705.78	-	5.67	ambiguous	-	-	(38) Wooden Mora Chest
+37	28081	mora	item	-	39	-1398.64	198.84	2713.11	-	7.12	ambiguous	-	-	(39) Wooden Mora Chest
+38	28082	mora	item	-	40	-1391.19	198.84	2700.01	-	14.79	none	-	-	(40) Wooden Mora Chest
+39	28083	mora	item	-	41	-1407.71	201.56	2742.67	30644	1.26	sure	-	-	(41) Stone Pile Mora Chest
+40	28084	mora	item	-	42	-1367.76	254.59	2744.64	-	1.24	ambiguous	-	-	(42) Stone Pile Mora Chest
+41	28085	mora	item	-	43	-1363.05	254.27	2740.23	-	1.72	ambiguous	-	-	(43) Stone Pile Mora Chest
+42	28086	mora	item	-	44	-1255.02	280.38	2748.06	30640	2.38	sure	-	-	(44) Stone Pile Mora Chest
+43	28087	mora	item	-	45	-1266.86	201.15	2687.53	30641	1.52	sure	-	-	(45) Stone Pile Mora Chest
+44	28088	mora	item	-	46	-1220.36	198.87	2672.23	-	3.39	ambiguous	-	-	(46) Wooden Mora Chest
+45	28089	mora	item	-	47	-1225.92	198.84	2678.27	-	3.18	ambiguous	-	-	(47) Wooden Mora Chest
+46	28090	mora	item	-	48	-1185.20	263.81	2758.31	33449	3.55	sure	-	-	(48) Stone Pile Mora Chest
+47	28091	mora	item	-	49	-1137.69	222.23	2738.32	30639	2.88	sure	-	-	(49) Stone Pile Mora Chest
+48	28092	mora	item	-	50	-1025.79	242.75	2918.52	30638	1.66	sure	-	-	(50) Stone Pile Mora Chest
+49	28093	mora	item	-	51	-904.02	238.67	2917.70	34248	8.22	sure	-	-	(51) Stone Pile Mora Chest
+50	28094	mora	item	-	52	-935.23	214.17	3000.52	30637	0.94	sure	-	-	(52) Stone Pile Mora Chest
+51	28095	mora	item	-	53	-986.35	337.97	3142.22	30636	4.08	sure	-	-	(53) Stone Pile Mora Chest
+52	28096	mora	item	-	54	-894.14	305.83	3137.08	33070	1.78	sure	-	-	(54) Stone Pile Mora Chest
+53	28097	mora	item	-	55	-925.61	363.82	3158.00	30635	1.56	sure	-	-	(55) Stone Pile Mora Chest (Puzzle)
+54	28098	mora	item	-	56	-885.20	360.28	3214.15	30674	5.33	sure	-	-	(56) Stone Pile Mora Chest (Puzzle)
+55	28099	mora	item	-	57	-726.55	251.55	3210.87	30633	2.50	sure	-	-	(57) Stone Pile Mora Chest
+56	28100	mora	item	-	58	-679.65	257.72	3266.25	30632	6.62	sure	-	-	(58) Stone Pile Mora Chest
+57	28101	mora	item	-	59	-666.76	233.32	3251.47	-	2.76	ambiguous	-	-	(59) Stone Pile Mora Chest
+58	28102	mora	item	-	60	-653.97	230.14	3176.08	32928	7.11	sure	-	-	(60) Stone Pile Mora Chest
+59	28103	mora	item	-	61	-574.94	220.29	3142.51	30630	2.89	sure	-	-	(61) Stone Pile Mora Chest
+60	28104	mora	item	-	62	-559.88	229.05	3171.91	30629	2.63	sure	-	-	(62) Stone Pile Mora Chest (Puzzle)
+61	28105	mora	item	-	63	-548.94	225.80	3241.51	30628	1.97	sure	-	-	(63) Stone Pile Mora Chest (Puzzle)
+62	28106	mora	item	-	64	-463.66	163.55	3192.63	33103	3.34	sure	-	-	(64) Wooden Mora Chest
+63	28107	mora	item	-	65	-455.15	171.28	3167.63	-	3.09	ambiguous	-	-	(65) Wooden Mora Chest
+64	28108	mora	item	-	66	-466.93	171.28	3167.78	-	3.67	ambiguous	-	-	(66) Wooden Mora Chest
+65	28109	mora	item	-	67	-430.06	198.85	3064.67	33499	1.60	sure	-	-	(67) Wooden Mora Chest
+66	28110	mora	item	-	68	-346.90	198.85	2981.10	-	13.79	none	-	-	(68) Wooden Mora Chest
+67	28111	mora	item	-	69	-381.86	200.94	2985.97	30563	2.59	sure	-	-	(69) Stone Pile Mora Chest
+68	28112	mora	item	-	70	-404.49	241.57	2845.15	30589	3.21	sure	-	-	(70) Stone Pile Mora Chest
+69	28113	mora	item	-	71	-344.91	314.27	2874.37	30564	4.21	sure	-	-	(71) Stone Pile Mora Chest
+70	28114	mora	action	-	-	-476.05	226.57	2778.32	-	-	none	-	-	Puzzle
+71	28115	mora	item	-	72	-518.65	198.73	2844.20	-	1.59	ambiguous	-	-	(72) Wooden Mora Chest (Puzzle)
+72	28116	mora	item	-	73	-394.61	233.16	2813.75	34830	1.06	sure	-	-	(73) Wooden Mora Chest (Puzzle)
+73	28117	mora	action	-	-	-384.05	281.96	2843.83	-	-	none	-	-	Puzzle
+74	28118	mora	action	-	-	87.05	2.24	0.79	-	-	none	-	-	Puzzle
+75	28119	mora	action	-	-	99.31	5.59	-0.01	-	-	none	-	-	Puzzle
+76	28120	mora	item	-	74	-372.64	306.97	2892.05	-	19.59	none	-	-	(74) Wooden Mora Chest (Puzzle)
+77	28121	mora	item	-	75	-575.14	210.42	2992.64	-	16.36	none	-	-	(75) Stone Pile Mora Chest (Puzzle)
+78	28122	mora	item	-	76	-498.61	198.80	2910.71	-	12.02	none	-	-	(76) Wooden Mora Chest
+79	28123	mora	item	-	77	-529.40	198.82	2831.32	-	3.28	ambiguous	-	-	(77) Wooden Mora Chest
+80	28124	mora	item	-	78	-544.20	198.80	2804.72	-	0.77	ambiguous	-	-	(78) Wooden Mora Chest
+81	28125	mora	item	-	79	-556.64	198.79	2792.69	-	0.67	ambiguous	-	-	(79) Wooden Mora Chest
+82	28126	mora	item	-	80	-597.87	201.46	2776.52	30588	2.43	sure	-	-	(80) Stone Pile Mora Chest
+83	28127	mora	item	-	81	-641.42	162.40	2730.75	30587	4.81	sure	-	-	(81) Stone Pile Mora Chest
+84	28128	mora	item	-	82	-574.60	198.83	2830.49	33098	2.07	sure	-	-	(82) Wooden Mora Chest
+85	28129	mora	item	-	83	-614.01	201.95	2852.16	30562	0.81	sure	-	-	(83) Stone Pile Mora Chest
+86	28130	mora	item	-	84	-687.23	198.79	2835.38	33492	8.54	sure	-	-	(84) Wooden Mora Chest
+87	28131	mora	item	-	85	-765.68	203.81	2807.93	33093	0.85	sure	-	-	(85) Stone Pile Mora Chest
+88	28132	mora	item	-	86	-799.28	198.79	2818.50	33493	3.82	sure	-	-	(86) Wooden Mora Chest
+89	28133	mora	item	-	87	-865.02	198.81	2738.83	33494	2.35	sure	-	-	(87) Wooden Mora Chest
+90	28134	mora	item	-	88	-792.91	211.01	2559.23	30569	1.69	sure	-	-	(88) Stone Pile Mora Chest
+91	28135	mora	item	-	89	-788.79	220.32	2479.56	30568	3.71	sure	-	-	(89) Stone Pile Mora Chest
+92	28136	mora	item	-	90	-854.13	177.78	2493.54	32930	2.58	sure	-	-	(90) Stone Pile Mora Chest
+93	28137	mora	item	-	91	-804.10	131.86	2444.32	32929	1.99	sure	-	-	(91) Stone Pile Mora Chest
+94	28138	mora	item	-	92	-702.14	174.55	2513.65	30570	2.91	sure	-	-	(92) Stone Pile Mora Chest
+95	28139	mora	item	-	93	-596.38	184.81	2588.52	30585	3.68	sure	-	-	(93) Stone Pile Mora Chest
+96	28140	mora	item	-	94	-459.66	230.60	2594.82	30586	4.70	sure	-	-	(94) Stone Pile Mora Chest
+97	28141	mora	item	-	95	-374.36	186.43	2501.38	-	10.96	none	-	-	(95) Stone Pile Mora Chest
+98	28142	mora	item	-	96	-504.75	134.26	2483.98	30565	1.01	sure	-	-	(96) Stone Pile Mora Chest
+99	28143	mora	item	-	97	-478.36	212.76	2338.11	35675	9.22	sure	-	-	(97) Stone Pile Mora Chest
+100	28144	mora	item	-	98	-579.80	233.31	2355.30	-	3.79	ambiguous	-	-	(98) Stone Pile Mora Chest
+101	28145	mora	item	-	99	-656.38	145.20	2246.76	-	1.11	ambiguous	-	-	(99) Stone Pile Mora Chest
+102	28146	mora	item	-	100	-711.45	225.04	2352.82	30571	1.40	sure	-	-	(100) Stone Pile Mora Chest
+103	28147	mora	item	-	101	-771.85	208.76	2256.10	32925	5.88	sure	-	-	(101) Stone Pile Mora Chest
+104	28148	mora	item	-	102	-814.79	161.86	2295.85	35987	3.67	sure	-	-	(102) Stone Pile Mora Chest (Puzzle)
+105	28149	mora	item	-	103	-695.44	152.19	2301.53	-	8.61	ambiguous	-	-	(103) Stone Pile Mora Chest
+106	28150	mora	item	-	104	-673.28	129.91	2314.40	-	9.38	ambiguous	-	-	(104) Stone Pile Mora Chest
+107	28151	mora	item	-	105	-581.11	105.73	2342.13	-	3.02	ambiguous	-	-	(105) Stone Pile Mora Chest
+108	28152	mora	item	-	106	-571.66	142.46	2232.13	-	5.87	ambiguous	-	-	(106) Stone Pile Mora Chest
+109	28153	mora	item	-	107	-491.80	294.87	2178.36	30573	3.11	sure	-	-	(107) Stone Pile Mora Chest
+110	28154	mora	action	-	-	-282.06	105.01	2207.43	-	-	none	-	-	Puzzle
+111	28155	mora	item	-	108	-423.82	143.36	2217.11	32859	4.15	sure	-	-	(108) Stone Pile Mora Chest
+112	28156	mora	item	-	109	-424.92	108.78	2328.74	-	6.81	ambiguous	-	-	(109) Stone Pile Mora Chest
+113	28157	mora	item	-	110	-355.38	106.76	2283.61	-	3.59	ambiguous	-	-	(110) Stone Pile Mora Chest
+114	28158	mora	item	-	111	-298.94	225.99	2317.88	32862	0.63	sure	-	-	(111) Stone Pile Mora Chest
+115	28159	mora	item	-	112	-198.51	336.06	2079.02	30574	3.03	sure	-	-	(112) Stone Pile Mora Chest
+116	28160	mora	item	-	113	-96.36	229.41	2132.32	-	4.26	ambiguous	-	-	(113) Stone Pile Mora Chest (Puzzle)
+117	28161	mora	item	-	114	-100.35	174.55	2146.65	-	6.84	ambiguous	-	-	(114) Stone Pile Mora Chest (Puzzle)
+118	28162	mora	item	-	115	-52.57	173.49	2045.61	-	7.71	ambiguous	-	-	(115) Stone Pile Mora Chest (Puzzle)
+119	28163	mora	item	-	116	280.77	259.82	2293.36	30575	6.39	sure	-	-	(116) Stone Pile Mora Chest
+120	28164	mora	item	-	117	446.10	231.77	2242.98	30561	1.00	sure	-	-	(117) Stone Pile Mora Chest
+121	28165	mora	item	-	118	466.44	227.73	2331.38	30560	2.40	sure	-	-	(118) Stone Pile Mora Chest
+122	28166	mora	item	-	119	185.74	248.61	2456.06	-	0.95	ambiguous	-	-	(119) Stone Pile Mora Chest
+123	28167	mora	item	-	120	199.27	299.84	2512.25	32940	3.23	sure	-	-	(120) Stone Pile Mora Chest
+124	28168	mora	item	-	121	119.96	200.07	2535.75	30577	3.32	sure	-	-	(121) Stone Pile Mora Chest (Puzzle)
+125	28169	mora	item	-	122	104.50	162.84	2610.14	30557	4.35	sure	-	-	(122) Stone Pile Mora Chest
+126	28170	mora	item	-	123	34.11	166.10	2558.85	30558	0.90	sure	-	-	(123) Stone Pile Mora Chest
+127	28171	mora	item	-	124	33.11	245.54	2485.20	30578	2.84	sure	-	-	(124) Stone Pile Mora Chest
+128	28172	mora	item	-	125	-50.21	272.55	2507.38	30579	0.49	sure	-	-	(125) Stone Pile Mora Chest
+129	28173	mora	item	-	126	-95.13	162.03	2569.17	32865	4.33	sure	-	-	(126) Stone Pile Mora Chest
+130	28174	mora	item	-	127	-45.37	224.20	2673.07	30580	2.01	sure	-	-	(127) Stone Pile Mora Chest
+131	28175	mora	item	-	128	-151.78	198.83	2636.99	33497	4.01	sure	-	-	(128) Wooden Mora Chest
+132	28176	mora	item	-	129	-230.27	198.84	2677.68	33498	8.60	sure	-	-	(129) Wooden Mora Chest
+133	28177	mora	item	-	130	-281.52	198.89	2619.32	-	12.33	none	-	-	(130) Wooden Mora Chest
+134	28178	mora	item	-	131	-273.44	246.61	2794.67	33388	4.16	sure	-	-	(131) Stone Pile Mora Chest
+135	28179	mora	item	-	132	-102.90	273.99	2835.95	32927	4.89	sure	-	-	(132) Stone Pile Mora Chest
+136	28180	mora	item	-	133	-33.99	281.94	2774.38	30555	0.94	sure	-	-	(133) Stone Pile Mora Chest
+137	28181	mora	item	-	134	100.75	250.69	2748.99	30556	4.78	sure	-	-	(134) Stone Pile Mora Chest
+138	28182	mora	item	-	135	134.15	246.87	2814.99	30581	4.57	sure	-	-	(135) Stone Pile Mora Chest
+139	28183	mora	item	-	136	190.02	282.99	2849.55	30582	1.30	sure	-	-	(136) Stone Pile Mora Chest
+140	28184	mora	item	-	137	60.60	109.57	2917.67	-	6.10	ambiguous	-	-	(137) Stone Pile Mora Chest
+141	28185	mora	item	-	138	-17.42	198.85	3057.71	-	7.25	ambiguous	-	-	(138) Wooden Mora Chest
+142	28186	mora	item	-	139	-13.61	199.11	3061.80	-	4.76	ambiguous	-	-	(139) Stone Pile Mora Chest
+143	28187	mora	item	-	140	-19.65	198.85	3071.86	-	4.01	ambiguous	-	-	(140) Wooden Mora Chest
+144	28188	mora	item	-	141	-54.76	229.49	3041.87	30584	1.58	sure	-	-	(141) Stone Pile Mora Chest
+145	28189	mora	item	-	142	-27.25	198.85	3066.49	-	6.51	ambiguous	-	-	(142) Wooden Mora Chest
+146	28190	mora	item	-	143	87.82	135.62	3053.74	-	1.85	ambiguous	-	-	(143) Stone Pile Mora Chest
+147	28191	mora	item	-	144	47.25	122.99	2944.05	-	2.86	ambiguous	-	-	(144) Stone Pile Mora Chest
+148	28192	mora	item	-	145	90.28	97.00	2896.08	-	2.69	ambiguous	-	-	(145) Stone Pile Mora Chest
+149	28193	mora	item	-	146	217.08	97.92	2970.78	-	3.38	ambiguous	-	-	(146) Stone Pile Mora Chest
+150	28194	mora	item	-	147	219.80	316.62	3181.08	69247	4.31	sure	-	-	(147) Stone Pile Mora Chest
+151	28195	mora	item	-	148	306.24	302.74	3250.15	68415	1.86	sure	-	-	(148) Stone Pile Mora Chest
+152	28196	mora	item	-	149	306.69	313.23	3284.93	68416	7.64	sure	-	-	(149) Stone Pile Mora Chest
+153	28197	mora	item	-	150	303.09	340.53	3380.71	68417	4.04	sure	-	-	(150) Stone Pile Mora Chest
+154	28198	mora	item	-	151	471.98	286.84	3400.88	68423	4.00	sure	-	-	(151) Stone Pile Mora Chest
+155	28199	mora	item	-	152	564.07	278.85	3339.24	-	10.34	none	-	-	(152) Wooden Mora Chest
+156	28200	mora	item	-	153	323.96	430.15	3643.12	69115	3.98	sure	-	-	(153) Stone Pile Mora Chest
+157	28201	mora	item	-	154	236.04	431.89	3661.42	68419	0.92	sure	-	-	(154) Stone Pile Mora Chest
+158	28202	mora	item	-	155	275.13	447.15	3700.80	68420	2.69	sure	-	-	(155) Stone Pile Mora Chest
+159	28203	mora	item	-	156	333.29	467.43	3793.05	68421	5.41	sure	-	-	(156) Stone Pile Mora Chest
+160	28204	mora	item	-	157	168.52	550.83	3758.76	68422	2.50	sure	-	-	(157) Stone Pile Mora Chest
+161	28205	mora	item	-	158	-200.67	234.40	3768.34	30598	1.71	sure	-	-	(158) Stone Pile Mora Chest
+162	28206	mora	action	-	-	-188.51	227.98	3792.31	-	-	none	-	-	Puzzle
+163	28207	mora	item	-	159	-213.73	222.86	3828.95	30675	1.17	sure	-	-	(159) Stone Pile Mora Chest
+164	28208	mora	item	-	160	-289.13	249.84	3914.27	30600	2.43	sure	-	-	(160) Stone Pile Mora Chest
+165	28209	mora	item	-	161	-319.54	245.85	3905.62	30602	7.36	sure	-	-	(161) Stone Pile Mora Chest
+166	28210	mora	item	-	162	-367.95	264.08	3962.35	35498	0.63	sure	-	-	(162) Stone Pile Mora Chest
+167	28211	mora	item	-	163	-318.30	170.18	3982.21	30669	2.98	sure	-	-	(163) Stone Pile Mora Chest
+168	28212	mora	item	-	164	-286.89	246.43	3936.80	30601	3.62	sure	-	-	(164) Stone Pile Mora Chest
+169	28213	mora	item	-	165	-254.56	84.19	3979.78	-	3.09	ambiguous	-	-	(165) Stone Pile Mora Chest
+170	28214	mora	item	-	166	-208.92	99.17	3898.54	-	2.74	ambiguous	-	-	(166) Stone Pile Mora Chest
+171	28215	mora	item	-	167	-173.22	225.24	3950.98	30599	1.28	sure	-	-	(167) Stone Pile Mora Chest
+172	28216	mora	item	-	168	-262.39	243.75	4275.62	43482	9.12	sure	-	-	(168) Stone Pile Mora Chest
+173	28217	mora	item	-	169	-373.87	209.48	4294.06	43462	8.73	sure	-	-	(169) Stone Pile Mora Chest
+174	28218	mora	item	-	170	-382.85	170.25	4370.41	43483	1.95	sure	-	-	(170) Stone Pile Mora Chest
+175	28219	mora	item	-	171	-433.24	115.32	4373.05	42394	7.40	sure	-	-	(171) Stone Pile Mora Chest
+176	28220	mora	action	-	-	-541.22	151.08	4689.15	-	-	none	-	-	Puzzle
+177	28221	mora	item	-	172	-605.64	134.73	4684.79	43476	3.26	sure	-	-	(172) Stone Pile Mora Chest (Puzzle)
+178	28222	mora	item	-	173	-628.12	170.43	4755.37	43576	5.30	sure	-	-	(173) Stone Pile Mora Chest
+179	28223	mora	item	-	174	-439.13	256.83	4954.04	43484	6.20	sure	-	-	(174) Stone Pile Mora Chest
+180	28224	mora	item	-	175	-359.70	209.38	4847.92	43477	4.02	sure	-	-	(175) Stone Pile Mora Chest
+181	28225	mora	item	-	176	-375.23	179.18	4749.54	43577	5.98	sure	-	-	(176) Stone Pile Mora Chest
+182	28226	mora	item	-	177	-282.54	-39.53	4645.58	-	4.88	ambiguous	-	-	(177) Wooden Mora Chest
+183	28227	mora	item	-	178	-257.77	-39.46	4662.97	-	10.69	none	-	-	(178) Wooden Mora Chest
+184	28228	mora	item	-	179	-246.98	-39.24	4686.08	-	12.34	none	-	-	(179) Wooden Mora Chest
+185	28229	mora	action	-	-	-248.03	-39.28	4735.09	-	-	none	-	-	Puzzle
+186	28230	mora	item	-	180	-262.97	-38.68	4715.72	-	3.92	ambiguous	-	-	(180) Stone Pile Mora Chest
+187	28231	mora	item	-	181	-252.92	-39.72	4726.08	-	7.47	ambiguous	-	-	(181) Wooden Mora Chest
+188	28232	mora	item	-	182	-228.97	-39.81	4725.99	-	4.08	ambiguous	-	-	(182) Wooden Mora Chest
+189	28233	mora	item	-	183	-162.20	-50.15	4858.83	-	4.37	ambiguous	-	-	(183) Wooden Mora Chest
+190	28234	mora	item	-	184	-165.11	-47.35	4869.56	-	6.82	ambiguous	-	-	(184) Stone Pile Mora Chest (Use Anemo)
+191	28235	mora	item	-	185	-135.14	71.80	5015.27	43463	8.76	sure	-	-	(185) Stone Pile Mora Chest
+192	28236	mora	item	-	186	-207.87	79.30	5200.61	42362	5.25	sure	-	-	(186) Stone Pile Mora Chest
+193	28237	mora	item	-	187	-258.37	201.85	5160.85	43430	4.21	sure	-	-	(187) Stone Pile Mora Chest
+194	28238	mora	item	-	188	-278.88	141.38	5341.25	-	10.82	none	-	-	(188) Stone Pile Mora Chest
+195	28239	mora	item	-	189	427.07	498.93	5499.93	46632	5.19	sure	-	-	(189) Stone Pile Mora Chest
+196	28240	mora	item	-	190	452.77	316.53	5565.95	46629	2.90	sure	-	-	(190) Stone Pile Mora Chest
+197	28241	mora	item	-	191	626.98	338.84	5559.47	46654	1.57	sure	-	-	(191) Stone Pile Mora Chest
+198	28242	mora	action	-	-	618.07	322.56	5558.92	-	-	none	-	-	Puzzle
+199	28243	mora	item	-	192	655.24	308.72	5545.03	47126	7.11	sure	-	-	(192) Stone Pile Mora Chest (Puzzle)
+200	28244	mora	item	-	193	562.25	313.23	5676.31	55451	6.48	sure	-	-	(193) Stone Pile Mora Chest
+201	28245	mora	item	-	194	579.19	220.37	5755.85	-	6.36	ambiguous	-	-	(194) Stone Pile Mora Chest
+202	28246	mora	item	-	195	548.84	338.72	5865.59	47093	6.75	sure	-	-	(195) Stone Pile Mora Chest
+203	28247	mora	item	-	196	490.05	309.72	5872.77	-	14.16	none	-	-	(196) Stone Pile Mora Chest (Puzzle)
+204	28248	mora	item	-	197	425.00	309.46	5793.12	46628	6.42	sure	-	-	(197) Stone Pile Mora Chest
+205	28249	mora	item	-	198	392.66	310.58	5783.23	47124	6.70	sure	-	-	(198) Stone Pile Mora Chest (Puzzle)
+206	28250	mora	item	-	199	313.35	437.85	5799.32	47106	5.09	sure	-	-	(199) Stone Pile Mora Chest (Use Anemo)
+207	28251	mora	item	-	200	357.49	355.94	5917.14	47105	4.64	sure	-	-	(200) Stone Pile Mora Chest (Puzzle)
+208	28252	mora	item	-	201	360.26	367.17	6037.36	47240	8.05	sure	-	-	(201) Stone Pile Mora Chest
+209	28253	mora	item	-	202	455.08	358.26	6023.45	46639	4.66	sure	-	-	(202) Stone Pile Mora Chest
+210	28254	mora	item	-	203	492.10	343.21	5957.19	47188	6.89	sure	-	-	(203) Stone Pile Mora Chest
+211	28255	mora	item	-	204	581.98	322.55	6175.74	46638	3.54	sure	-	-	(204) Stone Pile Mora Chest
+212	28256	mora	item	-	205	603.36	324.20	6093.22	47104	2.34	sure	-	-	(205) Stone Pile Mora Chest
+213	28257	mora	item	-	206	656.73	308.82	5960.38	47081	7.67	sure	-	-	(206) Stone Pile Mora Chest (Use Anemo)
+214	28258	mora	item	-	207	714.63	307.84	5877.29	46627	3.39	sure	-	-	(207) Stone Pile Mora Chest
+215	28259	mora	item	-	208	787.34	328.52	5758.49	46626	3.29	sure	-	-	(208) Stone Pile Mora Chest
+216	28260	mora	item	-	209	852.18	227.05	5719.25	-	1.91	ambiguous	-	-	(209) Stone Pile Mora Chest
+217	28261	mora	item	-	210	891.26	318.84	5674.01	46624	0.83	sure	-	-	(210) Stone Pile Mora Chest
+218	28262	mora	item	-	211	829.85	260.16	5610.27	46635	4.39	sure	-	-	(211) Stone Pile Mora Chest
+219	28263	mora	item	-	212	792.98	309.22	5541.88	-	11.66	none	-	-	(212) Stone Pile Mora Chest
+220	28264	mora	item	-	213	796.21	329.74	5470.15	46634	6.08	sure	-	-	(213) Stone Pile Mora Chest
+221	28265	mora	item	-	214	824.75	391.96	5441.65	46633	3.07	sure	-	-	(214) Stone Pile Mora Chest (Puzzle)
+222	28266	mora	item	-	215	903.52	331.21	5426.82	47127	9.48	sure	-	-	(215) Stone Pile Mora Chest
+223	28267	mora	item	-	216	972.42	249.00	5551.21	46623	5.99	sure	-	-	(216) Stone Pile Mora Chest
+224	28268	mora	item	-	217	1308.48	487.27	5511.31	51719	5.61	sure	-	-	(217) Stone Pile Mora Chest
+225	28269	mora	item	-	218	1535.70	296.24	5425.85	51718	4.06	sure	-	-	(218) Stone Pile Mora Chest
+226	28270	mora	item	-	219	1411.90	482.59	5857.66	51720	4.03	sure	-	-	(219) Stone Pile Mora Chest
+227	28271	mora	item	-	220	1047.64	443.41	5938.08	46620	3.69	sure	-	-	(220) Stone Pile Mora Chest
+228	28272	mora	item	-	221	975.99	359.40	5924.26	-	2.52	ambiguous	-	-	(221) Stone Pile Mora Chest
+229	28273	mora	item	-	222	965.36	424.43	5873.38	46621	2.97	sure	-	-	(222) Stone Pile Mora Chest
+230	28274	mora	item	-	223	883.02	378.54	6026.58	46622	5.44	sure	-	-	(223) Stone Pile Mora Chest
+231	28275	mora	item	-	224	894.33	421.17	6126.07	46619	3.20	sure	-	-	(224) Stone Pile Mora Chest
+232	28276	mora	item	-	225	922.19	467.38	6202.34	47079	2.99	sure	-	-	(225) Stone Pile Mora Chest
+233	28277	mora	item	-	226	859.83	419.44	6276.29	46618	5.07	sure	-	-	(226) Stone Pile Mora Chest
+234	28278	mora	item	-	227	951.62	328.91	6325.72	47693	7.42	sure	-	-	(227) Stone Pile Mora Chest (Puzzle)
+235	28279	mora	item	-	228	935.92	210.10	6238.44	46630	2.08	sure	-	-	(228) Stone Pile Mora Chest
+236	28280	mora	item	-	229	951.31	203.30	6216.64	46631	2.78	sure	-	-	(229) Stone Pile Mora Chest
+237	28281	mora	item	-	230	1170.42	201.36	6466.18	46652	3.77	sure	-	-	(230) Stone Pile Mora Chest
+238	28282	mora	item	-	231	1185.49	201.31	6490.34	47239	5.95	sure	-	-	(231) Stone Pile Mora Chest
+239	28283	mora	item	-	232	1131.25	92.21	6518.24	-	5.57	ambiguous	-	-	(232) Stone Pile Mora Chest
+240	28284	mora	item	-	233	1083.86	92.00	6515.54	-	1.41	ambiguous	-	-	(233) Stone Pile Mora Chest
+241	28285	mora	item	-	234	1060.23	95.22	6482.84	-	1.25	ambiguous	-	-	(234) Stone Pile Mora Chest
+242	28286	mora	item	-	235	866.25	138.04	6431.29	-	7.57	ambiguous	-	-	(235) Stone Pile Mora Chest
+243	28287	mora	item	-	236	768.75	292.33	6294.26	46617	3.32	sure	-	-	(236) Stone Pile Mora Chest
+244	28288	mora	item	-	237	743.57	306.85	6359.63	-	4.11	ambiguous	-	-	(237) Stone Pile Mora Chest
+245	28289	mora	item	-	238	761.86	345.87	6381.82	46615	2.06	sure	-	-	(238) Stone Pile Mora Chest
+246	28290	mora	item	-	239	669.64	247.74	6447.14	-	4.78	ambiguous	-	-	(239) Stone Pile Mora Chest
+247	28291	mora	item	-	240	632.19	311.78	6524.08	46649	7.73	sure	-	-	(240) Stone Pile Mora Chest
+248	28292	mora	item	-	241	768.23	311.91	6606.36	46613	3.05	sure	-	-	(241) Stone Pile Mora Chest
+249	28293	mora	item	-	242	613.90	319.79	6715.04	47132	3.03	sure	-	-	(242) Stone Pile Mora Chest
+250	28294	mora	item	-	243	647.24	192.93	6646.93	-	2.85	ambiguous	-	-	(243) Stone Pile Mora Chest
+251	28295	mora	item	-	244	602.78	131.75	6599.61	-	3.13	ambiguous	-	-	(244) Stone Pile Mora Chest
+252	28296	mora	item	-	245	649.92	141.09	6683.68	-	1.84	ambiguous	-	-	(245) Stone Pile Mora Chest
+253	28297	mora	item	-	246	581.74	178.11	6802.50	-	4.73	ambiguous	-	-	(246) Stone Pile Mora Chest
+254	28298	mora	item	-	247	389.08	284.78	6799.82	46609	3.90	sure	-	-	(247) Stone Pile Mora Chest
+255	28299	mora	item	-	248	449.69	295.30	6802.53	46610	3.35	sure	-	-	(248) Stone Pile Mora Chest
+256	28300	mora	item	-	249	538.42	369.84	6868.94	46612	6.29	sure	-	-	(249) Stone Pile Mora Chest
+257	28301	mora	item	-	250	501.81	210.54	6905.25	-	4.08	ambiguous	-	-	(250) Stone Pile Mora Chest
+258	28302	mora	item	-	251	420.33	369.39	6900.71	47130	2.21	sure	-	-	(251) Stone Pile Mora Chest
+259	28303	mora	item	-	252	440.44	322.23	6989.26	46611	5.60	sure	-	-	(252) Stone Pile Mora Chest
+260	28304	mora	item	-	253	300.66	367.16	6967.30	47080	7.24	sure	-	-	(253) Stone Pile Mora Chest
+261	28305	mora	item	-	254	247.96	285.40	6890.34	47131	7.87	sure	-	-	(254) Stone Pile Mora Chest
+262	28306	mora	item	-	255	212.68	241.81	6666.16	46608	6.17	sure	-	-	(255) Stone Pile Mora Chest
+263	28307	mora	item	-	256	255.42	233.07	6630.63	46607	3.09	sure	-	-	(256) Stone Pile Mora Chest
+264	28308	mora	item	-	257	357.57	234.60	6394.41	46651	5.01	sure	-	-	(257) Stone Pile Mora Chest
+265	28309	mora	item	-	258	452.39	88.99	6445.76	-	5.40	ambiguous	-	-	(258) Stone Pile Mora Chest
+266	28310	mora	item	-	259	576.80	112.32	6308.96	-	1.29	ambiguous	-	-	(259) Stone Pile Mora Chest
+267	28311	mora	item	-	260	396.54	130.93	6257.48	-	5.27	ambiguous	-	-	(260) Stone Pile Mora Chest
+268	28312	mora	item	-	261	362.67	120.35	6265.37	-	1.67	ambiguous	-	-	(261) Stone Pile Mora Chest
+269	28313	mora	item	-	262	306.24	131.26	6231.89	-	10.64	none	-	-	(262) Stone Pile Mora Chest
+270	28314	mora	item	-	263	120.06	304.06	6063.39	47189	4.16	sure	-	-	(263) Stone Pile Mora Chest
+271	28315	mora	item	-	264	72.31	215.59	6124.33	46606	3.14	sure	-	-	(264) Stone Pile Mora Chest
+272	28316	mora	item	-	265	82.66	235.73	6323.06	-	10.32	none	-	-	(265) Stone Pile Mora Chest
+273	28317	mora	item	-	266	-71.84	222.81	6203.17	46605	0.86	sure	-	-	(266) Stone Pile Mora Chest
+274	28318	mora	item	-	267	-103.56	211.77	6104.98	46604	6.32	sure	-	-	(267) Stone Pile Mora Chest
+275	28319	mora	item	-	268	-159.65	193.19	6093.93	46603	5.44	sure	-	-	(268) Stone Pile Mora Chest
+276	28320	mora	item	-	269	-189.23	180.45	6116.20	46602	6.45	sure	-	-	(269) Stone Pile Mora Chest
+277	28321	mora	item	-	270	-319.43	131.09	5922.87	46601	4.86	sure	-	-	(270) Stone Pile Mora Chest
+278	28322	mora	item	-	271	-501.45	136.16	5897.40	42374	1.80	sure	-	-	(271) Stone Pile Mora Chest (Puzzle)
+279	28323	mora	item	-	272	-347.07	134.83	5763.64	42372	2.09	sure	-	-	(272) Stone Pile Mora Chest
+280	28324	mora	item	-	273	-116.60	74.58	5665.21	-	1.67	ambiguous	-	-	(273) Stone Pile Mora Chest
+281	28325	mora	item	-	274	-143.14	77.09	5619.33	-	4.76	ambiguous	-	-	(274) Stone Pile Mora Chest
+282	28326	mora	item	-	275	-265.96	-46.94	5585.22	-	2.65	ambiguous	-	-	(275) Stone Pile Mora Chest
+283	28327	mora	item	-	276	-288.88	-57.60	5447.39	-	3.62	ambiguous	-	-	(276) Stone Pile Mora Chest
+284	28328	mora	item	-	277	-338.64	-248.63	5501.65	-	1.99	ambiguous	-	-	(277) Stone Pile Mora Chest
+285	28329	mora	item	-	278	-378.58	-87.91	5505.69	-	6.47	ambiguous	-	-	(278) Stone Pile Mora Chest
+286	28330	mora	item	-	279	-479.90	-57.66	5448.07	-	5.76	ambiguous	-	-	(279) Stone Pile Mora Chest
+287	28331	mora	item	-	280	-531.41	-89.01	5424.70	-	6.08	ambiguous	-	-	(280) Wooden Mora Chest
+288	28332	mora	item	-	281	-537.90	-89.01	5419.77	-	3.08	ambiguous	-	-	(281) Wooden Mora Chest
+289	28333	mora	item	-	282	-553.51	-63.84	5391.07	-	3.66	ambiguous	-	-	(282) Stone Pile Mora Chest
+290	28334	mora	item	-	283	-510.78	-23.94	5251.42	-	6.13	ambiguous	-	-	(283) Stone Pile Mora Chest
+291	28335	mora	item	-	284	-509.89	239.21	5306.12	43478	7.98	sure	-	-	(284) Stone Pile Mora Chest (Puzzle)
+292	28336	mora	item	-	285	-427.81	240.34	5317.03	-	10.22	none	-	-	(285) Stone Pile Mora Chest
+293	28337	mora	item	-	286	-429.82	220.44	5436.13	42388	5.13	sure	-	-	(286) Stone Pile Mora Chest
+294	28338	mora	item	-	287	-513.42	219.19	5506.55	42389	4.81	sure	-	-	(287) Stone Pile Mora Chest
+295	28339	mora	item	-	288	-649.28	178.93	5555.01	-	10.42	none	-	-	(288) Stone Pile Mora Chest
+296	28340	mora	item	-	289	-880.62	102.62	5539.25	42399	5.98	sure	-	-	(289) Stone Pile Mora Chest
+297	28341	mora	item	-	290	-889.76	99.51	5660.90	42381	7.32	sure	-	-	(290) Stone Pile Mora Chest (Puzzle)
+298	28342	mora	item	-	291	-1034.63	78.44	5653.07	-	14.37	none	-	-	(291) Stone Pile Mora Chest
+299	28343	mora	item	-	292	-1019.76	59.95	5589.83	43583	7.46	sure	-	-	(292) Stone Pile Mora Chest
+300	28344	mora	item	-	293	-1081.14	-44.53	5565.97	42360	1.03	sure	-	-	(293) Wooden Mora Chest
+301	28345	mora	item	-	294	-1055.51	-63.50	5616.65	42361	5.59	sure	-	-	(294) Wooden Mora Chest
+302	28346	mora	item	-	295	-936.55	-178.01	5792.84	-	5.26	ambiguous	-	-	(295) Stone Pile Mora Chest
+303	28347	mora	item	-	296	-698.77	-229.39	5793.49	-	3.29	ambiguous	-	-	(296) Stone Pile Mora Chest
+304	28348	mora	item	-	297	-694.03	-191.11	5872.86	-	4.37	ambiguous	-	-	(297) Stone Pile Mora Chest
+305	28349	mora	item	-	298	-737.30	-46.34	5829.47	42397	4.27	sure	-	-	(298) Stone Pile Mora Chest
+306	28350	mora	item	-	299	-735.96	-29.96	5736.31	42391	8.10	sure	-	-	(299) Stone Pile Mora Chest
+307	28351	mora	item	-	300	-754.82	-263.36	5715.10	-	11.94	none	-	-	(300) Stone Pile Mora Chest
+308	28352	mora	item	-	301	-825.24	-58.78	5728.95	42393	3.66	sure	-	-	(301) Stone Pile Mora Chest
+309	28353	mora	item	-	302	-849.03	-10.50	5869.66	43480	5.49	sure	-	-	(302) Stone Pile Mora Chest
+310	28354	mora	item	-	303	-918.41	113.08	6006.03	42386	3.28	sure	-	-	(303) Stone Pile Mora Chest
+311	28355	mora	item	-	304	-1226.22	57.44	5809.34	42375	7.09	sure	-	-	(304) Stone Pile Mora Chest
+312	28356	mora	item	-	305	-1361.57	6.17	5775.29	43473	5.99	sure	-	-	(305) Stone Pile Mora Chest
+313	28357	mora	item	-	306	-1396.49	2.21	5748.90	43570	4.40	sure	-	-	(306) Stone Pile Mora Chest
+314	28358	mora	item	-	307	-1312.61	45.14	5663.70	43497	2.71	sure	-	-	(307) Stone Pile Mora Chest (Puzzle)
+315	28359	mora	item	-	308	-1157.90	56.11	5473.39	-	2.79	ambiguous	-	-	(308) Stone Pile Mora Chest
+316	28360	mora	item	-	309	-1161.15	-44.25	5477.16	-	3.58	ambiguous	-	-	(309) Wooden Mora Chest
+317	28361	mora	item	-	310	-1127.33	-42.11	5450.35	-	6.81	ambiguous	-	-	(310) Stone Pile Mora Chest
+318	28362	mora	item	-	311	-1223.32	-20.21	5276.03	43584	6.00	sure	-	-	(311) Stone Pile Mora Chest
+319	28363	mora	item	-	312	-1309.10	46.26	5310.31	43474	4.27	sure	-	-	(312) Stone Pile Mora Chest
+320	28364	mora	item	-	313	-1325.91	5.81	5367.55	42379	2.38	sure	-	-	(313) Stone Pile Mora Chest
+321	28365	mora	item	-	314	-1337.25	1.50	5396.42	-	11.38	none	-	-	(314) Stone Pile Mora Chest
+322	28366	mora	item	-	315	-1486.11	-6.57	5361.59	-	10.79	none	-	-	(315) Stone Pile Mora Chest
+323	28367	mora	item	-	316	-1441.26	54.12	5297.42	43472	2.24	sure	-	-	(316) Stone Pile Mora Chest
+324	28368	mora	item	-	317	-1456.97	24.35	5225.43	42378	5.59	sure	-	-	(317) Stone Pile Mora Chest
+325	28369	mora	item	-	318	-1550.60	32.07	5205.78	-	13.51	none	-	-	(318) Stone Pile Mora Chest
+326	28370	mora	item	-	319	-1496.01	80.81	5036.36	43471	5.56	sure	-	-	(319) Stone Pile Mora Chest
+327	28371	mora	item	-	320	-1363.14	45.96	5163.54	-	11.88	none	-	-	(320) Stone Pile Mora Chest
+328	28372	mora	item	-	321	-1305.83	60.70	4988.27	43500	8.51	sure	-	-	(321) Stone Pile Mora Chest (Puzzle)
+329	28373	mora	item	-	322	-1274.54	62.59	4810.23	43467	5.58	sure	-	-	(322) Wooden Mora Chest
+330	28374	mora	item	-	323	-1190.64	111.18	5027.84	43582	6.09	sure	-	-	(323) Stone Pile Mora Chest
+331	28375	mora	item	-	324	-1089.86	113.39	5102.50	42396	6.84	sure	-	-	(324) Stone Pile Mora Chest
+332	28376	mora	item	-	325	-992.33	155.35	5002.60	-	0.60	ambiguous	-	-	(325) Stone Pile Mora Chest
+333	28377	mora	item	-	326	-1048.80	71.26	4958.24	43423	0.86	sure	-	-	(326) Stone Pile Mora Chest
+334	28378	mora	item	-	327	-1052.30	-148.37	5011.88	-	2.44	ambiguous	-	-	(327) Stone Pile Mora Chest
+335	28379	mora	item	-	328	-982.54	-134.90	5011.50	-	4.40	ambiguous	-	-	(328) Stone Pile Mora Chest
+336	28380	mora	item	-	329	-889.99	-158.05	4911.82	-	0.83	ambiguous	-	-	(329) Stone Pile Mora Chest
+337	28381	mora	item	-	330	-1054.49	92.44	4774.94	-	11.63	none	-	-	(330) Stone Pile Mora Chest
+338	28382	mora	item	-	331	-936.13	110.89	4755.41	42368	5.46	sure	-	-	(331) Stone Pile Mora Chest
+339	28383	mora	item	-	332	-929.26	48.08	4569.20	42395	8.64	sure	-	-	(332) Stone Pile Mora Chest (Puzzle)
+340	28384	mora	item	-	333	-817.36	-38.74	4481.42	-	7.02	ambiguous	-	-	(333) Stone Pile Mora Chest
+341	28385	mora	item	-	334	-582.82	172.46	4218.71	42387	2.27	sure	-	-	(334) Stone Pile Mora Chest
+342	28386	mora	item	-	335	-480.03	220.82	4183.77	43461	8.88	sure	-	-	(335) Stone Pile Mora Chest
+343	28387	mora	item	-	336	-465.21	229.10	3970.40	30671	7.23	sure	-	-	(336) Stone Pile Mora Chest (Puzzle)
+344	28388	mora	item	-	337	-501.75	181.04	3858.03	-	10.13	none	-	-	(337) Stone Pile Mora Chest
+345	28389	mora	item	-	338	-392.91	204.25	3780.99	30559	3.13	sure	-	-	(338) Stone Pile Mora Chest
+346	28390	mora	item	-	339	-367.35	213.34	3738.38	30596	3.30	sure	-	-	(339) Stone Pile Mora Chest
+347	28391	mora	item	-	340	-312.80	241.03	3738.78	30597	0.89	sure	-	-	(340) Stone Pile Mora Chest
+348	28392	mora	action	-	-	-391.16	206.71	3653.41	-	-	none	-	-	Puzzle
+349	28393	mora	item	-	341	-367.72	207.23	3635.12	33439	3.93	sure	-	-	(341) Stone Pile Mora Chest (Puzzle)
+350	28394	mora	item	-	342	-200.73	266.23	3648.43	30595	1.79	sure	-	-	(342) Stone Pile Mora Chest
+351	28395	mora	item	-	343	-178.71	241.24	3567.80	30594	3.74	sure	-	-	(343) Stone Pile Mora Chest (Real World)
+352	28396	mora	item	-	344	-227.68	227.59	3539.64	30593	5.87	sure	-	-	(344) Stone Pile Mora Chest
+353	28397	mora	item	-	345	-173.44	253.90	3397.67	30592	2.02	sure	-	-	(345) Stone Pile Mora Chest
+354	28398	mora	item	-	346	-160.39	260.40	3329.75	30591	0.79	sure	-	-	(346) Stone Pile Mora Chest
+355	28399	mora	item	-	347	17.53	295.75	3291.77	68412	4.26	sure	-	-	(347) Wooden Mora Chest
+356	28400	mora	item	-	348	-140.02	258.65	3160.14	35518	3.93	sure	-	-	(348) Stone Pile Mora Chest (Puzzle)
+357	28401	mora	item	-	349	-278.38	265.70	3189.31	30590	4.23	sure	-	-	(349) Stone Pile Mora Chest (Puzzle)
+358	28402	mora	item	-	350	-346.45	220.12	3268.22	-	2.08	ambiguous	-	-	(350) Stone Pile Mora Chest
+359	28403	mora	item	-	351	-295.67	202.13	3374.22	-	17.21	none	-	-	(351) Stone Pile Mora Chest
+360	28404	mora	item	-	352	-461.93	224.02	3436.66	32889	2.82	sure	-	-	(352) Stone Pile Mora Chest
+361	28405	mora	item	-	353	-528.66	207.91	3384.95	30627	1.61	sure	-	-	(353) Stone Pile Mora Chest
+362	28406	mora	item	-	354	-598.38	182.94	3354.05	33065	3.23	sure	-	-	(354) Stone Pile Mora Chest
+363	28407	mora	item	-	355	-575.38	132.76	3417.68	30625	1.94	sure	-	-	(355) Stone Pile Mora Chest
+364	28408	mora	item	-	356	-546.06	176.67	3480.53	30624	2.08	sure	-	-	(356) Stone Pile Mora Chest
+365	28409	mora	item	-	357	-624.18	116.72	3444.85	30626	0.44	sure	-	-	(357) Stone Pile Mora Chest
+366	28410	mora	item	-	358	-773.09	135.52	3375.30	-	3.95	ambiguous	-	-	(358) Stone Pile Mora Chest
+367	28411	mora	item	-	359	-737.78	152.14	3454.00	-	1.41	ambiguous	-	-	(359) Stone Pile Mora Chest
+368	28412	mora	item	-	360	-866.64	290.85	3382.45	30634	3.26	sure	-	-	(360) Stone Pile Mora Chest
+369	28413	mora	item	-	361	-901.28	241.11	3498.38	30605	0.90	sure	-	-	(361) Stone Pile Mora Chest
+370	28414	mora	item	-	362	-841.16	235.61	3552.39	30604	9.32	sure	-	-	(362) Stone Pile Mora Chest
+371	28415	mora	item	-	363	-741.20	212.66	3651.13	30603	8.69	sure	-	-	(363) Stone Pile Mora Chest
+372	28416	mora	item	-	364	-677.11	149.41	3742.25	32874	3.16	sure	-	-	(364) Stone Pile Mora Chest (Puzzle)
+373	28417	mora	item	-	365	-737.19	145.56	3925.82	33152	2.88	sure	-	-	(365) Stone Pile Mora Chest (Puzzle)
+374	28418	mora	item	-	366	-887.12	226.88	3868.07	30607	2.87	sure	-	-	(366) Stone Pile Mora Chest (Puzzle)
+375	28419	mora	item	-	367	-904.63	205.92	3805.38	30606	6.32	sure	-	-	(367) Stone Pile Mora Chest
+376	28420	mora	item	-	368	-1049.07	231.85	3815.51	30608	1.76	sure	-	-	(368) Stone Pile Mora Chest (Puzzle)
+377	28421	mora	item	-	369	-1061.08	339.78	3982.64	30610	0.72	sure	-	-	(369) Stone Pile Mora Chest (Puzzle)
+378	28422	mora	item	-	370	-1043.70	347.46	4003.10	30609	2.14	sure	-	-	(370) Stone Pile Mora Chest
+379	28423	mora	item	-	371	-1266.44	229.08	4002.15	34771	1.83	sure	-	-	(371) Stone Pile Mora Chest
+380	28424	mora	item	-	372	-1154.04	82.26	3851.57	-	5.15	ambiguous	-	-	(372) Stone Pile Mora Chest (Puzzle)
+381	28425	mora	item	-	373	-1259.81	232.54	3755.05	47125	7.85	sure	-	-	(373) Stone Pile Mora Chest
+382	28426	mora	action	-	-	-1280.93	230.16	3808.35	-	-	none	-	-	Puzzle
+383	28427	mora	item	-	374	-1270.17	231.26	3806.34	30614	5.28	sure	-	-	(374) Stone Pile Mora Chest (Puzzle)
+384	28428	mora	item	-	375	-1407.78	260.16	3846.30	30613	2.46	sure	-	-	(375) Stone Pile Mora Chest
+385	28429	mora	item	-	376	-1454.32	278.79	3870.67	30612	0.27	sure	-	-	(376) Stone Pile Mora Chest (Puzzle)
+386	28430	mora	item	-	377	-1463.51	293.73	3684.37	33195	6.50	sure	-	-	(377) Stone Pile Mora Chest (Puzzle)
+387	28431	mora	item	-	378	-1569.56	269.28	3567.83	30660	1.95	sure	-	-	(378) Stone Pile Mora Chest (Puzzle)
+388	28432	mora	item	-	379	-1556.93	221.99	3517.31	30661	2.86	sure	-	-	(379) Stone Pile Mora Chest
+389	28433	mora	action	-	-	-1730.36	124.81	3315.70	-	-	none	-	-	Set To Rain
+390	28434	mora	item	-	380	-1510.39	183.13	3434.47	34247	0.51	sure	-	-	(380) Stone Pile Mora Chest (Lucky Test)
+391	28435	mora	item	-	381	-1599.48	166.95	3384.90	30662	1.44	sure	-	-	(381) Stone Pile Mora Chest (Lucky Test)
+392	28436	mora	item	-	382	-1624.14	128.59	3378.40	34711	2.39	sure	-	-	(382) Stone Pile Mora Chest (Lucky Test)
+393	28437	mora	item	-	383	-1566.10	128.67	3369.56	30663	2.48	sure	-	-	(383) Stone Pile Mora Chest
+394	28438	mora	item	-	384	-1517.61	128.31	3353.89	30664	3.75	sure	-	-	(384) Stone Pile Mora Chest
+395	28439	mora	item	-	385	-1562.85	141.43	3323.10	-	3.17	ambiguous	-	-	(385) Stone Pile Mora Chest (Lucky Test)
+396	28440	mora	item	-	386	-1564.62	165.27	3313.36	-	2.38	ambiguous	-	-	(386) Stone Pile Mora Chest (Lucky Test)
+397	28441	mora	action	-	-	-1582.20	220.09	3291.85	-	-	none	-	-	Puzzle
+398	28442	mora	item	-	387	-1569.71	207.44	3290.54	30665	6.71	sure	-	-	(387) Stone Pile Mora Chest (Puzzle)
+399	28443	mora	item	-	388	-1493.68	178.48	3314.12	41124	2.21	sure	-	-	(388) Stone Pile Mora Chest (Lucky Test)
+400	28444	mora	item	-	389	-1457.75	128.41	3351.77	30617	8.76	sure	-	-	(389) Stone Pile Mora Chest (Lucky Test)
+401	28445	mora	item	-	390	-1401.37	194.07	3312.91	30618	0.39	sure	-	-	(390) Stone Pile Mora Chest (Lucky Test)
+402	28446	mora	item	-	391	-1311.51	187.43	3300.06	30619	1.85	sure	-	-	(391) Stone Pile Mora Chest
+403	28447	mora	item	-	392	-1348.89	154.16	3385.84	-	4.46	ambiguous	-	-	(392) Stone Pile Mora Chest (Lucky Test)
+404	28448	mora	item	-	393	-1374.44	127.58	3402.46	30616	3.53	sure	-	-	(393) Stone Pile Mora Chest (Lucky Test)
+405	28449	mora	item	-	394	-1330.16	126.86	3390.60	30615	1.69	sure	-	-	(394) Stone Pile Mora Chest (Lucky Test)
+406	28450	mora	item	-	395	-1268.79	152.92	3415.87	35676	4.10	sure	-	-	(395) Stone Pile Mora Chest (Lucky Test)
+407	28451	mora	item	-	396	-1254.38	181.09	3450.34	34245	3.71	sure	-	-	(396) Stone Pile Mora Chest (Lucky Test)
+408	28452	mora	item	-	397	-1275.76	213.75	3508.73	30672	6.46	sure	-	-	(397) Stone Pile Mora Chest
+409	28453	mora	item	-	398	-1209.22	211.42	3505.56	34722	0.91	sure	-	-	(398) Stone Pile Mora Chest
+410	28454	mora	item	-	399	-1191.01	206.93	3449.29	33071	3.92	sure	-	-	(399) Stone Pile Mora Chest
+411	28455	mora	item	-	400	-1168.44	266.56	3281.84	30621	5.92	sure	-	-	(400) Stone Pile Mora Chest (Puzzle)
+412	28456	mora	item	-	401	-1169.98	285.84	3256.21	30622	4.52	sure	-	-	(401) Stone Pile Mora Chest (Puzzle)
+413	28457	mora	item	-	402	-1228.13	236.48	3183.15	34714	3.30	sure	-	-	(402) Stone Pile Mora Chest
+414	28458	mora	item	-	403	-1176.69	245.05	3102.95	30623	2.68	sure	-	-	(403) Stone Pile Mora Chest (Puzzle)
+415	28459	mora	item	-	404	-1264.22	226.22	2943.46	30647	2.86	sure	-	-	(404) Stone Pile Mora Chest
+416	28460	mora	item	-	405	-1305.41	217.19	2995.47	30648	2.23	sure	-	-	(405) Stone Pile Mora Chest
+417	28461	mora	item	-	406	-1280.28	176.15	3042.79	33061	2.94	sure	-	-	(406) Wooden Mora Chest
+418	28462	mora	item	-	407	-1317.02	175.48	3096.76	-	3.67	ambiguous	-	-	(407) Wooden Mora Chest
+419	28463	mora	item	-	408	-1304.43	175.35	3114.91	33396	8.89	sure	-	-	(408) Wooden Mora Chest
+420	28464	mora	item	-	409	-1327.59	175.51	3140.95	33397	9.93	sure	-	-	(409) Wooden Mora Chest
+421	28465	mora	action	-	-	-1389.89	215.14	3079.07	-	-	none	-	-	Puzzle
+422	28466	mora	item	-	410	-1397.57	217.97	3073.99	30649	0.49	sure	-	-	(410) Stone Pile Mora Chest
+423	28467	mora	item	-	411	-1538.11	201.82	3180.00	30666	3.56	sure	-	-	(411) Stone Pile Mora Chest
+424	28468	mora	item	-	412	-1637.29	173.87	3143.47	30667	3.44	sure	-	-	(412) Stone Pile Mora Chest (Puzzle)
+425	28469	mora	item	-	413	-1655.48	105.81	3187.40	-	10.53	none	-	-	(413) Stone Pile Mora Chest (Lucky Test)
+426	28470	mora	item	-	414	-1721.10	121.08	3234.10	30659	7.72	sure	-	-	(414) Stone Pile Mora Chest
+427	28471	mora	item	-	415	-1733.78	26.57	3252.66	-	4.68	ambiguous	-	-	(415) Stone Pile Mora Chest
+428	28472	mora	item	-	416	-1743.89	5.48	3241.59	-	1.42	ambiguous	-	-	(416) Stone Pile Mora Chest
+429	28473	mora	item	-	417	-1881.15	8.39	3302.82	-	2.63	ambiguous	-	-	(417) Stone Pile Mora Chest
+430	28474	mora	item	-	418	-1806.72	133.33	3351.96	30657	2.56	sure	-	-	(418) Stone Pile Mora Chest (Puzzle)
+431	28475	mora	item	-	419	-1795.68	134.29	3373.44	30658	1.25	sure	-	-	(419) Stone Pile Mora Chest
+432	28476	mora	item	-	420	-1762.99	111.82	3372.79	-	7.20	ambiguous	-	-	(420) Stone Pile Mora Chest
+433	28477	mora	item	-	421	-1759.93	90.54	3440.31	-	3.85	ambiguous	-	-	(421) Stone Pile Mora Chest
+434	28478	mora	item	-	422	-1805.63	148.60	3492.64	-	2.76	ambiguous	-	-	(422) Stone Pile Mora Chest
+435	28479	mora	item	-	423	-1848.43	127.63	3473.91	-	0.30	ambiguous	-	-	(423) Stone Pile Mora Chest (Puzzle)
+436	28480	mora	item	-	424	-1993.47	283.06	3364.87	30656	1.22	sure	-	-	(424) Stone Pile Mora Chest
+437	28481	mora	item	-	425	-1776.70	215.56	3709.34	32877	4.06	sure	-	-	(425) Stone Pile Mora Chest (Puzzle)
+438	28482	mora	item	-	426	-1790.80	375.09	3729.35	32923	3.41	sure	-	-	(426) Stone Pile Mora Chest
+439	28483	mora	item	-	427	-1878.02	313.27	3733.94	30655	9.69	sure	-	-	(427) Stone Pile Mora Chest
+440	28484	mora	item	-	428	-2010.62	306.42	3920.34	38803	6.68	sure	-	-	(428) Stone Pile Mora Chest
+441	28485	mora	item	-	429	-2083.63	328.76	4070.35	38792	3.64	sure	-	-	(429) Stone Pile Mora Chest
+442	28486	mora	item	-	430	-2049.11	301.78	4139.45	-	9.12	ambiguous	-	-	(430) Stone Pile Mora Chest
+443	28487	mora	item	-	431	-2019.29	208.85	4066.49	-	4.99	ambiguous	-	-	(431) Wooden Mora Chest
+444	28488	mora	item	-	432	-2012.39	208.85	4059.62	-	2.75	ambiguous	-	-	(432) Wooden Mora Chest
+445	28489	mora	item	-	433	-2007.28	208.85	4067.68	-	5.70	ambiguous	-	-	(433) Wooden Mora Chest
+446	28490	mora	item	-	434	-2061.68	208.85	4127.50	38821	0.75	sure	-	-	(434) Wooden Mora Chest
+447	28491	mora	item	-	435	-2113.72	259.52	4200.75	38716	8.00	sure	-	-	(435) Stone Pile Mora Chest
+448	28492	mora	item	-	436	-2171.30	308.34	4158.49	38713	3.16	sure	-	-	(436) Stone Pile Mora Chest
+449	28493	mora	item	-	437	-2298.43	338.60	4162.94	38748	5.32	sure	-	-	(437) Stone Pile Mora Chest
+450	28494	mora	item	-	438	-2314.92	225.53	4038.46	-	3.74	ambiguous	-	-	(438) Stone Pile Mora Chest
+451	28495	mora	item	-	439	-2391.90	342.98	3906.19	38711	7.32	sure	-	-	(439) Stone Pile Mora Chest
+452	28496	mora	item	-	440	-2474.98	317.44	3825.43	38710	0.68	sure	-	-	(440) Stone Pile Mora Chest
+453	28497	mora	item	-	441	-2741.10	305.18	4108.79	38730	9.65	sure	-	-	(441) Stone Pile Mora Chest
+454	28498	mora	item	-	442	-2864.13	258.61	4191.96	38794	6.74	sure	-	-	(442) Stone Pile Mora Chest
+455	28499	mora	item	-	443	-3118.58	133.34	4278.28	38795	4.40	sure	-	-	(443) Stone Pile Mora Chest
+456	28500	mora	item	-	444	-3153.98	229.51	4290.28	-	24.57	none	-	-	(444) Stone Pile Mora Chest
+457	28501	mora	item	-	445	-2889.16	44.00	4296.18	38761	3.51	sure	-	-	(445) Stone Pile Mora Chest
+458	28502	mora	item	-	446	-2901.18	168.71	4422.57	-	11.17	none	-	-	(446) Stone Pile Mora Chest
+459	28503	mora	item	-	447	-2905.49	263.88	4587.13	38804	7.12	sure	-	-	(447) Stone Pile Mora Chest
+460	28504	mora	item	-	448	-2928.87	292.81	4635.06	-	10.52	none	-	-	(448) Stone Pile Mora Chest
+461	28505	mora	item	-	449	-2795.09	240.87	4686.48	-	10.37	none	-	-	(449) Stone Pile Mora Chest
+462	28506	mora	item	-	450	-2709.86	282.89	4816.10	38734	3.05	sure	-	-	(450) Stone Pile Mora Chest
+463	28507	mora	item	-	451	-2705.89	282.18	4755.34	39667	8.17	sure	-	-	(451) Stone Pile Mora Chest
+464	28508	mora	item	-	452	-2706.19	227.26	4642.06	38798	6.75	sure	-	-	(452) Stone Pile Mora Chest
+465	28509	mora	item	-	453	-2736.07	196.82	4557.41	38747	6.74	sure	-	-	(453) Stone Pile Mora Chest
+466	28510	mora	item	-	454	-2612.30	110.90	4526.09	38732	7.69	sure	-	-	(454) Stone Pile Mora Chest
+467	28511	mora	item	-	455	-2619.71	239.87	4349.56	38762	3.30	sure	-	-	(455) Stone Pile Mora Chest
+468	28512	mora	item	-	456	-2527.89	275.81	4226.42	38749	8.95	sure	-	-	(456) Stone Pile Mora Chest
+469	28513	mora	item	-	457	-2455.23	290.92	4413.71	-	11.51	none	-	-	(457) Stone Pile Mora Chest
+470	28514	mora	item	-	458	-2320.27	288.14	4286.50	-	5.90	ambiguous	-	-	(458) Stone Pile Mora Chest
+471	28515	mora	item	-	459	-2264.94	297.46	4349.28	38715	4.03	sure	-	-	(459) Stone Pile Mora Chest
+472	28516	mora	item	-	460	-2122.47	243.11	4344.12	38707	2.53	sure	-	-	(460) Stone Pile Mora Chest
+473	28517	mora	item	-	461	-1942.60	323.54	4309.90	39669	2.50	sure	-	-	(461) Stone Pile Mora Chest
+474	28518	mora	item	-	462	-1723.02	329.97	4222.27	-	16.22	none	-	-	(462) Stone Pile Mora Chest
+475	28519	mora	item	-	463	-1416.70	91.52	4276.54	38793	4.68	sure	-	-	(463) Stone Pile Mora Chest
+476	28520	mora	item	-	464	-1659.02	150.87	4674.98	38740	8.87	sure	-	-	(464) Stone Pile Mora Chest
+477	28521	mora	item	-	465	-1804.56	222.68	4603.20	-	10.06	none	-	-	(465) Stone Pile Mora Chest
+478	28522	mora	item	-	466	-1896.76	244.55	4545.53	38784	3.13	sure	-	-	(466) Stone Pile Mora Chest
+479	28523	mora	item	-	467	-2109.68	54.96	4377.34	-	3.00	ambiguous	-	-	(467) Stone Pile Mora Chest
+480	28524	mora	item	-	468	-2212.95	64.44	4241.56	-	0.73	ambiguous	-	-	(468) Stone Pile Mora Chest
+481	28525	mora	item	-	469	-2273.18	67.70	4264.01	-	9.26	ambiguous	-	-	(469) Stone Pile Mora Chest
+482	28526	mora	item	-	470	-2313.07	47.52	4280.28	-	5.13	ambiguous	-	-	(470) Stone Pile Mora Chest
+483	28527	mora	item	-	471	-2362.79	82.36	4371.68	-	6.17	ambiguous	-	-	(471) Stone Pile Mora Chest
+484	28528	mora	item	-	472	-2242.23	65.03	4499.68	-	4.32	ambiguous	-	-	(472) Stone Pile Mora Chest
+485	28529	mora	item	-	473	-2214.89	261.59	4640.24	38751	1.86	sure	-	-	(473) Stone Pile Mora Chest
+486	28530	mora	item	-	474	-2302.43	184.07	4670.20	38708	6.30	sure	-	-	(474) Stone Pile Mora Chest
+487	28531	mora	item	-	475	-2424.35	163.79	4649.03	-	10.16	none	-	-	(475) Stone Pile Mora Chest
+488	28532	mora	item	-	476	-2334.58	114.11	4787.18	38750	6.09	sure	-	-	(476) Stone Pile Mora Chest
+489	28533	mora	item	-	477	-2510.66	121.88	4785.14	38806	6.69	sure	-	-	(477) Stone Pile Mora Chest
+490	28534	mora	item	-	478	-2524.37	139.56	4898.45	38733	8.20	sure	-	-	(478) Stone Pile Mora Chest
+491	28535	mora	item	-	479	-2501.37	138.83	5108.15	38725	6.11	sure	-	-	(479) Stone Pile Mora Chest
+492	28536	mora	item	-	480	-2350.29	152.43	5201.68	38724	7.07	sure	-	-	(480) Stone Pile Mora Chest (Use Anemo)
+493	28537	mora	item	-	481	-2307.57	119.48	5039.89	-	6.38	ambiguous	-	-	(481) Stone Pile Mora Chest
+494	28538	mora	item	-	482	-2326.21	133.63	4973.59	38721	8.89	sure	-	-	(482) Stone Pile Mora Chest
+495	28539	mora	item	-	483	-2303.76	123.75	4952.67	38722	7.06	sure	-	-	(483) Stone Pile Mora Chest
+496	28540	mora	item	-	484	-2098.42	149.08	4868.43	38737	1.76	sure	-	-	(484) Stone Pile Mora Chest
+497	28541	mora	item	-	485	-2013.01	145.98	4842.00	38746	5.16	sure	-	-	(485) Stone Pile Mora Chest
+498	28542	mora	item	-	486	-1993.98	189.34	4786.44	38738	3.51	sure	-	-	(486) Stone Pile Mora Chest
+499	28543	mora	item	-	487	-1904.95	124.28	4824.73	39460	7.53	sure	-	-	(487) Stone Pile Mora Chest
+500	28544	mora	item	-	488	-1807.14	181.30	4789.26	38739	4.21	sure	-	-	(488) Stone Pile Mora Chest
+501	28545	mora	item	-	489	-1737.58	127.21	4864.71	38796	6.47	sure	-	-	(489) Stone Pile Mora Chest
+502	28546	mora	item	-	490	-1745.79	106.89	4995.90	38741	5.07	sure	-	-	(490) Stone Pile Mora Chest
+503	28547	mora	item	-	491	-1926.45	128.07	5074.91	-	11.10	none	-	-	(491) Stone Pile Mora Chest
+504	28548	mora	item	-	492	-2032.29	158.40	5037.09	-	13.30	none	-	-	(492) Stone Pile Mora Chest
+505	28549	mora	item	-	493	-2022.76	191.41	5095.59	38807	8.83	sure	-	-	(493) Stone Pile Mora Chest
+506	28550	mora	item	-	494	-2108.57	177.96	5138.34	38744	4.10	sure	-	-	(494) Stone Pile Mora Chest
+507	28551	mora	item	-	495	-2093.45	145.27	5171.76	38745	7.57	sure	-	-	(495) Stone Pile Mora Chest
+508	28552	mora	item	-	496	-2230.51	2.36	5267.54	-	5.01	ambiguous	-	-	(496) Stone Pile Mora Chest (Use Anemo)
+509	28553	mora	item	-	497	-2246.22	14.81	5330.72	-	5.55	ambiguous	-	-	(497) Stone Pile Mora Chest
+510	28554	mora	item	-	498	-2328.43	-27.46	5345.09	-	6.34	ambiguous	-	-	(498) Stone Pile Mora Chest
+511	28555	mora	item	-	499	-2362.78	187.47	5465.97	-	10.13	none	-	-	(499) Stone Pile Mora Chest
+512	28556	mora	item	-	500	-2461.18	10.68	5602.61	-	2.63	ambiguous	-	-	(500) Stone Pile Mora Chest
+513	28557	mora	item	-	501	-2422.60	25.29	5628.50	-	4.12	ambiguous	-	-	(501) Stone Pile Mora Chest
+514	28558	mora	item	-	502	-2411.90	-33.10	5671.50	-	2.16	ambiguous	-	-	(502) Stone Pile Mora Chest (Use Anemo)
+515	28559	mora	item	-	503	-2311.54	39.76	5710.58	-	2.88	ambiguous	-	-	(503) Stone Pile Mora Chest
+516	28560	mora	item	-	504	-2308.52	185.10	5781.29	38818	5.49	sure	-	-	(504) Stone Pile Mora Chest
+517	28561	mora	item	-	505	-2379.40	182.74	5782.47	38782	5.37	sure	-	-	(505) Stone Pile Mora Chest
+518	28562	mora	item	-	506	-2376.18	167.64	5902.13	38781	6.44	sure	-	-	(506) Stone Pile Mora Chest
+519	28563	mora	item	-	507	-2561.61	25.42	5836.20	-	17.05	none	-	-	(507) Stone Pile Mora Chest
+520	28564	mora	item	-	508	-2767.77	207.47	5719.40	38776	1.47	sure	-	-	(508) Stone Pile Mora Chest
+521	28565	mora	item	-	509	-2944.04	202.60	5791.24	38777	5.70	sure	-	-	(509) Stone Pile Mora Chest
+522	28566	mora	item	-	510	-2918.75	210.92	5875.98	38779	3.67	sure	-	-	(510) Stone Pile Mora Chest
+523	28567	mora	item	-	511	-2893.80	215.46	5947.16	38778	4.59	sure	-	-	(511) Stone Pile Mora Chest
+524	28568	mora	item	-	512	-2606.31	11.87	5920.40	-	9.06	ambiguous	-	-	(512) Stone Pile Mora Chest (Use Anemo)
+525	28569	mora	item	-	513	-2588.80	-1.48	5908.83	-	10.14	none	-	-	(513) Stone Pile Mora Chest
+526	28570	mora	item	-	514	-2414.33	-43.75	5803.98	-	4.98	ambiguous	-	-	(514) Stone Pile Mora Chest (Use Anemo)
+527	28571	mora	item	-	515	-2398.43	-43.02	5870.27	-	10.77	none	-	-	(515) Stone Pile Mora Chest (Rock Pile)
+528	28572	mora	item	-	516	-2311.35	-72.07	6017.65	-	10.23	none	-	-	(516) Stone Pile Mora Chest (Use Anemo)
+529	28573	mora	item	-	517	-2249.08	-93.40	6024.02	-	1.98	ambiguous	-	-	(517) Stone Pile Mora Chest (Use Anemo)
+530	28574	mora	item	-	518	-2295.54	-99.77	5985.17	-	19.83	none	-	-	(518) Stone Pile Mora Chest
+531	28575	mora	item	-	519	-2276.12	-100.16	5957.43	-	14.31	none	-	-	(519) Stone Pile Mora Chest
+532	28576	mora	action	-	-	-2150.06	-46.38	5875.95	-	-	none	-	-	Break x4
+533	28577	mora	item	-	520	-2151.39	-45.00	5884.69	-	8.48	ambiguous	-	-	(520) Stone Pile Mora Chest (Puzzle)
+534	28578	mora	item	-	521	-2035.41	-18.64	5744.39	-	6.39	ambiguous	-	-	(521) Stone Pile Mora Chest (Use Anemo)
+535	28579	mora	item	-	522	-2060.72	-43.74	5670.88	-	4.56	ambiguous	-	-	(522) Stone Pile Mora Chest
+536	28580	mora	item	-	523	-2206.07	-20.94	5593.49	-	8.22	ambiguous	-	-	(523) Stone Pile Mora Chest
+537	28581	mora	item	-	524	-2166.96	8.94	5535.37	-	9.67	ambiguous	-	-	(524) Stone Pile Mora Chest
+538	28582	mora	item	-	525	-2008.89	-18.86	5538.17	-	8.78	ambiguous	-	-	(525) Stone Pile Mora Chest
+539	28583	mora	item	-	526	-2012.23	154.72	5551.00	-	10.56	none	-	-	(526) Stone Pile Mora Chest
+540	28584	mora	item	-	527	-1883.11	4.42	5539.62	-	9.77	ambiguous	-	-	(527) Stone Pile Mora Chest
+541	28585	mora	item	-	528	-1879.14	150.01	5527.44	-	12.07	none	-	-	(528) Stone Pile Mora Chest
+542	28586	mora	item	-	529	-1779.13	-33.59	5548.52	-	9.43	ambiguous	-	-	(529) Stone Pile Mora Chest
+543	28587	mora	item	-	530	-1803.59	37.57	5566.16	-	7.24	ambiguous	-	-	(530) Stone Pile Mora Chest
+544	28588	mora	item	-	531	-1793.56	-0.33	5570.09	-	4.25	ambiguous	-	-	(531) Stone Pile Mora Chest (Rock Pile)
+545	28589	mora	item	-	532	-1715.92	11.26	5638.16	-	3.08	ambiguous	-	-	(532) Stone Pile Mora Chest (Use Anemo)
+546	28590	mora	item	-	533	-1734.38	-13.50	5837.11	-	11.60	none	-	-	(533) Stone Pile Mora Chest
+547	28591	mora	item	-	534	-1950.54	147.72	5726.05	-	11.49	none	-	-	(534) Stone Pile Mora Chest
+548	28592	mora	item	-	535	-2012.59	154.20	5588.94	38764	8.69	sure	-	-	(535) Stone Pile Mora Chest
+549	28593	mora	item	-	536	-2197.63	214.78	5529.80	38790	7.71	sure	-	-	(536) Stone Pile Mora Chest
+550	28594	mora	item	-	537	-2326.39	185.37	5558.08	-	9.95	ambiguous	-	-	(537) Stone Pile Mora Chest
+551	28595	mora	item	-	538	-2333.29	187.44	5527.00	-	7.06	ambiguous	-	-	(538) Stone Pile Mora Chest
+552	28596	mora	item	-	539	-2379.63	191.72	5490.27	-	8.08	ambiguous	-	-	(539) Stone Pile Mora Chest
+553	28597	mora	item	-	540	-2581.26	180.27	5446.92	38775	4.78	sure	-	-	(540) Stone Pile Mora Chest
+554	28598	mora	item	-	541	-2521.08	147.65	5253.31	40817	4.95	sure	-	-	(541) Stone Pile Mora Chest
+555	28599	mora	item	-	542	-2481.82	14.01	5317.25	-	8.48	ambiguous	-	-	(542) Stone Pile Mora Chest (Use Anemo)
+556	28600	mora	item	-	543	-2487.91	82.98	5315.97	-	14.49	none	-	-	(543) Stone Pile Mora Chest
+557	28601	mora	item	-	544	-2456.84	198.30	5383.14	40825	4.30	sure	-	-	(544) Stone Pile Mora Chest
+558	28602	mora	item	-	545	-2689.68	-83.05	5317.67	-	6.71	ambiguous	-	-	(545) Stone Pile Mora Chest (Use Anemo)
+559	28603	mora	item	-	546	-2752.35	-47.38	5361.01	-	18.04	none	-	-	(546) Stone Pile Mora Chest
+560	28604	mora	item	-	547	-2980.53	170.76	5434.08	-	4.83	ambiguous	-	-	(547) Stone Pile Mora Chest
+561	28605	mora	item	-	548	-2968.47	208.98	5173.83	38811	8.30	sure	-	-	(548) Stone Pile Mora Chest
+562	28606	mora	item	-	549	-2906.19	221.86	5022.53	38736	8.05	sure	-	-	(549) Stone Pile Mora Chest
+563	28607	mora	item	-	550	-2799.14	208.29	4957.92	38735	3.71	sure	-	-	(550) Stone Pile Mora Chest
+564	28608	mora	item	-	551	-2928.76	277.58	4925.80	-	13.09	none	-	-	(551) Stone Pile Mora Chest
+565	28609	mora	item	-	552	-2984.98	285.42	4994.15	40823	4.53	sure	-	-	(552) Stone Pile Mora Chest
+566	28610	mora	item	-	553	-3010.13	261.17	4912.87	-	3.13	ambiguous	-	-	(553) Stone Pile Mora Chest
+567	28611	mora	item	-	554	-3048.95	257.71	4850.84	-	13.02	none	-	-	(554) Stone Pile Mora Chest
+568	28612	mora	item	-	555	-3054.55	344.91	4738.44	38791	2.61	sure	-	-	(555) Stone Pile Mora Chest
+569	28613	mora	item	-	556	-3203.58	258.64	4776.43	-	13.32	none	-	-	(556) Stone Pile Mora Chest
+570	28614	mora	item	-	557	-3196.10	253.49	4788.28	-	5.31	ambiguous	-	-	(557) Stone Pile Mora Chest
+571	28615	mora	item	-	558	-3285.88	333.69	4780.99	-	11.81	none	-	-	(558) Stone Pile Mora Chest
+572	28616	mora	item	-	559	-3298.50	240.91	4629.22	-	9.15	ambiguous	-	-	(559) Stone Pile Mora Chest
+573	28617	mora	item	-	560	-3284.46	226.76	4552.73	-	7.59	ambiguous	-	-	(560) Stone Pile Mora Chest
+574	28618	mora	item	-	561	-3306.76	236.24	4552.19	-	6.85	ambiguous	-	-	(561) Stone Pile Mora Chest
+575	28619	mora	item	-	562	504.57	278.99	3473.98	68414	3.19	sure	-	-	(562) Wooden Mora Chest
+576	28620	mora	item	-	563	358.60	370.64	3520.79	68418	2.33	sure	-	-	(563) Stone Pile Mora Chest
+577	28621	mora	item	-	564	207.05	384.52	3492.81	69620	5.18	sure	-	-	(564) Stone Pile Mora Chest

@@ -1,0 +1,27 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Valberry (en) / Valberry (en); from pxtk08/Electro-Cat-App-Data Data/Valberry (en).zip (zip sha256 a0f3f1405d3affe7de26422f918188d9aeb5ac507d44a08ead4f71c197a43ec6); format: README.md
+0	24714	specialty	item	-	1	-1358.07	200.09	9994.01	-	-	none	-	-	(1) Valberry
+1	24715	specialty	item	-	2	2855.31	238.79	-604.08	-	-	none	-	-	(2) Valberry
+2	24716	specialty	item	-	3	2877.80	238.00	-587.24	-	-	none	-	-	(3) Valberry
+3	24717	specialty	item	-	4	2925.08	235.68	-624.24	-	-	none	-	-	(4) Valberry
+4	24718	specialty	item	-	5	2904.72	238.89	-858.82	-	-	none	-	-	(5) Valberry
+5	24719	specialty	item	-	6	2909.20	240.00	-872.00	-	-	none	-	-	(6) Valberry
+6	24720	specialty	item	-	7	2780.68	245.26	-1062.76	-	-	none	-	-	(7) Valberry
+7	24721	specialty	item	-	8	2779.04	280.64	-1142.63	-	-	none	-	-	(8) Valberry
+8	24722	specialty	item	-	9	2641.22	230.48	-1074.91	-	-	none	-	-	(9) Valberry
+9	24723	specialty	item	-	10	2604.67	227.03	-1118.51	-	-	none	-	-	(10) Valberry
+10	24724	specialty	item	-	11	2685.98	241.93	-1176.72	-	-	none	-	-	(11) Valberry
+11	24725	specialty	item	-	12	2765.24	258.40	-1254.26	-	-	none	-	-	(12) Valberry
+12	24726	specialty	item	-	13	2675.19	246.06	-1308.13	-	-	none	-	-	(13) Valberry
+13	24727	specialty	item	-	14	2685.26	263.79	-1368.91	-	-	none	-	-	(14) Valberry
+14	24728	specialty	item	-	15	2673.53	282.02	-1443.94	-	-	none	-	-	(15) Valberry
+15	24729	specialty	item	-	16	2669.67	275.66	-1488.09	-	-	none	-	-	(16) Valberry
+16	24730	specialty	item	-	17	2749.62	265.22	-1417.43	-	-	none	-	-	(17) Valberry
+17	24731	specialty	item	-	18	2841.38	271.39	-1454.98	-	-	none	-	-	(18) Valberry
+18	24732	specialty	item	-	19	2848.31	260.34	-1350.41	-	-	none	-	-	(19) Valberry
+19	24733	specialty	item	-	20	2943.19	273.18	-1246.47	-	-	none	-	-	(20) Valberry
+20	24734	specialty	item	-	21	2972.90	262.74	-1400.23	-	-	none	-	-	(21) Valberry
+21	24735	specialty	item	-	22	2923.65	252.90	-1621.58	-	-	none	-	-	(22) Valberry
+22	24736	specialty	item	-	23	2935.02	226.02	-1719.49	-	-	none	-	-	(23) Valberry
+23	24737	specialty	item	-	24	2933.70	235.51	-1763.58	-	-	none	-	-	(24) Valberry
+24	24738	specialty	item	-	25	2848.18	258.03	-1846.50	-	-	none	-	-	(25) Valberry

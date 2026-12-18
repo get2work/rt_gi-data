@@ -1,0 +1,35 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Nod-Krai Split Ver / 4. Challenge; from pxtk08/Electro-Cat-App-Data Data/Full Nod-Krai Split Ver.zip (zip sha256 caa17f667d2f94d0a98a6ed009c766dcf91ee81a368f04588c5c48cbec8e0e76); format: README.md
+0	12060	challenge	action	-	321	1630.84	254.96	9403.88	-	-	none	-	-	(321) Challenge
+1	12061	challenge	item	-	321	1619.20	287.64	9461.46	-	12.74	ambiguous	-	-	(321) Challenge Chest
+2	12062	challenge	action	-	322	1960.49	209.13	9773.68	-	-	none	-	-	(322) Challenge
+3	12063	challenge	item	-	322	1990.88	231.05	9835.04	-	-	none	-	-	(322) Challenge Chest
+4	12064	challenge	action	-	323	2300.13	202.01	10108.00	-	-	none	-	-	(323) Stand Here
+5	12065	challenge	item	other	323	2305.40	200.07	10103.87	-	-	none	-	-	(323) Challenge - Challenge Chest
+6	12066	challenge	action	-	324	1866.67	255.37	10338.71	-	-	none	-	-	(324) Challenge
+7	12067	challenge	item	-	324	1915.74	275.93	10370.06	-	-	none	-	-	(324) Challenge Chest
+8	12068	challenge	action	-	325	1602.15	202.34	11022.96	-	-	none	-	-	(325) Challenge
+9	12069	challenge	item	-	325	1541.76	207.87	11030.44	-	39.90	none	-	-	(325) Challenge Chest
+10	12070	challenge	action	-	326	2310.66	200.13	9549.04	-	-	none	-	-	(326) Challenge
+11	12071	challenge	item	-	326	2348.82	200.10	9537.40	-	-	none	-	-	(326) Challenge Chest
+12	12072	challenge	action	-	327	2318.01	236.56	8951.62	-	-	none	-	-	(327) Challenge
+13	12073	challenge	item	-	327	2309.91	235.53	8950.86	-	-	none	-	-	(327) Challenge Chest
+14	12074	challenge	action	-	328	2528.51	303.57	8826.59	-	-	none	-	-	(328) Stand Here
+15	12075	challenge	action	-	328	2554.89	297.98	8837.61	-	-	none	-	-	(328) Stand Here
+16	12076	challenge	action	-	328	2560.49	281.94	8849.81	-	-	none	-	-	(328) Stand Here
+17	12077	challenge	action	-	328	2714.76	206.74	8940.84	-	-	none	-	-	(328) Interact
+18	12078	challenge	action	-	328	2726.77	200.00	8953.67	-	-	none	-	-	(328) Challenge
+19	12079	challenge	item	-	328	2565.92	315.88	8893.60	-	-	none	-	-	(328) Challenge Chest
+20	12080	challenge	action	-	329	2575.15	363.03	9382.69	-	-	none	-	-	(329) Challenge
+21	12081	challenge	item	-	329	2532.88	354.06	9186.23	-	-	none	-	-	(329) Challenge Chest
+22	12082	challenge	action	-	330	3519.15	200.86	9370.80	-	-	none	-	-	(330) Interact
+23	12083	challenge	action	-	330	3522.18	200.79	9375.35	-	-	none	-	-	(330) Challenge
+24	12084	challenge	item	-	330	3516.89	200.07	9370.96	-	-	none	-	-	(330) Challenge Chest
+25	12085	challenge	action	-	331,332,333	5406.54	200.28	9396.40	-	-	none	-	-	(331,332,333) Challenge
+26	12086	challenge	item	-	331,332,333	5404.10	200.29	9398.56	-	-	none	-	-	(331,332,333) Challenge Chest
+27	12087	challenge	action	-	334	5753.99	207.66	9422.16	-	-	none	-	-	(334) Challenge
+28	12088	challenge	item	-	334	5698.64	218.04	9374.89	-	-	none	-	-	(334) Challenge Chest
+29	12089	challenge	action	-	335	5620.17	216.89	9967.34	-	-	none	-	-	(335) Challenge
+30	12090	challenge	item	-	335	5619.02	216.49	9969.28	-	-	none	-	-	(335) Challenge Chest
+31	12091	challenge	action	-	336	5936.63	200.64	9474.51	-	-	none	-	-	(336) Challenge
+32	12092	challenge	item	-	336	5938.87	200.67	9470.83	-	16.46	none	-	-	(336) Challenge Chest

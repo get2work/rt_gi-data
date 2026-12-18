@@ -1,0 +1,171 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Snezhnaya Split Ver / 3. Combat Chest; from pxtk08/Electro-Cat-App-Data Data/Full Snezhnaya Split Ver.zip (zip sha256 3c00994cb743d6233c0905931c96f4cd29cfc530d59817ebe2344c6793c370ed); format: README.md
+0	13572	combat_chest	item	-	222	7666.34	200.97	8018.67	104497	6.69	sure	-	-	(222) Combat Chest
+1	13573	combat_chest	action	-	223	7787.08	189.41	7972.60	-	-	none	-	-	(223) Stand Here & Kill The Enemies
+2	13574	combat_chest	item	-	223	7799.13	189.53	7973.24	104436	10.82	sure	-	-	(223) Combat Chest
+3	13575	combat_chest	action	-	224	8093.31	197.01	7821.09	-	-	none	-	-	(224) Stand Here & Kill The Enemies
+4	13576	combat_chest	action	-	224	8098.61	197.01	7837.54	-	-	none	-	-	(224) Stand Here & Kill The Enemies
+5	13577	combat_chest	item	-	224	8102.27	197.01	7823.42	104500	5.39	sure	-	-	(224) Combat Chest
+6	13578	combat_chest	item	-	225	8450.94	188.59	8165.35	104502	1.86	sure	-	-	(225) Combat Chest
+7	13579	combat_chest	item	-	226	8177.25	208.17	8114.46	104432	5.16	sure	-	-	(226) Combat Chest
+8	13580	combat_chest	item	-	227	7829.79	197.33	7794.39	104501	3.26	sure	-	-	(227) Combat Chest
+9	13581	combat_chest	action	-	228	7730.78	199.52	7354.32	-	-	none	-	-	(228) Stand Here & Kill The Enemies
+10	13582	combat_chest	item	-	228	7732.12	200.17	7341.04	-	15.93	none	-	-	(228) Combat Chest
+11	13583	combat_chest	action	other	229	8061.94	199.65	7408.52	-	-	none	-	-	(229) Place Pyro Here And Wait For It To Melt - Kill Enemies
+12	13584	combat_chest	item	-	229	8056.17	198.65	7409.44	-	-	none	-	-	(229) Combat Chest
+13	13585	combat_chest	action	-	230	7963.31	208.51	7175.88	-	-	none	-	-	(230) Stand Here & Kill The Enemies
+14	13586	combat_chest	item	-	230	7966.91	206.37	7188.05	104514	5.06	sure	-	-	(230) Combat Chest
+15	13587	combat_chest	item	-	231	8199.37	201.57	7223.08	104515	4.71	sure	-	-	(231) Combat Chest
+16	13588	combat_chest	item	-	232	8280.16	211.97	7186.90	104516	12.19	sure	-	-	(232) Combat Chest
+17	13589	combat_chest	action	-	233	8311.09	218.90	7070.09	-	-	none	-	-	(233) Stand Here & Kill The Enemies
+18	13590	combat_chest	item	-	233	8314.78	220.93	7061.23	104448	5.61	sure	-	-	(233) Combat Chest
+19	13591	combat_chest	action	-	234	8413.08	197.79	7460.65	-	-	none	-	-	(234) Stand Here & Kill The Enemies
+20	13592	combat_chest	item	-	234	8428.61	198.72	7477.85	104583	5.99	sure	-	-	(234) Combat Chest
+21	13593	combat_chest	item	-	235	8216.67	197.01	7709.60	104513	7.42	sure	-	-	(235) Combat Chest
+22	13594	combat_chest	item	-	236	8530.66	186.93	7328.81	104518	2.06	sure	-	-	(236) Combat Chest
+23	13595	combat_chest	item	-	237	8775.54	167.62	7379.61	104462	2.92	sure	-	-	(237) Combat Chest
+24	13596	combat_chest	item	-	238	8539.88	72.41	7633.80	104520	8.33	sure	-	-	(238) Combat Chest
+25	13597	combat_chest	action	-	239	8714.16	72.90	7433.37	-	-	none	-	-	(239) Stand Here & Kill The Enemies
+26	13598	combat_chest	item	-	239	8719.21	76.29	7417.12	-	12.05	ambiguous	-	-	(239) Combat Chest
+27	13599	combat_chest	action	-	240	8409.21	200.16	7160.36	-	-	none	-	-	(240) Stand Here & Kill The Enemies
+28	13600	combat_chest	item	-	240	8400.29	199.10	7171.35	104517	3.79	sure	-	-	(240) Combat Chest
+29	13601	combat_chest	item	-	241	8566.20	213.85	7004.26	104451	5.05	sure	-	-	(241) Combat Chest
+30	13602	combat_chest	item	-	242	8644.54	232.24	6985.68	104452	2.98	sure	-	-	(242) Combat Chest
+31	13603	combat_chest	action	-	243	8680.57	269.01	6767.52	-	-	none	-	-	(243) Stand Here & Kill The Enemies
+32	13604	combat_chest	item	-	243	8690.26	270.33	6770.25	104521	1.87	sure	-	-	(243) Combat Chest
+33	13605	combat_chest	item	-	244	8759.04	256.56	6800.81	104454	2.01	sure	-	-	(244) Combat Chest
+34	13606	combat_chest	item	-	245	8769.85	236.07	6314.75	104471	7.79	sure	-	-	(245) Combat Chest
+35	13607	combat_chest	action	-	246	8426.55	318.11	6622.75	-	-	none	-	-	(246) Stand Here & Kill The Enemies
+36	13608	combat_chest	item	-	246	8423.40	318.11	6614.22	104473	4.33	sure	-	-	(246) Combat Chest
+37	13609	combat_chest	item	-	247	8391.79	259.92	6235.57	-	3.93	ambiguous	-	-	(247) Combat Chest
+38	13610	combat_chest	item	-	248	8174.62	359.67	6661.68	-	34.06	none	-	-	(248) Combat Chest
+39	13611	combat_chest	item	-	249	8193.65	362.25	6748.71	104540	6.73	sure	-	-	(249) Combat Chest
+40	13612	combat_chest	item	-	250	8302.00	436.87	6764.28	104539	5.42	sure	-	-	(250) Combat Chest
+41	13613	combat_chest	item	-	251	8166.25	453.88	6597.46	104475	1.58	sure	-	-	(251) Combat Chest
+42	13614	combat_chest	item	-	252	8260.32	577.99	6173.17	-	4.02	ambiguous	-	-	(252) Combat Chest
+43	13615	combat_chest	action	-	253	8172.81	533.21	6251.49	-	-	none	-	-	(253) Stand Here & Kill The Enemies
+44	13616	combat_chest	item	-	253	8165.53	536.36	6266.68	-	39.55	none	-	-	(253) Combat Chest
+45	13617	combat_chest	action	other	254	8666.61	243.71	6032.97	-	-	none	-	-	(254) Talk To NPC - Fight 3 Times
+46	13618	combat_chest	item	-	254	8665.65	243.56	6033.74	-	-	none	-	-	(254) Combat Chest
+47	13619	combat_chest	action	-	255	8868.12	240.59	6224.27	-	-	none	-	-	(255) Stand Here & Kill The Enemies
+48	13620	combat_chest	item	-	255	8885.98	241.52	6236.76	104542	2.74	sure	-	-	(255) Combat Chest
+49	13621	combat_chest	item	-	256	8948.25	82.94	7184.20	104530	4.35	sure	-	-	(256) Combat Chest
+50	13622	combat_chest	action	-	257	9140.12	79.88	7255.29	-	-	none	-	-	(257) Investigate
+51	13623	combat_chest	item	-	257	9139.95	80.60	7247.81	104532	2.73	sure	-	-	(257) Combat Chest
+52	13624	combat_chest	item	-	258	9058.21	79.35	7209.40	104531	10.73	sure	-	-	(258) Combat Chest
+53	13625	combat_chest	action	-	259	8861.05	169.76	7547.19	-	-	none	-	-	(259) Stand Here & Kill The Enemies
+54	13626	combat_chest	action	-	259	8853.31	169.71	7542.05	-	-	none	-	-	(259) Stand Here & Kill The Enemies
+55	13627	combat_chest	item	-	259	8870.40	169.40	7542.77	104528	12.37	sure	-	-	(259) Combat Chest
+56	13628	combat_chest	action	-	260	8926.39	177.45	7640.39	-	-	none	-	-	(260) Stand Here & Kill The Enemies
+57	13629	combat_chest	action	-	260	8936.99	177.41	7632.68	-	-	none	-	-	(260) Stand Here & Kill The Enemies
+58	13630	combat_chest	item	-	260	8922.04	177.25	7633.40	104529	5.71	sure	-	-	(260) Combat Chest
+59	13631	combat_chest	action	-	261	8991.10	208.32	7492.15	-	-	none	-	-	(261) Stand Here & Kill The Enemies
+60	13632	combat_chest	action	-	261	8986.32	210.56	7480.29	-	-	none	-	-	(261) Stand Here & Kill The Enemies
+61	13633	combat_chest	item	-	261	8986.37	209.46	7484.98	-	-	none	-	-	(261) Combat Chest
+62	13634	combat_chest	action	-	262	9143.48	217.06	7497.42	-	-	none	-	-	(262) Stand Here & Kill The Enemies
+63	13635	combat_chest	item	-	262	9137.67	216.86	7495.90	104465	3.33	sure	-	-	(262) Combat Chest
+64	13636	combat_chest	item	-	263	9152.34	196.81	7575.66	104466	2.60	sure	-	-	(263) Combat Chest
+65	13637	combat_chest	action	-	264	9196.17	174.37	7376.90	-	-	none	-	-	(264) Stand Here & Kill The Enemies
+66	13638	combat_chest	item	-	264	9192.57	178.09	7367.32	104819	11.12	sure	-	-	(264) Combat Chest
+67	13639	combat_chest	action	-	265	9336.47	232.07	7431.36	-	-	none	-	-	(265) Stand Here & Kill The Enemies
+68	13640	combat_chest	item	-	265	9325.55	232.06	7431.11	-	16.12	none	-	-	(265) Combat Chest
+69	13641	combat_chest	action	-	266	9869.44	199.99	7675.17	-	-	none	-	-	(266) Stand Here & Kill The Enemies
+70	13642	combat_chest	item	-	266	9866.15	200.10	7672.86	-	-	none	-	-	(266) Combat Chest
+71	13643	combat_chest	action	-	267	8743.03	199.99	7955.44	-	-	none	-	-	(267) Stand Here & Kill The Enemies
+72	13644	combat_chest	action	-	267	8759.04	200.00	7958.58	-	-	none	-	-	(267) Stand Here & Kill The Enemies
+73	13645	combat_chest	item	-	267	8751.39	200.12	7934.79	104525	3.48	sure	-	-	(267) Combat Chest
+74	13646	combat_chest	item	-	268	8899.43	204.96	7917.24	104456	3.22	sure	-	-	(268) Combat Chest
+75	13647	combat_chest	item	-	269	8821.04	175.01	7780.32	104459	7.91	sure	-	-	(269) Combat Chest
+76	13648	combat_chest	action	-	270	8752.31	164.65	7644.29	-	-	none	-	-	(270) Stand Here & Kill The Enemies
+77	13649	combat_chest	item	-	270	8752.54	165.01	7651.20	104526	2.91	sure	-	-	(270) Combat Chest
+78	13650	combat_chest	item	-	271	8917.86	175.18	7699.35	104463	6.60	sure	-	-	(271) Combat Chest
+79	13651	combat_chest	action	-	272	9004.11	175.07	7777.93	-	-	none	-	-	(272) Stand Here & Kill The Enemies
+80	13652	combat_chest	item	-	272	8995.54	175.58	7783.46	104458	2.86	sure	-	-	(272) Combat Chest
+81	13653	combat_chest	action	-	273	9131.21	182.26	7807.40	-	-	none	-	-	(273) Stand Here & Kill The Enemies
+82	13654	combat_chest	action	-	273	9141.79	183.19	7802.22	-	-	none	-	-	(273) Stand Here & Kill The Enemies
+83	13655	combat_chest	action	-	273	9149.39	175.01	7822.27	-	-	none	-	-	(273) Stand Here & Kill The Enemies
+84	13656	combat_chest	action	-	273	9140.25	175.01	7815.27	-	-	none	-	-	(273) Stand Here & Kill The Enemies
+85	13657	combat_chest	item	-	273	9153.19	175.10	7834.15	104561	2.58	sure	-	-	(273) Combat Chest
+86	13658	combat_chest	action	-	274	9050.25	59.32	8336.01	-	-	none	-	-	(274) Stand Here & Kill The Enemies
+87	13659	combat_chest	item	-	274	9061.45	62.04	8333.03	-	-	none	-	-	(274) Combat Chest
+88	13660	combat_chest	action	-	275	9058.12	55.78	8402.69	-	-	none	-	-	(275) Stand Here & Kill The Enemies
+89	13661	combat_chest	item	-	275	9043.43	56.92	8402.14	-	-	none	-	-	(275) Combat Chest
+90	13662	combat_chest	item	-	276	8944.57	41.46	8500.91	104509	3.01	sure	-	-	(276) Combat Chest
+91	13663	combat_chest	action	-	277	8888.92	46.35	8568.90	-	-	none	-	-	(277) Stand Here & Kill The Enemies
+92	13664	combat_chest	item	-	277	8880.48	46.46	8564.30	-	-	none	-	-	(277) Combat Chest
+93	13665	combat_chest	action	-	278	8834.71	30.75	8481.21	-	-	none	-	-	(278) Stand Here & Kill The Enemies
+94	13666	combat_chest	action	-	278	8848.84	30.72	8487.11	-	-	none	-	-	(278) Stand Here & Kill The Enemies
+95	13667	combat_chest	item	-	278	8840.81	30.67	8478.99	104510	13.22	sure	-	-	(278) Combat Chest
+96	13668	combat_chest	item	-	279	8922.97	48.47	8459.08	-	5.64	ambiguous	-	-	(279) Combat Chest
+97	13669	combat_chest	action	-	280	8990.76	93.28	8335.15	-	-	none	-	-	(280) Stand Here & Kill The Enemies
+98	13670	combat_chest	item	-	280	8983.60	94.01	8335.92	-	38.60	none	-	-	(280) Combat Chest
+99	13671	combat_chest	item	-	281	10089.55	205.95	6892.13	104543	6.78	sure	-	-	(281) Combat Chest
+100	13672	combat_chest	action	-	282	9358.49	382.29	6009.51	-	-	none	-	-	(282) Stand Here & Kill The Enemies
+101	13673	combat_chest	item	-	282	9366.27	384.14	6007.55	104522	6.31	sure	-	-	(282) Combat Chest
+102	13674	combat_chest	item	-	283	9301.83	385.93	5877.72	-	4.33	ambiguous	-	-	(283) Combat Chest
+103	13675	combat_chest	item	-	284	9514.05	370.65	5811.66	104545	4.42	sure	-	-	(284) Combat Chest
+104	13676	combat_chest	item	-	285	9743.23	383.85	5762.17	104546	5.04	sure	-	-	(285) Combat Chest
+105	13677	combat_chest	action	-	286	10126.55	442.86	5571.37	-	-	none	-	-	(286) Stand Here & Kill The Enemies
+106	13678	combat_chest	item	-	286	10136.81	451.10	5577.82	104548	2.00	sure	-	-	(286) Combat Chest
+107	13679	combat_chest	item	-	287	10241.15	472.52	5484.46	-	2.79	ambiguous	-	-	(287) Combat Chest
+108	13680	combat_chest	action	-	288	10370.29	524.33	5498.23	-	-	none	-	-	(288) Stand Here & Kill The Enemies
+109	13681	combat_chest	item	-	288	10369.26	526.97	5488.25	-	7.54	ambiguous	-	-	(288) Combat Chest
+110	13682	combat_chest	action	-	289	10274.87	524.09	5509.29	-	-	none	-	-	(289) Break Ice
+111	13683	combat_chest	action	-	289	10270.58	524.12	5510.96	-	-	none	-	-	(289) Open Door
+112	13684	combat_chest	action	-	289	10257.74	524.10	5512.03	-	-	none	-	-	(289) Stand Here & Kill The Enemies
+113	13685	combat_chest	item	-	289	10246.85	524.17	5504.03	-	18.02	none	-	-	(289) Combat Chest
+114	13686	combat_chest	item	-	290	8873.06	205.81	3589.94	106928	0.42	sure	-	-	(290) Combat Chest
+115	13687	combat_chest	action	-	291	8810.15	243.42	3291.86	-	-	none	-	-	(291) Stand Here & Kill The Enemies
+116	13688	combat_chest	action	-	291	8798.61	244.49	3282.76	-	-	none	-	-	(291) Stand Here & Kill The Enemies
+117	13687	combat_chest	action	-	291	8810.15	243.42	3291.86	-	-	none	-	-	(291) Stand Here & Kill The Enemies
+118	13689	combat_chest	item	-	291	8821.28	244.48	3290.02	106933	2.69	sure	-	-	(291) Combat Chest
+119	13690	combat_chest	item	-	292	8734.29	228.71	2964.38	106926	3.92	sure	-	-	(292) Combat Chest
+120	13691	combat_chest	action	-	293	8786.70	237.03	2916.27	-	-	none	-	-	(293) Stand Here & Kill The Enemies
+121	13692	combat_chest	item	-	293	8783.27	235.20	2927.86	106927	1.77	sure	-	-	(293) Combat Chest
+122	13693	combat_chest	action	-	294	8884.51	210.14	3203.68	-	-	none	-	-	(294) Stand Here & Kill The Enemies
+123	13694	combat_chest	item	-	294	8892.97	210.41	3207.98	106899	1.41	sure	-	-	(294) Combat Chest
+124	13695	combat_chest	item	-	295	8963.94	203.84	3205.06	106901	3.13	sure	-	-	(295) Combat Chest
+125	13696	combat_chest	item	-	296	9847.69	-425.77	4581.51	-	2.51	ambiguous	-	-	(296) Combat Chest
+126	13697	combat_chest	item	-	297	9860.43	-432.99	4434.43	-	3.95	ambiguous	-	-	(297) Combat Chest
+127	13698	combat_chest	item	-	298	9733.63	-442.93	4409.42	-	4.70	ambiguous	-	-	(298) Combat Chest
+128	13699	combat_chest	item	-	299	9971.26	-403.32	4327.77	-	1.39	ambiguous	-	-	(299) Combat Chest
+129	13700	combat_chest	item	-	300	10655.98	-66.41	3945.92	-	3.93	ambiguous	-	-	(300) Combat Chest
+130	13701	combat_chest	action	-	301	10636.08	-92.86	4062.81	-	-	none	-	-	(301) Stand Here & Kill The Enemies
+131	13702	combat_chest	item	-	301	10629.65	-92.27	4052.76	-	4.06	ambiguous	-	-	(301) Combat Chest
+132	13703	combat_chest	action	-	302	10610.90	-91.33	4131.48	-	-	none	-	-	(302) Stand Here & Kill The Enemies
+133	13704	combat_chest	item	-	302	10586.98	-90.28	4125.22	-	3.82	ambiguous	-	-	(302) Combat Chest
+134	13705	combat_chest	item	-	303	10512.70	-106.60	4209.08	-	2.68	ambiguous	-	-	(303) Combat Chest
+135	13706	combat_chest	action	-	304	10611.82	-93.26	4216.72	-	-	none	-	-	(304) Stand Here & Kill The Enemies
+136	13707	combat_chest	item	-	304	10613.46	-93.33	4226.05	-	0.37	ambiguous	-	-	(304) Combat Chest
+137	13708	combat_chest	item	-	305	10733.68	-86.78	4188.81	-	4.43	ambiguous	-	-	(305) Combat Chest
+138	13709	combat_chest	action	other	306	10730.77	-62.83	4092.57	-	-	none	-	-	(306) Place Luminous Lamp Crystal Here - Take Luminous Lamp Crystal
+139	13710	combat_chest	action	-	306	10707.19	-65.28	4103.18	-	-	none	-	-	(306) Interact
+140	13711	combat_chest	action	-	306	10705.34	-63.12	4130.63	-	-	none	-	-	(306) Stand Here
+141	13712	combat_chest	action	-	306	10720.02	-63.39	4124.55	-	-	none	-	-	(306) Interact
+142	13713	combat_chest	action	-	306	10710.14	-62.73	4131.57	-	-	none	-	-	(306) Stand Here & Kill The Enemies
+143	13714	combat_chest	item	-	306	10715.92	-62.02	4134.80	-	-	none	-	-	(306) Combat Chest
+144	13715	combat_chest	action	-	307	10986.15	-40.70	4248.21	-	-	none	-	-	(307) Stand Here & Kill The Enemies
+145	13716	combat_chest	action	-	307	11002.89	-35.32	4266.61	-	-	none	-	-	(307) Stand Here & Kill The Enemies
+146	13717	combat_chest	action	-	307	11014.59	-33.40	4278.63	-	-	none	-	-	(307) Stand Here & Kill The Enemies
+147	13718	combat_chest	action	-	307	11011.06	-32.60	4304.60	-	-	none	-	-	(307) Stand Here & Kill The Enemies
+148	13719	combat_chest	action	-	307	11005.54	-32.10	4315.99	-	-	none	-	-	(307) Stand Here & Kill The Enemies
+149	13720	combat_chest	action	-	307	11005.60	-42.69	4325.74	-	-	none	-	-	(307) Stand Here & Kill The Enemies
+150	13721	combat_chest	action	-	307	10988.39	-43.23	4294.79	-	-	none	-	-	(307) Stand Here & Kill The Enemies
+151	13722	combat_chest	action	-	307	10978.33	-35.24	4288.70	-	-	none	-	-	(307) Defeat Enemies Chest (Wait A Moment For It To Appear)
+152	13723	combat_chest	item	-	308	10960.24	-54.41	4317.97	-	2.46	ambiguous	-	-	(308) Combat Chest
+153	13724	combat_chest	item	-	309	10684.25	-79.97	4306.34	-	2.62	ambiguous	-	-	(309) Combat Chest
+154	13725	combat_chest	action	-	310	10590.75	-92.41	3935.51	-	-	none	-	-	(310) Stand Here & Kill The Enemies
+155	13726	combat_chest	item	-	310	10599.23	-92.38	3941.80	-	3.46	ambiguous	-	-	(310) Combat Chest
+156	13727	combat_chest	item	-	311	10092.76	159.74	4020.05	106907	2.33	sure	-	-	(311) Combat Chest
+157	13728	combat_chest	item	-	312	10201.62	169.02	3730.42	106873	5.39	sure	-	-	(312) Combat Chest
+158	13729	combat_chest	item	-	313	9956.57	-531.48	3911.82	-	1.54	ambiguous	-	-	(313) Combat Chest
+159	13730	combat_chest	item	-	314	9735.46	196.95	3871.87	106887	2.88	sure	-	-	(314) Combat Chest
+160	13731	combat_chest	action	-	315	9694.78	202.20	3823.14	-	-	none	-	-	(315) Stand Here & Kill The Enemies
+161	13732	combat_chest	item	-	315	9697.53	201.98	3815.56	106858	4.23	sure	-	-	(315) Combat Chest
+162	13733	combat_chest	item	-	316	9864.34	184.94	3797.38	106916	4.24	sure	-	-	(316) Combat Chest
+163	13734	combat_chest	item	other	317	9337.55	303.05	2675.28	-	20.25	none	-	-	(317) Stand Here & Kill The Enemies - Combat Chest
+164	13735	combat_chest	action	-	318	10356.15	-136.84	4121.16	-	-	none	-	-	(318) Stand Here & Kill The Enemies
+165	13736	combat_chest	item	-	318	10349.52	-136.82	4114.18	-	0.60	ambiguous	-	-	(318) Combat Chest
+166	13737	combat_chest	action	-	319	10409.47	196.97	4031.32	-	-	none	-	-	(319) Stand Here & Kill The Enemies
+167	13738	combat_chest	action	-	319	10420.76	198.30	4049.00	-	-	none	-	-	(319) Stand Here & Kill The Enemies
+168	13739	combat_chest	item	-	319	10427.15	201.11	4047.24	-	2.69	ambiguous	-	-	(319) Combat Chest

@@ -1,0 +1,24 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Mora Chests Of Windrest Peak / Full Mora Chests Of Windrest Peak; from pxtk08/Electro-Cat-App-Data Data/Full Mora Chests Of Windrest Peak.zip (zip sha256 3875ca9d58505c1503d8133cdb7009cbd602c3c10c9f3146ed6ec84e4554ca39); format: README.md
+0	29369	mora	item	-	1	3820.86	377.79	-407.82	95656	4.18	sure	-	-	(1) Stone Pile Mora Chest
+1	29370	mora	item	-	2	3681.03	335.48	-273.08	95657	4.19	sure	-	-	(2) Stone Pile Mora Chest
+2	29371	mora	item	-	3	3636.07	130.88	-302.72	-	3.91	ambiguous	-	-	(3) Wooden Mora Chest
+3	29372	mora	item	-	4	3631.00	131.08	-299.44	-	2.86	ambiguous	-	-	(4) Wooden Mora Chest
+4	29373	mora	item	-	5	3497.37	205.57	-248.38	95652	4.32	sure	-	-	(5) Stone Pile Mora Chest
+5	29374	mora	item	-	6	3566.04	250.39	-223.11	95655	2.38	sure	-	-	(6) Stone Pile Mora Chest
+6	29375	mora	item	-	7	3535.54	251.70	-183.66	95654	0.46	sure	-	-	(7) Stone Pile Mora Chest
+7	29376	mora	item	-	8	3509.33	235.62	-152.33	95653	2.74	sure	-	-	(8) Stone Pile Mora Chest
+8	29377	mora	item	-	9	3420.08	229.06	-61.32	95651	0.53	sure	-	-	(9) Stone Pile Mora Chest
+9	29378	mora	item	-	10	3400.10	229.09	-50.29	96890	1.82	sure	-	-	(10) Stone Pile Mora Chest
+10	29379	mora	item	-	11	3092.83	235.03	-104.86	95648	2.86	sure	-	-	(11) Stone Pile Mora Chest
+11	29380	mora	item	-	12	3071.24	227.18	-123.13	95649	3.20	sure	-	-	(12) Stone Pile Mora Chest
+12	29381	mora	item	-	13	3043.98	226.75	-141.70	95650	3.45	sure	-	-	(13) Stone Pile Mora Chest
+13	29382	mora	item	-	14	3188.48	251.74	-199.03	95639	1.55	sure	-	-	(14) Stone Pile Mora Chest
+14	29383	mora	item	-	15	3185.15	205.27	-265.89	95647	2.49	sure	-	-	(15) Stone Pile Mora Chest
+15	29384	mora	item	-	16	3279.63	204.89	-355.93	95640	1.58	sure	-	-	(16) Stone Pile Mora Chest
+16	29385	mora	item	-	17	3106.17	218.19	-461.49	95646	5.66	sure	-	-	(17) Stone Pile Mora Chest
+17	29386	mora	item	-	18	3013.34	214.53	-457.23	95641	4.94	sure	-	-	(18) Stone Pile Mora Chest
+18	29387	mora	item	-	19	2974.62	233.87	-536.23	95645	4.23	sure	-	-	(19) Stone Pile Mora Chest
+19	29388	mora	item	-	20	2891.73	231.44	-648.47	95644	1.66	sure	-	-	(20) Stone Pile Mora Chest
+20	29389	mora	item	-	21	3012.49	212.87	-684.77	95642	1.21	sure	-	-	(21) Stone Pile Mora Chest
+21	29390	mora	item	-	22	2931.02	232.63	-929.15	95643	1.96	sure	-	-	(22) Stone Pile Mora Chest

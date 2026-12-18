@@ -1,0 +1,186 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Natlan Split Ver / 2. Chest; from pxtk08/Electro-Cat-App-Data Data/Full Natlan Split Ver.zip (zip sha256 4cdd608db47011c18546bcc1090bbbaeacd39a22e6c636fd2c29b5b198b6a36f); format: README.md
+0	9164	chest	item	-	1	-1330.95	179.01	7712.67	-	5.67	ambiguous	-	-	(1) Chest
+1	9165	chest	item	-	2	-1316.31	153.87	7611.00	-	3.37	ambiguous	-	-	(2) Chest
+2	9166	chest	item	-	3	-1378.42	151.01	7620.00	-	8.04	ambiguous	-	-	(3) Chest
+3	9167	chest	item	-	4	-1399.77	152.28	7594.91	-	7.19	ambiguous	-	-	(4) Chest
+4	9168	chest	item	-	5	-1525.94	104.70	7912.99	-	11.16	none	-	-	(5) Chest
+5	9169	chest	item	-	6	-1567.94	116.32	7939.15	72049	5.93	sure	-	-	(6) Chest
+6	9170	chest	item	-	7	-2082.10	193.51	7575.20	-	16.59	none	-	-	(7) Chest
+7	9171	chest	item	-	8	-2111.79	254.39	7999.13	72063	2.91	sure	-	-	(8) Chest
+8	9172	chest	item	-	9	-2219.41	238.42	7971.33	-	4.53	ambiguous	-	-	(9) Chest
+9	9173	chest	action	-	10	-2333.06	235.23	8104.09	-	-	none	-	-	(10) Rock Pile
+10	9174	chest	item	-	10	-2333.43	228.72	8102.94	-	-	none	-	-	(10) Chest
+11	9175	chest	item	-	11	-2232.75	208.74	7959.66	71963	3.37	sure	-	-	(11) Chest
+12	9176	chest	item	-	12	-2466.74	130.69	7890.17	-	6.52	ambiguous	-	-	(12) Chest
+13	9177	chest	item	-	13	-2458.56	106.32	7859.79	-	3.57	ambiguous	-	-	(13) Chest
+14	9178	chest	item	-	14	-2146.11	285.17	8127.87	72817	5.49	sure	-	-	(14) Chest
+15	9179	chest	item	-	15	-2072.09	270.64	7975.51	72818	5.98	sure	-	-	(15) Chest
+16	9180	chest	item	-	16	-1958.00	179.45	8179.55	-	1.78	ambiguous	-	-	(16) Chest
+17	9181	chest	item	-	17	-2158.04	313.13	8570.20	72137	1.50	sure	-	-	(17) Chest
+18	9182	chest	item	-	18	-2183.71	282.79	8440.17	72811	8.79	sure	-	-	(18) Chest
+19	9183	chest	item	-	19	-2093.55	240.31	8459.00	72809	4.23	sure	-	-	(19) Chest
+20	9184	chest	item	-	20	-2073.60	239.50	8430.26	72810	3.34	sure	-	-	(20) Chest
+21	9185	chest	item	-	21	-2107.27	212.95	8433.71	72136	7.70	sure	-	-	(21) Chest
+22	9186	chest	item	-	22	-2345.01	253.05	8395.18	-	6.40	ambiguous	-	-	(22) Chest
+23	9187	chest	action	-	23	-2448.37	259.68	8375.00	-	-	none	-	-	(23) Stand Here
+24	9188	chest	item	-	23	-2448.71	255.95	8376.62	72820	1.48	sure	-	-	(23) Chest
+25	9189	chest	item	-	24	-2633.59	241.52	8583.17	72821	5.50	sure	-	-	(24) Chest
+26	9190	chest	item	-	25	-2810.46	119.49	8622.78	-	6.09	ambiguous	-	-	(25) Chest
+27	9191	chest	item	-	26	-2790.17	106.10	8552.07	-	4.69	ambiguous	-	-	(26) Chest
+28	9192	chest	item	-	27	-2718.96	57.31	8486.55	-	8.89	ambiguous	-	-	(27) Chest
+29	9193	chest	item	-	28	-2783.60	32.04	8701.64	-	5.38	ambiguous	-	-	(28) Chest
+30	9194	chest	item	-	29	-2810.24	14.68	8676.92	-	12.36	none	-	-	(29) Chest
+31	9195	chest	item	-	30	-2858.34	13.81	8607.10	-	9.34	ambiguous	-	-	(30) Chest
+32	9196	chest	item	-	31	-2777.21	28.85	8612.48	-	8.94	ambiguous	-	-	(31) Chest
+33	9197	chest	item	-	32	-2738.72	399.89	8498.66	-	15.99	none	-	-	(32) Chest
+34	9198	chest	item	-	33	-2686.47	439.58	8598.66	-	9.57	ambiguous	-	-	(33) Chest
+35	9199	chest	item	other	34	-3007.11	391.08	8416.47	-	9.05	ambiguous	-	-	(34) Dig Up - Chest
+36	9200	chest	item	-	35	-3056.70	406.17	8390.07	-	7.96	ambiguous	-	-	(35) Chest
+37	9201	chest	item	-	36	-2145.15	107.02	7632.85	-	5.80	ambiguous	-	-	(36) Chest
+38	9202	chest	item	-	37	-2120.42	115.53	7605.72	-	9.06	ambiguous	-	-	(37) Chest
+39	9203	chest	item	-	38	-2157.27	141.62	7574.86	-	4.83	ambiguous	-	-	(38) Chest
+40	9204	chest	item	-	39	-2773.72	200.12	8919.98	-	11.70	none	-	-	(39) Chest
+41	9205	chest	item	-	40	-2793.01	217.68	9050.92	72828	8.04	sure	-	-	(40) Chest
+42	9206	chest	item	-	41	-2837.05	201.32	9073.28	72829	7.97	sure	-	-	(41) Chest
+43	9207	chest	item	-	42	-2779.86	240.90	9067.96	-	16.66	none	-	-	(42) Chest
+44	9208	chest	item	-	43	-2394.29	205.33	8903.97	72807	5.62	sure	-	-	(43) Chest
+45	9209	chest	item	-	44	-2340.12	204.35	8679.67	-	36.41	none	-	-	(44) Chest
+46	9210	chest	item	-	45	-2191.88	47.67	8896.68	-	4.87	ambiguous	-	-	(45) Chest
+47	9211	chest	item	-	46	-2294.00	59.47	8929.09	-	4.63	ambiguous	-	-	(46) Chest
+48	9212	chest	item	-	47	-2416.79	67.48	8935.58	-	2.54	ambiguous	-	-	(47) Chest
+49	9213	chest	item	-	48	-2190.76	172.84	8771.60	72806	1.38	sure	-	-	(48) Chest
+50	9214	chest	action	-	49	-1914.11	38.70	8818.59	-	-	none	-	-	(49) Rock Pile
+51	9215	chest	item	-	49	-1915.18	34.89	8819.51	-	-	none	-	-	(49) Chest
+52	9216	chest	item	-	50	-1746.34	87.10	8161.34	-	12.28	none	-	-	(50) Chest
+53	9217	chest	item	-	51	-1868.36	-69.13	7985.55	-	5.17	ambiguous	-	-	(51) Chest
+54	9218	chest	item	-	52	-1803.56	-140.54	7818.17	-	5.31	ambiguous	-	-	(52) Chest
+55	9219	chest	action	-	53	-1804.74	-132.73	7810.52	-	-	none	-	-	(53) Rock Pile
+56	9220	chest	item	-	53	-1804.47	-136.01	7811.24	-	8.05	ambiguous	-	-	(53) Chest
+57	9221	chest	item	-	54	-1899.57	-151.00	7819.36	-	4.33	ambiguous	-	-	(54) Chest
+58	9222	chest	item	-	55	-1900.00	-150.02	7876.84	-	5.21	ambiguous	-	-	(55) Chest
+59	9223	chest	item	-	56	-1954.02	-106.20	7810.18	-	1.92	ambiguous	-	-	(56) Chest
+60	9224	chest	item	-	57	-1888.90	-216.68	8049.33	-	5.21	ambiguous	-	-	(57) Chest
+61	9225	chest	item	-	58	-1744.71	-223.99	7933.90	-	16.04	none	-	-	(58) Chest
+62	9226	chest	item	-	59	-1273.34	176.18	8069.46	-	6.43	ambiguous	-	-	(59) Chest
+63	9227	chest	item	-	60	-1426.31	144.38	8112.01	-	6.59	ambiguous	-	-	(60) Chest
+64	9228	chest	action	-	61	-1461.23	131.26	8104.67	-	-	none	-	-	(61) Rock Pile
+65	9229	chest	item	-	61	-1465.45	131.05	8105.99	-	21.67	none	-	-	(61) Chest
+66	9230	chest	item	-	62	-1637.85	79.90	8242.03	-	6.21	ambiguous	-	-	(62) Chest
+67	9231	chest	item	-	63	-1476.87	70.23	8400.50	-	4.18	ambiguous	-	-	(63) Chest
+68	9232	chest	item	-	64	-1483.67	61.43	8383.36	-	7.70	ambiguous	-	-	(64) Chest
+69	9233	chest	action	-	65	-1426.92	14.05	8480.31	-	-	none	-	-	(65) Rock Pile
+70	9234	chest	item	-	65	-1426.34	11.68	8477.91	-	30.14	none	-	-	(65) Chest
+71	9235	chest	item	-	66	-1424.57	147.79	8434.44	73833	6.84	sure	-	-	(66) Chest
+72	9236	chest	action	-	67	-1357.69	118.92	8169.57	-	-	none	-	-	(67) Rock Pile
+73	9237	chest	item	-	67	-1359.07	116.56	8168.68	-	-	none	-	-	(67) Chest
+74	9238	chest	item	-	68	-1340.79	60.05	7982.84	-	0.80	ambiguous	-	-	(68) Chest
+75	9239	chest	item	-	69	-1436.38	-62.16	8066.91	-	3.46	ambiguous	-	-	(69) Chest
+76	9240	chest	item	-	70	-1527.97	-65.35	7998.09	-	12.10	none	-	-	(70) Chest
+77	9241	chest	item	-	71	-1586.64	-77.91	7963.51	-	8.62	ambiguous	-	-	(71) Chest
+78	9242	chest	item	-	72	-1679.73	-41.13	7982.08	-	5.30	ambiguous	-	-	(72) Chest
+79	9243	chest	action	-	73	-1507.21	-72.63	8132.35	-	-	none	-	-	(73) Rock Pile
+80	9244	chest	item	-	73	-1504.78	-72.06	8132.31	-	26.12	none	-	-	(73) Chest
+81	9245	chest	item	-	74	-1393.27	-755.70	8054.11	-	-	none	-	-	(74) Chest
+82	9246	chest	item	-	75	-1400.21	-755.62	8072.06	-	26.78	none	-	-	(75) Chest
+83	9247	chest	item	-	76	-1422.11	-757.60	8079.16	-	16.15	none	-	-	(76) Chest
+84	9248	chest	item	-	77	-1293.59	-204.44	8612.97	-	7.39	ambiguous	-	-	(77) Chest
+85	9249	chest	item	-	78	-1315.78	66.81	8429.60	-	6.93	ambiguous	-	-	(78) Chest
+86	9250	chest	item	-	79	-1712.10	34.83	8692.82	-	6.69	ambiguous	-	-	(79) Chest
+87	9251	chest	item	-	80	-1646.92	-32.88	8697.04	-	-	none	-	-	(80) Chest
+88	9252	chest	action	-	81	-1798.70	-24.53	8630.31	-	-	none	-	-	(81) Rock Pile
+89	9253	chest	item	-	81	-1796.05	-25.86	8637.21	-	-	none	-	-	(81) Chest
+90	9254	chest	item	-	82	-1776.78	147.51	8608.68	-	-	none	-	-	(82) Chest
+91	9255	chest	item	-	83	-1810.01	228.26	8606.05	-	18.81	none	-	-	(83) Chest
+92	9256	chest	item	-	84	-1824.10	238.69	8590.64	72058	2.92	sure	-	-	(84) Chest
+93	9257	chest	item	-	85	-1603.91	176.24	8949.85	72151	5.65	sure	-	-	(85) Chest
+94	9258	chest	item	-	86	-1621.79	149.70	8978.61	73721	2.36	sure	-	-	(86) Chest
+95	9259	chest	action	-	87	-1717.97	45.37	9049.71	-	-	none	-	-	(87) Rock Pile
+96	9260	chest	item	-	87	-1718.71	41.40	9047.68	-	-	none	-	-	(87) Chest
+97	9261	chest	item	-	88	-1879.74	72.78	9032.89	72801	8.58	sure	-	-	(88) Chest
+98	9262	chest	item	-	89	-1946.34	72.83	9056.12	-	3.90	ambiguous	-	-	(89) Chest
+99	9263	chest	item	-	90	-1904.83	66.20	9104.69	-	5.00	ambiguous	-	-	(90) Chest
+100	9264	chest	item	-	91	-1921.67	141.90	9100.58	72837	3.75	sure	-	-	(91) Chest
+101	9265	chest	item	other	92	-1887.82	5.78	8881.03	-	-	none	-	-	(92) Break This - Chest
+102	9266	chest	item	-	93,94	-1791.51	29.51	8823.79	-	5.40	ambiguous	-	-	(93,94) Chest
+103	9267	chest	item	-	95	-1945.62	56.09	9043.06	-	3.89	ambiguous	-	-	(95) Chest
+104	9268	chest	action	-	-	-1900.43	54.46	9116.63	-	-	none	-	-	(UC) Interact
+105	9269	chest	item	-	-	16.05	0.11	6.44	-	-	none	-	-	(UC) Chest
+106	9270	chest	item	-	96	-1842.13	71.23	9070.51	-	8.23	ambiguous	-	-	(96) Chest
+107	9271	chest	item	-	97	-1852.28	67.15	9116.84	-	11.15	none	-	-	(97) Chest
+108	9272	chest	action	-	98	-2282.80	292.87	8375.87	-	-	none	-	-	(98) Rock Pile
+109	9273	chest	item	-	98	-2281.39	292.78	8371.55	-	35.09	none	-	-	(98) Chest
+110	9274	chest	item	-	99	-2210.06	307.81	8410.37	-	1.80	ambiguous	-	-	(99) Chest
+111	9275	chest	item	-	100	-2185.93	228.67	8134.52	71974	3.44	sure	-	-	(100) Chest
+112	9276	chest	item	-	101	-2196.80	252.71	8107.43	72042	6.18	sure	-	-	(101) Chest
+113	9277	chest	item	-	102	-1866.20	116.64	7843.28	-	8.33	ambiguous	-	-	(102) Chest
+114	9278	chest	item	-	103	-1672.62	240.01	9471.45	78982	6.56	sure	-	-	(103) Chest
+115	9279	chest	item	-	104	-1506.03	24.62	9333.00	-	2.47	ambiguous	-	-	(104) Chest
+116	9280	chest	item	other	105	-1449.21	142.12	9559.50	-	10.89	none	-	-	(105) Dig Up - Chest
+117	9281	chest	item	-	106	-1455.08	114.92	9595.00	79450	1.58	sure	-	-	(106) Chest
+118	9282	chest	item	-	107	-1251.89	376.82	9517.03	79489	5.72	sure	-	-	(107) Chest
+119	9283	chest	item	-	108	-1559.24	133.26	9730.67	79763	6.44	sure	-	-	(108) Chest
+120	9284	chest	action	-	109	-1920.10	225.04	9918.27	-	-	none	-	-	(109) Rock Pile
+121	9285	chest	item	-	109	-1919.49	220.97	9917.90	-	-	none	-	-	(109) Chest
+122	9286	chest	item	-	110	-1603.31	235.01	9997.14	-	-	none	-	-	(110) Chest
+123	9287	chest	item	-	111	-1400.22	202.35	10743.60	-	-	none	-	-	(111) Chest
+124	9288	chest	item	-	112	-1628.71	297.65	10448.35	80019	5.99	sure	-	-	(112) Chest
+125	9289	chest	item	-	113	-1712.53	253.74	10616.15	-	5.11	ambiguous	-	-	(113) Chest
+126	9290	chest	item	-	114	-1715.21	312.36	10620.57	-	9.92	ambiguous	-	-	(114) Chest
+127	9291	chest	item	-	115	-737.64	201.99	10136.83	79509	0.47	sure	-	-	(115) Chest
+128	9292	chest	item	-	116	-610.68	288.38	9758.21	79246	3.20	sure	-	-	(116) Chest
+129	9293	chest	item	-	117	-368.06	218.66	9890.37	-	4.31	ambiguous	-	-	(117) Chest
+130	9294	chest	item	-	118	-324.98	97.13	9872.07	-	2.01	ambiguous	-	-	(118) Chest
+131	9295	chest	item	-	119	-313.84	-8.62	9780.29	-	1.18	ambiguous	-	-	(119) Chest
+132	9296	chest	item	-	120	-429.93	-22.18	9658.51	-	5.67	ambiguous	-	-	(120) Chest
+133	9297	chest	item	-	121	-287.16	-62.51	9570.60	-	3.33	ambiguous	-	-	(121) Chest
+134	9298	chest	item	-	122	-391.76	-61.31	9569.00	-	4.10	ambiguous	-	-	(122) Chest
+135	9299	chest	item	-	123	-407.40	257.76	9880.68	-	5.56	ambiguous	-	-	(123) Chest
+136	9300	chest	item	-	124	-338.31	282.16	9839.75	79504	1.08	sure	-	-	(124) Chest
+137	9301	chest	item	-	125	-173.28	557.07	10032.35	-	1.13	ambiguous	-	-	(125) Chest
+138	9302	chest	item	-	126	-123.85	452.96	10023.86	79290	1.55	sure	-	-	(126) Chest
+139	9303	chest	action	-	127	-196.17	395.60	10031.32	-	-	none	-	-	(127) Interact
+140	9304	chest	item	-	127	-201.97	396.12	10022.63	-	5.24	ambiguous	-	-	(127) Chest
+141	9305	chest	item	-	128	-145.04	347.42	9991.17	-	1.80	ambiguous	-	-	(128) Chest
+142	9306	chest	item	-	129	-105.91	326.86	10093.10	-	3.78	ambiguous	-	-	(129) Chest
+143	9307	chest	item	-	130	-150.76	336.04	10088.70	-	4.33	ambiguous	-	-	(130) Chest
+144	9308	chest	item	-	131	-145.34	303.59	10059.83	-	26.43	none	-	-	(131) Chest
+145	9309	chest	item	-	132	226.48	128.40	10072.15	-	2.39	ambiguous	-	-	(132) Chest
+146	9310	chest	item	-	133	-129.29	495.12	9966.68	79409	1.43	sure	-	-	(133) Chest
+147	9311	chest	item	-	134	-126.84	302.18	9891.58	79113	1.77	sure	-	-	(134) Chest
+148	9312	chest	item	-	135	-109.35	1258.14	10108.46	-	13.91	none	-	-	(135) Chest
+149	9313	chest	item	-	136	-179.14	1235.10	10126.39	-	-	none	-	-	(136) Chest
+150	9314	chest	item	-	137	-96.26	1260.65	10032.99	-	15.63	none	-	-	(137) Chest
+151	9315	chest	item	-	138	-96.54	1234.14	10046.94	-	2.56	ambiguous	-	-	(138) Chest
+152	9316	chest	item	-	139	197.07	331.97	9647.43	79070	2.23	sure	-	-	(139) Chest
+153	9317	chest	item	-	140	-49.16	681.92	9182.84	79250	8.33	sure	-	-	(140) Chest
+154	9318	chest	item	-	141	-2892.16	257.61	9921.86	82639	5.77	sure	-	-	(141) Chest
+155	9319	chest	item	-	142	-3320.95	240.55	10487.25	82629	7.82	sure	-	-	(142) Chest
+156	9320	chest	item	-	143	-3358.37	200.54	10698.12	-	31.45	none	-	-	(143) Chest
+157	9027	chest	item	-	144,145,146	-2765.02	278.84	10438.31	-	-	none	-	-	(144,145,146) Chest
+158	9321	chest	item	-	147	-2796.42	308.72	10181.07	82630	8.21	sure	-	-	(147) Chest
+159	9322	chest	item	-	148	-2694.85	311.63	10259.36	82626	9.63	sure	-	-	(148) Chest
+160	9323	chest	item	-	149	-2680.76	279.37	10256.01	-	5.36	ambiguous	-	-	(149) Chest
+161	9132	chest	item	-	150Q	390.67	216.84	13939.63	-	-	none	-	-	(150Q) Chest
+162	9133	chest	item	-	151Q	417.99	217.63	13959.86	-	-	none	-	-	(151Q) Chest
+163	9134	chest	item	-	152Q	404.59	216.84	13947.68	-	-	none	-	-	(152Q) Chest
+164	9324	chest	item	-	153	526.16	213.21	14051.44	-	-	none	-	-	(153) Chest
+165	9325	chest	item	-	154	547.92	278.67	13635.38	-	-	none	-	-	(154) Chest
+166	9326	chest	item	-	155	564.00	256.69	13599.17	-	-	none	-	-	(155) Chest
+167	9327	chest	item	-	156	752.50	267.38	13778.84	-	31.23	none	-	-	(156) Chest
+168	9328	chest	item	-	157	866.12	200.97	14321.73	-	-	none	-	-	(157) Chest
+169	9329	chest	item	-	158	929.46	200.24	14364.89	-	-	none	-	-	(158) Chest
+170	9330	chest	item	-	159	841.57	200.61	14383.89	-	-	none	-	-	(159) Chest
+171	9331	chest	item	-	160	736.48	237.07	14572.09	-	-	none	-	-	(160) Chest
+172	9332	chest	item	-	161	612.54	199.88	14640.22	-	27.53	none	-	-	(161) Chest
+173	9333	chest	item	-	162	1210.10	137.37	13988.68	-	-	none	-	-	(162) Chest
+174	9334	chest	item	-	163	1445.77	127.97	13977.60	-	-	none	-	-	(163) Chest
+175	9335	chest	item	-	164	1537.50	94.57	13936.48	-	-	none	-	-	(164) Chest
+176	9336	chest	item	-	165	1507.86	105.21	13936.12	-	-	none	-	-	(165) Chest
+177	9337	chest	item	-	166	1403.19	40.79	14148.38	-	32.38	none	-	-	(166) Chest
+178	9338	chest	item	-	167	1462.73	206.32	15149.44	-	-	none	-	-	(167) Chest
+179	9339	chest	item	-	168	1529.02	182.69	15189.61	-	-	none	-	-	(168) Chest
+180	9340	chest	item	-	169	1606.04	236.98	15024.44	-	-	none	-	-	(169) Chest
+181	9341	chest	item	-	170	670.82	266.50	14758.75	-	17.39	none	-	-	(170) Chest
+182	9342	chest	item	-	171	539.83	118.61	14741.02	-	-	none	-	-	(171) Chest
+183	9343	chest	item	-	172	456.46	118.00	14739.63	-	-	none	-	-	(172) Chest

@@ -1,0 +1,58 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Snezhnaya Split Ver / 5. Seelie; from pxtk08/Electro-Cat-App-Data Data/Full Snezhnaya Split Ver.zip (zip sha256 3c00994cb743d6233c0905931c96f4cd29cfc530d59817ebe2344c6793c370ed); format: README.md
+0	13775	seelie	action	-	330	10655.84	-90.67	4040.42	-	-	none	-	-	(330) Stand Here
+1	13776	seelie	action	-	330	10670.88	-91.43	4070.16	-	-	none	-	-	(330) Guide Seelie
+2	13777	seelie	item	-	330	10660.03	-91.36	4122.13	-	-	none	-	-	(330) Seelie Court
+3	13778	seelie	item	-	330	10609.41	-93.33	4228.53	-	2.49	ambiguous	-	-	(330) Seelie Location
+4	13779	seelie	item	-	330	10653.61	-89.40	4138.10	-	-	none	-	-	(330) Seelie Court
+5	13780	seelie	item	-	330	10579.82	-75.57	4076.35	-	5.85	ambiguous	-	-	(330) Seelie Location
+6	13781	seelie	item	-	330	10657.22	-90.29	4132.61	-	-	none	-	-	(330) Seelie Court
+7	13782	seelie	item	-	330	10648.85	-90.82	4141.65	-	-	none	-	-	(330) Seelie Chest
+8	13783	seelie	item	-	331	10695.40	-66.43	4082.56	-	10.02	ambiguous	-	-	(331) Seelie Location
+9	13784	seelie	item	-	331	10721.81	-68.29	4056.98	-	-	none	-	-	(331) Seelie Court
+10	13785	seelie	item	-	331	10711.79	-67.26	4063.67	-	-	none	-	-	(331) Seelie Chest
+11	13786	seelie	item	-	332	10884.64	-97.94	4201.67	-	2.44	ambiguous	-	-	(332) Seelie Location
+12	13787	seelie	item	-	332	10832.08	-125.04	4262.87	-	-	none	-	-	(332) Seelie Court
+13	13788	seelie	item	-	332	10840.39	-125.69	4273.42	-	1.56	ambiguous	-	-	(332) Seelie Location
+14	13789	seelie	item	-	332	10831.62	-125.48	4253.87	-	-	none	-	-	(332) Seelie Court
+15	13790	seelie	item	-	332	10832.85	-125.74	4266.35	-	-	none	-	-	(332) Seelie Chest
+16	13791	seelie	item	-	333	10775.09	-93.14	4403.92	-	5.39	ambiguous	-	-	(333) Seelie Location
+17	13792	seelie	item	-	333	10712.96	-90.34	4292.32	-	-	none	-	-	(333) Seelie Court
+18	13793	seelie	item	-	333	10707.54	-90.08	4286.09	-	28.23	none	-	-	(333) Seelie Chest
+19	13794	seelie	item	-	334	9898.63	-506.36	3911.04	-	1.36	ambiguous	-	-	(334) Seelie Location
+20	13795	seelie	item	-	334	9948.08	-518.77	3952.66	-	-	none	-	-	(334) Seelie Court + Chest
+21	13796	seelie	action	-	335	10049.60	-500.55	3953.78	-	-	none	-	-	(335) Use Pickaxe To Hit Here
+22	13797	seelie	action	-	335	10049.47	-503.88	3963.95	-	-	none	-	-	(335) Use Pickaxe To Hit Here
+23	13798	seelie	item	-	335	10041.67	-503.52	3962.34	-	0.61	ambiguous	-	-	(335) Seelie Location
+24	13799	seelie	item	-	335	10049.19	-503.93	3956.29	-	-	none	-	-	(335) Seelie Court
+25	13800	seelie	item	-	335	10057.12	-487.88	3970.14	-	1.42	ambiguous	-	-	(335) Seelie Location
+26	13801	seelie	item	-	335	10051.96	-503.94	3953.70	-	-	none	-	-	(335) Seelie Court
+27	13802	seelie	action	-	335	10057.90	-504.32	3948.80	-	-	none	-	-	(335) Use Pickaxe To Hit Here
+28	13803	seelie	item	-	335	10062.53	-503.61	3945.18	-	0.41	ambiguous	-	-	(335) Seelie Location
+29	13804	seelie	item	-	335	10049.39	-504.15	3951.12	-	-	none	-	-	(335) Seelie Court
+30	13805	seelie	action	-	335	10060.75	-501.88	3957.22	-	-	none	-	-	(335) Use Pickaxe To Hit Here
+31	13806	seelie	item	-	335	10058.62	-501.16	3967.82	-	0.91	ambiguous	-	-	(335) Seelie Location
+32	13807	seelie	item	-	335	10046.57	-504.02	3954.15	-	-	none	-	-	(335) Seelie Court
+33	13808	seelie	item	-	335	10048.90	-504.07	3953.56	-	-	none	-	-	(335) Seelie Chest
+34	13809	seelie	item	other	336	9809.07	181.22	3809.63	106630	6.68	sure	-	-	(336) Break This - Seelie Location
+35	13810	seelie	item	-	336	9798.36	172.45	3789.63	-	36.60	none	-	-	(336) Seelie Court + Chest
+36	13811	seelie	item	-	337	9841.36	184.24	3781.32	-	22.80	none	-	-	(337) Seelie Location
+37	13812	seelie	item	-	337	9826.39	165.58	3755.34	-	32.69	none	-	-	(337) Seelie Court + Chest
+38	13813	seelie	item	-	338	9849.43	185.65	3725.42	106624	4.84	sure	-	-	(338) Seelie Location
+39	13814	seelie	item	-	338	9884.20	178.43	3685.22	-	-	none	-	-	(338) Seelie Court + Chest
+40	13815	seelie	item	other	339	9359.90	268.70	2763.84	-	5.79	ambiguous	-	-	(339) Break This - Seelie Location
+41	13816	seelie	item	-	339	9377.68	275.09	2783.18	-	3.18	ambiguous	-	-	(339) Seelie Location
+42	13817	seelie	item	-	339	9397.69	264.61	2751.17	106627	5.77	sure	-	-	(339) Seelie Location
+43	13818	seelie	item	-	339	9398.55	264.54	2752.93	-	-	none	-	-	(339) Seelie Court x2
+44	13819	seelie	item	-	339	9401.50	264.41	2761.92	-	-	none	-	-	(339) Seelie Court
+45	13820	seelie	item	-	339	9402.26	264.44	2758.60	-	34.09	none	-	-	(339) Seelie Chest
+46	13821	seelie	action	other	340	9318.14	320.39	2650.53	-	-	none	-	-	(340) Break This - Seelie Location x2
+47	13822	seelie	item	-	340	9322.79	334.31	2636.05	-	-	none	-	-	(340) Seelie Court x2 + Chest
+48	13823	seelie	item	-	341	9421.08	336.08	2570.31	106631	5.63	sure	-	-	(341) Seelie Location
+49	13824	seelie	item	-	341	9419.87	337.24	2533.88	-	24.56	none	-	-	(341) Seelie Court + Chest
+50	13825	seelie	item	-	342	9411.78	347.06	2512.19	106632	7.36	sure	-	-	(342) Seelie Location
+51	13826	seelie	item	-	342	9412.91	337.22	2529.36	-	23.73	none	-	-	(342) Seelie Court + Chest
+52	13827	seelie	item	-	343	9312.97	480.58	2007.75	-	-	none	-	-	(343) Seelie Location
+53	13828	seelie	item	-	343	9314.48	490.41	2005.78	-	2.01	ambiguous	-	-	(343) Seelie Court + Chest
+54	13829	seelie	item	-	344	10043.12	159.50	2619.62	-	6.21	ambiguous	-	-	(344) Seelie Location
+55	13830	seelie	item	-	344	10032.65	160.84	2591.94	-	4.39	ambiguous	-	-	(344) Seelie Court + Chest

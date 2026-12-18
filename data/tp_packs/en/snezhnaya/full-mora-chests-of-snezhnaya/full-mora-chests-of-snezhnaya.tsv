@@ -1,0 +1,192 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Mora Chests Of Snezhnaya / Full Mora Chests Of Snezhnaya; from pxtk08/Electro-Cat-App-Data Data/Full Mora Chests Of Snezhnaya.zip (zip sha256 ece9ae61bd44fa6b48a343a2dff1f8bcf0acb38cb04e7bd49e5f2bda81886018); format: README.md
+0	27183	mora	item	-	1	7576.07	231.95	7705.43	101865	4.23	sure	-	-	(1) Snezhnaya Mora Chest
+1	27184	mora	item	-	2	7689.87	231.18	7725.15	101866	1.92	sure	-	-	(2) Snezhnaya Mora Chest
+2	27185	mora	item	-	3	7748.00	219.01	7709.27	101867	3.71	sure	-	-	(3) Snezhnaya Mora Chest
+3	27186	mora	item	-	4	7660.85	234.39	7678.77	101868	5.56	sure	-	-	(4) Snezhnaya Mora Chest
+4	27187	mora	item	-	5	7599.80	220.40	7599.97	101869	2.50	sure	-	-	(5) Snezhnaya Mora Chest
+5	27188	mora	item	-	6	7540.09	206.51	7523.15	101870	5.57	sure	-	-	(6) Snezhnaya Mora Chest
+6	27189	mora	item	-	7	7703.00	200.10	7403.46	101871	1.93	sure	-	-	(7) Snezhnaya Mora Chest
+7	27190	mora	item	-	8	7780.65	201.15	7342.70	101872	3.74	sure	-	-	(8) Snezhnaya Mora Chest
+8	27191	mora	item	-	9	7957.64	208.79	7151.41	101848	0.64	sure	-	-	(9) Snezhnaya Mora Chest
+9	27192	mora	item	-	10	8197.28	197.63	7307.92	101873	2.35	sure	-	-	(10) Snezhnaya Mora Chest
+10	27193	mora	item	-	11,12	8112.65	198.38	7826.81	-	3.42	ambiguous	-	-	(11,12) Snezhnaya Mora Chest
+11	27194	mora	item	-	13	8206.81	198.95	7945.64	101898	2.25	sure	-	-	(13) Snezhnaya Mora Chest
+12	27195	mora	item	-	14	8309.57	197.85	8005.85	101828	3.04	sure	-	-	(14) Snezhnaya Mora Chest
+13	27196	mora	item	-	15	8502.54	185.21	8207.76	101826	3.66	sure	-	-	(15) Snezhnaya Mora Chest
+14	27197	mora	item	-	16	8439.35	196.80	8106.52	101827	2.52	sure	-	-	(16) Snezhnaya Mora Chest
+15	27198	mora	item	-	17	8374.82	197.99	7967.84	101899	7.78	sure	-	-	(17) Snezhnaya Mora Chest
+16	27199	mora	item	-	18	8296.53	200.87	7841.66	101829	2.79	sure	-	-	(18) Snezhnaya Mora Chest
+17	27200	mora	item	-	19	8468.31	229.60	7790.26	101830	3.97	sure	-	-	(19) Snezhnaya Mora Chest
+18	27201	mora	item	-	20	8574.63	223.79	7861.45	101831	1.48	sure	-	-	(20) Snezhnaya Mora Chest
+19	27202	mora	item	-	21	8686.94	206.20	7909.79	101832	8.86	sure	-	-	(21) Snezhnaya Mora Chest
+20	27203	mora	item	-	22	8752.74	171.49	7875.01	101901	2.99	sure	-	-	(22) Snezhnaya Mora Chest
+21	27204	mora	item	-	23	8776.23	170.12	7819.65	-	1.92	ambiguous	-	-	(23) Wooden Mora Chest
+22	27205	mora	item	-	24	8774.37	170.12	7801.51	102042	8.53	sure	-	-	(24) Wooden Mora Chest
+23	27206	mora	item	-	25	8875.60	204.24	7933.50	101932	1.03	sure	-	-	(25) Snezhnaya Mora Chest
+24	27207	mora	item	-	26	8776.36	200.94	8061.09	-	5.46	ambiguous	-	-	(26) Snezhnaya Mora Chest
+25	27208	mora	item	-	27	8768.10	198.50	8244.30	-	1.88	ambiguous	-	-	(27) Snezhnaya Mora Chest
+26	27209	mora	item	-	28	8706.61	105.27	8513.00	-	1.68	ambiguous	-	-	(28) Snezhnaya Mora Chest
+27	27210	mora	item	-	29	8735.44	114.23	8542.44	-	3.56	ambiguous	-	-	(29) Snezhnaya Mora Chest
+28	27211	mora	item	-	30	8905.76	42.04	8547.96	101860	6.05	sure	-	-	(30) Snezhnaya Mora Chest
+29	27212	mora	item	-	31	8939.02	53.77	8559.99	101864	3.48	sure	-	-	(31) Snezhnaya Mora Chest
+30	27213	mora	item	-	32	8969.19	56.76	8560.04	101861	1.17	sure	-	-	(32) Snezhnaya Mora Chest
+31	27214	mora	item	-	33	9010.07	60.92	8517.39	101857	3.73	sure	-	-	(33) Snezhnaya Mora Chest
+32	27215	mora	item	-	34	8967.30	53.21	8511.03	101862	3.43	sure	-	-	(34) Snezhnaya Mora Chest
+33	27216	mora	item	-	35	8961.55	48.93	8485.89	101863	6.10	sure	-	-	(35) Snezhnaya Mora Chest
+34	27217	mora	item	-	36	9051.29	5.68	8458.65	-	7.45	ambiguous	-	-	(36) Snezhnaya Mora Chest
+35	27218	mora	item	-	37	9082.72	-1.69	8482.55	-	6.97	ambiguous	-	-	(37) Snezhnaya Mora Chest
+36	27219	mora	item	-	38	9091.72	5.60	8439.27	-	5.37	ambiguous	-	-	(38) Snezhnaya Mora Chest
+37	27220	mora	item	-	39	9191.03	188.36	8092.22	-	8.34	ambiguous	-	-	(39) Snezhnaya Mora Chest
+38	27221	mora	item	-	40	9230.12	175.08	7868.48	101833	1.59	sure	-	-	(40) Snezhnaya Mora Chest
+39	27222	mora	item	-	41,42	9154.49	186.82	7793.03	-	2.79	ambiguous	-	-	(41,42) Snezhnaya Mora Chest
+40	27223	mora	item	-	43	9193.97	213.71	7592.98	101851	8.15	sure	-	-	(43) Snezhnaya Mora Chest
+41	27224	mora	item	-	44	9453.56	268.56	7691.82	101900	0.65	sure	-	-	(44) Snezhnaya Mora Chest
+42	27225	mora	item	-	-	9724.92	201.90	7608.08	-	3.12	ambiguous	-	-	Puzzle (Solved In Chest File)
+43	27226	mora	item	-	45	9723.42	201.90	7611.00	-	2.92	ambiguous	-	-	(45) Snezhnaya Mora Chest
+44	27227	mora	item	-	46	9481.31	251.67	7513.54	101942	4.77	sure	-	-	(46) Snezhnaya Mora Chest (Solved In Chest File)
+45	27228	mora	item	-	47	9576.53	204.41	7102.95	101928	1.49	sure	-	-	(47) Snezhnaya Mora Chest
+46	27229	mora	item	-	48	9752.20	200.84	7057.80	101929	2.01	sure	-	-	(48) Snezhnaya Mora Chest
+47	27230	mora	item	-	49	10096.07	209.34	6818.17	101930	1.05	sure	-	-	(49) Snezhnaya Mora Chest
+48	27231	mora	item	-	50	10040.48	208.67	6773.51	-	3.61	ambiguous	-	-	(50) Snezhnaya Mora Chest
+49	27232	mora	item	-	51	9657.89	406.95	6708.73	101844	2.01	sure	-	-	(51) Snezhnaya Mora Chest
+50	27233	mora	item	-	52,53	9058.04	204.35	6674.03	-	2.59	ambiguous	-	-	(52,53) Snezhnaya Mora Chest
+51	27234	mora	item	-	54	9077.20	75.74	6950.97	101849	5.40	sure	-	-	(54) Snezhnaya Mora Chest
+52	27235	mora	item	-	55	9063.76	72.62	6987.70	101843	1.40	sure	-	-	(55) Snezhnaya Mora Chest
+53	27236	mora	item	-	56	9207.56	105.98	7167.56	101936	0.71	sure	-	-	(56) Snezhnaya Mora Chest
+54	27237	mora	item	-	57	9135.68	118.85	7156.83	101935	2.85	sure	-	-	(57) Snezhnaya Mora Chest
+55	27238	mora	item	-	58	9028.80	73.43	7146.37	101850	3.54	sure	-	-	(58) Snezhnaya Mora Chest
+56	27239	mora	item	-	59	8861.83	82.26	7305.79	101934	2.99	sure	-	-	(59) Snezhnaya Mora Chest
+57	27240	mora	item	-	60	8764.47	138.16	7326.42	101938	1.96	sure	-	-	(60) Snezhnaya Mora Chest
+58	27241	mora	item	-	61	8752.18	131.54	7348.47	101937	5.54	sure	-	-	(61) Snezhnaya Mora Chest
+59	27242	mora	item	-	62	8664.38	185.61	7320.87	101852	3.59	sure	-	-	(62) Snezhnaya Mora Chest
+60	27243	mora	item	-	63	8593.02	201.68	7049.21	101890	1.49	sure	-	-	(63) Snezhnaya Mora Chest
+61	27244	mora	item	-	64	8812.27	217.09	6969.38	101892	5.93	sure	-	-	(64) Snezhnaya Mora Chest
+62	27245	mora	item	-	65	8820.39	220.79	6938.95	101841	2.09	sure	-	-	(65) Snezhnaya Mora Chest
+63	27246	mora	item	-	66	8813.85	223.86	6912.91	101842	2.97	sure	-	-	(66) Snezhnaya Mora Chest
+64	27247	mora	item	-	67	8849.91	237.73	6877.49	101891	2.53	sure	-	-	(67) Snezhnaya Mora Chest
+65	27248	mora	item	-	68	8726.37	242.70	6912.17	101840	3.95	sure	-	-	(68) Snezhnaya Mora Chest
+66	27249	mora	item	-	69	8702.13	259.52	6814.75	101838	7.73	sure	-	-	(69) Snezhnaya Mora Chest
+67	27250	mora	item	-	70	8671.78	255.34	6821.33	101839	1.32	sure	-	-	(70) Snezhnaya Mora Chest
+68	27251	mora	item	-	71	8585.23	298.14	6758.02	101910	6.50	sure	-	-	(71) Snezhnaya Mora Chest
+69	27252	mora	item	-	72	8624.34	286.51	6745.70	101911	4.52	sure	-	-	(72) Snezhnaya Mora Chest
+70	27253	mora	item	-	73	8726.44	271.34	6729.65	101912	0.41	sure	-	-	(73) Snezhnaya Mora Chest
+71	27254	mora	item	-	74	8861.40	222.64	6591.96	101940	3.16	sure	-	-	(74) Snezhnaya Mora Chest
+72	27255	mora	item	-	75	8730.89	293.04	6513.28	-	2.31	ambiguous	-	-	(75) Snezhnaya Mora Chest (Puzzle)
+73	27256	mora	item	-	76	8725.47	296.21	6515.34	-	3.17	ambiguous	-	-	(76) Snezhnaya Mora Chest
+74	27257	mora	item	-	77	8674.79	294.09	6474.80	101888	1.23	sure	-	-	(77) Snezhnaya Mora Chest
+75	27258	mora	item	-	78	8650.75	251.06	6548.63	101845	3.57	sure	-	-	(78) Snezhnaya Mora Chest
+76	27259	mora	item	-	79	8619.08	236.79	6511.72	101893	5.53	sure	-	-	(79) Snezhnaya Mora Chest
+77	27260	mora	item	-	80,81	8612.87	245.59	6485.09	-	3.53	ambiguous	-	-	(80,81) Snezhnaya Mora Chest
+78	27261	mora	item	-	82	8595.30	252.76	6505.41	101939	2.62	sure	-	-	(82) Snezhnaya Mora Chest
+79	27262	mora	item	-	83	8329.60	320.01	6610.43	101909	6.34	sure	-	-	(83) Snezhnaya Mora Chest
+80	27263	mora	item	-	84	8259.73	368.68	6633.02	101836	1.78	sure	-	-	(84) Snezhnaya Mora Chest
+81	27264	mora	item	-	85	8177.97	360.39	6683.26	101837	2.22	sure	-	-	(85) Snezhnaya Mora Chest
+82	27265	mora	item	-	86	8374.47	501.55	6349.18	101902	1.54	sure	-	-	(86) Snezhnaya Mora Chest
+83	27266	mora	item	-	87	8332.90	487.37	6253.07	-	2.12	ambiguous	-	-	(87) Snezhnaya Mora Chest
+84	27267	mora	item	-	88	8319.92	502.26	6239.66	-	7.41	ambiguous	-	-	(88) Snezhnaya Mora Chest
+85	27268	mora	item	-	89	8308.75	489.51	6215.02	-	1.39	ambiguous	-	-	(89) Snezhnaya Mora Chest
+86	27269	mora	item	-	90	8293.18	505.34	6213.66	-	1.19	ambiguous	-	-	(90) Snezhnaya Mora Chest
+87	27270	mora	item	-	91	8262.74	496.36	6218.97	-	0.50	ambiguous	-	-	(91) Snezhnaya Mora Chest
+88	27271	mora	item	-	92	8260.47	497.15	6221.74	-	1.34	ambiguous	-	-	(92) Snezhnaya Mora Chest
+89	27272	mora	item	-	93	8176.44	511.33	6201.16	-	4.81	ambiguous	-	-	(93) Snezhnaya Mora Chest
+90	27273	mora	item	-	94	8181.16	515.41	6183.41	-	2.98	ambiguous	-	-	(94) Snezhnaya Mora Chest
+91	27274	mora	item	-	95	8191.15	515.00	6173.18	-	0.94	ambiguous	-	-	(95) Snezhnaya Mora Chest
+92	27275	mora	item	-	96	8213.95	499.28	6168.21	-	3.95	ambiguous	-	-	(96) Snezhnaya Mora Chest
+93	27276	mora	item	-	97	8216.23	499.24	6171.24	-	3.97	ambiguous	-	-	(97) Snezhnaya Mora Chest
+94	27277	mora	item	-	98	8236.93	511.26	6173.89	-	5.43	ambiguous	-	-	(98) Snezhnaya Mora Chest
+95	27278	mora	item	-	99	8273.70	511.42	6174.16	-	3.43	ambiguous	-	-	(99) Snezhnaya Mora Chest
+96	27279	mora	item	-	100	8292.68	490.40	6188.57	-	2.28	ambiguous	-	-	(100) Snezhnaya Mora Chest
+97	27280	mora	item	-	101	8335.01	496.34	6176.21	-	4.53	ambiguous	-	-	(101) Snezhnaya Mora Chest
+98	27281	mora	item	-	102	8337.85	524.75	6190.03	-	2.85	ambiguous	-	-	(102) Snezhnaya Mora Chest
+99	27282	mora	item	-	103	8348.88	512.39	6164.88	-	3.95	ambiguous	-	-	(103) Snezhnaya Mora Chest
+100	27283	mora	item	-	104	8694.66	243.87	6102.60	101889	5.66	sure	-	-	(104) Snezhnaya Mora Chest
+101	27284	mora	item	-	105	9017.92	261.00	6051.28	101913	1.25	sure	-	-	(105) Snezhnaya Mora Chest
+102	27285	mora	item	-	106	9061.79	243.43	6165.98	-	1.60	ambiguous	-	-	(106) Snezhnaya Mora Chest
+103	27286	mora	item	-	107	9067.62	242.94	6170.68	-	3.76	ambiguous	-	-	(107) Snezhnaya Mora Chest
+104	27287	mora	item	-	108	9079.16	242.57	6161.60	-	6.06	ambiguous	-	-	(108) Snezhnaya Mora Chest
+105	27288	mora	item	-	109	9086.64	273.74	6082.37	101917	4.50	sure	-	-	(109) Snezhnaya Mora Chest
+106	27289	mora	item	-	110	9313.30	396.38	5945.97	101919	4.88	sure	-	-	(110) Snezhnaya Mora Chest
+107	27290	mora	item	-	111	9379.36	389.35	5984.45	101918	2.10	sure	-	-	(111) Snezhnaya Mora Chest
+108	27291	mora	item	-	112	9514.88	367.31	5846.52	104870	3.95	sure	-	-	(112) Snezhnaya Mora Chest
+109	27292	mora	item	-	113	9588.94	369.94	5755.20	101920	3.72	sure	-	-	(113) Snezhnaya Mora Chest
+110	27293	mora	item	-	114	9691.10	382.07	5702.52	101921	2.12	sure	-	-	(114) Snezhnaya Mora Chest (Puzzle)
+111	27294	mora	item	-	115	9780.14	409.02	5771.10	101922	0.66	sure	-	-	(115) Snezhnaya Mora Chest
+112	27295	mora	item	-	116	9789.16	393.07	5742.47	101923	3.93	sure	-	-	(116) Snezhnaya Mora Chest
+113	27296	mora	item	-	117	10110.79	440.14	5558.93	104871	3.27	sure	-	-	(117) Snezhnaya Mora Chest
+114	27297	mora	item	-	118	10256.80	527.10	5586.60	-	1.36	ambiguous	-	-	(118) Snezhnaya Mora Chest
+115	27298	mora	item	-	119	10316.70	644.15	5476.67	-	3.21	ambiguous	-	-	(119) Snezhnaya Mora Chest (During Quest)
+116	12802	mora	item	-	120	10330.65	646.69	5480.17	-	2.50	ambiguous	-	-	(120) Snezhnaya Mora Chest (During Quest)
+117	27299	mora	item	-	121	10346.00	524.43	5508.22	-	3.92	ambiguous	-	-	(121) Snezhnaya Mora Chest (Puzzle)
+118	27300	mora	item	-	122	10503.44	492.55	5521.18	-	2.56	ambiguous	-	-	(122) Snezhnaya Mora Chest
+119	27301	mora	item	-	1	9348.00	257.64	4824.15	106937	4.08	sure	-	-	(1) Snezhnaya Mora Chest
+120	27302	mora	item	-	2	9537.33	226.07	4386.67	106938	7.44	sure	-	-	(2) Snezhnaya Mora Chest
+121	27303	mora	item	-	3	9448.05	145.06	4328.48	106940	1.86	sure	-	-	(3) Snezhnaya Mora Chest
+122	27304	mora	item	-	4	9575.16	226.53	4346.23	106939	4.85	sure	-	-	(4) Snezhnaya Mora Chest
+123	27305	mora	item	-	5	9821.71	-332.08	4464.65	-	1.67	ambiguous	-	-	(5) Snezhnaya Mora Chest
+124	27306	mora	item	-	6	9881.23	-329.50	4579.26	-	2.54	ambiguous	-	-	(6) Snezhnaya Mora Chest
+125	27307	mora	item	-	7	9923.48	-327.85	4548.80	-	1.61	ambiguous	-	-	(7) Snezhnaya Mora Chest
+126	27308	mora	item	-	8	9919.27	-331.61	4524.01	-	1.98	ambiguous	-	-	(8) Snezhnaya Mora Chest
+127	27309	mora	item	-	9	9946.44	-313.44	4562.05	-	3.56	ambiguous	-	-	(9) Snezhnaya Mora Chest
+128	27310	mora	item	-	10	9974.37	-314.06	4556.66	-	5.55	ambiguous	-	-	(10) Snezhnaya Mora Chest
+129	27311	mora	item	-	11	10016.77	-299.54	4634.95	-	1.91	ambiguous	-	-	(11) Snezhnaya Mora Chest
+130	27312	mora	item	-	12	10079.24	-321.33	4500.26	-	1.48	ambiguous	-	-	(12) Snezhnaya Mora Chest
+131	27313	mora	item	-	13	9919.91	-321.68	4400.80	-	2.83	ambiguous	-	-	(13) Snezhnaya Mora Chest
+132	27314	mora	item	-	14	9899.67	-325.16	4243.51	-	1.99	ambiguous	-	-	(14) Snezhnaya Mora Chest
+133	27315	mora	item	-	15	9846.19	-437.68	4244.83	-	3.13	ambiguous	-	-	(15) Snezhnaya Mora Chest
+134	27316	mora	item	-	16	9843.87	-317.30	4172.47	-	3.32	ambiguous	-	-	(16) Snezhnaya Mora Chest
+135	27317	mora	item	-	17	9942.32	-495.83	4004.85	-	2.78	ambiguous	-	-	(17) Snezhnaya Mora Chest
+136	27318	mora	action	-	-	9911.85	-512.89	3965.28	-	-	none	-	-	Use Pickaxe And Break This Turtle's Spine
+137	27319	mora	item	-	18	9912.56	-511.59	3969.17	-	0.70	ambiguous	-	-	(18) Stone Pile Mora Chest
+138	27320	mora	action	-	-	9963.51	-511.95	3878.18	-	-	none	-	-	Use Pickaxe And Break This Turtle's Spine
+139	27321	mora	item	-	19	9962.09	-512.65	3875.23	-	5.56	ambiguous	-	-	(19) Stone Pile Mora Chest
+140	27322	mora	item	-	20	10554.61	-108.50	4183.79	-	2.67	ambiguous	-	-	(20) Snezhnaya Mora Chest
+141	27323	mora	item	-	21	10597.54	-88.65	4163.93	-	7.83	ambiguous	-	-	(21) Snezhnaya Mora Chest
+142	27324	mora	item	-	22	10891.91	-62.75	4211.55	-	4.09	ambiguous	-	-	(22) Snezhnaya Mora Chest
+143	27325	mora	item	-	23	10761.78	-57.36	4111.21	-	5.15	ambiguous	-	-	(23) Snezhnaya Mora Chest
+144	27326	mora	item	-	24	10583.92	-89.38	4002.10	-	5.81	ambiguous	-	-	(24) Snezhnaya Mora Chest
+145	27327	mora	item	-	25	10522.87	-90.19	4018.84	-	8.60	ambiguous	-	-	(25) Snezhnaya Mora Chest
+146	27328	mora	item	-	26	10496.69	-83.14	3989.11	-	0.66	ambiguous	-	-	(26) Snezhnaya Mora Chest
+147	27329	mora	item	-	27	10509.25	-37.68	3835.95	-	4.00	ambiguous	-	-	(27) Snezhnaya Mora Chest
+148	27330	mora	item	-	28	10459.24	-25.51	3799.36	-	4.72	ambiguous	-	-	(28) Snezhnaya Mora Chest
+149	27331	mora	item	-	29	10208.06	177.88	3887.59	106961	3.57	sure	-	-	(29) Snezhnaya Mora Chest
+150	27332	mora	item	-	30	10140.19	169.04	3934.21	106962	0.26	sure	-	-	(30) Snezhnaya Mora Chest
+151	27333	mora	action	-	-	10023.68	-499.38	3854.80	-	-	none	-	-	Use Pickaxe And Break This Turtle's Spine
+152	27334	mora	item	-	31	10023.81	-499.42	3858.44	-	4.99	ambiguous	-	-	(31) Stone Pile Mora Chest
+153	27335	mora	item	-	32	9858.05	213.93	3958.02	106960	1.06	sure	-	-	(32) Snezhnaya Mora Chest
+154	27336	mora	action	-	-	9864.28	211.58	3938.78	-	-	none	-	-	Puzzle
+155	27337	mora	item	-	33	9862.54	212.05	3937.63	-	1.30	ambiguous	-	-	(33) Snezhnaya Mora Chest
+156	27338	mora	item	-	34	9808.05	184.62	3837.90	106965	6.30	sure	-	-	(34) Snezhnaya Mora Chest
+157	27339	mora	item	-	35	9807.54	172.79	3796.91	106964	2.73	sure	-	-	(35) Snezhnaya Mora Chest
+158	27340	mora	action	-	-	9803.33	161.69	3769.62	-	-	none	-	-	Puzzle
+159	27341	mora	item	-	36	9799.97	162.84	3768.38	106963	2.68	sure	-	-	(36) Snezhnaya Mora Chest
+160	27342	mora	action	-	-	9771.06	182.14	3748.03	-	-	none	-	-	Follow This Pig
+161	27343	mora	action	-	-	9771.18	182.09	3741.01	-	-	none	-	-	Puzzle
+162	27344	mora	action	-	-	9777.69	181.87	3736.90	-	-	none	-	-	Puzzle
+163	27345	mora	action	-	-	9789.53	177.34	3738.53	-	-	none	-	-	Puzzle
+164	27346	mora	action	-	-	9797.63	174.88	3739.79	-	-	none	-	-	Puzzle
+165	27347	mora	item	-	37	9815.36	164.05	3746.27	106998	3.74	sure	-	-	(37) Snezhnaya Mora Chest
+166	27348	mora	item	-	38	9019.46	206.51	3416.29	106944	2.39	sure	-	-	(38) Snezhnaya Mora Chest
+167	27349	mora	item	-	39	8937.20	203.94	3391.42	106942	1.45	sure	-	-	(39) Snezhnaya Mora Chest
+168	27350	mora	item	-	40	8848.49	217.01	3428.37	106943	2.11	sure	-	-	(40) Snezhnaya Mora Chest (Break This)
+169	27351	mora	item	-	41	8778.42	227.61	3370.59	106946	1.30	sure	-	-	(41) Snezhnaya Mora Chest
+170	27352	mora	item	-	42	8888.17	200.24	3343.16	106945	4.35	sure	-	-	(42) Snezhnaya Mora Chest
+171	27353	mora	item	-	43	8942.36	201.88	3232.84	106947	3.04	sure	-	-	(43) Snezhnaya Mora Chest
+172	27354	mora	item	-	44	9394.33	169.70	2963.21	106981	1.17	sure	-	-	(44) Snezhnaya Mora Chest
+173	27355	mora	item	-	45	9694.34	67.37	3098.81	-	3.18	ambiguous	-	-	(45) Snezhnaya Mora Chest
+174	27356	mora	item	-	46	9488.70	262.23	2736.24	106987	2.68	sure	-	-	(46) Snezhnaya Mora Chest
+175	27357	mora	item	-	47	9418.34	254.28	2767.08	-	1.11	ambiguous	-	-	(47) Snezhnaya Mora Chest
+176	27358	mora	item	-	48	9403.75	264.38	2765.30	-	0.16	ambiguous	-	-	(48) Snezhnaya Mora Chest
+177	27359	mora	item	-	49	9358.78	277.66	2763.01	106984	1.76	sure	-	-	(49) Snezhnaya Mora Chest
+178	27360	mora	item	-	50	9318.84	304.07	2689.87	106986	4.21	sure	-	-	(50) Snezhnaya Mora Chest
+179	27361	mora	item	-	51	9368.78	303.03	2686.64	106985	0.80	sure	-	-	(51) Snezhnaya Mora Chest (Puzzle)
+180	27362	mora	item	-	52,53	9366.52	385.73	2459.67	-	3.18	ambiguous	-	-	(52,53) Snezhnaya Mora Chest
+181	27363	mora	item	-	54	9322.66	409.81	2338.39	-	4.92	ambiguous	-	-	(54) Snezhnaya Mora Chest
+182	27364	mora	item	-	55	9326.60	410.47	2333.37	-	4.91	ambiguous	-	-	(55) Snezhnaya Mora Chest
+183	27365	mora	item	-	56	9286.87	697.38	2057.27	106995	4.12	sure	-	-	(56) Snezhnaya Mora Chest
+184	27366	mora	item	-	57	9313.35	651.47	2052.61	106996	1.37	sure	-	-	(57) Snezhnaya Mora Chest
+185	27367	mora	item	-	58	9498.79	812.68	1974.14	106997	1.75	sure	-	-	(58) Snezhnaya Mora Chest
+186	27368	mora	item	-	59	9349.86	479.36	1996.60	-	2.76	ambiguous	-	-	(59) Snezhnaya Mora Chest
+187	27369	mora	item	-	60	9378.36	540.34	2010.67	-	8.31	ambiguous	-	-	(60) Snezhnaya Mora Chest
+188	27370	mora	item	-	61	9418.46	511.02	2109.69	-	5.41	ambiguous	-	-	(61) Snezhnaya Mora Chest
+189	27371	mora	item	-	62	9653.26	-727.43	2475.04	-	-	none	-	-	(62) Snezhnaya Mora Chest

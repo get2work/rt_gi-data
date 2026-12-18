@@ -1,0 +1,108 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Teleport Waypoints Of Sumeru / Full Teleport Waypoints Of Sumeru; from pxtk08/Electro-Cat-App-Data Data/Full Teleport Waypoints Of Sumeru.zip (zip sha256 9bd2be834987c3b0679d2a00d72268717b67754d5fb68da24dcbdbac7a020c64); format: README.md
+0	28648	waypoint	item	other	1	-1686.01	455.27	2238.94	28722	1.97	sure	3	519	(1) Sumeru - Teleport Waypoint
+1	28649	waypoint	item	other	2	-1900.46	245.15	2581.30	28721	0.74	sure	3	501	(2) Sumeru - Teleport Waypoint
+2	28650	waypoint	item	other	3	-1941.98	204.93	2685.07	28720	2.78	sure	3	500	(3) Sumeru - Teleport Waypoint
+3	28651	waypoint	item	other	4	-1790.67	301.72	2799.33	28719	5.11	sure	3	499	(4) Sumeru - Teleport Waypoint
+4	28652	waypoint	item	other	5	-1732.74	272.37	3134.38	28718	1.74	sure	3	655	(5) Sumeru - Teleport Waypoint
+5	28653	other	item	other	6	-1747.31	226.86	3471.69	28757	0.90	sure	-	-	(6) Sumeru - Domain
+6	28654	waypoint	item	other	7	-1571.93	187.79	3473.27	28714	2.95	sure	3	496	(7) Sumeru - Teleport Waypoint
+7	28655	waypoint	item	other	8	-1461.57	251.57	3432.04	28713	0.92	sure	3	495	(8) Sumeru - Teleport Waypoint
+8	28656	waypoint	item	other	9	-1421.31	347.62	3648.13	28712	1.20	sure	3	493	(9) Sumeru - Teleport Waypoint
+9	28657	waypoint	item	other	10	-1658.00	261.42	3861.83	28715	2.18	sure	3	599	(10) Sumeru - Teleport Waypoint
+10	28658	statue	item	other	11	-1993.75	286.44	3986.71	36674	1.45	sure	3	534	(11) Sumeru - Statue Of The Seven
+11	28659	waypoint	item	other	12	-2024.92	300.12	4093.35	36678	4.84	sure	3	626	(12) Sumeru - Teleport Waypoint
+12	28660	waypoint	item	other	13	-2169.46	285.89	4076.40	36677	0.93	sure	3	537	(13) Sumeru - Teleport Waypoint
+13	28661	waypoint	item	other	14	-2471.61	337.84	4040.49	36681	1.93	sure	3	538	(14) Sumeru - Teleport Waypoint
+14	28662	waypoint	item	other	15	-2716.04	276.87	4211.08	36685	3.10	sure	3	691	(15) Sumeru - Teleport Waypoint
+15	28663	waypoint	item	other	16	-2724.76	68.74	4385.99	36686	2.15	sure	3	555	(16) Sumeru - Teleport Waypoint
+16	28664	statue	item	other	17	-2915.43	261.52	4477.89	36676	4.61	sure	3	536	(17) Sumeru - Statue Of The Seven
+17	28665	waypoint	item	other	18	-2735.36	296.27	4813.93	36689	5.52	sure	3	553	(18) Sumeru - Teleport Waypoint
+18	28666	waypoint	item	other	19	-2578.20	206.14	4795.81	36690	2.25	sure	3	702	(19) Sumeru - Teleport Waypoint
+19	28667	waypoint	item	other	20	-2351.26	108.55	4691.46	36698	1.38	sure	3	539	(20) Sumeru - Teleport Waypoint
+20	28668	waypoint	item	other	21	-2462.37	247.24	4451.95	36682	1.14	sure	3	540	(21) Sumeru - Teleport Waypoint
+21	28669	waypoint	item	other	22	-1869.37	384.91	4401.48	36684	1.86	sure	3	543	(22) Sumeru - Teleport Waypoint
+22	28670	waypoint	item	other	23	-1666.60	297.36	4283.23	36680	2.20	sure	3	703	(23) Sumeru - Teleport Waypoint
+23	28671	other	item	other	24	-1407.53	28.19	4291.84	41694	3.49	sure	-	-	(24) Sumeru - Domain
+24	28672	waypoint	item	other	25	-1076.19	76.16	4580.22	41821	3.29	sure	3	634	(25) Sumeru - Teleport Waypoint
+25	28673	waypoint	item	other	26	-987.26	111.23	4767.70	41820	2.97	sure	3	635	(26) Sumeru - Teleport Waypoint
+26	28674	waypoint	item	other	27	-692.58	212.07	4955.85	41838	3.21	sure	3	644	(27) Sumeru - Teleport Waypoint
+27	28675	waypoint	item	other	28	-498.31	267.60	5177.17	41835	2.71	sure	3	636	(28) Sumeru - Teleport Waypoint
+28	28676	waypoint	item	other	29	-204.93	85.16	5304.15	41834	2.41	sure	3	642	(29) Sumeru - Teleport Waypoint
+29	28677	waypoint	item	other	30	-408.44	204.73	5572.75	41832	2.99	sure	3	643	(30) Sumeru - Teleport Waypoint
+30	28678	waypoint	item	other	31	-706.13	93.45	5684.97	41830	5.43	sure	3	641	(31) Sumeru - Teleport Waypoint
+31	28679	waypoint	item	other	32	-317.49	138.07	5986.68	46515	3.15	sure	3	887	(32) Sumeru - Teleport Waypoint
+32	28680	other	item	other	33	-74.22	235.45	6054.39	46533	3.21	sure	-	-	(33) Sumeru - Domain
+33	28681	waypoint	item	other	34	-1.25	227.95	6166.74	46516	1.46	sure	3	767	(34) Sumeru - Teleport Waypoint
+34	28682	statue	item	other	35	481.15	325.60	6184.94	46513	0.63	sure	3	744	(35) Sumeru - Statue Of The Seven
+35	28683	statue	item	other	36	616.50	323.56	5945.37	46514	0.76	sure	3	811	(36) Sumeru - Statue Of The Seven
+36	28684	waypoint	item	other	37	743.24	212.80	5991.44	46525	0.21	sure	3	753	(37) Sumeru - Teleport Waypoint
+37	28685	waypoint	item	other	38	845.28	381.02	6058.04	46524	0.53	sure	3	752	(38) Sumeru - Teleport Waypoint
+38	28686	other	item	other	39	927.87	432.35	6144.00	46531	3.03	sure	-	-	(39) Sumeru - Domain
+39	28687	waypoint	item	other	40	743.56	305.89	6339.56	46522	0.59	sure	3	749	(40) Sumeru - Teleport Waypoint
+40	28688	waypoint	item	other	41	722.49	335.89	6612.79	46521	5.39	sure	3	750	(41) Sumeru - Teleport Waypoint
+41	28689	waypoint	item	other	42	379.81	318.13	6817.58	46518	0.77	sure	3	797	(42) Sumeru - Teleport Waypoint
+42	28690	waypoint	item	other	43	343.16	235.06	6605.12	46517	0.20	sure	3	746	(43) Sumeru - Teleport Waypoint
+43	28691	waypoint	item	other	44	426.67	316.36	5893.37	-	0.47	ambiguous	3	855	(44) Sumeru - Teleport Waypoint
+44	28692	waypoint	item	other	45	440.86	309.63	5696.32	46527	0.74	sure	3	751	(45) Sumeru - Teleport Waypoint
+45	28693	waypoint	item	other	46	797.79	325.67	5795.09	46526	2.06	sure	3	764	(46) Sumeru - Teleport Waypoint
+46	28694	waypoint	item	other	47	1213.39	446.61	5989.19	-	8.05	ambiguous	3	1021	(47) Sumeru - Teleport Waypoint
+47	28695	waypoint	item	other	48	1441.49	464.37	5492.19	50032	3.30	sure	3	912	(48) Sumeru - Teleport Waypoint
+48	28696	waypoint	item	other	49	-257.10	-23.29	4690.50	-	2.94	ambiguous	3	640	(49) Sumeru - Teleport Waypoint
+49	28697	waypoint	item	other	50	-654.20	104.90	4589.56	41839	0.92	sure	3	637	(50) Sumeru - Teleport Waypoint
+50	28698	waypoint	item	other	51	-514.29	179.36	4267.47	41840	5.74	sure	3	638	(51) Sumeru - Teleport Waypoint
+51	28699	waypoint	item	other	52	-240.94	363.49	4046.04	28706	2.61	sure	3	652	(52) Sumeru - Teleport Waypoint
+52	28700	waypoint	item	other	53	-161.08	96.43	3932.42	-	1.09	ambiguous	3	486	(53) Sumeru - Teleport Waypoint
+53	28701	waypoint	item	other	54	-505.10	260.62	3706.51	28707	0.46	sure	3	488	(54) Sumeru - Teleport Waypoint
+54	28702	waypoint	item	other	55	-610.33	120.77	3482.40	28743	9.47	sure	3	490	(55) Sumeru - Teleport Waypoint
+55	28703	waypoint	item	other	56	-791.36	239.97	3588.15	28711	1.75	sure	3	603	(56) Sumeru - Teleport Waypoint
+56	28704	statue	item	other	57	-599.92	242.86	3250.16	28702	3.49	sure	3	625	(57) Sumeru - Statue Of The Seven
+57	28705	waypoint	item	other	58	-717.47	269.58	3074.23	28730	1.31	sure	3	604	(58) Sumeru - Teleport Waypoint
+58	28706	waypoint	item	other	59	-912.80	389.84	3200.04	28729	2.93	sure	3	487	(59) Sumeru - Teleport Waypoint
+59	28707	waypoint	item	other	60	-1081.39	288.18	3127.14	28728	1.92	sure	3	612	(60) Sumeru - Teleport Waypoint
+60	28708	statue	item	other	61	-1169.56	285.55	3404.00	28703	0.71	sure	3	465	(61) Sumeru - Statue Of The Seven
+61	28709	other	item	other	62	-1453.55	235.34	2969.11	28755	0.36	sure	-	-	(62) Sumeru - Domain
+62	28710	waypoint	item	other	63	-1221.79	318.90	2795.21	28726	1.77	sure	3	497	(63) Sumeru - Teleport Waypoint
+63	28711	waypoint	item	other	64	-1018.60	202.44	2626.46	28727	1.70	sure	3	498	(64) Sumeru - Teleport Waypoint
+64	28712	waypoint	item	other	65	-765.47	227.24	2698.72	28731	1.30	sure	3	589	(65) Sumeru - Teleport Waypoint
+65	28713	waypoint	item	other	66	-557.35	217.88	2647.28	28735	0.89	sure	3	615	(66) Sumeru - Teleport Waypoint
+66	28714	waypoint	item	other	67	-417.75	273.16	2689.95	28737	2.90	sure	3	575	(67) Sumeru - Teleport Waypoint
+67	28715	waypoint	item	other	68	-479.78	223.40	2790.12	28736	4.43	sure	3	598	(68) Sumeru - Teleport Waypoint
+68	28716	waypoint	item	other	69	-373.86	343.75	2876.18	28739	2.83	sure	3	482	(69) Sumeru - Teleport Waypoint
+69	28717	waypoint	item	other	70	-284.57	242.50	2871.44	28738	1.87	sure	3	616	(70) Sumeru - Teleport Waypoint
+70	28718	other	item	other	71	-93.96	201.53	3015.41	28753	3.72	sure	-	-	(71) Sumeru - Domain
+71	28719	waypoint	item	other	72	17.14	309.12	2804.16	28745	4.13	sure	3	483	(72) Sumeru - Teleport Waypoint
+72	28720	waypoint	item	other	73	-138.16	243.81	2547.07	28746	6.07	sure	3	605	(73) Sumeru - Teleport Waypoint
+73	28721	waypoint	item	other	74	7.15	226.07	2479.31	28747	3.34	sure	3	484	(74) Sumeru - Teleport Waypoint
+74	28722	statue	item	other	75	-10.70	262.82	2345.77	28700	3.10	sure	3	462	(75) Sumeru - Statue Of The Seven
+75	28723	waypoint	item	other	76	149.67	330.48	2403.36	28748	1.71	sure	3	485	(76) Sumeru - Teleport Waypoint
+76	28724	waypoint	item	other	77	350.25	318.11	2414.78	28749	4.08	sure	3	606	(77) Sumeru - Teleport Waypoint
+77	28725	waypoint	item	other	78	113.44	288.01	2071.54	-	2.84	ambiguous	3	587	(78) Sumeru - Teleport Waypoint
+78	28726	waypoint	item	other	79	-434.25	286.44	2216.65	28733	4.26	sure	3	588	(79) Sumeru - Teleport Waypoint
+79	28727	other	item	other	80	-564.19	283.37	2212.31	28752	4.83	sure	-	-	(80) Sumeru - Domain
+80	28728	waypoint	item	other	81	-624.66	206.57	2458.39	28734	7.05	sure	3	586	(81) Sumeru - Teleport Waypoint
+81	28729	statue	item	other	82	-827.18	202.37	2293.66	28704	3.62	sure	3	471	(82) Sumeru - Statue Of The Seven
+82	28730	waypoint	item	other	83	-1209.75	184.94	2275.29	28725	1.83	sure	3	502	(83) Sumeru - Teleport Waypoint
+83	28731	statue	item	other	84	-1418.00	278.07	2567.25	28699	2.64	sure	3	463	(84) Sumeru - Statue Of The Seven
+84	28732	waypoint	item	other	85	-1996.06	474.35	3553.46	28716	4.43	sure	3	494	(85) Sumeru - Teleport Waypoint
+85	28733	waypoint	item	other	86	-994.32	372.07	4005.70	28710	0.93	sure	3	491	(86) Sumeru - Teleport Waypoint
+86	28734	waypoint	item	other	87	-1440.25	90.46	4776.80	36679	2.26	sure	3	542	(87) Sumeru - Teleport Waypoint
+87	28735	statue	item	other	88	-1586.34	97.34	5072.93	41819	3.67	sure	3	629	(88) Sumeru - Statue Of The Seven
+88	28736	waypoint	item	other	89	-1795.42	128.55	5043.82	36691	2.87	sure	3	541	(89) Sumeru - Teleport Waypoint
+89	28737	statue	item	other	90	-2155.58	169.79	4993.48	36675	2.65	sure	3	535	(90) Sumeru - Statue Of The Seven
+90	28738	other	item	other	91	-2249.40	10.96	5276.33	-	4.64	ambiguous	-	-	(91) Sumeru - Domain
+91	28739	waypoint	item	other	92	-2777.18	160.06	5142.53	36699	0.53	sure	3	545	(92) Sumeru - Teleport Waypoint
+92	28740	waypoint	item	other	93	-3185.33	325.51	4798.27	36688	2.19	sure	3	706	(93) Sumeru - Teleport Waypoint
+93	28741	waypoint	item	other	94	-2852.77	200.37	5713.45	36693	3.55	sure	3	550	(94) Sumeru - Teleport Waypoint
+94	28742	waypoint	item	other	95	-2127.49	171.82	5978.83	36692	2.89	sure	3	551	(95) Sumeru - Teleport Waypoint
+95	28743	waypoint	item	other	96	-1807.38	18.42	5730.72	-	1.02	ambiguous	3	784	(96) Sumeru - Teleport Waypoint
+96	28744	waypoint	item	other	97	-1806.96	157.68	5633.33	-	-	none	-	-	(97) Sumeru - Teleport Waypoint
+97	28745	waypoint	item	other	98	-1642.50	23.47	5818.60	-	2.15	ambiguous	3	783	(98) Sumeru - Teleport Waypoint
+98	28746	waypoint	item	other	99	-1302.43	15.34	5762.03	41826	1.29	sure	3	633	(99) Sumeru - Teleport Waypoint
+99	28747	waypoint	item	other	100	-1242.07	51.32	5485.68	41827	5.35	sure	3	632	(100) Sumeru - Teleport Waypoint
+100	28748	waypoint	item	other	101	-1461.90	7.93	5411.31	41822	0.85	sure	3	631	(101) Sumeru - Teleport Waypoint
+101	28749	waypoint	item	other	102	-1339.03	55.61	5200.79	41828	0.94	sure	3	639	(102) Sumeru - Teleport Waypoint
+102	28750	waypoint	item	other	103	-755.12	-338.76	5418.07	-	5.27	ambiguous	3	645	(103) Sumeru - Teleport Waypoint
+103	28751	waypoint	item	other	104	-329.98	205.12	3293.24	-	1.24	ambiguous	3	623	(104) Sumeru - Teleport Waypoint
+104	28752	waypoint	item	other	105	-355.19	218.51	3102.61	28740	2.75	sure	3	602	(105) Sumeru - Teleport Waypoint
+105	28753	waypoint	item	other	106	405.84	287.51	3282.62	69098	4.28	sure	3	1240	(106) Sumeru - Teleport Waypoint

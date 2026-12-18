@@ -1,0 +1,36 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Mondstadt Split Ver / 3. Challenge; from pxtk08/Electro-Cat-App-Data Data/Full Mondstadt Split Ver.zip (zip sha256 a6ae493f1806669a3ab53caa740022770c56b240c93f75d936e1478aa85da8e8); format: README.md
+0	8452	challenge	action	-	388	1873.55	248.79	-993.44	-	-	none	-	-	(388) Challenge
+1	8453	challenge	item	-	388	1874.50	248.76	-990.25	-	-	none	-	-	(388) Challenge Chest
+2	8454	challenge	action	-	389	2521.32	345.37	-1691.84	-	-	none	-	-	(389) Challenge
+3	8455	challenge	item	-	389	2290.77	247.96	-1467.93	-	-	none	-	-	(389) Challenge Chest
+4	8456	challenge	action	-	390	2341.53	252.65	-1407.48	-	-	none	-	-	(390) Challenge
+5	8457	challenge	item	-	390	2339.09	252.85	-1407.23	-	-	none	-	-	(390) Challenge Chest
+6	8458	challenge	action	-	391	2888.33	280.29	-1592.06	-	-	none	-	-	(391) Challenge
+7	8459	challenge	item	-	391	2997.50	239.11	-1734.45	-	-	none	-	-	(391) Challenge Chest
+8	8460	challenge	action	-	392	2758.59	274.72	-1510.30	-	-	none	-	-	(392) Challenge
+9	8461	challenge	item	-	392	2701.28	279.43	-1493.97	-	-	none	-	-	(392) Challenge Chest
+10	8462	challenge	action	-	393	2815.57	305.82	-1584.90	-	-	none	-	-	(393) Challenge
+11	8463	challenge	item	-	393	2809.78	318.77	-1593.58	-	30.07	none	-	-	(393) Challenge Chest
+12	8464	challenge	action	-	394	2773.94	257.12	-1332.30	-	-	none	-	-	(394) Challenge
+13	8465	challenge	item	-	394	2772.07	256.39	-1328.23	-	-	none	-	-	(394) Challenge Chest
+14	8466	challenge	action	-	395	2656.92	239.01	-1123.04	-	-	none	-	-	(395) Challenge
+15	8467	challenge	item	-	395	2666.78	236.84	-1129.06	-	9.16	ambiguous	-	-	(395) Challenge Chest
+16	8468	challenge	action	-	396	1843.14	242.13	-822.92	-	-	none	-	-	(396) Challenge
+17	8469	challenge	item	-	396	1792.42	236.17	-912.92	-	-	none	-	-	(396) Challenge Chest
+18	8470	challenge	action	-	397	1960.02	240.37	-459.09	-	-	none	-	-	(397) Challenge
+19	8471	challenge	item	-	397	1997.84	243.18	-548.19	-	7.88	ambiguous	-	-	(397) Challenge Chest
+20	8472	challenge	action	-	398	2252.77	297.83	-365.05	-	-	none	-	-	(398) Challenge
+21	8473	challenge	item	-	398	2408.29	293.36	-369.00	-	34.70	none	-	-	(398) Challenge Chest
+22	8474	challenge	action	-	399	2297.52	230.80	-56.00	-	-	none	-	-	(399) Challenge
+23	8475	challenge	item	-	399	2296.45	230.26	-51.58	-	-	none	-	-	(399) Challenge Chest
+24	8476	challenge	action	-	400	2451.48	305.66	-335.20	-	-	none	-	-	(400) Challenge
+25	8477	challenge	item	-	400	2453.12	305.80	-332.95	-	-	none	-	-	(400) Challenge Chest
+26	8478	challenge	action	-	401	2535.82	217.59	-101.58	-	-	none	-	-	(401) Challenge
+27	8479	challenge	item	-	401	2536.96	217.60	-98.22	-	-	none	-	-	(401) Challenge Chest
+28	8480	challenge	action	-	402	2878.14	225.43	86.27	-	-	none	-	-	(402) Challenge
+29	8481	challenge	item	-	402	2873.40	225.36	87.50	-	-	none	-	-	(402) Challenge Chest
+30	8482	challenge	action	-	403	2814.19	207.52	368.09	-	-	none	-	-	(403) Challenge
+31	8483	challenge	item	-	403	2813.87	207.39	372.93	-	-	none	-	-	(403) Challenge Chest
+32	8484	challenge	action	-	404	2762.50	239.09	399.63	-	-	none	-	-	(404) Challenge
+33	8485	challenge	item	-	404	2694.18	238.47	233.88	-	-	none	-	-	(404) Challenge Chest

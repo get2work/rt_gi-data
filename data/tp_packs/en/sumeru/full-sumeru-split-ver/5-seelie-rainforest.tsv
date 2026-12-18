@@ -1,0 +1,104 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Sumeru Split Ver / 5. Seelie (Rainforest); from pxtk08/Electro-Cat-App-Data Data/Full Sumeru Split Ver.zip (zip sha256 ae555096e297811cc2621b7ab224e2dfe910e70b5f4c05ca765e0be203335c02); format: README.md
+0	16888	seelie	item	-	306	-861.92	166.54	2099.14	29040	3.19	sure	-	-	(306) Seelie Location
+1	16889	seelie	item	-	306	-864.64	159.52	2224.81	-	-	none	-	-	(306) Seelie Court
+2	16890	seelie	item	-	306	-858.66	159.07	2231.79	-	-	none	-	-	(306) Seelie Chest
+3	16891	seelie	item	-	307	-777.17	150.90	2486.01	29059	1.32	sure	-	-	(307) Seelie Location
+4	16892	seelie	item	-	307	-696.30	132.35	2581.73	-	-	none	-	-	(307) Seelie Court
+5	16893	seelie	item	-	307	-683.72	134.24	2590.08	-	-	none	-	-	(307) Seelie Chest
+6	16894	seelie	item	-	308	-404.13	194.53	2421.29	29050	3.81	sure	-	-	(308) Seelie Location
+7	16895	seelie	item	-	308	-345.67	207.75	2511.71	-	-	none	-	-	(308) Seelie Court + Chest
+8	16896	seelie	item	-	309	-349.85	142.96	2425.59	29078	8.21	sure	-	-	(309) Seelie Location
+9	16897	seelie	item	-	309	-287.07	157.34	2504.93	-	-	none	-	-	(309) Seelie Court + Chest
+10	16898	seelie	item	-	310	-566.75	130.87	2266.29	-	14.43	ambiguous	-	-	(310) Seelie Court + Chest (Auto)
+11	16899	seelie	item	-	311	-353.90	109.22	2252.58	-	3.93	ambiguous	-	-	(311) Seelie Location
+12	16900	seelie	item	-	311	-351.57	106.16	2258.85	-	-	none	-	-	(311) Seelie Court + Chest
+13	16901	seelie	action	-	312	-586.13	260.22	2288.42	-	-	none	-	-	(312) Dendrogranum
+14	16902	seelie	action	-	312	-606.33	261.61	2274.31	-	-	none	-	-	(312) Hit Here
+15	16903	seelie	item	-	312	-606.43	261.59	2270.25	29060	1.01	sure	-	-	(312) Seelie Location
+16	16904	seelie	item	-	312	-563.71	282.99	2238.56	-	34.61	none	-	-	(312) Seelie Court + Chest
+17	16905	seelie	item	-	313	-168.53	206.23	2422.77	29065	1.64	sure	-	-	(313) Seelie Location
+18	16906	seelie	item	-	313	-83.81	223.64	2480.74	-	-	none	-	-	(313) Seelie Court + Chest
+19	16907	seelie	item	-	314	23.63	236.64	2431.44	29064	1.42	sure	-	-	(314) Seelie Location
+20	16908	seelie	item	-	314	37.71	251.37	2337.93	-	-	none	-	-	(314) Seelie Court
+21	16909	seelie	item	-	314	40.17	252.67	2330.79	-	-	none	-	-	(314) Seelie Chest
+22	16910	seelie	item	-	315	-282.56	306.03	2078.06	29061	1.44	sure	-	-	(315) Seelie Location
+23	16911	seelie	item	-	315	-363.37	274.83	2176.33	-	-	none	-	-	(315) Seelie Court + Chest
+24	16912	seelie	item	-	316	-82.99	270.17	2382.76	32804	1.09	sure	-	-	(316) Seelie Location
+25	16913	seelie	item	-	316	43.49	291.54	2314.14	-	-	none	-	-	(316) Seelie Court + Chest
+26	16914	seelie	item	-	317	473.57	211.88	2286.00	32030	5.94	sure	-	-	(317) Seelie Location
+27	16915	seelie	item	-	317	449.37	190.26	2212.41	-	-	none	-	-	(317) Seelie Court + Chest
+28	15002	seelie	item	-	318Q	490.93	131.27	2430.20	-	-	none	-	-	(318Q) Seelie Court + Chest (Auto)
+29	16916	seelie	item	-	319	179.93	232.88	2435.31	-	3.54	ambiguous	-	-	(319) Seelie Location
+30	16917	seelie	item	-	319	269.35	231.34	2488.16	-	34.72	none	-	-	(319) Seelie Court + Chest
+31	16918	seelie	item	-	320	238.17	325.60	2554.77	29077	1.76	sure	-	-	(320) Seelie Location
+32	16919	seelie	item	-	320	298.40	397.80	2494.74	-	7.44	ambiguous	-	-	(320) Seelie Court + Chest
+33	16920	seelie	item	-	321	-179.24	209.14	2612.72	29066	0.96	sure	-	-	(321) Seelie Location
+34	16921	seelie	item	-	321	-76.88	202.01	2590.70	-	8.74	ambiguous	-	-	(321) Seelie Court + Chest
+35	16922	seelie	item	-	322	-107.33	251.04	2971.37	29067	5.10	sure	-	-	(322) Seelie Location
+36	16923	seelie	item	-	322	-18.30	275.19	2999.81	-	-	none	-	-	(322) Seelie Court + Chest
+37	16924	seelie	item	-	323	87.74	269.41	2980.17	29068	3.41	sure	-	-	(323) Seelie Location
+38	16925	seelie	item	-	323	153.16	194.91	2788.86	-	-	none	-	-	(323) Seelie Court + Chest
+39	14962	seelie	item	-	324Q	166.53	106.98	2888.29	-	-	none	-	-	(324Q) Seelie Court + Chest
+40	16926	seelie	item	-	325	-163.72	201.34	3057.44	29085	5.66	sure	-	-	(325) Seelie Location
+41	16927	seelie	item	-	325	-14.78	247.87	3029.48	-	-	none	-	-	(325) Seelie Court + Chest
+42	16928	seelie	item	-	326	-359.48	224.96	3180.46	29071	3.33	sure	-	-	(326) Seelie Location
+43	16929	seelie	item	-	326	-356.46	219.22	3225.65	-	-	none	-	-	(326) Seelie Court
+44	16930	seelie	item	-	326	-356.99	216.11	3235.67	-	-	none	-	-	(326) Seelie Chest
+45	16931	seelie	item	-	327	-384.31	212.14	3422.84	-	1.70	ambiguous	-	-	(327) Seelie Location
+46	16932	seelie	item	-	327	-359.16	222.89	3458.58	-	-	none	-	-	(327) Seelie Court + Chest
+47	16933	seelie	item	-	328	-53.29	193.25	3436.79	29084	3.49	sure	-	-	(328) Seelie Location
+48	16934	seelie	item	-	328	-104.49	248.97	3433.70	29146	9.61	sure	-	-	(328) Seelie Court + Chest
+49	16935	seelie	item	-	329	-169.47	258.54	3337.72	29073	4.61	sure	-	-	(329) Seelie Location
+50	16936	seelie	item	-	329	-241.69	247.26	3437.85	-	36.07	none	-	-	(329) Seelie Court + Chest
+51	16937	seelie	item	-	330	-123.49	309.84	3520.49	29074	3.89	sure	-	-	(330) Seelie Location
+52	16938	seelie	item	-	330	-256.69	266.69	3499.18	-	-	none	-	-	(330) Seelie Court
+53	16939	seelie	item	-	330	-209.83	328.43	3649.13	29075	1.03	sure	-	-	(330) Seelie Location
+54	16940	seelie	item	-	330	-252.06	264.82	3497.58	-	-	none	-	-	(330) Seelie Court
+55	16941	seelie	item	-	330	-163.66	297.88	3289.45	29072	5.44	sure	-	-	(330) Seelie Location
+56	16942	seelie	item	-	330	-252.76	265.11	3501.90	-	-	none	-	-	(330) Seelie Court
+57	16943	seelie	item	-	330	-244.35	276.64	3474.75	-	1.16	ambiguous	-	-	(330) Seelie Chest
+58	16944	seelie	item	-	331	-213.24	234.33	3787.09	29083	4.29	sure	-	-	(331) Seelie Location
+59	16945	seelie	item	-	331	-271.21	271.80	3710.64	-	-	none	-	-	(331) Seelie Court + Chest
+60	16946	seelie	item	-	332	-359.59	213.26	3799.10	29070	1.40	sure	-	-	(332) Seelie Location
+61	16947	seelie	item	-	332	-302.45	229.86	3848.86	-	-	none	-	-	(332) Seelie Court
+62	16948	seelie	item	-	332	-315.26	200.31	3861.03	-	-	none	-	-	(332) Seelie Chest
+63	16949	seelie	item	-	333	-1519.78	238.60	3608.88	29080	3.53	sure	-	-	(333) Seelie Location
+64	16950	seelie	item	-	333	-1499.89	242.96	3718.91	-	-	none	-	-	(333) Seelie Court + Chest
+65	16951	seelie	item	-	334	-1474.57	251.09	3768.48	-	17.65	none	-	-	(334) Seelie Location
+66	16952	seelie	item	-	334	-1385.04	294.46	3709.56	-	-	none	-	-	(334) Seelie Court + Chest
+67	16953	seelie	item	-	335	-1127.40	177.89	3664.04	29054	4.70	sure	-	-	(335) Seelie Location
+68	14845	seelie	item	-	335	-1141.86	197.94	3653.65	-	-	none	-	-	(335) Seelie Court + Chest
+69	16954	seelie	item	-	336	-1127.55	201.17	3792.24	29053	2.78	sure	-	-	(336) Seelie Location
+70	16955	seelie	item	-	336	-1148.89	209.92	3843.82	-	-	none	-	-	(336) Seelie Court + Chest
+71	16956	seelie	item	-	337	-1081.53	258.39	3879.30	29052	3.69	sure	-	-	(337) Seelie Location
+72	16957	seelie	item	-	337	-1111.35	278.08	3945.29	-	2.59	ambiguous	-	-	(337) Seelie Court + Chest
+73	16958	seelie	item	-	338	-1082.98	269.21	3383.64	29055	3.52	sure	-	-	(338) Seelie Location
+74	16959	seelie	item	-	338	-1024.96	246.04	3425.91	-	-	none	-	-	(338) Seelie Court + Chest
+75	16960	seelie	item	-	339	-980.82	211.65	2772.80	32990	4.49	sure	-	-	(339) Seelie Location
+76	16961	seelie	item	-	339	-948.86	218.12	2884.04	-	-	none	-	-	(339) Seelie Court + Chest
+77	16962	seelie	item	-	340	-1290.43	197.62	2922.16	-	12.90	ambiguous	-	-	(340) Seelie Location
+78	16963	seelie	item	-	340	-1365.76	183.07	2905.85	-	27.95	none	-	-	(340) Seelie Court + Chest
+79	16964	seelie	item	-	341	-586.64	167.10	3359.20	29069	4.44	sure	-	-	(341) Seelie Location
+80	16965	seelie	item	-	341	-745.22	130.25	3440.33	-	13.41	ambiguous	-	-	(341) Seelie Court + Chest
+81	16966	seelie	item	-	342	-1180.06	196.21	2446.66	-	2.20	ambiguous	-	-	(342) Seelie Location
+82	16967	seelie	item	-	342	-1198.24	201.80	2425.53	-	-	none	-	-	(342) Seelie Court + Chest
+83	16968	seelie	item	-	343	-1461.52	134.42	2505.05	-	0.71	ambiguous	-	-	(343) Seelie Location
+84	16969	seelie	item	-	343	-1471.42	112.04	2444.09	-	-	none	-	-	(343) Seelie Court + Chest
+85	16970	seelie	item	-	344	-1376.13	252.75	2751.93	29079	4.82	sure	-	-	(344) Seelie Location
+86	16971	seelie	item	-	344	-1453.94	228.24	2769.22	-	-	none	-	-	(344) Seelie Court
+87	16972	seelie	item	-	344	-1453.65	231.30	2778.44	-	-	none	-	-	(344) Seelie Chest
+88	16973	seelie	item	-	345	-1783.85	292.79	2838.79	29057	1.60	sure	-	-	(345) Seelie Location
+89	16974	seelie	item	-	345	-1846.75	261.24	2839.61	-	-	none	-	-	(345) Seelie Court + Chest
+90	16975	seelie	item	-	346	-1140.93	252.39	3105.45	29082	13.02	sure	-	-	(346) Seelie Location
+91	16976	seelie	item	-	346	-1079.12	264.04	3079.09	-	-	none	-	-	(346) Seelie Court + Chest
+92	16977	seelie	item	-	347	-1653.42	112.34	3336.72	29056	4.99	sure	-	-	(347) Seelie Location
+93	16978	seelie	item	-	347	-1730.57	118.56	3260.90	-	-	none	-	-	(347) Seelie Court + Chest
+94	16979	seelie	item	-	348	-1893.42	7.05	3286.19	-	3.67	ambiguous	-	-	(348) Seelie Location
+95	16980	seelie	item	-	348	-1889.23	11.82	3332.22	-	28.38	none	-	-	(348) Seelie Court + Chest
+96	16981	seelie	item	-	349	-1832.81	93.55	3488.67	-	1.44	ambiguous	-	-	(349) Seelie Location
+97	16982	seelie	item	-	349	-1808.06	91.53	3453.51	-	23.75	none	-	-	(349) Seelie Court + Chest
+98	16983	seelie	item	-	350	-1760.75	202.65	3622.35	-	0.60	ambiguous	-	-	(350) Seelie Location
+99	16984	seelie	item	-	350	-1753.80	210.20	3594.10	-	20.33	none	-	-	(350) Seelie Court + Chest
+100	16985	seelie	item	-	351	-863.68	206.61	3033.95	29051	2.09	sure	-	-	(351) Seelie Location
+101	16986	seelie	item	-	351	-792.26	192.20	3140.26	-	-	none	-	-	(351) Seelie Court + Chest

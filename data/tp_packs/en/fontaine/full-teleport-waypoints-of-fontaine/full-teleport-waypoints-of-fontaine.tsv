@@ -1,0 +1,95 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Teleport Waypoints Of Fontaine / Full Teleport Waypoints Of Fontaine; from pxtk08/Electro-Cat-App-Data Data/Full Teleport Waypoints Of Fontaine.zip (zip sha256 f71d59881b467953607b76edea672e813c27269d08d8f3334d14e4c71d47bcf5); format: README.md
+0	21483	other	item	other	1	1287.95	287.79	4203.42	68346	3.13	sure	-	-	(1) Fontaine - Domain
+1	21484	waypoint	item	other	2	1170.14	300.03	4324.97	68341	3.39	sure	3	1126	(2) Fontaine - Teleport Waypoint
+2	21485	statue	item	other	3	1258.30	285.98	4451.79	68339	4.66	sure	3	1121	(3) Fontaine - Statue Of The Seven
+3	21486	waypoint	item	other	4	2290.47	493.79	3452.31	55771	1.52	sure	3	1028	(4) Fontaine - Teleport Waypoint
+4	21487	waypoint	item	other	5	2333.89	467.84	3810.81	55762	6.38	sure	3	1030	(5) Fontaine - Teleport Waypoint
+5	21488	other	item	other	6	1852.21	441.41	4726.09	50034	3.59	sure	-	-	(6) Fontaine - Domain
+6	21489	waypoint	item	other	7	2445.59	341.70	3648.41	-	4.11	ambiguous	3	1031	(7) Fontaine - Teleport Waypoint
+7	21490	waypoint	item	other	8	2426.36	430.32	3918.68	-	6.20	ambiguous	3	1122	(8) Fontaine - Teleport Waypoint
+8	21491	statue	item	other	9	1665.13	483.15	5002.22	50033	5.24	sure	3	770	(9) Fontaine - Statue Of The Seven
+9	21492	waypoint	item	other	10	2235.18	368.16	4417.17	-	4.54	ambiguous	3	929	(10) Fontaine - Teleport Waypoint
+10	21493	other	item	other	11	2469.64	503.75	3944.49	63738	4.80	sure	-	-	(11) Fontaine - Domain
+11	21494	waypoint	item	other	12	2279.31	443.82	4401.18	50046	2.85	sure	3	985	(12) Fontaine - Teleport Waypoint
+12	21495	waypoint	item	other	13	2182.78	480.89	4631.31	50035	1.58	sure	3	1045	(13) Fontaine - Teleport Waypoint
+13	21496	waypoint	item	other	14	2641.95	419.12	3087.00	-	2.72	ambiguous	3	1072	(14) Fontaine - Teleport Waypoint
+14	21497	waypoint	item	other	15	2570.61	467.96	3918.35	55763	1.16	sure	3	1095	(15) Fontaine - Teleport Waypoint
+15	21498	waypoint	item	other	16	2700.07	558.57	3375.28	55770	4.05	sure	3	1029	(16) Fontaine - Teleport Waypoint
+16	21499	waypoint	item	other	17	2703.96	441.42	3548.57	55769	5.38	sure	3	1070	(17) Fontaine - Teleport Waypoint
+17	21500	waypoint	item	other	18	2752.42	441.16	3352.91	-	6.95	ambiguous	3	1105	(18) Fontaine - Teleport Waypoint
+18	21501	waypoint	item	other	19	2602.34	508.33	4146.70	50045	6.31	sure	3	868	(19) Fontaine - Teleport Waypoint
+19	21502	waypoint	item	other	20	2251.37	539.63	4870.22	50036	1.42	sure	3	882	(20) Fontaine - Teleport Waypoint
+20	21503	waypoint	item	other	21	2426.13	476.23	4688.38	50037	0.85	sure	3	881	(21) Fontaine - Teleport Waypoint
+21	21504	waypoint	item	other	22	2567.85	411.08	4525.84	-	4.05	ambiguous	3	885	(22) Fontaine - Teleport Waypoint
+22	21505	waypoint	item	other	23	2704.10	406.36	4259.14	-	3.03	ambiguous	3	904	(23) Fontaine - Teleport Waypoint
+23	21506	waypoint	item	other	24	2909.78	335.05	3650.85	-	2.46	ambiguous	3	926	(24) Fontaine - Teleport Waypoint
+24	21507	waypoint	item	other	25	2959.37	448.46	3254.07	55772	0.84	sure	3	1071	(25) Fontaine - Teleport Waypoint
+25	21508	waypoint	item	other	26	2877.59	501.67	3956.55	55773	2.33	sure	3	1084	(26) Fontaine - Teleport Waypoint
+26	21509	waypoint	item	other	27	2425.92	243.65	4898.98	-	0.92	ambiguous	3	877	(27) Fontaine - Teleport Waypoint
+27	21510	waypoint	item	other	28	2509.47	250.03	4795.13	-	2.78	ambiguous	3	876	(28) Fontaine - Teleport Waypoint
+28	21511	statue	item	other	29	3023.37	460.38	3554.97	55760	3.04	sure	3	923	(29) Fontaine - Statue Of The Seven
+29	21512	statue	item	other	30	2633.95	461.67	4748.15	50038	5.21	sure	3	771	(30) Fontaine - Statue Of The Seven
+30	21513	waypoint	item	other	31	2801.05	370.51	4487.10	-	4.13	ambiguous	3	883	(31) Fontaine - Teleport Waypoint
+31	21514	other	item	other	32	2988.08	389.55	4188.39	-	7.28	ambiguous	-	-	(32) Fontaine - Domain
+32	21515	waypoint	item	other	33	2547.37	467.14	5111.65	50040	1.68	sure	3	880	(33) Fontaine - Teleport Waypoint
+33	21516	waypoint	item	other	34	3198.35	441.89	2886.44	55783	2.17	sure	3	1032	(34) Fontaine - Teleport Waypoint
+34	21517	waypoint	item	other	35	3257.07	466.60	3593.68	55775	3.85	sure	3	1010	(35) Fontaine - Teleport Waypoint
+35	21518	waypoint	item	other	36	3121.65	228.02	4234.85	-	7.29	ambiguous	3	921	(36) Fontaine - Teleport Waypoint
+36	21519	waypoint	item	other	37	3291.66	444.34	3374.63	55774	2.16	sure	3	1081	(37) Fontaine - Teleport Waypoint
+37	21520	waypoint	item	other	38	3092.05	373.41	4396.86	-	3.04	ambiguous	3	842	(38) Fontaine - Teleport Waypoint
+38	21521	waypoint	item	other	39	3235.31	414.89	3965.72	-	3.63	ambiguous	3	872	(39) Fontaine - Teleport Waypoint
+39	21522	waypoint	item	other	40	2766.16	652.61	4958.61	50039	2.27	sure	3	990	(40) Fontaine - Teleport Waypoint
+40	21523	waypoint	item	other	41	2957.01	456.03	4698.54	50041	3.63	sure	3	878	(41) Fontaine - Teleport Waypoint
+41	21524	waypoint	item	other	42	3280.54	251.62	4175.23	-	8.63	ambiguous	3	871	(42) Fontaine - Teleport Waypoint
+42	21525	waypoint	item	other	43	3438.54	485.33	3196.04	55782	2.26	sure	3	1015	(43) Fontaine - Teleport Waypoint
+43	21526	waypoint	item	other	44	3434.90	401.21	4012.88	-	2.62	ambiguous	3	884	(44) Fontaine - Teleport Waypoint
+44	21527	waypoint	item	other	45	3145.85	421.99	4775.41	-	3.73	ambiguous	3	864	(45) Fontaine - Teleport Waypoint
+45	21528	waypoint	item	other	46	3511.82	440.97	2870.66	55781	2.40	sure	3	1014	(46) Fontaine - Teleport Waypoint
+46	21529	waypoint	item	other	47	3526.92	470.37	3597.24	50048	4.77	sure	3	875	(47) Fontaine - Teleport Waypoint
+47	21530	waypoint	item	other	48	3543.81	539.34	3471.94	55776	1.86	sure	3	1087	(48) Fontaine - Teleport Waypoint
+48	21531	waypoint	item	other	49	3284.37	417.14	4581.61	-	4.72	ambiguous	3	870	(49) Fontaine - Teleport Waypoint
+49	21532	waypoint	item	other	50	2994.39	528.95	5115.02	50042	0.88	sure	3	879	(50) Fontaine - Teleport Waypoint
+50	21533	waypoint	item	other	51	3440.76	449.88	4456.72	50051	1.44	sure	3	915	(51) Fontaine - Teleport Waypoint
+51	21534	waypoint	item	other	52	3670.84	473.99	3256.15	55779	1.15	sure	3	1012	(52) Fontaine - Teleport Waypoint
+52	21535	waypoint	item	other	53	3457.14	292.05	4515.43	-	7.28	ambiguous	3	909	(53) Fontaine - Teleport Waypoint
+53	21536	waypoint	item	other	54	3353.30	389.66	4802.12	-	8.47	ambiguous	3	867	(54) Fontaine - Teleport Waypoint
+54	21537	waypoint	item	other	55	3726.97	519.47	3033.38	55780	4.49	sure	3	1016	(55) Fontaine - Teleport Waypoint
+55	21538	waypoint	item	other	56	3467.36	455.48	4649.83	50052	3.62	sure	3	906	(56) Fontaine - Teleport Waypoint
+56	21539	waypoint	item	other	57	3601.91	421.54	4328.02	-	3.52	ambiguous	3	841	(57) Fontaine - Teleport Waypoint
+57	21540	waypoint	item	other	58	3480.90	453.08	4746.53	50053	1.35	sure	3	910	(58) Fontaine - Teleport Waypoint
+58	21541	waypoint	item	other	59	3788.96	491.85	3785.98	50047	2.45	sure	3	874	(59) Fontaine - Teleport Waypoint
+59	21542	statue	item	other	60	3807.42	514.13	3642.72	55761	5.86	sure	3	922	(60) Fontaine - Statue Of The Seven
+60	21543	waypoint	item	other	61	3630.40	446.76	4514.18	50050	1.54	sure	3	905	(61) Fontaine - Teleport Waypoint
+61	3525	statue	item	other	62	3598.15	507.14	4632.00	50054	4.33	sure	3	772	(62) Fontaine - Statue Of The Seven
+62	21544	waypoint	item	other	63	3899.70	514.58	3339.73	55778	2.60	sure	3	1013	(63) Fontaine - Teleport Waypoint
+63	21545	waypoint	item	other	64	3802.76	407.80	4191.45	-	5.06	ambiguous	3	862	(64) Fontaine - Teleport Waypoint
+64	21546	waypoint	item	other	65	3367.93	307.48	5200.77	-	5.52	ambiguous	3	1104	(65) Fontaine - Teleport Waypoint
+65	21547	waypoint	item	other	66	3564.62	295.43	4939.90	-	2.96	ambiguous	3	858	(66) Fontaine - Teleport Waypoint
+66	21548	waypoint	item	other	67	3630.09	475.40	4826.38	50077	2.56	sure	3	856	(67) Fontaine - Teleport Waypoint
+67	21549	waypoint	item	other	68	4056.65	551.75	3625.62	55777	1.43	sure	3	1062	(68) Fontaine - Teleport Waypoint
+68	21550	waypoint	item	other	69	3672.92	353.36	5035.94	-	6.26	ambiguous	3	911	(69) Fontaine - Teleport Waypoint
+69	21551	waypoint	item	other	70	3965.65	382.49	4322.05	-	1.54	ambiguous	3	861	(70) Fontaine - Teleport Waypoint
+70	21552	other	item	other	71	3956.05	490.57	4702.88	50057	1.42	sure	-	-	(71) Fontaine - Domain
+71	21553	waypoint	item	other	72	3914.15	504.71	4860.27	50058	1.28	sure	3	857	(72) Fontaine - Teleport Waypoint
+72	21554	waypoint	item	other	73	4022.43	454.22	4601.49	50056	3.67	sure	3	999	(73) Fontaine - Teleport Waypoint
+73	21555	waypoint	item	other	74	4233.70	613.06	3928.68	53854	0.45	sure	3	819	(74) Fontaine - Teleport Waypoint
+74	21556	statue	item	other	75	4230.11	490.50	4541.71	53867	2.27	sure	3	814	(75) Fontaine - Statue Of The Seven
+75	21557	waypoint	item	other	76	4444.34	540.99	3624.97	53855	1.96	sure	3	820	(76) Fontaine - Teleport Waypoint
+76	21558	waypoint	item	other	77	4424.14	491.27	4150.36	53853	0.27	sure	3	817	(77) Fontaine - Teleport Waypoint
+77	21559	statue	item	other	78	4497.21	541.77	3869.31	53868	0.86	sure	3	815	(78) Fontaine - Statue Of The Seven
+78	21560	waypoint	item	other	79	4541.89	414.39	4130.52	-	1.16	ambiguous	3	971	(79) Fontaine - Teleport Waypoint
+79	21561	waypoint	item	other	80	4646.02	466.05	3847.98	53856	1.05	sure	3	823	(80) Fontaine - Teleport Waypoint
+80	21562	waypoint	item	other	81	4495.76	339.12	4757.79	-	7.76	ambiguous	3	1065	(81) Fontaine - Teleport Waypoint
+81	21563	waypoint	item	other	82	4715.53	689.36	3966.57	53858	0.48	sure	3	821	(82) Fontaine - Teleport Waypoint
+82	21564	waypoint	item	other	83	4794.06	441.87	3624.39	53857	2.56	sure	3	822	(83) Fontaine - Teleport Waypoint
+83	21565	waypoint	item	other	84	4465.68	454.18	4986.66	53852	4.44	sure	3	818	(84) Fontaine - Teleport Waypoint
+84	21566	waypoint	item	other	85	4687.12	190.78	4554.87	-	0.34	ambiguous	3	833	(85) Fontaine - Teleport Waypoint
+85	21567	waypoint	item	other	86	4709.36	464.96	4505.67	53870	3.62	sure	3	828	(86) Fontaine - Teleport Waypoint
+86	21568	waypoint	item	other	87	4761.13	529.58	4309.99	53861	4.21	sure	3	825	(87) Fontaine - Teleport Waypoint
+87	21569	waypoint	item	other	88	4880.51	526.47	4003.61	53860	2.54	sure	3	873	(88) Fontaine - Teleport Waypoint
+88	21570	waypoint	item	other	89	4715.37	346.83	4784.27	-	1.02	ambiguous	3	830	(89) Fontaine - Teleport Waypoint
+89	21571	waypoint	item	other	90	4954.18	453.88	3813.80	53859	2.35	sure	3	824	(90) Fontaine - Teleport Waypoint
+90	21572	waypoint	item	other	91	4808.69	205.74	4845.54	-	1.46	ambiguous	3	829	(91) Fontaine - Teleport Waypoint
+91	21573	waypoint	item	other	92	4953.23	444.86	4627.03	53863	3.74	sure	3	827	(92) Fontaine - Teleport Waypoint
+92	21574	waypoint	item	other	93	5097.84	553.03	4429.35	53862	0.49	sure	3	826	(93) Fontaine - Teleport Waypoint

@@ -1,0 +1,123 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Ancient Sacred Mountain Unsplit Ver / Full Ancient Sacred Mountain Quest File; from pxtk08/Electro-Cat-App-Data Data/Full Ancient Sacred Mountain Unsplit Ver.zip (zip sha256 2f4ea3aecce605e5913beb8ed5f26256b725dd88569d3522ba108014d1b55b73); format: README.md
+0	29391	other	action	-	1	-3126.10	600.31	10595.17	-	-	none	-	-	1. Teleport Here To Trigger Quest
+1	29392	other	action	-	2	-2862.94	743.39	10381.62	-	-	none	-	-	2. Teleport Here To Trigger Quest
+2	29393	other	action	-	3	-2946.85	412.63	10417.33	-	-	none	-	-	3. Teleport Here To Trigger Quest
+3	29394	other	action	-	4	770.13	859.11	38.55	-	-	none	-	-	4. Interact
+4	29395	waypoint	item	-	5	747.95	857.69	44.15	-	-	none	-	-	5. Unlock Teleport Waypoint
+5	29396	other	action	-	6	668.71	846.46	25.49	-	-	none	-	-	6. Stand Here & Kill The Enemies
+6	29397	other	action	-	7	619.80	823.27	-45.51	-	-	none	-	-	7. Stand Here
+7	29398	other	action	-	8	562.05	818.98	-46.32	-	-	none	-	-	8. Teleport Here To Trigger Quest
+8	29399	other	action	-	9	555.91	819.92	-45.79	-	-	none	-	-	9. Interact
+9	29400	other	action	-	10	523.55	818.27	-107.40	-	-	none	-	-	10. Teleport Here To Trigger Quest
+10	29401	other	action	-	11	222.94	733.25	-152.17	-	-	none	-	-	11. Teleport Here To Trigger Quest
+11	29402	other	action	-	12	53.55	698.86	292.48	-	-	none	-	-	12. Interact
+12	29403	other	action	-	13	116.63	724.11	318.67	-	-	none	-	-	13. Indwell Saurian
+13	29404	other	action	-	14	-20.13	735.60	454.93	-	-	none	-	-	14. Stand Here & Kill The Enemies
+14	29405	other	action	-	15	-28.79	733.80	434.82	-	-	none	-	-	15. Indwell Saurian
+15	29406	other	action	other	16	-56.16	755.54	318.99	-	-	none	-	-	16. Indwell Saurian - Break This
+16	29407	other	action	-	17	-80.51	763.28	318.17	-	-	none	-	-	17. Indwell Saurian
+17	29402	other	action	-	18	53.55	698.86	292.48	-	-	none	-	-	18. Interact
+18	29408	other	action	-	19	91.98	693.10	340.88	-	-	none	-	-	19. Interact
+19	29409	other	action	-	20	57.54	697.80	310.91	-	-	none	-	-	20. Interact
+20	29410	other	action	-	21	99.42	694.20	288.68	-	-	none	-	-	21. Interact
+21	29411	other	action	-	22	117.04	707.61	307.20	-	-	none	-	-	22. Interact
+22	29412	other	action	-	23	108.65	700.57	270.87	-	-	none	-	-	23. Interact
+23	29413	other	action	-	24	170.52	696.03	269.99	-	-	none	-	-	24. Interact
+24	29402	other	action	-	25	53.55	698.86	292.48	-	-	none	-	-	25. Interact
+25	29414	waypoint	item	-	26	207.24	694.12	196.77	-	-	none	-	-	26. Unlock Teleport Waypoint
+26	29415	waypoint	item	-	27	366.98	752.01	-185.51	-	-	none	-	-	27. Unlock Teleport Waypoint
+27	29416	waypoint	item	-	28	-41.20	821.98	192.63	-	-	none	-	-	28. Unlock Teleport Waypoint
+28	29417	waypoint	item	-	29	-245.97	831.15	-91.42	-	-	none	-	-	29. Unlock Teleport Waypoint
+29	29418	waypoint	item	-	30	-291.65	885.52	-249.75	-	-	none	-	-	30. Unlock Teleport Waypoint
+30	29419	other	action	-	31	-334.29	897.22	-248.22	-	-	none	-	-	31. Teleport Here To Trigger Quest
+31	29420	other	action	-	32	-380.23	901.94	-207.81	-	-	none	-	-	32. Break This
+32	29421	other	action	-	33	-331.61	897.53	-241.70	-	-	none	-	-	33. Indwell Saurian
+33	29422	other	action	-	34	-382.35	902.46	-213.50	-	-	none	-	-	34. Hit Here
+34	29423	other	action	-	35	-409.36	911.19	-280.69	-	-	none	-	-	35. Hit Here
+35	29424	other	action	-	36	-423.09	911.03	-292.28	-	-	none	-	-	36. Indwell Saurian
+36	29425	other	action	other	37	-487.29	930.99	-256.75	-	-	none	-	-	37. Indwell Saurian - Break This
+37	29426	other	action	-	38	-492.33	931.90	-267.69	-	-	none	-	-	38. Hit Here x2
+38	29427	other	action	-	39	-451.31	956.16	-247.84	-	-	none	-	-	39. Hit Here
+39	29428	other	action	-	40	-334.49	897.59	-239.83	-	-	none	-	-	40. Indwell Saurian
+40	29429	other	action	-	41	-463.35	939.72	-247.59	-	-	none	-	-	41. Interact
+41	29430	other	action	-	42	224.41	733.20	-151.99	-	-	none	-	-	42. Teleport Here To Trigger Quest
+42	29431	other	action	-	43	222.84	733.20	-151.11	-	-	none	-	-	43. Interact
+43	29432	waypoint	item	-	44	300.36	202.07	-157.97	-	-	none	-	-	44. Unlock Teleport Waypoint
+44	29433	other	action	-	45	287.49	202.00	-167.02	-	-	none	-	-	45. Talk To NPC x2
+45	29434	other	action	-	46	446.69	71.79	-152.51	-	-	none	-	-	46. Stand Here & Kill The Enemies
+46	29435	other	action	-	47	378.62	56.72	-167.70	-	-	none	-	-	47. Indwell Saurian To Solve Puzzle
+47	29436	other	action	-	48	295.78	56.85	-152.14	-	-	none	-	-	48. Teleport Here To Trigger Quest
+48	29437	waypoint	item	-	49	262.12	57.83	-139.09	-	-	none	-	-	49. Unlock Teleport Waypoint
+49	29438	other	action	other	50	265.22	58.25	-137.31	-	-	none	-	-	50. Indwell Saurian To Solve Puzzle - Use Saurian To Continue Puzzle
+50	29439	other	action	-	51	195.34	77.50	-166.92	-	-	none	-	-	51. Use Saurian To Solve Puzzle
+51	29440	other	action	-	52	245.46	86.64	-120.01	-	-	none	-	-	52. Stand Here
+52	29441	other	action	-	53	222.13	90.41	-119.87	-	-	none	-	-	53. Stand Here
+53	29442	other	action	-	54	194.13	94.94	-104.96	-	-	none	-	-	54. Use Saurian To Solve Puzzle
+54	29443	other	action	-	55	168.59	95.10	-66.59	-	-	none	-	-	55. Stand Here & Kill The Enemies
+55	29444	other	action	other	56	197.53	95.59	-59.58	-	-	none	-	-	56. Stand Here & Kill The Enemies - Follow NPC
+56	29445	other	action	-	57	258.92	95.23	-104.18	-	-	none	-	-	57. Use Saurian To Solve Puzzle
+57	29446	other	action	-	58	222.15	90.83	-118.13	-	-	none	-	-	58. Stand Here
+58	29447	other	action	-	59	157.53	85.82	-106.49	-	-	none	-	-	59. Break This
+59	29448	other	action	-	60	96.70	80.88	-126.06	-	-	none	-	-	60. Pick Up
+60	29449	other	action	-	61	88.99	79.79	-113.99	-	-	none	-	-	61. Break This
+61	29450	other	action	other	62	110.12	82.83	-93.99	-	-	none	-	-	62. Pick Up - After Picking Up, Go Straight Toward The Light
+62	29451	other	action	-	63	223.66	91.85	-139.79	-	-	none	-	-	63. Use Saurian To Solve Puzzle
+63	29452	other	action	-	64	180.63	105.34	-152.08	-	-	none	-	-	64. Interact
+64	29453	other	action	-	65	196.18	96.53	-129.26	-	-	none	-	-	65. Stand Here
+65	29454	other	action	-	66	204.39	89.51	-126.13	-	-	none	-	-	66. Stand Here
+66	29455	other	action	other	67	206.96	81.68	-126.83	-	-	none	-	-	67. Stand Here - Jump Down When Upper Barrier Is About To Touch
+67	29456	other	action	-	68	209.31	57.83	-120.76	-	-	none	-	-	68. Stand Here
+68	29457	other	action	-	69	223.61	63.98	-152.10	-	-	none	-	-	69. Stand Here
+69	29458	waypoint	item	-	70	101.61	210.25	-144.27	-	-	none	-	-	70. Unlock Teleport Waypoint
+70	29459	other	action	-	71	79.68	209.91	-152.00	-	-	none	-	-	71. Stand Here & Kill The Enemies
+71	29460	other	action	-	72	82.85	214.63	-110.72	-	-	none	-	-	72. Follow NPC
+72	29461	other	action	other	73	6.81	171.68	-147.71	-	-	none	-	-	73. Stand Here & Kill The Enemies - Interact
+73	29462	other	action	-	74	76.00	211.37	-152.34	-	-	none	-	-	74. Interact
+74	29463	other	action	other	75	286.60	202.06	-168.01	-	-	none	-	-	75. Turn Off Auto Dialogs - Talk To NPC
+75	29464	waypoint	item	-	76	304.98	139.00	107.74	-	-	none	-	-	76. Unlock Teleport Waypoint
+76	29465	other	action	other	77	304.22	136.99	119.13	-	-	none	-	-	77. Stand Here & Kill The Enemies - Follow NPC
+77	29466	other	action	-	78	332.50	208.40	203.25	-	-	none	-	-	78. Interact
+78	29467	other	action	-	79	352.44	212.94	220.86	-	-	none	-	-	79. Interact
+79	29468	other	action	-	80	352.32	234.79	221.38	-	-	none	-	-	80. Stand Here
+80	29469	other	action	-	81	368.58	233.83	275.15	-	-	none	-	-	81. Stand Here
+81	29470	other	action	-	82	370.25	234.63	279.24	-	-	none	-	-	82. Stand Here
+82	29471	other	action	-	83	362.54	236.15	301.44	-	-	none	-	-	83. Stand Here
+83	29472	other	action	other	84	335.49	226.96	309.12	-	-	none	-	-	84. Indwell Saurian To Solve Puzzle - Stand On Right - Follow NPC
+84	29473	other	action	-	85	350.52	236.03	296.37	-	-	none	-	-	85. Stand Here
+85	29474	waypoint	item	-	86	346.22	259.21	264.08	-	-	none	-	-	86. Unlock Teleport Waypoint
+86	29475	other	action	-	87	336.36	260.49	266.02	-	-	none	-	-	87. Stand Here
+87	29476	other	action	-	88	314.66	260.39	260.07	-	-	none	-	-	88. Stand Here
+88	29477	other	action	-	89	298.33	259.93	268.82	-	-	none	-	-	89. Stand Here
+89	29478	other	action	-	90	314.36	260.72	273.24	-	-	none	-	-	90. Stand Here
+90	29479	other	action	-	91	322.79	263.07	285.03	-	-	none	-	-	91. Pick Up
+91	29463	other	action	other	92	286.60	202.06	-168.01	-	-	none	-	-	92. Turn Off Auto Dialogs - Talk To NPC
+92	29480	waypoint	item	-	93	512.75	107.05	6.52	-	-	none	-	-	93. Unlock Teleport Waypoint
+93	29481	waypoint	item	-	94	640.04	89.32	-89.35	-	-	none	-	-	94. Unlock Teleport Waypoint
+94	29482	other	action	-	95	736.33	54.10	-148.91	-	-	none	-	-	95. Stand Here & Kill The Enemies
+95	29483	other	action	-	96	731.05	54.16	-174.87	-	-	none	-	-	96. Stand Here & Kill The Enemies
+96	29484	other	action	-	97	735.90	54.54	-163.27	-	-	none	-	-	97. Stand Here & Kill The Enemies
+97	29485	other	action	-	98	747.87	54.03	-168.69	-	-	none	-	-	98. Stand Here & Kill The Enemies
+98	29486	other	action	-	99	754.66	54.12	-163.16	-	-	none	-	-	99. Stand Here & Kill The Enemies
+99	29487	other	action	-	100	728.38	54.06	-156.04	-	-	none	-	-	100. Indwell Saurian To Solve Puzzle
+100	29488	other	action	-	101	737.92	55.85	-164.30	-	-	none	-	-	101. Interact
+101	29489	waypoint	item	-	102	541.04	77.56	-286.68	-	-	none	-	-	102. Unlock Teleport Waypoint
+102	29490	other	action	-	103	513.89	67.79	-337.36	-	-	none	-	-	103. Interact
+103	29491	other	action	wiii	104	497.26	51.65	-329.40	-	-	none	-	-	104. Wiiii
+104	29492	other	action	wiii	105	466.30	-42.75	-316.00	-	-	none	-	-	105. Wiiii
+105	29493	other	action	wiii	106	454.70	-346.48	-387.86	-	-	none	-	-	106. Wiiii
+106	29494	other	action	-	107	457.06	-635.33	-394.31	-	-	none	-	-	107. Teleport Here To Trigger Quest
+107	29495	waypoint	item	-	108	427.85	-635.05	-435.00	-	-	none	-	-	108. Unlock Teleport Waypoint
+108	29496	other	action	-	109	427.47	-635.32	-493.89	-	-	none	-	-	109. Stand Here & Kill The Enemies
+109	29497	other	action	-	110	438.32	-635.33	-498.13	-	-	none	-	-	110. Use Saurian To Solve Puzzle
+110	29498	other	action	-	111	339.78	-633.69	-695.53	-	-	none	-	-	111. Interact
+111	29499	other	action	-	112	391.00	-635.32	-724.32	-	-	none	-	-	112. Use Saurian To Solve Puzzle
+112	29500	other	action	-	113	453.62	-633.91	-647.69	-	-	none	-	-	113. Interact
+113	29501	other	action	-	114	453.75	-628.99	-650.34	-	-	none	-	-	114. Enter
+114	29502	other	action	-	115	644.75	2515.97	-260.37	-	-	none	-	-	115. Teleport Here To Trigger Quest
+115	29503	other	action	-	116	647.39	2515.99	-260.20	-	-	none	-	-	116. Turn Off Kill Aura, Multi, Invincible, Let Boss Kill You
+116	29504	other	action	wiii	117	-2953.83	477.24	10417.67	-	-	none	-	-	117. Wiiii
+117	29505	waypoint	item	-	118	474.34	115.62	-497.06	-	-	none	-	-	118. Unlock Teleport Waypoint
+118	29506	waypoint	item	-	119	252.35	147.10	-424.46	-	-	none	-	-	119. Unlock Teleport Waypoint
+119	29507	waypoint	item	-	120	5.68	770.28	-544.18	-	-	none	-	-	120. Unlock Teleport Waypoint
+120	29508	waypoint	item	-	121	37.00	737.30	383.54	-	-	none	-	-	121. Unlock Teleport Waypoint

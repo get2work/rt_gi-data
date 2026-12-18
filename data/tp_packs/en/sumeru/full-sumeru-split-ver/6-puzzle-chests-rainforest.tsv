@@ -1,0 +1,1005 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Sumeru Split Ver / 6. Puzzle Chests (Rainforest); from pxtk08/Electro-Cat-App-Data Data/Full Sumeru Split Ver.zip (zip sha256 ae555096e297811cc2621b7ab224e2dfe910e70b5f4c05ca765e0be203335c02); format: README.md
+0	16987	puzzle_chest	action	-	352	-673.95	135.47	2664.20	-	-	none	-	-	(352) Dendrogranum
+1	16988	puzzle_chest	action	other	352	-650.10	132.45	2668.38	-	-	none	-	-	(352) Hit Here - Activate The Monument
+2	16989	puzzle_chest	item	-	352	-656.33	131.45	2659.60	-	-	none	-	-	(352) Puzzle Chest
+3	16990	puzzle_chest	action	-	353	-503.58	134.20	2507.33	-	-	none	-	-	(353) Dendrogranum
+4	16991	puzzle_chest	action	-	353	-507.45	143.28	2491.93	-	-	none	-	-	(353) Hit Here
+5	16992	puzzle_chest	action	-	353	-497.66	138.05	2496.57	-	-	none	-	-	(353) Hit Here
+6	16993	puzzle_chest	action	-	353	-487.81	144.63	2531.05	-	-	none	-	-	(353) Hit Here
+7	16990	puzzle_chest	action	-	353	-503.58	134.20	2507.33	-	-	none	-	-	(353) Dendrogranum
+8	16994	puzzle_chest	action	-	353	-466.85	134.75	2517.53	-	-	none	-	-	(353) Hit Here
+9	16995	puzzle_chest	item	-	353	-474.61	134.28	2513.23	-	-	none	-	-	(353) Puzzle Chest
+10	16996	puzzle_chest	action	other	354	-295.44	200.88	2553.30	-	-	none	-	-	(354) Play The Lyre Here - Pass Through
+11	16997	puzzle_chest	action	-	354	-293.82	200.12	2553.35	-	-	none	-	-	(354) Interact
+12	16998	puzzle_chest	item	-	354	-293.60	200.17	2552.23	-	-	none	-	-	(354) Puzzle Chest
+13	16999	puzzle_chest	action	-	355	-794.64	212.30	2681.67	-	-	none	-	-	(355) Dendrogranum
+14	17000	puzzle_chest	action	-	355	-800.35	207.82	2669.81	-	-	none	-	-	(355) Hit Here
+15	17001	puzzle_chest	item	-	355	-800.42	210.93	2679.27	-	-	none	-	-	(355) Puzzle Chest
+16	17002	puzzle_chest	action	-	356	-832.57	181.21	2534.67	-	-	none	-	-	(356) Dendrogranum
+17	17003	puzzle_chest	action	-	356	-831.09	187.02	2550.87	-	-	none	-	-	(356) Hit Here
+18	17004	puzzle_chest	item	-	356	-845.10	192.92	2569.66	-	35.61	none	-	-	(356) Puzzle Chest
+19	17005	puzzle_chest	item	other	357	-1148.17	300.43	2463.78	-	37.56	none	-	-	(357) Activate The Monument x3 - Puzzle Chest
+20	17006	puzzle_chest	action	other	-	-1197.82	297.62	2529.80	-	-	none	-	-	Interact - Observe 2 Withering Zones
+21	17007	puzzle_chest	action	other	-	-996.24	261.16	2335.00	-	-	none	-	-	Interact - Observe 2 Withering Zones
+22	17008	puzzle_chest	action	-	358	-1045.77	252.74	2184.33	-	-	none	-	-	(358) Activate The Monument
+23	17009	puzzle_chest	action	-	358	-1050.64	253.83	2175.49	-	-	none	-	-	(358) Activate The Monument
+24	17010	puzzle_chest	action	-	358	-1042.70	252.45	2173.15	-	-	none	-	-	(358) Activate The Monument
+25	17011	puzzle_chest	item	-	358	-1045.07	252.46	2179.99	-	7.15	ambiguous	-	-	(358) Puzzle Chest
+26	17012	puzzle_chest	action	-	359	-555.68	102.75	2333.77	-	-	none	-	-	(359) Dendrogranum
+27	17013	puzzle_chest	action	-	359	-553.37	102.89	2351.19	-	-	none	-	-	(359) Hit Here
+28	17014	puzzle_chest	action	-	359	-539.47	103.46	2354.87	-	-	none	-	-	(359) Hit Here
+29	17015	puzzle_chest	action	-	359	-544.93	102.67	2364.70	-	-	none	-	-	(359) Hit Here
+30	17016	puzzle_chest	item	-	359	-523.07	102.78	2377.00	-	-	none	-	-	(359) Puzzle Chest
+31	17017	puzzle_chest	action	-	360	-546.52	102.61	2279.42	-	-	none	-	-	(360) Dendrogranum
+32	17018	puzzle_chest	action	-	360	-510.98	108.59	2296.32	-	-	none	-	-	(360) Hit Here
+33	17019	puzzle_chest	action	-	360	-510.16	108.46	2293.87	-	-	none	-	-	(360) Hit Here
+34	17020	puzzle_chest	action	-	360	-511.77	111.96	2300.41	-	-	none	-	-	(360) Hit Here
+35	17021	puzzle_chest	item	-	360	-541.88	102.09	2283.68	-	16.47	none	-	-	(360) Puzzle Chest
+36	17022	puzzle_chest	action	other	361	-668.88	220.65	2443.08	-	-	none	-	-	(361) Stand Here & Kill The Enemies - Interact
+37	17023	puzzle_chest	item	-	361	-668.86	219.29	2447.03	-	-	none	-	-	(361) Puzzle Chest
+38	17024	puzzle_chest	action	-	362	-559.18	201.97	2399.61	-	-	none	-	-	(362) Dendrogranum
+39	17025	puzzle_chest	action	-	362	-550.81	213.87	2367.18	-	-	none	-	-	(362) Hit Here x3
+40	17026	puzzle_chest	item	-	362	-550.15	216.33	2355.11	-	-	none	-	-	(362) Puzzle Chest
+41	17027	puzzle_chest	action	other	363	-504.92	181.65	2420.20	-	-	none	-	-	(363) Play The Lyre Here - Activate The Monument
+42	17028	puzzle_chest	item	-	363	-510.67	181.39	2418.93	-	-	none	-	-	(363) Puzzle Chest
+43	17029	puzzle_chest	action	-	364	-377.87	103.57	2267.17	-	-	none	-	-	(364) Dendrogranum
+44	17030	puzzle_chest	action	-	364	-356.66	107.04	2286.71	-	-	none	-	-	(364) Hit Here
+45	17031	puzzle_chest	action	-	364	-351.20	108.11	2231.80	-	-	none	-	-	(364) Hit Here
+46	17032	puzzle_chest	action	-	364	-396.86	107.08	2243.25	-	-	none	-	-	(364) Hit Here
+47	17033	puzzle_chest	action	other	364	-366.51	108.60	2267.01	-	-	none	-	-	(364) Stand Here & Kill The Enemies - Interact
+48	17034	puzzle_chest	item	-	364	-366.39	108.58	2269.74	-	-	none	-	-	(364) Puzzle Chest
+49	17035	puzzle_chest	action	other	365	-765.45	225.45	2218.22	-	-	none	-	-	(365) Stand Here & Kill The Enemies - Interact
+50	17036	puzzle_chest	item	-	365	-772.48	225.58	2216.85	-	-	none	-	-	(365) Puzzle Chest
+51	17037	puzzle_chest	action	-	366	-719.14	225.07	2242.64	-	-	none	-	-	(366) Collect Surrounding Flowers
+52	17038	puzzle_chest	item	-	366	-723.95	225.09	2242.09	-	-	none	-	-	(366) Puzzle Chest
+53	17039	puzzle_chest	action	other	367	-558.38	284.17	2235.32	-	-	none	-	-	(367) Co-Op Chest - 2 Players Jump On 2 Mushrooms At The Same Time
+54	17040	puzzle_chest	item	-	367	-558.51	283.48	2231.47	-	-	none	-	-	(367) Puzzle Chest
+55	17041	puzzle_chest	action	-	368	-379.75	199.36	2344.14	-	-	none	-	-	(368) Dendrogranum
+56	17042	puzzle_chest	action	-	368	-364.34	194.83	2346.60	-	-	none	-	-	(368) Hit Here
+57	17043	puzzle_chest	action	-	368	-342.47	185.57	2366.79	-	-	none	-	-	(368) Hit Here
+58	17044	puzzle_chest	action	-	368	-309.73	184.96	2354.02	-	-	none	-	-	(368) Dendrogranum
+59	17045	puzzle_chest	action	-	368	-295.34	184.30	2352.66	-	-	none	-	-	(368) Hit Here
+60	17046	puzzle_chest	action	-	368	-251.52	179.93	2382.39	-	-	none	-	-	(368) Hit Here
+61	17047	puzzle_chest	item	-	368	-214.42	189.03	2395.60	-	-	none	-	-	(368) Puzzle Chest
+62	17048	puzzle_chest	action	-	369	-223.51	209.68	2441.86	-	-	none	-	-	(369) Break This
+63	17049	puzzle_chest	action	-	369	-242.46	212.88	2362.01	-	-	none	-	-	(369) Break This
+64	17050	puzzle_chest	item	-	369	-231.64	211.93	2405.20	-	-	none	-	-	(369) Puzzle Chest
+65	17051	puzzle_chest	action	-	370	-46.36	226.97	2486.23	-	-	none	-	-	(370) Dendrogranum
+66	17052	puzzle_chest	action	-	370	-52.81	227.02	2498.84	-	-	none	-	-	(370) Hit Here
+67	17053	puzzle_chest	action	-	370	-55.90	229.23	2524.85	-	-	none	-	-	(370) Hit Here
+68	17054	puzzle_chest	action	-	370	-69.38	233.03	2517.85	-	-	none	-	-	(370) Hit Here
+69	17055	puzzle_chest	action	other	370	-62.70	229.04	2510.10	-	-	none	-	-	(370) Stand Here & Kill The Enemies - Interact
+70	17056	puzzle_chest	item	-	370	-57.53	228.24	2517.27	-	-	none	-	-	(370) Puzzle Chest
+71	17057	puzzle_chest	action	other	371	-341.35	282.88	2116.80	-	-	none	-	-	(371) Hit Here With Dendro - Hit Here With Electro - Interact
+72	17058	puzzle_chest	item	other	371	-341.48	281.11	2127.69	-	-	none	-	-	(371) Hit Here With Dendro - Puzzle Chest
+73	17059	puzzle_chest	action	-	-	246.85	385.25	1995.49	-	-	none	-	-	(UC) Activate The Monument
+74	17060	puzzle_chest	action	-	-	225.11	385.42	2021.86	-	-	none	-	-	(UC) Activate The Monument
+75	17061	puzzle_chest	action	-	-	236.73	381.84	2031.17	-	-	none	-	-	(UC) Activate The Monument
+76	17062	puzzle_chest	action	-	-	263.65	391.35	2010.92	-	-	none	-	-	(UC) Activate The Monument
+77	17063	puzzle_chest	item	-	-	249.09	386.44	2004.90	-	-	none	-	-	(UC) Puzzle Chest
+78	17064	puzzle_chest	action	-	372	160.11	382.02	2145.05	-	-	none	-	-	(372) Dendrogranum
+79	17065	puzzle_chest	action	-	372	160.54	383.00	2142.15	-	-	none	-	-	(372) Hit Here x2
+80	17064	puzzle_chest	action	-	372	160.11	382.02	2145.05	-	-	none	-	-	(372) Dendrogranum
+81	17066	puzzle_chest	action	-	372	168.58	381.93	2144.66	-	-	none	-	-	(372) Hit Here
+82	17067	puzzle_chest	action	-	372	154.60	383.21	2139.50	-	-	none	-	-	(372) Hit Here
+83	17068	puzzle_chest	action	-	372	160.04	383.93	2138.38	-	-	none	-	-	(372) Pick Up
+84	17069	puzzle_chest	item	-	372	303.53	406.90	2460.70	-	-	none	-	-	(372) Puzzle Chest
+85	17070	puzzle_chest	action	other	-	306.05	420.76	2459.99	-	-	none	-	-	Interact - Observe 2 Withering Zones
+86	17071	puzzle_chest	action	other	373	141.25	344.54	2162.74	-	-	none	-	-	(373) Stand Here & Kill The Enemies - Interact
+87	17072	puzzle_chest	item	-	373	136.61	342.27	2161.45	-	34.74	none	-	-	(373) Puzzle Chest
+88	17073	puzzle_chest	action	-	374	235.48	312.61	2114.62	-	-	none	-	-	(374) Dendrogranum
+89	17074	puzzle_chest	action	-	374	233.29	324.32	2096.67	-	-	none	-	-	(374) Hit Here
+90	17075	puzzle_chest	action	-	374	163.42	324.85	2091.24	-	-	none	-	-	(374) Hit Here
+91	17076	puzzle_chest	action	-	374	202.86	319.28	2073.18	-	-	none	-	-	(374) Hit Here
+92	17077	puzzle_chest	item	-	374	200.29	315.08	2082.62	-	-	none	-	-	(374) Puzzle Chest
+93	17078	puzzle_chest	action	-	375	-207.93	234.31	2299.01	-	-	none	-	-	(375) Dendrogranum
+94	17079	puzzle_chest	action	-	375	-213.02	235.82	2293.36	-	-	none	-	-	(375) Hit Here
+95	17080	puzzle_chest	action	-	375	-224.27	235.54	2297.48	-	-	none	-	-	(375) Hit Here
+96	17081	puzzle_chest	action	-	375	-206.18	231.07	2312.58	-	-	none	-	-	(375) Hit Here
+97	17082	puzzle_chest	item	-	375	-196.32	231.23	2307.31	-	-	none	-	-	(375) Puzzle Chest
+98	17083	puzzle_chest	action	other	376	18.55	306.47	2291.10	-	-	none	-	-	(376) Stand Here & Kill The Enemies - Interact
+99	17084	puzzle_chest	item	-	376	14.61	306.31	2289.03	-	-	none	-	-	(376) Puzzle Chest
+100	17085	puzzle_chest	action	-	377	468.19	186.33	2192.84	-	-	none	-	-	(377) Dendrogranum
+101	17086	puzzle_chest	action	-	377	486.64	188.04	2172.04	-	-	none	-	-	(377) Hit Here
+102	17087	puzzle_chest	action	-	377	464.10	187.84	2187.64	-	-	none	-	-	(377) 1
+103	17088	puzzle_chest	action	-	377	488.21	188.01	2192.18	-	-	none	-	-	(377) 2
+104	17089	puzzle_chest	action	-	377	489.30	188.08	2173.02	-	-	none	-	-	(377) 3
+105	17090	puzzle_chest	action	-	377	475.78	187.96	2170.06	-	-	none	-	-	(377) 4
+106	17091	puzzle_chest	action	-	377	470.54	188.30	2205.57	-	-	none	-	-	(377) 5
+107	17092	puzzle_chest	item	-	377	472.23	186.21	2194.36	-	30.66	none	-	-	(377) Puzzle Chest
+108	17093	other	item	-	-	477.32	188.34	2189.17	28751	2.69	sure	-	-	Unlock Domain
+109	17094	puzzle_chest	action	other	378	143.66	258.32	2299.28	-	-	none	-	-	(378) Hit Here With Dendro - Hit Here With Electro
+110	17095	puzzle_chest	item	other	378	146.05	259.53	2302.45	-	-	none	-	-	(378) Interact - Stand Here & Kill The Enemies - Puzzle Chest
+111	17096	puzzle_chest	action	-	379	153.26	236.28	2250.32	-	-	none	-	-	(379) Dendrogranum
+112	17097	puzzle_chest	action	-	379	129.73	252.50	2250.09	-	-	none	-	-	(379) Hit Here
+113	17098	puzzle_chest	action	-	379	140.53	247.47	2271.41	-	-	none	-	-	(379) Hit Here
+114	17099	puzzle_chest	action	-	379	177.26	229.29	2267.99	-	-	none	-	-	(379) Dendrogranum
+115	17100	puzzle_chest	action	-	379	192.35	225.53	2264.60	-	-	none	-	-	(379) Hit Here
+116	17101	puzzle_chest	item	-	379	240.66	207.83	2278.74	-	31.68	none	-	-	(379) Puzzle Chest
+117	17102	puzzle_chest	action	-	380	346.77	183.61	2288.63	-	-	none	-	-	(380) Dendrogranum
+118	17103	puzzle_chest	action	-	380	364.05	192.80	2292.85	-	-	none	-	-	(380) Hit Here
+119	17104	puzzle_chest	action	-	380	356.91	182.11	2299.36	-	-	none	-	-	(380) Hit Here x2
+120	17105	puzzle_chest	item	-	380	356.62	181.94	2300.64	-	27.75	none	-	-	(380) Puzzle Chest
+121	17106	puzzle_chest	action	other	381	122.35	280.60	2458.29	-	-	none	-	-	(381) Hit Here With Dendro - Dendrogranum
+122	17107	puzzle_chest	action	-	381	137.54	286.85	2439.33	-	-	none	-	-	(381) Hit Here
+123	17108	puzzle_chest	action	other	381	118.04	284.98	2435.40	-	-	none	-	-	(381) Hit Here With Dendro - Stand Here & Kill The Enemies
+124	17109	puzzle_chest	action	other	381	141.86	285.58	2461.59	-	-	none	-	-	(381) Hit Here With Dendro - Stand Here & Kill The Enemies
+125	17110	puzzle_chest	item	-	381	140.24	288.45	2435.96	-	-	none	-	-	(381) Puzzle Chest
+126	17111	puzzle_chest	action	-	382	181.28	232.78	2434.26	-	-	none	-	-	(382) Break This
+127	17112	puzzle_chest	action	-	382	242.28	249.95	2483.91	-	-	none	-	-	(382) Break This
+128	17113	puzzle_chest	action	-	382	269.79	231.42	2508.62	-	-	none	-	-	(382) Break This
+129	17114	puzzle_chest	action	-	382	299.33	229.77	2496.31	-	-	none	-	-	(382) Break This
+130	17115	puzzle_chest	item	-	382	287.85	225.21	2522.32	-	24.83	none	-	-	(382) Puzzle Chest
+131	17116	puzzle_chest	action	other	383	220.02	296.25	2463.80	-	-	none	-	-	(383) Play The Lyre Here - Pass Through
+132	17117	puzzle_chest	action	-	383	220.15	297.54	2458.07	-	-	none	-	-	(383) Interact
+133	17118	puzzle_chest	item	-	383	220.14	296.32	2461.93	-	-	none	-	-	(383) Puzzle Chest
+134	17119	puzzle_chest	action	other	384	316.89	269.90	2221.02	-	-	none	-	-	(384) Play The Lyre Here - Activate The Monument
+135	17120	puzzle_chest	item	-	384	297.59	267.78	2213.92	-	-	none	-	-	(384) Puzzle Chest
+136	17121	puzzle_chest	action	-	385	-224.13	221.30	2536.92	-	-	none	-	-	(385) Dendrogranum
+137	17122	puzzle_chest	action	-	385	-207.23	222.53	2538.95	-	-	none	-	-	(385) Hit Here
+138	17123	puzzle_chest	action	-	385	-215.04	222.72	2550.24	-	-	none	-	-	(385) Hit Floating Creature With Electro
+139	17124	puzzle_chest	action	-	385	-215.96	222.79	2549.65	-	-	none	-	-	(385) Light The Torches
+140	17125	puzzle_chest	action	-	385	-233.60	226.13	2558.13	-	-	none	-	-	(385) Light The Torches
+141	17126	puzzle_chest	action	-	385	-241.20	222.14	2539.49	-	-	none	-	-	(385) Light The Torches
+142	17127	puzzle_chest	action	-	385	-212.59	221.42	2531.32	-	-	none	-	-	(385) Light The Torches
+143	17128	puzzle_chest	item	-	385	-221.98	223.36	2547.80	-	-	none	-	-	(385) Puzzle Chest
+144	17129	puzzle_chest	action	other	386	-98.81	203.75	2583.60	-	-	none	-	-	(386) Hit Here With Dendro - Dendrogranum
+145	17130	puzzle_chest	action	-	386	-85.93	158.13	2595.18	-	-	none	-	-	(386) Hit Here
+146	17131	puzzle_chest	item	-	386	-88.27	158.63	2598.02	-	8.17	ambiguous	-	-	(386) Puzzle Chest
+147	17129	puzzle_chest	action	other	387	-98.81	203.75	2583.60	-	-	none	-	-	(387) Hit Here With Dendro - Dendrogranum
+148	17132	puzzle_chest	action	other	387	-108.80	200.50	2624.62	-	-	none	-	-	(387) Hit Here - Activate The Monument
+149	17133	puzzle_chest	action	-	387	-139.98	200.52	2649.59	-	-	none	-	-	(387) Activate The Monument
+150	17134	puzzle_chest	item	-	387	-127.90	201.47	2647.07	-	-	none	-	-	(387) Puzzle Chest
+151	17135	puzzle_chest	action	-	388	-75.71	227.24	2556.88	-	-	none	-	-	(388) Hit Floating Creature With Electro
+152	17136	puzzle_chest	action	-	388	-97.13	219.98	2630.41	-	-	none	-	-	(388) Hit Floating Creature With Electro
+153	17137	puzzle_chest	action	-	388	-94.81	220.48	2631.12	-	-	none	-	-	(388) Light The Torches
+154	17138	puzzle_chest	action	-	388	-84.74	220.48	2634.68	-	-	none	-	-	(388) Light The Torches
+155	17139	puzzle_chest	action	-	388	-66.26	227.59	2560.99	-	-	none	-	-	(388) Light The Torches
+156	17140	puzzle_chest	action	-	388	-75.34	227.17	2558.75	-	-	none	-	-	(388) Light The Torches
+157	17141	puzzle_chest	item	-	388	-79.43	218.51	2597.46	-	9.44	ambiguous	-	-	(388) Puzzle Chest
+158	17142	puzzle_chest	action	-	389	-12.50	171.96	2635.56	-	-	none	-	-	(389) Dendrogranum
+159	17143	puzzle_chest	action	-	389	-18.01	171.81	2633.40	-	-	none	-	-	(389) Hit Here x2
+160	17144	puzzle_chest	action	-	389	-14.70	173.88	2612.40	-	-	none	-	-	(389) Hit Here
+161	17145	puzzle_chest	item	-	389	-16.69	174.12	2611.51	-	-	none	-	-	(389) Puzzle Chest
+162	17146	puzzle_chest	action	-	390	99.92	163.85	2717.17	-	-	none	-	-	(390) Dendrogranum
+163	17147	puzzle_chest	action	-	390	63.45	163.01	2745.19	-	-	none	-	-	(390) Hit Here
+164	17148	puzzle_chest	action	-	390	62.84	163.75	2746.65	-	-	none	-	-	(390) Activate The Monument
+165	17149	puzzle_chest	action	-	390	87.74	162.58	2687.86	-	-	none	-	-	(390) Activate The Monument
+166	17150	puzzle_chest	action	-	390	119.62	171.58	2720.12	-	-	none	-	-	(390) Activate The Monument
+167	17151	puzzle_chest	item	-	390	84.30	162.98	2717.43	31126	7.13	sure	-	-	(390) Puzzle Chest
+168	17152	puzzle_chest	action	-	391	-24.55	297.50	2827.54	-	-	none	-	-	(391) Dendrogranum
+169	17153	puzzle_chest	action	-	391	-6.21	304.95	2820.75	-	-	none	-	-	(391) Hit Here
+170	17154	puzzle_chest	action	-	391	-21.59	296.54	2831.54	-	-	none	-	-	(391) Hit Here
+171	17155	puzzle_chest	action	-	391	6.06	305.40	2817.77	-	-	none	-	-	(391) Hit Here
+172	17152	puzzle_chest	action	-	391	-24.55	297.50	2827.54	-	-	none	-	-	(391) Dendrogranum
+173	17156	puzzle_chest	action	-	391	-5.63	296.85	2835.15	-	-	none	-	-	(391) Hit Here
+174	17157	puzzle_chest	item	-	391	-4.51	305.31	2815.67	-	-	none	-	-	(391) Puzzle Chest
+175	17158	puzzle_chest	action	other	392	-19.04	274.39	2985.15	-	-	none	-	-	(392) Hit Here With Dendro - Hit Here With Electro
+176	17159	puzzle_chest	action	-	392	-16.02	274.75	2983.36	-	-	none	-	-	(392) Interact
+177	17160	oculus	action	-	392	-17.05	376.16	2990.79	29183	2.47	sure	-	-	(392) Oculi
+178	17161	puzzle_chest	item	-	392	-21.02	274.12	2979.63	-	-	none	-	-	(392) Puzzle Chest
+179	17162	puzzle_chest	action	-	393	205.04	249.56	2983.14	-	-	none	-	-	(393) Hit Floating Creature With Electro
+180	17163	puzzle_chest	action	-	393	198.31	253.35	2959.60	-	-	none	-	-	(393) Dendrogranum
+181	17164	puzzle_chest	action	-	393	177.74	252.26	2979.67	-	-	none	-	-	(393) Hit Here
+182	17165	puzzle_chest	action	-	393	179.30	251.39	2984.55	-	-	none	-	-	(393) Hit Floating Creature With Electro
+183	17166	puzzle_chest	action	-	393	175.01	252.89	2984.16	-	-	none	-	-	(393) Light The Torches
+184	17167	puzzle_chest	action	-	393	192.87	254.26	2955.26	-	-	none	-	-	(393) Light The Torches
+185	17168	puzzle_chest	action	-	393	172.76	248.71	2960.60	-	-	none	-	-	(393) Light The Torches
+186	17169	puzzle_chest	action	-	393	207.51	249.48	2983.76	-	-	none	-	-	(393) Light The Torches
+187	17170	puzzle_chest	item	-	393	187.64	249.24	2970.20	-	-	none	-	-	(393) Puzzle Chest
+188	17171	puzzle_chest	action	-	394	158.53	155.44	2926.95	-	-	none	-	-	(394) Activate The Monument
+189	17172	puzzle_chest	action	-	394	132.12	151.42	2907.36	-	-	none	-	-	(394) Activate The Monument
+190	17173	puzzle_chest	action	other	394	113.21	151.39	2899.19	-	-	none	-	-	(394) Play The Lyre Here - Activate The Monument
+191	17174	puzzle_chest	action	-	394	113.07	154.21	2934.76	-	-	none	-	-	(394) Activate The Monument
+192	17175	puzzle_chest	item	-	394	112.49	154.37	2930.17	-	-	none	-	-	(394) Puzzle Chest
+193	17176	puzzle_chest	action	-	395	206.45	85.98	3021.83	-	-	none	-	-	(395) Activate The Monument
+194	17177	puzzle_chest	action	-	395	224.68	90.91	3025.83	-	-	none	-	-	(395) Activate The Monument
+195	17178	puzzle_chest	action	-	395	219.65	85.93	3012.02	-	-	none	-	-	(395) Activate The Monument
+196	17179	puzzle_chest	item	-	395	223.39	86.45	3013.31	-	39.96	none	-	-	(395) Puzzle Chest
+197	17180	puzzle_chest	item	-	396	-39.47	305.42	2258.00	28783	7.78	sure	-	-	(396) Puzzle Chest
+198	17181	puzzle_chest	action	-	397	-372.02	246.12	2629.22	-	-	none	-	-	(397) Dendrogranum
+199	17182	puzzle_chest	action	-	397	-356.76	249.48	2627.59	-	-	none	-	-	(397) Hit Here
+200	17183	puzzle_chest	action	-	397	-354.43	250.07	2630.45	-	-	none	-	-	(397) Hit Here
+201	17184	puzzle_chest	action	-	397	-350.32	248.67	2622.17	-	-	none	-	-	(397) Hit Here
+202	17185	puzzle_chest	item	-	397	-349.85	249.59	2627.04	-	-	none	-	-	(397) Puzzle Chest
+203	17186	puzzle_chest	action	other	398	-518.47	158.49	3614.99	-	-	none	-	-	(398) Play The Lyre Here - Dendrogranum
+204	17187	puzzle_chest	action	-	398	-519.80	155.40	3602.43	-	-	none	-	-	(398) Hit Here
+205	17186	puzzle_chest	action	other	398	-518.47	158.49	3614.99	-	-	none	-	-	(398) Play The Lyre Here - Dendrogranum
+206	17188	puzzle_chest	item	-	398	-516.73	155.39	3604.65	-	-	none	-	-	(398) Puzzle Chest
+207	17189	puzzle_chest	action	-	399	-411.04	248.03	3397.27	-	-	none	-	-	(399) Dendrogranum
+208	17190	puzzle_chest	action	-	399	-407.98	250.26	3391.85	-	-	none	-	-	(399) Hit Here
+209	17191	puzzle_chest	action	-	399	-390.79	252.72	3402.07	-	-	none	-	-	(399) Hit Here
+210	17192	puzzle_chest	action	-	399	-378.90	255.91	3408.56	-	-	none	-	-	(399) Hit Here
+211	17193	puzzle_chest	action	-	399	-370.03	256.32	3421.86	-	-	none	-	-	(399) Dendrogranum
+212	17194	puzzle_chest	action	-	399	-363.02	259.64	3409.68	-	-	none	-	-	(399) Hit Here
+213	17195	puzzle_chest	item	-	399	-356.60	260.55	3409.95	-	-	none	-	-	(399) Puzzle Chest
+214	17196	waypoint	item	-	-	-193.37	255.76	3242.78	28741	2.51	sure	3	489	Teleport Waypoint
+215	17197	puzzle_chest	action	-	400	-85.69	284.82	3195.04	-	-	none	-	-	(400) Dendrogranum
+216	17198	puzzle_chest	action	-	400	-81.17	288.27	3217.91	-	-	none	-	-	(400) Hit Here
+217	17199	puzzle_chest	action	-	400	-42.44	287.99	3205.63	-	-	none	-	-	(400) Hit Here
+218	17200	puzzle_chest	action	-	400	-74.65	293.45	3176.48	-	-	none	-	-	(400) Hit Here
+219	17201	puzzle_chest	action	other	400	-59.21	285.32	3195.34	-	-	none	-	-	(400) Stand Here & Kill The Enemies - Interact
+220	17202	puzzle_chest	item	-	400	-61.17	284.86	3196.28	-	-	none	-	-	(400) Puzzle Chest
+221	17203	puzzle_chest	action	-	401	-224.22	249.39	3336.03	-	-	none	-	-	(401) Dendrogranum
+222	17204	puzzle_chest	action	-	401	-214.32	253.72	3342.48	-	-	none	-	-	(401) Hit Here
+223	17205	puzzle_chest	action	-	401	-210.54	255.96	3338.88	-	-	none	-	-	(401) Hit Here
+224	17206	puzzle_chest	action	-	401	-214.79	254.16	3343.42	-	-	none	-	-	(401) Hit Here
+225	17203	puzzle_chest	action	-	401	-224.22	249.39	3336.03	-	-	none	-	-	(401) Dendrogranum
+226	17207	puzzle_chest	action	-	401	-220.53	249.46	3343.11	-	-	none	-	-	(401) Hit Here
+227	17208	puzzle_chest	action	-	401	-210.79	250.81	3333.06	-	-	none	-	-	(401) Hit Here
+228	17209	puzzle_chest	item	-	401	-216.68	249.71	3334.51	-	-	none	-	-	(401) Puzzle Chest
+229	17210	puzzle_chest	action	-	-	-207.35	226.30	3521.38	-	-	none	-	-	Investigate
+230	17211	puzzle_chest	action	other	402	-172.07	243.50	3524.80	-	-	none	-	-	(402) Play The Lyre Here - Dendrogranum
+231	17212	puzzle_chest	action	-	402	-154.75	251.14	3528.63	-	-	none	-	-	(402) Hit Here
+232	17213	puzzle_chest	item	-	402	-150.90	252.36	3527.67	-	35.82	none	-	-	(402) Puzzle Chest
+233	17214	puzzle_chest	action	-	403	-167.16	248.39	3556.01	-	-	none	-	-	(403) Pick Up
+234	17215	puzzle_chest	item	-	403	-170.24	249.13	3555.98	28851	2.05	sure	-	-	(403) Puzzle Chest
+235	17216	puzzle_chest	action	-	404	-181.55	242.26	3633.20	-	-	none	-	-	(404) Play The Lyre Here
+236	17217	puzzle_chest	action	-	404	-204.15	253.76	3644.28	-	-	none	-	-	(404) Play The Lyre Here
+237	17218	puzzle_chest	action	-	404	-183.42	246.20	3654.52	-	-	none	-	-	(404) Play The Lyre Here
+238	17219	puzzle_chest	item	-	404	-192.53	245.46	3641.76	28771	4.26	sure	-	-	(404) Puzzle Chest
+239	17220	puzzle_chest	action	-	405	-354.32	220.36	3843.10	-	-	none	-	-	(405) Dendrogranum
+240	17221	puzzle_chest	action	-	405	-354.00	228.52	3854.53	-	-	none	-	-	(405) Hit Here
+241	17222	puzzle_chest	action	-	405	-365.11	222.88	3857.33	-	-	none	-	-	(405) Hit Here
+242	17223	puzzle_chest	action	-	405	-366.37	227.55	3884.22	-	-	none	-	-	(405) Hit Here
+243	17220	puzzle_chest	action	-	405	-354.32	220.36	3843.10	-	-	none	-	-	(405) Dendrogranum
+244	17224	puzzle_chest	action	-	405	-346.98	241.60	3887.13	-	-	none	-	-	(405) Hit Here
+245	17225	puzzle_chest	item	-	405	-346.29	238.13	3905.30	-	-	none	-	-	(405) Puzzle Chest
+246	17226	puzzle_chest	action	other	406	-216.80	224.95	3910.55	-	-	none	-	-	(406) Hit Here With Dendro - Dendrogranum
+247	17227	puzzle_chest	action	-	406	-211.48	225.53	3918.24	-	-	none	-	-	(406) Hit Here
+248	17228	puzzle_chest	action	-	406	-212.53	227.44	3923.42	-	-	none	-	-	(406) Hit Here
+249	17229	puzzle_chest	action	-	406	-209.44	226.42	3923.29	-	-	none	-	-	(406) Hit Here
+250	17230	puzzle_chest	item	-	406	-209.40	225.30	3919.33	-	-	none	-	-	(406) Puzzle Chest
+251	17231	puzzle_chest	action	other	407	-264.02	256.10	3752.65	-	-	none	-	-	(407) Play The Lyre Here - Dendrogranum
+252	17232	puzzle_chest	action	-	407	-287.58	242.96	3773.59	-	-	none	-	-	(407) Hit Here
+253	17233	puzzle_chest	item	-	407	-275.91	249.13	3761.89	-	-	none	-	-	(407) Puzzle Chest
+254	17234	puzzle_chest	action	-	408	-391.89	206.58	3653.42	-	-	none	-	-	(408) Dendrogranum
+255	17235	puzzle_chest	action	-	408	-399.28	204.99	3656.74	-	-	none	-	-	(408) Hit Here
+256	17236	puzzle_chest	action	-	408	-427.24	201.81	3669.96	-	-	none	-	-	(408) Hit Here
+257	17237	puzzle_chest	action	-	408	-434.99	212.09	3682.16	-	-	none	-	-	(408) Hit Here
+258	17238	puzzle_chest	action	-	408	-458.33	223.41	3709.79	-	-	none	-	-	(408) Dendrogranum
+259	17239	puzzle_chest	action	-	408	-465.01	222.56	3703.09	-	-	none	-	-	(408) Hit Here
+260	17240	puzzle_chest	item	-	408	-467.65	224.57	3700.70	-	-	none	-	-	(408) Puzzle Chest
+261	17238	puzzle_chest	action	-	409	-458.33	223.41	3709.79	-	-	none	-	-	(409) Dendrogranum
+262	17241	puzzle_chest	action	-	409	-458.77	225.45	3720.99	-	-	none	-	-	(409) Hit Here
+263	17242	puzzle_chest	action	-	409	-417.58	216.61	3742.85	-	-	none	-	-	(409) Hit Here
+264	17243	puzzle_chest	action	-	409	-433.30	210.27	3782.03	-	-	none	-	-	(409) Hit Here
+265	17244	puzzle_chest	action	other	409	-451.36	223.99	3729.44	-	-	none	-	-	(409) Stand Here & Kill The Enemies - Interact
+266	17245	puzzle_chest	item	-	409	-450.91	223.48	3731.26	-	-	none	-	-	(409) Puzzle Chest
+267	17246	puzzle_chest	action	other	410	-1489.24	274.38	3636.70	-	-	none	-	-	(410) Play The Lyre Here - Pass Through
+268	17247	puzzle_chest	action	-	410	-1484.89	275.49	3636.87	-	-	none	-	-	(410) Interact
+269	17248	puzzle_chest	item	-	410	-1488.02	274.71	3636.77	-	-	none	-	-	(410) Puzzle Chest
+270	17249	puzzle_chest	action	-	411	-1401.14	284.77	3727.46	-	-	none	-	-	(411) Dendrogranum
+271	17250	puzzle_chest	action	-	411	-1411.18	231.06	3691.51	-	-	none	-	-	(411) Hit Here
+272	17251	puzzle_chest	item	-	411	-1412.44	230.70	3688.10	-	17.83	none	-	-	(411) Puzzle Chest
+273	17252	puzzle_chest	action	-	412	-1314.10	271.04	3663.07	-	-	none	-	-	(412) Dendrogranum
+274	17253	puzzle_chest	action	-	412	-1288.41	271.56	3671.09	-	-	none	-	-	(412) Hit Here
+275	17254	puzzle_chest	action	-	412	-1270.21	256.86	3644.22	-	-	none	-	-	(412) Hit Here
+276	17255	puzzle_chest	action	-	412	-1321.01	281.67	3650.37	-	-	none	-	-	(412) Hit Here
+277	17256	puzzle_chest	action	other	412	-1296.27	264.35	3654.18	-	-	none	-	-	(412) Stand Here & Kill The Enemies - Interact
+278	17257	puzzle_chest	item	-	412	-1295.16	264.13	3654.89	-	-	none	-	-	(412) Puzzle Chest
+279	17258	puzzle_chest	action	other	413	-1285.70	259.75	3636.71	-	-	none	-	-	(413) Hit Here With Electro - Interact
+280	17259	puzzle_chest	item	-	413	-1288.09	260.48	3641.41	-	-	none	-	-	(413) Puzzle Chest
+281	17260	puzzle_chest	action	other	-	-1281.53	283.05	3561.60	-	-	none	-	-	Interact - Observe 2 Withering Zones
+282	17261	puzzle_chest	action	other	414	-1227.10	243.90	3578.70	-	-	none	-	-	(414) Play The Lyre Here - Run Through
+283	17262	puzzle_chest	action	-	414	-1227.49	243.74	3582.76	-	-	none	-	-	(414) Interact
+284	17263	puzzle_chest	item	-	414	-1227.12	243.82	3581.21	-	-	none	-	-	(414) Puzzle Chest
+285	17264	puzzle_chest	action	-	415	-1201.05	206.48	3489.04	-	-	none	-	-	(415) Dendrogranum
+286	17265	puzzle_chest	action	-	415	-1188.34	204.70	3495.05	-	-	none	-	-	(415) Hit Here x3
+287	17264	puzzle_chest	action	-	415	-1201.05	206.48	3489.04	-	-	none	-	-	(415) Dendrogranum
+288	17266	puzzle_chest	action	-	415	-1167.76	217.66	3505.60	-	-	none	-	-	(415) Hit Here
+289	17267	puzzle_chest	item	-	415	-1187.28	204.14	3497.44	-	-	none	-	-	(415) Puzzle Chest
+290	17268	puzzle_chest	action	other	416	-1102.47	174.60	3708.12	-	-	none	-	-	(416) Play The Lyre Here - Dendrogranum
+291	17269	puzzle_chest	action	-	416	-1113.47	190.46	3753.20	-	-	none	-	-	(416) Hit Here
+292	17268	puzzle_chest	action	other	416	-1102.47	174.60	3708.12	-	-	none	-	-	(416) Play The Lyre Here - Dendrogranum
+293	17270	puzzle_chest	action	-	416	-1115.02	189.56	3748.48	-	-	none	-	-	(416) Hit Here
+294	17268	puzzle_chest	action	other	416	-1102.47	174.60	3708.12	-	-	none	-	-	(416) Play The Lyre Here - Dendrogranum
+295	17271	puzzle_chest	action	-	416	-1107.85	210.47	3660.20	-	-	none	-	-	(416) Hit Here
+296	17268	puzzle_chest	action	other	416	-1102.47	174.60	3708.12	-	-	none	-	-	(416) Play The Lyre Here - Dendrogranum
+297	17272	puzzle_chest	action	-	416	-1058.71	191.15	3758.17	-	-	none	-	-	(416) Hit Here
+298	17268	puzzle_chest	action	other	416	-1102.47	174.60	3708.12	-	-	none	-	-	(416) Play The Lyre Here - Dendrogranum
+299	17272	puzzle_chest	action	-	416	-1058.71	191.15	3758.17	-	-	none	-	-	(416) Hit Here
+300	17273	puzzle_chest	item	-	416	-1107.74	172.56	3700.41	28767	8.56	sure	-	-	(416) Puzzle Chest
+301	17274	puzzle_chest	action	-	417	-1408.10	255.63	3829.23	-	-	none	-	-	(417) Dendrogranum
+302	17275	puzzle_chest	action	-	417	-1409.59	259.27	3842.26	-	-	none	-	-	(417) Hit Here
+303	17276	puzzle_chest	action	-	417	-1386.95	277.29	3858.54	-	-	none	-	-	(417) Hit Here
+304	17277	puzzle_chest	action	-	417	-1433.99	258.37	3837.80	-	-	none	-	-	(417) Hit Here
+305	17278	puzzle_chest	action	other	417	-1396.97	259.59	3842.64	-	-	none	-	-	(417) Stand Here & Kill The Enemies - Interact
+306	17279	puzzle_chest	item	-	417	-1395.79	259.19	3838.38	-	-	none	-	-	(417) Puzzle Chest
+307	17280	puzzle_chest	action	other	-	-1321.58	299.45	3872.06	-	-	none	-	-	Interact - Observe 2 Withering Zones
+308	17281	puzzle_chest	action	other	418	-1456.35	280.39	3890.10	-	-	none	-	-	(418) Stand Here & Kill The Enemies - Interact
+309	17282	puzzle_chest	item	-	418	-1461.83	281.95	3892.83	-	-	none	-	-	(418) Puzzle Chest
+310	17283	puzzle_chest	action	-	419	-1170.40	254.86	3927.20	-	-	none	-	-	(419) Play The Lyre Here
+311	17284	puzzle_chest	item	-	419	-1173.40	255.94	3933.75	-	-	none	-	-	(419) Puzzle Chest
+312	17285	puzzle_chest	action	-	420	-1224.38	227.44	3898.28	-	-	none	-	-	(420) Dendrogranum
+313	17286	puzzle_chest	action	-	420	-1229.07	237.83	3908.54	-	-	none	-	-	(420) Hit Here x3
+314	17285	puzzle_chest	action	-	420	-1224.38	227.44	3898.28	-	-	none	-	-	(420) Dendrogranum
+315	17287	puzzle_chest	action	-	420	-1194.47	264.80	3934.36	-	-	none	-	-	(420) Hit Here
+316	17288	puzzle_chest	item	-	420	-1228.73	238.13	3909.18	-	-	none	-	-	(420) Puzzle Chest
+317	17289	puzzle_chest	action	-	421	-1220.82	252.59	3975.64	-	-	none	-	-	(421) Dendrogranum
+318	17290	puzzle_chest	action	-	421	-1205.92	258.33	3978.04	-	-	none	-	-	(421) Hit Here
+319	17291	puzzle_chest	item	-	421	-1204.03	259.15	3978.59	-	34.34	none	-	-	(421) Puzzle Chest
+320	17292	puzzle_chest	action	other	422	-1178.97	271.05	3984.44	-	-	none	-	-	(422) Stand Here & Kill The Enemies - Interact
+321	17293	puzzle_chest	item	-	422	-1185.79	271.52	3988.82	-	-	none	-	-	(422) Puzzle Chest
+322	17294	puzzle_chest	action	other	-	-1007.98	291.63	3808.10	-	-	none	-	-	Interact - Observe 2 Withering Zones
+323	17295	puzzle_chest	action	-	423	-947.72	209.25	3763.00	-	-	none	-	-	(423) Dendrogranum
+324	17296	puzzle_chest	action	-	423	-969.24	209.63	3777.01	-	-	none	-	-	(423) Hit Here
+325	17297	puzzle_chest	action	-	423	-982.25	218.90	3766.51	-	-	none	-	-	(423) Hit Here
+326	17298	puzzle_chest	action	-	423	-991.57	210.08	3760.67	-	-	none	-	-	(423) Hit Here
+327	17299	puzzle_chest	action	-	423	-980.03	209.84	3773.90	-	-	none	-	-	(423) Stand Here & Kill The Enemies
+328	17300	puzzle_chest	action	-	423	-960.53	216.14	3760.38	-	-	none	-	-	(423) Interact
+329	17301	puzzle_chest	item	-	423	-956.55	209.95	3757.06	-	-	none	-	-	(423) Puzzle Chest
+330	17302	puzzle_chest	action	-	424	-558.26	223.37	3237.24	-	-	none	-	-	(424) Dendrogranum
+331	17303	puzzle_chest	action	-	424	-563.49	223.05	3251.03	-	-	none	-	-	(424) Hit Here
+332	17304	puzzle_chest	action	-	424	-560.37	221.80	3229.80	-	-	none	-	-	(424) Hit Here
+333	17305	puzzle_chest	action	-	424	-586.50	218.66	3220.27	-	-	none	-	-	(424) Hit Here
+334	17306	puzzle_chest	action	other	424	-572.58	219.42	3226.71	-	-	none	-	-	(424) Stand Here & Kill The Enemies - Interact
+335	17307	puzzle_chest	item	-	424	-575.17	219.42	3227.52	-	-	none	-	-	(424) Puzzle Chest
+336	17308	puzzle_chest	action	-	434	-606.63	228.17	3169.28	-	-	none	-	-	(434) NOTE: You Must Not Kill The Sumpter Beast Ahead
+337	17309	puzzle_chest	action	-	434	-604.54	228.02	3167.62	-	-	none	-	-	(434) Teleport To The Spot, Check If It Has Already Passed
+338	17310	puzzle_chest	action	-	434	-602.38	227.99	3166.48	-	-	none	-	-	(434) Then Turn On Kill Aura
+339	17311	puzzle_chest	action	-	425	-579.46	216.33	3131.68	-	-	none	-	-	(425) Stand Here & Kill The Enemies
+340	17312	puzzle_chest	item	-	425	-587.24	215.88	3131.16	28869	3.64	sure	-	-	(425) Puzzle Chest
+341	17313	puzzle_chest	action	-	426	-597.81	226.60	3163.86	-	-	none	-	-	(426) Stand Here & Kill The Enemies
+342	17314	puzzle_chest	action	-	426	-688.80	231.23	3173.48	-	-	none	-	-	(426) Stand Here & Kill The Enemies
+343	17315	puzzle_chest	item	-	426	-665.70	230.19	3174.07	28870	9.47	sure	-	-	(426) Puzzle Chest
+344	17316	puzzle_chest	action	other	427	-706.31	232.47	3156.15	-	-	none	-	-	(427) Hit Here With Dendro - Hit Here With Electro
+345	17317	puzzle_chest	action	other	427	-692.35	226.90	3126.96	-	-	none	-	-	(427) Hit Here With Dendro - Hit Here With Electro
+346	17318	puzzle_chest	action	other	427	-688.81	227.34	3145.65	-	-	none	-	-	(427) Hit Here With Dendro - Hit Here With Electro
+347	17319	puzzle_chest	item	-	427	-705.12	232.08	3155.50	-	-	none	-	-	(427) Puzzle Chest
+348	17320	puzzle_chest	action	-	434	-693.96	278.33	3239.20	-	-	none	-	-	(434) NOTE: Mind Your Kill Aura And Check The Sumpter Beast!!!!
+349	17321	puzzle_chest	action	-	434	-694.83	261.78	3266.10	-	-	none	-	-	(434) Stand Here & Kill The Enemies
+350	17322	puzzle_chest	action	-	428	-696.62	261.29	3275.11	-	-	none	-	-	(428) Challenge
+351	17323	puzzle_chest	item	-	428	-699.48	261.48	3266.16	-	-	none	-	-	(428) Puzzle Chest
+352	17324	puzzle_chest	action	-	434	-715.03	262.60	3374.16	-	-	none	-	-	(434) Stand Here & Kill The Enemies
+353	17325	puzzle_chest	action	-	434	-717.27	256.54	3391.32	-	-	none	-	-	(434) Stand Here & Kill The Enemies
+354	17326	puzzle_chest	action	-	429	-692.20	218.21	3525.39	-	-	none	-	-	(429) Dendrogranum
+355	17327	puzzle_chest	action	-	429	-701.52	222.32	3503.97	-	-	none	-	-	(429) Hit Here
+356	17328	puzzle_chest	action	-	429	-707.74	222.57	3542.16	-	-	none	-	-	(429) Hit Here
+357	17329	puzzle_chest	action	-	429	-721.66	232.75	3524.06	-	-	none	-	-	(429) Hit Here
+358	17330	puzzle_chest	action	other	429	-717.63	224.80	3527.59	-	-	none	-	-	(429) Stand Here & Kill The Enemies - Interact
+359	17331	puzzle_chest	item	-	429	-716.10	224.26	3529.57	-	-	none	-	-	(429) Puzzle Chest
+360	17332	puzzle_chest	action	-	434	-673.56	219.99	3512.06	-	-	none	-	-	(434) Exit Game And Log Back In
+361	17333	puzzle_chest	action	-	434	-694.00	219.98	3510.08	-	-	none	-	-	(434) Stand Here & Kill The Enemies
+362	17334	puzzle_chest	action	-	430	-753.22	197.12	3617.49	-	-	none	-	-	(430) Stand Here & Kill The Enemies
+363	17335	puzzle_chest	action	-	430	-777.09	191.62	3643.03	-	-	none	-	-	(430) Stand Here & Kill The Enemies
+364	17336	puzzle_chest	action	-	430	-764.31	200.47	3643.72	-	-	none	-	-	(430) Stand Here & Kill The Enemies
+365	17337	puzzle_chest	item	-	430	-743.59	208.17	3638.26	28864	6.69	sure	-	-	(430) Puzzle Chest
+366	17338	puzzle_chest	action	other	431	-795.59	180.97	3724.27	-	-	none	-	-	(431) Stand Here & Kill The Enemies - Interact
+367	17339	puzzle_chest	item	-	431	-800.91	180.60	3723.93	-	-	none	-	-	(431) Puzzle Chest
+368	17340	puzzle_chest	action	-	432	-793.56	180.27	3737.91	-	-	none	-	-	(432) Dendrogranum
+369	17341	puzzle_chest	action	-	432	-781.87	183.05	3723.53	-	-	none	-	-	(432) Hit Here
+370	17342	puzzle_chest	action	-	432	-775.41	184.02	3722.49	-	-	none	-	-	(432) Hit Here
+371	17343	puzzle_chest	action	-	432	-765.83	180.76	3737.32	-	-	none	-	-	(432) Hit Here
+372	17344	puzzle_chest	item	-	432	-769.84	180.26	3729.71	-	-	none	-	-	(432) Puzzle Chest
+373	17345	puzzle_chest	action	-	433	-835.34	177.01	3764.65	-	-	none	-	-	(433) Pick Up
+374	17346	puzzle_chest	action	-	433	-849.82	174.75	3762.86	-	-	none	-	-	(433) Pick Up
+375	17347	puzzle_chest	action	-	433	-862.05	178.61	3766.21	-	-	none	-	-	(433) Pick Up
+376	17348	puzzle_chest	item	-	433	-866.21	183.27	3771.94	-	-	none	-	-	(433) Puzzle Chest
+377	17349	puzzle_chest	action	-	434	-600.54	227.16	3182.61	-	-	none	-	-	(434) Turn Off Kill Aura Before Continuing
+378	17350	puzzle_chest	action	-	434	-620.45	217.62	3158.53	-	-	none	-	-	(434) Look On 2 Sides And You Will See The Sumpter Beast, Follow It To The End
+379	17351	puzzle_chest	action	-	434	-841.17	169.56	3727.94	-	-	none	-	-	(434) Almost There, Keep Going!
+380	17352	puzzle_chest	action	-	434	-814.47	177.66	3767.24	-	-	none	-	-	(434) An Eremite Will Appear Here, Kill It To Get A Chest
+381	17353	puzzle_chest	item	-	434	-810.98	178.16	3767.70	-	34.89	none	-	-	(434) Puzzle Chest
+382	17354	puzzle_chest	action	other	-	-950.83	411.43	3188.74	-	-	none	-	-	Interact - Observe 2 Withering Zones
+383	17355	puzzle_chest	action	other	435	-907.48	334.30	3352.02	-	-	none	-	-	(435) Stand Here & Kill The Enemies - Interact
+384	17356	puzzle_chest	item	-	435	-901.32	335.41	3352.58	-	-	none	-	-	(435) Puzzle Chest
+385	17357	puzzle_chest	action	other	436	-739.02	300.00	3273.16	-	-	none	-	-	(436) Stand Here & Kill The Enemies - Interact
+386	17358	puzzle_chest	item	-	436	-744.21	299.59	3272.51	-	-	none	-	-	(436) Puzzle Chest
+387	17359	puzzle_chest	action	-	437	-873.52	318.61	3364.67	-	-	none	-	-	(437) Dendrogranum
+388	17360	puzzle_chest	item	other	437	-901.49	333.08	3368.80	-	-	none	-	-	(437) Hit Here - Puzzle Chest
+389	17361	puzzle_chest	action	-	438	-871.38	313.35	3322.58	-	-	none	-	-	(438) Dendrogranum
+390	17362	puzzle_chest	action	-	438	-859.40	311.79	3310.95	-	-	none	-	-	(438) Hit Here
+391	17363	puzzle_chest	action	-	438	-885.81	314.38	3324.39	-	-	none	-	-	(438) Hit Here
+392	17364	puzzle_chest	action	-	438	-922.35	312.48	3312.87	-	-	none	-	-	(438) Hit Here
+393	17365	puzzle_chest	action	other	438	-905.39	307.16	3297.87	-	-	none	-	-	(438) Stand Here & Kill The Enemies - Interact
+394	17366	puzzle_chest	item	-	438	-900.82	309.73	3309.80	-	-	none	-	-	(438) Puzzle Chest
+395	17367	puzzle_chest	action	-	439	-1040.69	292.24	3282.97	-	-	none	-	-	(439) Dendrogranum
+396	17368	puzzle_chest	action	-	439	-1044.58	290.97	3284.78	-	-	none	-	-	(439) Hit Here
+397	17369	puzzle_chest	action	-	439	-1063.27	289.93	3276.32	-	-	none	-	-	(439) Hit Here
+398	17370	puzzle_chest	action	-	439	-1041.59	287.82	3300.42	-	-	none	-	-	(439) Hit Here
+399	17371	puzzle_chest	item	-	439	-1041.87	291.52	3285.91	-	-	none	-	-	(439) Puzzle Chest
+400	17372	puzzle_chest	action	other	440	-1196.42	263.11	3271.64	-	-	none	-	-	(440) Stand Here & Kill The Enemies - Interact
+401	17373	puzzle_chest	item	-	440	-1193.54	263.64	3270.13	-	-	none	-	-	(440) Puzzle Chest
+402	17374	puzzle_chest	action	-	441	-943.49	220.52	3511.26	-	-	none	-	-	(441) Dendrogranum
+403	17375	puzzle_chest	action	-	441	-960.76	218.84	3500.54	-	-	none	-	-	(441) Hit Here
+404	17376	puzzle_chest	action	-	441	-970.46	207.17	3511.40	-	-	none	-	-	(441) Hit Here
+405	17377	puzzle_chest	action	-	441	-958.98	210.62	3515.72	-	-	none	-	-	(441) Hit Here
+406	17378	puzzle_chest	item	-	441	-943.06	220.92	3509.56	-	-	none	-	-	(441) Puzzle Chest
+407	17379	puzzle_chest	action	other	442	-821.11	238.32	3565.81	-	-	none	-	-	(442) Stand Here & Kill The Enemies - Interact
+408	17380	puzzle_chest	item	-	442	-822.80	237.85	3568.53	-	22.07	none	-	-	(442) Puzzle Chest
+409	17381	puzzle_chest	action	-	443	-855.70	236.44	3504.75	-	-	none	-	-	(443) Dendrogranum
+410	17382	puzzle_chest	action	-	443	-863.03	242.97	3490.21	-	-	none	-	-	(443) Hit Here x2
+411	17383	puzzle_chest	action	-	443	-886.68	243.62	3497.45	-	-	none	-	-	(443) Hit Here
+412	17384	puzzle_chest	item	-	443	-890.26	243.50	3499.29	-	-	none	-	-	(443) Puzzle Chest
+413	17385	puzzle_chest	action	other	-	-1120.35	290.42	3045.40	-	-	none	-	-	Interact - Observe 2 Withering Zones
+414	17386	puzzle_chest	action	other	444	-1047.44	282.22	2962.63	-	-	none	-	-	(444) Stand Here & Kill The Enemies - Interact
+415	17387	puzzle_chest	item	-	444	-1045.78	282.31	2964.44	-	-	none	-	-	(444) Puzzle Chest
+416	17388	puzzle_chest	action	other	445	-1006.06	237.96	2914.64	-	-	none	-	-	(445) Hit Here With Dendro - Stand Here & Kill The Enemies
+417	17389	puzzle_chest	item	-	445	-1016.24	239.52	2906.65	-	-	none	-	-	(445) Puzzle Chest
+418	17390	puzzle_chest	action	-	446	-942.50	218.73	2892.08	-	-	none	-	-	(446) Dendrogranum
+419	17391	puzzle_chest	action	-	446	-958.32	217.46	2900.66	-	-	none	-	-	(446) Hit Here
+420	17392	puzzle_chest	action	-	446	-953.87	213.66	2924.14	-	-	none	-	-	(446) Hit Here
+421	17393	puzzle_chest	action	-	446	-959.96	207.08	2944.30	-	-	none	-	-	(446) Hit Here
+422	17394	puzzle_chest	action	other	446	-970.15	209.62	2927.91	-	-	none	-	-	(446) Stand Here & Kill The Enemies - Interact
+423	17395	puzzle_chest	item	-	446	-967.06	209.14	2927.17	-	-	none	-	-	(446) Puzzle Chest
+424	17390	puzzle_chest	action	-	447	-942.50	218.73	2892.08	-	-	none	-	-	(447) Dendrogranum
+425	17396	puzzle_chest	action	other	447	-948.81	217.82	2904.07	-	-	none	-	-	(447) Hit Here - Hit Floating Creature With Electro
+426	17397	puzzle_chest	action	-	447	-945.30	218.38	2906.02	-	-	none	-	-	(447) Light The Torches
+427	17398	puzzle_chest	action	-	447	-936.05	221.35	2886.05	-	-	none	-	-	(447) Light The Torches
+428	17399	puzzle_chest	action	-	447	-956.90	218.43	2878.53	-	-	none	-	-	(447) Light The Torches
+429	17400	puzzle_chest	action	-	447	-957.28	219.74	2892.73	-	-	none	-	-	(447) Light The Torches
+430	17401	puzzle_chest	item	-	447	-948.96	217.98	2895.97	-	-	none	-	-	(447) Puzzle Chest
+431	17402	puzzle_chest	action	-	448	-1193.61	275.76	2850.47	-	-	none	-	-	(448) Stand Here & Kill The Enemies
+432	17403	puzzle_chest	action	-	448	-1205.54	278.72	2847.01	-	-	none	-	-	(448) Interact
+433	17404	puzzle_chest	item	-	448	-1198.10	274.46	2858.65	-	-	none	-	-	(448) Puzzle Chest
+434	17405	puzzle_chest	action	-	449	-484.41	263.71	3724.46	-	-	none	-	-	(449) Activate The Monument
+435	17406	puzzle_chest	action	-	449	-482.77	261.97	3731.41	-	-	none	-	-	(449) Activate The Monument
+436	17407	puzzle_chest	action	-	449	-466.65	259.50	3724.70	-	-	none	-	-	(449) Activate The Monument
+437	17408	puzzle_chest	action	-	449	-457.91	256.62	3710.66	-	-	none	-	-	(449) Activate The Monument
+438	17409	puzzle_chest	action	-	449	-448.19	252.56	3708.25	-	-	none	-	-	(449) Activate The Monument
+439	17410	puzzle_chest	action	-	449	-423.68	247.58	3708.34	-	-	none	-	-	(449) Activate The Monument
+440	17411	puzzle_chest	action	-	449	-417.19	244.07	3690.71	-	-	none	-	-	(449) Activate The Monument
+441	17412	puzzle_chest	item	-	449	-479.33	263.62	3722.54	-	-	none	-	-	(449) Puzzle Chest
+442	17413	puzzle_chest	action	-	450	-632.09	29.95	3765.32	-	-	none	-	-	(450) Play The Lyre Here
+443	17414	puzzle_chest	action	other	450	-568.62	-38.25	3820.98	-	-	none	-	-	(450) Hit Floating Creature With Electro - Interact
+444	17415	puzzle_chest	item	-	450	-530.54	-42.85	3826.09	-	2.30	ambiguous	-	-	(450) Puzzle Chest
+445	17416	puzzle_chest	action	-	-	-544.58	-42.84	3824.75	-	-	none	-	-	Stand Here & Kill The Enemies
+446	17417	puzzle_chest	action	-	-	-532.59	-38.05	3815.14	-	-	none	-	-	Activate The Monument
+447	17418	puzzle_chest	action	-	451	-638.37	212.66	2985.43	-	-	none	-	-	(451) Dendrogranum
+448	17419	puzzle_chest	action	-	451	-654.78	214.41	2985.79	-	-	none	-	-	(451) Hit Here
+449	17420	puzzle_chest	action	-	451	-647.36	216.99	3005.24	-	-	none	-	-	(451) Hit Here
+450	17421	puzzle_chest	action	-	451	-688.78	217.31	3004.91	-	-	none	-	-	(451) Hit Here
+451	17422	puzzle_chest	action	other	451	-669.53	216.82	3008.97	-	-	none	-	-	(451) Stand Here & Kill The Enemies - Interact
+452	17423	puzzle_chest	item	-	451	-668.67	214.61	3001.17	-	-	none	-	-	(451) Puzzle Chest
+453	17424	puzzle_chest	action	-	452	-594.89	229.92	2954.68	-	-	none	-	-	(452) Dendrogranum
+454	17425	puzzle_chest	action	-	452	-590.77	229.32	2953.07	-	-	none	-	-	(452) Hit Here
+455	17424	puzzle_chest	action	-	452	-594.89	229.92	2954.68	-	-	none	-	-	(452) Dendrogranum
+456	17426	puzzle_chest	action	-	452	-608.12	224.81	2944.07	-	-	none	-	-	(452) Hit Here
+457	17427	puzzle_chest	action	-	452	-635.02	218.65	2933.22	-	-	none	-	-	(452) Hit Here
+458	17428	puzzle_chest	action	-	452	-641.44	218.05	2949.35	-	-	none	-	-	(452) Hit Here
+459	17429	puzzle_chest	item	-	452	-618.89	222.27	2941.68	-	-	none	-	-	(452) Puzzle Chest
+460	17430	puzzle_chest	action	-	453	-483.63	186.94	3309.62	-	-	none	-	-	(453) Dendrogranum
+461	17431	puzzle_chest	action	-	453	-479.79	188.83	3299.32	-	-	none	-	-	(453) Hit Here
+462	17432	puzzle_chest	action	-	453	-468.72	203.08	3290.42	-	-	none	-	-	(453) Hit Here
+463	17433	puzzle_chest	item	-	453	-484.22	186.60	3296.73	-	-	none	-	-	(453) Puzzle Chest
+464	17434	puzzle_chest	action	-	454	-582.86	126.06	3405.36	-	-	none	-	-	(454) Dendrogranum
+465	17435	puzzle_chest	action	-	454	-584.04	125.85	3402.64	-	-	none	-	-	(454) Hit Here x3 (The Ones On The Flowers)
+466	17436	puzzle_chest	item	-	454	-579.91	115.90	3382.93	31154	6.04	sure	-	-	(454) Puzzle Chest
+467	17437	puzzle_chest	action	-	455	-825.51	104.82	3341.30	-	-	none	-	-	(455) Dendrogranum
+468	17438	puzzle_chest	action	-	455	-838.84	108.80	3352.22	-	-	none	-	-	(455) Hit Here
+469	17439	puzzle_chest	action	-	455	-843.74	100.67	3344.39	-	-	none	-	-	(455) Hit Here
+470	17440	puzzle_chest	item	-	455	-824.64	104.84	3342.55	-	-	none	-	-	(455) Puzzle Chest
+471	17441	other	item	-	-	-822.59	106.64	3349.45	-	2.67	ambiguous	-	-	Unlock Domain
+472	17442	puzzle_chest	action	other	456	-1419.27	204.23	2520.08	-	-	none	-	-	(456) Dendrogranum - Hit Here
+473	17443	puzzle_chest	action	-	456	-1446.43	206.57	2524.76	-	-	none	-	-	(456) Hit Here
+474	17444	puzzle_chest	action	-	456	-1454.41	206.85	2522.98	-	-	none	-	-	(456) Stand Here & Kill The Enemies
+475	17445	puzzle_chest	action	-	456	-1475.96	209.50	2527.55	-	-	none	-	-	(456) Dendrogranum
+476	17446	puzzle_chest	action	-	456	-1475.56	208.99	2521.46	-	-	none	-	-	(456) Hit Here
+477	17447	puzzle_chest	action	-	456	-1482.36	209.72	2522.84	-	-	none	-	-	(456) Stand Here & Kill The Enemies
+478	17445	puzzle_chest	action	-	456	-1475.96	209.50	2527.55	-	-	none	-	-	(456) Dendrogranum
+479	17448	puzzle_chest	action	-	456	-1504.79	210.15	2528.55	-	-	none	-	-	(456) Hit Here
+480	17449	puzzle_chest	item	-	456	-1507.89	210.03	2532.29	-	-	none	-	-	(456) Puzzle Chest
+481	17450	puzzle_chest	action	-	457	-1205.02	207.65	2552.32	-	-	none	-	-	(457) Stand Here
+482	17451	puzzle_chest	action	-	457	-1199.26	182.29	2465.52	-	-	none	-	-	(457) Stand Here
+483	17452	puzzle_chest	action	-	457	-1191.25	174.09	2440.14	-	-	none	-	-	(457) Stand Here
+484	17453	puzzle_chest	action	-	457	-1126.27	173.40	2451.53	-	-	none	-	-	(457) Stand Here
+485	17454	puzzle_chest	item	-	457	-1186.17	199.20	2476.84	-	9.46	ambiguous	-	-	(457) Puzzle Chest
+486	17455	puzzle_chest	action	-	458	-1189.74	199.43	2398.07	-	-	none	-	-	(458) Dendrogranum
+487	17456	puzzle_chest	action	-	458	-1211.13	194.84	2376.63	-	-	none	-	-	(458) Hit Here
+488	17457	puzzle_chest	action	-	458	-1196.33	196.53	2382.93	-	-	none	-	-	(458) Hit Here
+489	17455	puzzle_chest	action	-	458	-1189.74	199.43	2398.07	-	-	none	-	-	(458) Dendrogranum
+490	17458	puzzle_chest	action	-	458	-1200.53	198.95	2410.05	-	-	none	-	-	(458) Hit Here
+491	17459	puzzle_chest	action	-	458	-1230.68	191.40	2414.01	-	-	none	-	-	(458) Hit Here
+492	17460	puzzle_chest	item	-	458	-1236.95	189.35	2417.12	-	-	none	-	-	(458) Puzzle Chest
+493	17461	puzzle_chest	action	-	-	-1286.23	104.45	2320.20	-	-	none	-	-	Fish Here Until You Get The Whispering Parchment
+494	17462	puzzle_chest	action	-	459	-1268.44	104.00	2328.63	-	-	none	-	-	(459) 1
+495	17463	puzzle_chest	action	-	459	-1251.92	104.61	2343.61	-	-	none	-	-	(459) 2
+496	17464	puzzle_chest	item	-	459	-1258.22	104.65	2339.60	-	-	none	-	-	(459) Puzzle Chest
+497	17465	puzzle_chest	action	other	460	-1215.83	145.85	2334.99	-	-	none	-	-	(460) Play The Lyre Here - Pass Through
+498	17466	puzzle_chest	action	-	460	-1212.34	145.00	2332.16	-	-	none	-	-	(460) Interact
+499	17467	puzzle_chest	item	-	460	-1213.39	145.32	2332.90	-	-	none	-	-	(460) Puzzle Chest
+500	17468	puzzle_chest	action	-	461	-1449.36	136.90	2536.13	-	-	none	-	-	(461) Light The Torches
+501	17469	puzzle_chest	action	-	461	-1450.89	136.13	2533.23	-	-	none	-	-	(461) Light The Torches
+502	17470	puzzle_chest	action	-	461	-1446.41	137.40	2528.42	-	-	none	-	-	(461) Light The Torches
+503	17471	puzzle_chest	action	-	461	-1444.75	137.49	2531.60	-	-	none	-	-	(461) Light The Torches
+504	17472	puzzle_chest	item	-	461	-1446.38	137.33	2530.12	-	5.22	ambiguous	-	-	(461) Puzzle Chest
+505	17473	puzzle_chest	action	-	462	-1708.90	130.73	2703.58	-	-	none	-	-	(462) Dendrogranum
+506	17474	puzzle_chest	action	-	462	-1713.26	133.81	2691.31	-	-	none	-	-	(462) Hit Here x2
+507	17475	puzzle_chest	action	-	462	-1715.74	138.83	2681.63	-	-	none	-	-	(462) Hit Here
+508	17476	puzzle_chest	action	-	462	-1685.14	146.18	2639.33	-	-	none	-	-	(462) Dendrogranum
+509	17477	puzzle_chest	action	-	462	-1689.38	146.45	2639.99	-	-	none	-	-	(462) Hit Here
+510	17478	puzzle_chest	action	-	462	-1677.42	139.09	2607.15	-	-	none	-	-	(462) Hit Here
+511	17479	puzzle_chest	item	-	462	-1668.92	136.09	2602.32	-	-	none	-	-	(462) Puzzle Chest
+512	17480	puzzle_chest	action	-	463	-1607.90	229.10	2279.00	-	-	none	-	-	(463) Shoot Slimes
+513	17481	puzzle_chest	action	-	463	-1640.51	214.62	2274.72	-	-	none	-	-	(463) Shoot Slimes
+514	17482	puzzle_chest	action	-	463	-1675.08	190.93	2256.39	-	-	none	-	-	(463) Shoot Slimes
+515	17483	puzzle_chest	action	-	463	-1717.07	208.63	2284.79	-	-	none	-	-	(463) Shoot Slimes
+516	17484	puzzle_chest	action	-	463	-1751.08	196.89	2234.93	-	-	none	-	-	(463) Shoot Slimes
+517	17485	puzzle_chest	action	-	463	-1752.34	197.14	2169.64	-	-	none	-	-	(463) Shoot Slimes
+518	17486	puzzle_chest	item	-	463	-1609.57	227.16	2272.75	-	-	none	-	-	(463) Puzzle Chest
+519	17487	puzzle_chest	action	-	464	-1671.04	111.06	2267.32	-	-	none	-	-	(464) Dendrogranum
+520	17488	puzzle_chest	action	-	464	-1686.83	102.42	2261.50	-	-	none	-	-	(464) Hit Here
+521	17489	puzzle_chest	action	-	464	-1610.49	137.77	2291.61	-	-	none	-	-	(464) Hit Here
+522	17490	puzzle_chest	action	-	464	-1628.07	122.01	2303.15	-	-	none	-	-	(464) Hit Here
+523	17487	puzzle_chest	action	-	464	-1671.04	111.06	2267.32	-	-	none	-	-	(464) Dendrogranum
+524	17491	puzzle_chest	action	-	464	-1671.82	119.50	2280.23	-	-	none	-	-	(464) Hit Here
+525	17492	puzzle_chest	item	-	464	-1670.16	120.71	2286.47	-	5.59	ambiguous	-	-	(464) Puzzle Chest
+526	17493	puzzle_chest	action	other	465	-1746.39	93.75	2245.93	-	-	none	-	-	(465) Play The Lyre Here - Pass Through
+527	17494	puzzle_chest	action	-	465	-1744.59	93.24	2242.01	-	-	none	-	-	(465) Interact
+528	17495	puzzle_chest	item	-	465	-1745.47	93.58	2243.38	-	-	none	-	-	(465) Puzzle Chest
+529	17496	puzzle_chest	action	-	466	-1711.81	138.82	2146.54	-	-	none	-	-	(466) 1
+530	17497	puzzle_chest	action	-	466	-1704.10	139.26	2109.87	-	-	none	-	-	(466) 2
+531	17498	puzzle_chest	action	-	466	-1694.28	134.49	2126.85	-	-	none	-	-	(466) 3
+532	17499	puzzle_chest	action	-	466	-1726.35	142.22	2131.73	-	-	none	-	-	(466) 4
+533	17500	puzzle_chest	item	-	466	-1706.71	139.01	2127.16	-	-	none	-	-	(466) Puzzle Chest
+534	17501	seelie	item	-	467	-1077.90	216.22	2262.47	29058	1.23	sure	-	-	(467) Seelie Location
+535	17502	seelie	item	-	467	-1056.82	219.70	2221.96	-	-	none	-	-	(467) Seelie Court
+536	17503	puzzle_chest	action	other	467	-1058.58	215.68	2229.63	-	-	none	-	-	(467) Dendrogranum - Hit Here
+537	17504	puzzle_chest	item	-	467	-1064.71	215.21	2226.26	-	-	none	-	-	(467) Puzzle Chest
+538	17505	puzzle_chest	action	-	468	-1052.33	174.08	2175.39	-	-	none	-	-	(468) Dendrogranum
+539	17506	puzzle_chest	action	-	468	-1033.58	187.59	2152.20	-	-	none	-	-	(468) Hit Here
+540	17507	puzzle_chest	item	-	468	-1030.19	188.75	2147.45	-	14.61	ambiguous	-	-	(468) Puzzle Chest
+541	17508	puzzle_chest	action	-	469	-1213.22	153.43	2166.23	-	-	none	-	-	(469) Dendrogranum
+542	17509	puzzle_chest	action	-	469	-1217.59	154.18	2163.24	-	-	none	-	-	(469) Hit Here
+543	17510	puzzle_chest	action	-	469	-1225.15	156.13	2164.19	-	-	none	-	-	(469) Hit Here
+544	17511	puzzle_chest	action	-	469	-1237.09	159.00	2156.76	-	-	none	-	-	(469) Hit Here
+545	17512	puzzle_chest	action	other	469	-1233.47	157.08	2159.11	-	-	none	-	-	(469) Stand Here & Kill The Enemies - Interact
+546	17513	puzzle_chest	item	-	469	-1227.41	156.27	2163.39	-	-	none	-	-	(469) Puzzle Chest
+547	17514	puzzle_chest	action	other	470	-1222.58	155.78	2167.75	-	-	none	-	-	(470) Hit Here With Electro - Light The Torches
+548	17515	puzzle_chest	action	-	470	-1214.00	153.42	2163.04	-	-	none	-	-	(470) Light The Torches
+549	17516	puzzle_chest	action	-	470	-1225.42	155.05	2147.95	-	-	none	-	-	(470) Light The Torches
+550	17517	puzzle_chest	action	-	470	-1237.51	158.69	2154.71	-	-	none	-	-	(470) Light The Torches
+551	17518	puzzle_chest	item	-	470	-1215.94	153.85	2163.51	-	-	none	-	-	(470) Puzzle Chest
+552	17519	puzzle_chest	action	-	471	-1637.45	500.11	2165.15	-	-	none	-	-	(471) Play The Lyre Here
+553	17520	puzzle_chest	action	-	471	-1635.21	500.39	2161.75	-	-	none	-	-	(471) Interact
+554	17521	puzzle_chest	item	-	471	-1636.19	500.32	2162.59	-	-	none	-	-	(471) Puzzle Chest
+555	17522	puzzle_chest	action	-	472	-1640.86	457.01	2112.09	-	-	none	-	-	(472) Activate The Monument
+556	17523	puzzle_chest	action	-	472	-1649.24	455.25	2110.22	-	-	none	-	-	(472) Activate The Monument
+557	17524	puzzle_chest	item	-	472	-1644.73	456.39	2111.57	-	-	none	-	-	(472) Puzzle Chest
+558	17525	puzzle_chest	action	-	473	-1739.76	402.23	2166.59	-	-	none	-	-	(473) Dendrogranum
+559	17526	puzzle_chest	action	-	473	-1729.26	405.86	2158.26	-	-	none	-	-	(473) Hit Here
+560	17527	puzzle_chest	action	-	473	-1708.76	404.65	2157.15	-	-	none	-	-	(473) Hit Here
+561	17528	puzzle_chest	action	-	473	-1700.46	414.99	2180.41	-	-	none	-	-	(473) Hit Here
+562	17525	puzzle_chest	action	-	473	-1739.76	402.23	2166.59	-	-	none	-	-	(473) Dendrogranum
+563	17529	puzzle_chest	action	-	473	-1732.82	402.50	2169.90	-	-	none	-	-	(473) Hit Here
+564	17530	puzzle_chest	item	-	473	-1723.42	403.70	2165.53	-	-	none	-	-	(473) Puzzle Chest
+565	17531	puzzle_chest	action	-	474	-1702.31	205.42	2506.08	-	-	none	-	-	(474) Dendrogranum
+566	17532	puzzle_chest	action	other	474	-1731.16	207.35	2494.75	-	-	none	-	-	(474) Hit Here - Follow NPC
+567	17533	puzzle_chest	item	-	474	-1632.23	201.88	2542.35	-	-	none	-	-	(474) Puzzle Chest
+568	17534	puzzle_chest	action	-	475	-1580.45	200.28	2481.14	-	-	none	-	-	(475) Dendrogranum
+569	17535	puzzle_chest	action	-	475	-1561.76	199.53	2486.97	-	-	none	-	-	(475) Hit Here
+570	17536	puzzle_chest	action	-	475	-1552.81	210.37	2498.63	-	-	none	-	-	(475) Hit Here
+571	17537	puzzle_chest	action	-	475	-1572.25	207.47	2463.97	-	-	none	-	-	(475) Hit Here
+572	17538	puzzle_chest	item	-	475	-1572.22	200.05	2475.77	-	31.20	none	-	-	(475) Puzzle Chest
+573	17539	puzzle_chest	action	-	476	-1613.38	200.81	2591.34	-	-	none	-	-	(476) Dendrogranum
+574	17540	puzzle_chest	action	-	476	-1617.68	200.80	2601.02	-	-	none	-	-	(476) Hit Here
+575	17541	puzzle_chest	action	-	476	-1595.93	202.35	2616.99	-	-	none	-	-	(476) Hit Here
+576	17542	puzzle_chest	item	-	476	-1599.17	200.61	2609.72	-	-	none	-	-	(476) Puzzle Chest
+577	17543	puzzle_chest	action	-	477	-1578.17	356.11	2292.63	-	-	none	-	-	(477) Dendrogranum
+578	17544	puzzle_chest	action	-	477	-1581.67	360.01	2288.00	-	-	none	-	-	(477) Hit Here
+579	17545	puzzle_chest	action	-	477	-1568.91	360.17	2283.27	-	-	none	-	-	(477) Hit Here
+580	17546	puzzle_chest	action	-	477	-1576.26	364.49	2273.97	-	-	none	-	-	(477) Hit Here
+581	17547	puzzle_chest	item	-	477	-1573.81	358.10	2287.17	-	28.60	none	-	-	(477) Puzzle Chest
+582	17548	puzzle_chest	action	-	478	-1232.16	305.41	2072.54	-	-	none	-	-	(478) Dendrogranum
+583	17549	puzzle_chest	action	other	478	-1243.95	303.60	2070.03	-	-	none	-	-	(478) Hit Here - Follow NPC
+584	17550	puzzle_chest	item	-	478	-1294.75	279.81	2188.72	-	-	none	-	-	(478) Puzzle Chest
+585	17551	puzzle_chest	action	-	479	-1406.95	303.80	2184.27	-	-	none	-	-	(479) Dendrogranum
+586	17552	puzzle_chest	action	other	479	-1414.25	306.54	2183.02	-	-	none	-	-	(479) Hit Here - Follow NPC
+587	17553	puzzle_chest	item	-	479	-1523.34	344.27	2265.28	-	-	none	-	-	(479) Puzzle Chest
+588	17554	puzzle_chest	action	other	480	-1236.42	273.55	2735.30	-	-	none	-	-	(480) Stand Here & Kill The Enemies - Interact
+589	17555	puzzle_chest	item	-	480	-1239.53	275.03	2738.70	-	16.12	none	-	-	(480) Puzzle Chest
+590	17556	puzzle_chest	action	other	481	-1367.37	254.04	2741.13	-	-	none	-	-	(481) Stand Here & Kill The Enemies - Interact
+591	17557	puzzle_chest	item	-	481	-1362.11	253.67	2737.48	-	38.04	none	-	-	(481) Puzzle Chest
+592	17558	puzzle_chest	action	-	482	-1290.44	235.28	2712.12	-	-	none	-	-	(482) Activate The Monument
+593	17559	puzzle_chest	action	-	482	-1246.41	224.78	2703.46	-	-	none	-	-	(482) Activate The Monument
+594	17560	puzzle_chest	action	-	482	-1265.68	237.41	2708.78	-	-	none	-	-	(482) Activate The Monument
+595	17561	puzzle_chest	item	-	482	-1271.65	237.08	2710.16	-	-	none	-	-	(482) Puzzle Chest
+596	17562	puzzle_chest	action	-	483	-1295.30	200.64	2693.36	-	-	none	-	-	(483) Dendrogranum
+597	17563	puzzle_chest	action	-	483	-1306.14	200.48	2686.79	-	-	none	-	-	(483) Hit Here
+598	17564	puzzle_chest	action	-	483	-1318.80	199.57	2679.01	-	-	none	-	-	(483) Hit Here
+599	17565	puzzle_chest	action	-	483	-1340.22	199.95	2651.83	-	-	none	-	-	(483) Hit Here
+600	17566	puzzle_chest	action	-	483	-1349.49	202.36	2649.28	-	-	none	-	-	(483) Dendrogranum
+601	17567	puzzle_chest	action	-	483	-1369.71	201.90	2662.34	-	-	none	-	-	(483) Hit Here
+602	17568	puzzle_chest	item	-	483	-1384.52	203.01	2671.37	-	-	none	-	-	(483) Puzzle Chest
+603	17569	puzzle_chest	action	-	484	-1625.07	216.02	2791.97	-	-	none	-	-	(484) Dendrogranum
+604	17570	puzzle_chest	action	-	484	-1640.34	220.72	2786.52	-	-	none	-	-	(484) Hit Here
+605	17571	puzzle_chest	action	-	484	-1621.84	212.13	2773.74	-	-	none	-	-	(484) Hit Here
+606	17572	puzzle_chest	action	-	484	-1609.84	207.46	2753.60	-	-	none	-	-	(484) Hit Here
+607	17573	puzzle_chest	action	-	484	-1614.73	212.24	2780.21	-	-	none	-	-	(484) Stand Here & Kill The Enemies
+608	17574	puzzle_chest	action	-	484	-1607.45	215.62	2796.93	-	-	none	-	-	(484) Interact
+609	17575	puzzle_chest	item	-	484	-1619.39	215.17	2795.49	-	-	none	-	-	(484) Puzzle Chest
+610	17569	puzzle_chest	action	-	485	-1625.07	216.02	2791.97	-	-	none	-	-	(485) Dendrogranum
+611	17576	puzzle_chest	action	other	485	-1576.69	217.65	2768.64	-	-	none	-	-	(485) Hit Here - Follow NPC
+612	17577	puzzle_chest	item	-	485	-1588.04	200.62	2715.91	-	-	none	-	-	(485) Puzzle Chest
+613	17578	puzzle_chest	action	-	486	-1526.68	203.37	2747.67	-	-	none	-	-	(486) Activate The Monument
+614	17579	puzzle_chest	action	-	486	-1486.01	206.30	2750.23	-	-	none	-	-	(486) Activate The Monument
+615	17580	puzzle_chest	action	-	486	-1462.90	205.57	2730.81	-	-	none	-	-	(486) Activate The Monument
+616	17581	puzzle_chest	item	-	486	-1530.52	203.52	2751.69	-	-	none	-	-	(486) Puzzle Chest
+617	17582	puzzle_chest	action	-	487	-1835.62	264.55	2846.03	-	-	none	-	-	(487) Dendrogranum
+618	17583	puzzle_chest	action	-	487	-1854.18	259.83	2843.24	-	-	none	-	-	(487) Hit Here
+619	17584	puzzle_chest	action	-	487	-1861.72	257.89	2851.06	-	-	none	-	-	(487) Hit Here x2
+620	17585	puzzle_chest	item	-	487	-1869.42	256.73	2857.89	-	-	none	-	-	(487) Puzzle Chest
+621	17586	puzzle_chest	action	-	488	-1884.51	103.59	2932.57	-	-	none	-	-	(488) Dendrogranum
+622	17587	puzzle_chest	action	-	488	-1864.59	111.37	2924.96	-	-	none	-	-	(488) Hit Here
+623	17588	puzzle_chest	action	-	488	-1863.56	113.01	2921.23	-	-	none	-	-	(488) Activate The Monument
+624	17589	puzzle_chest	action	-	488	-1866.48	87.26	2923.09	-	-	none	-	-	(488) Activate The Monument
+625	17586	puzzle_chest	action	-	488	-1884.51	103.59	2932.57	-	-	none	-	-	(488) Dendrogranum
+626	17590	puzzle_chest	action	-	488	-1878.25	99.07	2914.11	-	-	none	-	-	(488) Hit Here
+627	17591	puzzle_chest	action	-	488	-1876.81	99.98	2910.19	-	-	none	-	-	(488) Activate The Monument
+628	17592	puzzle_chest	item	-	488	-1868.91	87.83	2918.84	-	-	none	-	-	(488) Puzzle Chest
+629	17593	puzzle_chest	action	-	489	-1787.13	232.37	2965.23	-	-	none	-	-	(489) Shoot Slimes
+630	17594	puzzle_chest	item	-	489	-1804.73	222.55	2959.09	-	-	none	-	-	(489) Puzzle Chest
+631	17595	puzzle_chest	action	-	490	-1743.07	183.78	3041.54	-	-	none	-	-	(490) Dendrogranum
+632	17596	puzzle_chest	action	-	490	-1727.92	180.44	3061.30	-	-	none	-	-	(490) Hit Here
+633	17597	puzzle_chest	action	-	490	-1729.25	179.97	3063.60	-	-	none	-	-	(490) Activate The Monument
+634	17598	puzzle_chest	action	-	490	-1721.16	189.53	3037.38	-	-	none	-	-	(490) Activate The Monument
+635	17599	puzzle_chest	action	-	490	-1759.45	186.99	3042.79	-	-	none	-	-	(490) Activate The Monument
+636	17600	puzzle_chest	item	-	490	-1747.62	185.18	3039.99	-	-	none	-	-	(490) Puzzle Chest
+637	17601	puzzle_chest	action	-	491	-1478.80	232.95	2957.80	-	-	none	-	-	(491) 1
+638	17602	puzzle_chest	action	-	491	-1451.03	233.79	2948.37	-	-	none	-	-	(491) 2
+639	17603	puzzle_chest	action	-	491	-1442.14	235.93	2981.52	-	-	none	-	-	(491) 3
+640	17604	puzzle_chest	action	-	491	-1427.43	233.49	2959.34	-	-	none	-	-	(491) 4
+641	17605	puzzle_chest	item	-	491	-1437.06	233.98	2978.76	-	34.87	none	-	-	(491) Puzzle Chest
+642	17606	puzzle_chest	action	-	492	-1482.84	221.49	3132.79	-	-	none	-	-	(492) Dendrogranum
+643	17607	puzzle_chest	action	-	492	-1478.01	224.10	3133.21	-	-	none	-	-	(492) Hit Here
+644	17608	puzzle_chest	action	-	492	-1513.74	231.50	3108.87	-	-	none	-	-	(492) Hit Here
+645	17609	puzzle_chest	action	-	492	-1515.39	218.85	3133.46	-	-	none	-	-	(492) Hit Here
+646	17610	puzzle_chest	action	other	492	-1500.50	218.90	3129.74	-	-	none	-	-	(492) Stand Here & Kill The Enemies - Interact
+647	17611	puzzle_chest	item	-	492	-1496.93	219.44	3127.43	-	-	none	-	-	(492) Puzzle Chest
+648	17612	puzzle_chest	action	-	493	-1487.47	176.70	3213.05	-	-	none	-	-	(493) Dendrogranum
+649	17613	puzzle_chest	action	-	493	-1491.46	177.03	3197.53	-	-	none	-	-	(493) Hit Here
+650	17614	puzzle_chest	action	-	493	-1518.50	182.46	3205.99	-	-	none	-	-	(493) Hit Here
+651	17615	puzzle_chest	action	-	493	-1505.14	189.88	3209.62	-	-	none	-	-	(493) Hit Here
+652	17616	puzzle_chest	item	-	493	-1496.29	177.04	3196.23	-	-	none	-	-	(493) Puzzle Chest
+653	17617	puzzle_chest	action	-	494	-1232.81	282.65	2860.91	-	-	none	-	-	(494) Dendrogranum
+654	17618	puzzle_chest	action	-	494	-1242.17	280.02	2871.00	-	-	none	-	-	(494) Hit Here
+655	17619	puzzle_chest	action	-	494	-1265.40	275.30	2895.95	-	-	none	-	-	(494) Hit Here
+656	17620	puzzle_chest	item	-	494	-1285.84	272.83	2905.86	-	-	none	-	-	(494) Puzzle Chest
+657	17621	puzzle_chest	action	-	495	-1313.45	275.42	2868.61	-	-	none	-	-	(495) Dendrogranum
+658	17622	puzzle_chest	action	-	495	-1309.55	275.61	2881.32	-	-	none	-	-	(495) Hit Here
+659	17623	puzzle_chest	action	-	495	-1278.15	282.71	2861.21	-	-	none	-	-	(495) Hit Here
+660	17624	puzzle_chest	action	-	495	-1294.15	284.22	2842.55	-	-	none	-	-	(495) Hit Here
+661	17625	puzzle_chest	action	-	495	-1302.88	277.22	2865.23	-	-	none	-	-	(495) Stand Here & Kill The Enemies
+662	17626	puzzle_chest	action	-	495	-1311.30	277.65	2849.74	-	-	none	-	-	(495) Interact
+663	17627	puzzle_chest	item	-	495	-1317.89	275.83	2855.47	-	20.39	none	-	-	(495) Puzzle Chest
+664	17621	puzzle_chest	action	-	496	-1313.45	275.42	2868.61	-	-	none	-	-	(496) Dendrogranum
+665	17628	puzzle_chest	action	other	496	-1331.94	275.16	2862.21	-	-	none	-	-	(496) Hit Here - Follow NPC
+666	17629	puzzle_chest	item	-	496	-1356.76	274.84	2784.37	-	-	none	-	-	(496) Puzzle Chest
+667	17630	puzzle_chest	action	-	497	-1389.24	269.08	2829.34	-	-	none	-	-	(497) Dendrogranum
+668	17631	puzzle_chest	action	-	497	-1392.23	269.09	2847.35	-	-	none	-	-	(497) Hit Here
+669	17632	puzzle_chest	item	-	497	-1395.84	267.79	2848.02	-	-	none	-	-	(497) Puzzle Chest
+670	17633	puzzle_chest	action	-	498	-1238.10	202.80	3402.24	-	-	none	-	-	(498) Dendrogranum
+671	17634	puzzle_chest	action	-	498	-1223.42	204.95	3397.03	-	-	none	-	-	(498) Hit Here
+672	17635	puzzle_chest	action	-	498	-1236.41	202.66	3372.29	-	-	none	-	-	(498) Hit Here
+673	17636	puzzle_chest	action	-	498	-1229.34	201.84	3410.12	-	-	none	-	-	(498) Hit Here
+674	17637	puzzle_chest	item	-	498	-1229.32	204.28	3398.52	33404	1.90	sure	-	-	(498) Puzzle Chest
+675	17638	puzzle_chest	action	other	-	-1334.08	155.53	3411.53	-	-	none	-	-	Play The Lyre Here - Change To Rainy Weather
+676	17639	puzzle_chest	action	-	499	-1339.56	151.54	3413.22	-	-	none	-	-	(499) Dendrogranum
+677	17640	puzzle_chest	action	-	499	-1341.34	150.84	3413.43	-	-	none	-	-	(499) Hit Here x4
+678	17641	puzzle_chest	item	-	499	-1344.56	149.32	3413.11	-	38.94	none	-	-	(499) Puzzle Chest
+679	17642	puzzle_chest	item	other	500	-1319.40	178.66	3445.13	31149	1.84	sure	-	-	(500) Water Bubble - Puzzle Chest
+680	17643	puzzle_chest	action	-	-	-1319.53	178.94	3448.85	-	-	none	-	-	If You Haven't Picked Up This Chest, Wait For Server Reset
+681	17644	puzzle_chest	action	-	501	-1326.54	190.92	3482.64	-	-	none	-	-	(501) Water Bubble
+682	17645	puzzle_chest	item	-	501	-1328.71	193.44	3484.82	-	-	none	-	-	(501) Puzzle Chest
+683	17646	puzzle_chest	action	-	-	-1336.32	155.68	3410.63	-	-	none	-	-	Change To Sunny Weather
+684	17647	puzzle_chest	action	-	502	-1532.39	193.47	3488.86	-	-	none	-	-	(502) Dendrogranum
+685	17648	puzzle_chest	action	-	502	-1539.57	194.47	3494.86	-	-	none	-	-	(502) Hit Here x3
+686	17649	puzzle_chest	item	-	502	-1553.35	193.24	3493.67	-	27.11	none	-	-	(502) Puzzle Chest
+687	17650	puzzle_chest	action	-	503	-1362.51	202.68	3248.54	-	-	none	-	-	(503) Dendrogranum
+688	17651	puzzle_chest	action	-	503	-1350.72	201.63	3244.71	-	-	none	-	-	(503) Hit Here
+689	17652	puzzle_chest	action	-	503	-1338.68	200.89	3262.95	-	-	none	-	-	(503) Hit Here
+690	17653	puzzle_chest	action	-	503	-1333.08	201.59	3254.24	-	-	none	-	-	(503) Hit Here
+691	17654	puzzle_chest	action	other	503	-1344.80	201.35	3250.30	-	-	none	-	-	(503) Stand Here & Kill The Enemies - Interact
+692	17655	puzzle_chest	item	-	503	-1344.15	201.39	3249.78	-	-	none	-	-	(503) Puzzle Chest
+693	17656	puzzle_chest	action	other	504	-1241.30	241.39	3312.14	-	-	none	-	-	(504) Play The Lyre Here - Pass Through
+694	17657	puzzle_chest	action	-	504	-1238.31	240.54	3308.06	-	-	none	-	-	(504) Interact
+695	17658	puzzle_chest	item	-	504	-1239.32	241.12	3309.63	-	-	none	-	-	(504) Puzzle Chest
+696	17659	puzzle_chest	action	-	505	-1294.46	198.76	3162.76	-	-	none	-	-	(505) Dendrogranum
+697	17660	puzzle_chest	action	-	505	-1302.62	198.26	3162.87	-	-	none	-	-	(505) Hit Here x3
+698	17661	puzzle_chest	item	-	505	-1302.24	197.41	3159.74	-	-	none	-	-	(505) Puzzle Chest
+699	17662	puzzle_chest	action	other	506	-1339.51	235.82	3308.65	-	-	none	-	-	(506) Stand Here & Kill The Enemies - Interact
+700	17663	puzzle_chest	item	-	506	-1334.16	235.25	3306.68	-	19.91	none	-	-	(506) Puzzle Chest
+701	17664	puzzle_chest	action	-	507	-1283.47	181.95	3326.82	-	-	none	-	-	(507) Dendrogranum
+702	17665	puzzle_chest	action	-	507	-1285.65	190.33	3281.78	-	-	none	-	-	(507) Hit Here
+703	17666	puzzle_chest	action	-	507	-1296.44	188.49	3277.38	-	-	none	-	-	(507) Hit Here
+704	17667	puzzle_chest	action	-	507	-1315.77	194.90	3306.92	-	-	none	-	-	(507) Hit Here
+705	17668	puzzle_chest	action	other	507	-1303.23	185.65	3293.19	-	-	none	-	-	(507) Stand Here & Kill The Enemies - Interact
+706	17669	puzzle_chest	item	-	507	-1298.32	185.03	3300.22	-	-	none	-	-	(507) Puzzle Chest
+707	17670	puzzle_chest	action	-	508	-1620.37	196.14	3488.09	-	-	none	-	-	(508) Dendrogranum
+708	17671	puzzle_chest	action	-	508	-1621.74	196.42	3465.54	-	-	none	-	-	(508) Hit Here
+709	17672	puzzle_chest	action	-	508	-1632.82	202.95	3491.70	-	-	none	-	-	(508) Hit Here
+710	17673	puzzle_chest	action	-	508	-1651.59	198.49	3480.88	-	-	none	-	-	(508) Hit Here
+711	17674	puzzle_chest	action	other	508	-1639.10	195.49	3479.94	-	-	none	-	-	(508) Stand Here & Kill The Enemies - Interact
+712	17675	puzzle_chest	item	-	508	-1642.16	195.76	3476.76	-	-	none	-	-	(508) Puzzle Chest
+713	17676	puzzle_chest	action	-	-	-1729.73	124.76	3317.17	-	-	none	-	-	Change To Rainy Weather
+714	17677	puzzle_chest	item	other	509	-1658.28	94.89	3304.05	31147	3.14	sure	-	-	(509) Water Bubble - Puzzle Chest
+715	17678	puzzle_chest	action	-	-	-1661.02	94.76	3304.03	-	-	none	-	-	If You Haven't Picked Up This Chest, Wait For Server Reset
+716	17679	puzzle_chest	action	-	-	-1731.91	125.24	3319.05	-	-	none	-	-	Change To Sunny Weather
+717	17680	puzzle_chest	action	-	510	-1932.08	217.48	3274.88	-	-	none	-	-	(510) Dendrogranum
+718	17681	puzzle_chest	action	-	510	-1932.40	217.68	3261.38	-	-	none	-	-	(510) Hit Here
+719	17682	puzzle_chest	action	-	510	-1946.31	224.40	3282.11	-	-	none	-	-	(510) Hit Here
+720	17683	puzzle_chest	action	-	510	-1970.68	228.75	3268.62	-	-	none	-	-	(510) Hit Here
+721	17684	puzzle_chest	action	other	510	-1947.86	219.57	3264.88	-	-	none	-	-	(510) Stand Here & Kill The Enemies - Interact
+722	17685	puzzle_chest	item	-	510	-1946.40	219.18	3261.92	-	-	none	-	-	(510) Puzzle Chest
+723	17686	puzzle_chest	action	-	-	-1845.37	-2.94	3297.77	-	-	none	-	-	Change To Rainy Weather
+724	17687	puzzle_chest	action	-	511	-1455.41	277.15	3458.77	-	-	none	-	-	(511) Dendrogranum
+725	17688	puzzle_chest	item	other	511	-1555.45	284.48	3518.84	31148	4.40	sure	-	-	(511) Hit Here - Puzzle Chest
+726	17689	puzzle_chest	action	-	512	-1711.28	191.45	3378.94	-	-	none	-	-	(512) Hit Here With Dendro
+727	17690	puzzle_chest	item	-	512	-1713.18	191.49	3378.97	-	4.21	ambiguous	-	-	(512) Puzzle Chest
+728	17691	puzzle_chest	action	-	513	-1896.25	296.37	3193.93	-	-	none	-	-	(513) Water Bubble Challenge
+729	17692	puzzle_chest	item	-	513	-1894.62	295.63	3196.65	-	14.06	ambiguous	-	-	(513) Puzzle Chest
+730	17693	puzzle_chest	action	-	514	-1555.52	284.47	3521.16	-	-	none	-	-	(514) Hit Here With Dendro
+731	17694	puzzle_chest	action	-	514	-1719.23	190.59	3369.71	-	-	none	-	-	(514) Hit Here With Dendro
+732	17695	puzzle_chest	action	-	514	-1904.66	271.30	3220.48	-	-	none	-	-	(514) Hit Here With Dendro
+733	17696	puzzle_chest	action	-	514	-1695.51	254.28	3130.08	-	-	none	-	-	(514) Hit Here With Dendro
+734	17697	puzzle_chest	action	-	514	-1645.74	309.12	3098.91	-	-	none	-	-	(514) Hit Here With Dendro
+735	17698	puzzle_chest	action	-	514	-1507.01	283.56	3244.89	-	-	none	-	-	(514) Hit Here With Dendro
+736	17699	puzzle_chest	action	-	514	-1332.59	292.04	3256.41	-	-	none	-	-	(514) Hit Here With Dendro
+737	17700	puzzle_chest	item	-	514	-1355.82	260.94	3314.22	28790	3.07	sure	-	-	(514) Puzzle Chest
+738	17701	puzzle_chest	action	-	-	-1847.18	-2.30	3298.53	-	-	none	-	-	Change To Sunny Weather
+739	17702	puzzle_chest	action	-	-	-1880.66	9.60	3247.88	-	-	none	-	-	Activate The Monument
+740	17703	puzzle_chest	action	other	-	-1874.46	11.91	3345.53	-	-	none	-	-	Play The Lyre Here - Dendrogranum
+741	17704	puzzle_chest	action	-	-	-1875.86	9.50	3249.65	-	-	none	-	-	Hit Here
+742	17705	other	item	-	-	-1842.03	7.40	3232.41	-	5.19	ambiguous	-	-	Unlock Domain
+743	17706	puzzle_chest	action	-	515	-1919.86	14.65	3234.95	-	-	none	-	-	(515) Jump On These Mushrooms Without Touching The Ground
+744	17707	puzzle_chest	action	wiii	515	-1919.86	18.28	3234.95	-	-	none	-	-	(515) Wiii
+745	17708	puzzle_chest	action	wiii	515	-1916.82	18.24	3243.45	-	-	none	-	-	(515) Wiii
+746	17709	puzzle_chest	action	wiii	515	-1924.01	18.55	3252.24	-	-	none	-	-	(515) Wiii
+747	17710	puzzle_chest	item	-	515	-1921.59	15.28	3252.87	-	32.59	none	-	-	(515) Puzzle Chest
+748	17711	puzzle_chest	action	other	516	-1802.71	88.32	3374.59	-	-	none	-	-	(516) Play The Lyre Here - Dendrogranum - Hit Here
+749	17712	puzzle_chest	item	-	516	-1794.54	93.07	3391.62	-	-	none	-	-	(516) Puzzle Chest
+750	17713	puzzle_chest	action	-	517	-1794.35	122.90	3480.30	-	-	none	-	-	(517) Dendrogranum
+751	17714	puzzle_chest	action	-	517	-1803.92	124.24	3482.45	-	-	none	-	-	(517) Hit Here x3
+752	17715	puzzle_chest	item	-	517	-1802.98	126.89	3487.64	-	-	none	-	-	(517) Puzzle Chest
+753	17716	puzzle_chest	action	-	518	-1770.73	149.20	3534.16	-	-	none	-	-	(518) Pick Up
+754	17717	puzzle_chest	action	-	518	-1767.17	147.69	3524.77	-	-	none	-	-	(518) Pick Up
+755	17718	puzzle_chest	action	-	518	-1770.01	146.21	3511.29	-	-	none	-	-	(518) Pick Up
+756	17719	puzzle_chest	item	-	518	-1770.60	146.09	3508.54	-	-	none	-	-	(518) Puzzle Chest
+757	17720	puzzle_chest	action	-	519	-1775.03	150.20	3550.72	-	-	none	-	-	(519) Dendrogranum
+758	17721	puzzle_chest	action	-	519	-1777.45	154.95	3560.40	-	-	none	-	-	(519) Hit Here
+759	17722	puzzle_chest	action	-	519	-1777.94	161.03	3569.13	-	-	none	-	-	(519) Hit Here x2
+760	17723	puzzle_chest	item	-	519	-1776.52	162.21	3578.12	-	10.70	ambiguous	-	-	(519) Puzzle Chest
+761	17724	puzzle_chest	action	-	520	-1643.71	285.57	3801.87	-	-	none	-	-	(520) Pick Up
+762	17725	puzzle_chest	action	-	520	-1651.49	288.83	3803.33	-	-	none	-	-	(520) Pick Up
+763	17726	puzzle_chest	action	-	520	-1658.17	291.49	3799.35	-	-	none	-	-	(520) Pick Up
+764	17727	puzzle_chest	item	-	520	-1660.35	290.26	3802.09	-	-	none	-	-	(520) Puzzle Chest
+765	17728	puzzle_chest	action	-	521	-1871.69	323.10	3739.08	-	-	none	-	-	(521) Dendrogranum
+766	17729	puzzle_chest	action	-	521	-1902.43	328.17	3743.98	-	-	none	-	-	(521) Hit Here
+767	17730	puzzle_chest	action	-	521	-1884.03	321.92	3725.66	-	-	none	-	-	(521) Hit Here x2
+768	17728	puzzle_chest	action	-	521	-1871.69	323.10	3739.08	-	-	none	-	-	(521) Dendrogranum
+769	17731	puzzle_chest	action	-	521	-1902.02	318.34	3766.22	-	-	none	-	-	(521) Hit Here
+770	17732	puzzle_chest	action	-	521	-1885.34	324.20	3759.02	-	-	none	-	-	(521) Hit Here
+771	17733	puzzle_chest	item	-	521	-1870.09	323.49	3738.86	-	-	none	-	-	(521) Puzzle Chest
+772	17734	puzzle_chest	action	-	522	-1796.42	306.99	3731.76	-	-	none	-	-	(522) Dendrogranum
+773	17735	puzzle_chest	action	-	522	-1766.49	306.79	3751.32	-	-	none	-	-	(522) Hit Here
+774	17736	puzzle_chest	item	-	522	-1763.84	306.58	3751.34	-	-	none	-	-	(522) Puzzle Chest
+775	17737	puzzle_chest	action	other	523	-1773.54	265.83	3689.01	-	-	none	-	-	(523) Play The Lyre Here - Dendrogranum
+776	17738	puzzle_chest	action	-	523	-1766.19	246.73	3702.82	-	-	none	-	-	(523) Hit Here
+777	17739	puzzle_chest	item	-	523	-1757.18	241.14	3702.22	-	11.51	ambiguous	-	-	(523) Puzzle Chest
+778	17740	puzzle_chest	action	wiii	524	-1808.17	189.60	3634.85	-	-	none	-	-	(524) Wiiiii
+779	17741	puzzle_chest	action	wiii	524	-1819.19	190.16	3629.98	-	-	none	-	-	(524) Wiiiii
+780	17742	puzzle_chest	action	wiii	524	-1821.27	183.80	3614.53	-	-	none	-	-	(524) Wiiiii
+781	17743	puzzle_chest	item	-	524	-1816.67	175.48	3606.50	-	-	none	-	-	(524) Puzzle Chest
+782	17744	puzzle_chest	action	other	525	-1770.28	166.99	3576.68	-	-	none	-	-	(525) Play The Lyre Here - Dendrogranum - Hit Here
+783	17745	puzzle_chest	action	other	525	-1769.92	165.88	3593.55	-	-	none	-	-	(525) Play The Lyre Here - Dendrogranum - Hit Here
+784	17746	puzzle_chest	item	-	525	-1772.59	165.83	3590.74	-	2.51	ambiguous	-	-	(525) Puzzle Chest
+785	17747	puzzle_chest	action	-	526	-1839.62	354.79	3588.32	-	-	none	-	-	(526) Dendrogranum
+786	17748	puzzle_chest	action	-	526	-1846.28	359.35	3571.31	-	-	none	-	-	(526) Hit Here
+787	17749	puzzle_chest	action	-	526	-1853.48	367.95	3554.52	-	-	none	-	-	(526) Hit Here
+788	17750	puzzle_chest	action	-	526	-1826.44	358.60	3543.20	-	-	none	-	-	(526) Hit Here
+789	17751	puzzle_chest	action	other	526	-1833.08	356.07	3567.32	-	-	none	-	-	(526) Stand Here & Kill The Enemies - Interact
+790	17752	puzzle_chest	item	-	526	-1831.90	356.33	3564.25	-	9.26	ambiguous	-	-	(526) Puzzle Chest
+791	17753	puzzle_chest	action	-	527	-1956.40	375.02	3493.62	-	-	none	-	-	(527) Pick Up
+792	17754	puzzle_chest	action	-	527	-1960.32	375.33	3492.23	-	-	none	-	-	(527) Pick Up
+793	17755	puzzle_chest	action	-	527	-1961.81	375.60	3496.91	-	-	none	-	-	(527) Pick Up
+794	17756	puzzle_chest	action	-	527	-1962.43	375.61	3500.41	-	-	none	-	-	(527) Pick Up
+795	17757	puzzle_chest	action	-	527	-1965.91	375.70	3499.19	-	-	none	-	-	(527) Pick Up
+796	17758	puzzle_chest	action	-	527	-1965.28	375.81	3495.79	-	-	none	-	-	(527) Pick Up
+797	17759	puzzle_chest	action	-	527	-1964.18	375.80	3490.82	-	-	none	-	-	(527) Pick Up
+798	17760	puzzle_chest	item	-	527	-1966.48	375.84	3490.35	-	-	none	-	-	(527) Puzzle Chest
+799	17761	puzzle_chest	item	other	528	-2016.08	470.28	3651.26	33411	2.50	sure	-	-	(528) Dig Up - Investigate - Puzzle Chest
+800	17762	puzzle_chest	item	other	529	-1088.42	264.85	3321.64	33412	3.76	sure	-	-	(529) Dig Up - Puzzle Chest
+801	17763	puzzle_chest	action	other	530	-653.53	200.22	2858.32	-	-	none	-	-	(530) Hit Floating Creature With Electro - Light The Torches
+802	17764	puzzle_chest	action	-	530	-651.25	200.09	2875.21	-	-	none	-	-	(530) Light The Torches
+803	17765	puzzle_chest	action	-	530	-638.94	199.80	2871.33	-	-	none	-	-	(530) Light The Torches
+804	17766	puzzle_chest	action	-	530	-638.18	200.00	2858.27	-	-	none	-	-	(530) Light The Torches
+805	17767	puzzle_chest	item	-	530	-648.59	200.16	2861.67	-	-	none	-	-	(530) Puzzle Chest
+806	17768	puzzle_chest	action	-	531	-719.55	163.12	2952.64	-	-	none	-	-	(531) Dendrogranum
+807	17769	puzzle_chest	action	-	531	-704.86	161.37	2977.20	-	-	none	-	-	(531) Hit Here
+808	17770	puzzle_chest	action	-	531	-706.71	158.69	2949.38	-	-	none	-	-	(531) Hit Here
+809	17771	puzzle_chest	action	-	531	-731.68	156.49	2952.76	-	-	none	-	-	(531) Hit Here
+810	17772	puzzle_chest	action	-	531	-732.41	156.06	2957.78	-	-	none	-	-	(531) Activate The Monument
+811	17773	puzzle_chest	action	-	531	-700.87	161.79	2983.11	-	-	none	-	-	(531) Activate The Monument
+812	17774	puzzle_chest	action	-	531	-703.30	159.39	2946.98	-	-	none	-	-	(531) Activate The Monument
+813	17775	puzzle_chest	item	-	531	-713.31	153.34	2961.50	-	-	none	-	-	(531) Puzzle Chest
+814	17776	puzzle_chest	action	other	532	-833.66	203.56	3025.35	-	-	none	-	-	(532) Play The Lyre Here - Pass Through
+815	17777	puzzle_chest	action	-	532	-836.00	203.29	3021.24	-	-	none	-	-	(532) Interact
+816	17778	puzzle_chest	item	-	532	-835.54	203.51	3022.70	-	-	none	-	-	(532) Puzzle Chest
+817	17779	puzzle_chest	action	-	533	-872.10	219.73	3197.74	-	-	none	-	-	(533) Dendrogranum
+818	17780	puzzle_chest	action	-	533	-859.17	218.71	3220.89	-	-	none	-	-	(533) Hit Here
+819	17781	puzzle_chest	action	-	533	-853.55	217.74	3246.75	-	-	none	-	-	(533) Stand Here & Kill The Enemies
+820	17782	puzzle_chest	item	-	533	-869.34	225.85	3256.94	-	4.10	ambiguous	-	-	(533) Puzzle Chest
+821	17783	seelie	item	other	534	-841.12	213.24	3263.05	-	5.20	ambiguous	-	-	(534) Interact - Seelie Location
+822	17784	puzzle_chest	action	other	534	-889.29	225.63	3213.40	-	-	none	-	-	(534) Seelie Court - Activate The Monument
+823	17785	puzzle_chest	item	-	534	-897.82	225.61	3215.77	-	-	none	-	-	(534) Puzzle Chest
+824	17786	puzzle_chest	action	other	535	-938.93	202.65	3274.22	-	-	none	-	-	(535) Play The Lyre Here - Pass Through
+825	17787	puzzle_chest	action	-	535	-933.53	202.76	3274.92	-	-	none	-	-	(535) Interact
+826	17788	puzzle_chest	item	-	535	-936.34	202.96	3274.66	-	-	none	-	-	(535) Puzzle Chest
+827	17789	puzzle_chest	action	other	536	-915.59	75.64	3135.88	-	-	none	-	-	(536) Play The Lyre Here - Dendrogranum
+828	17790	puzzle_chest	action	-	536	-831.41	140.07	3185.28	-	-	none	-	-	(536) Hit Here
+829	17791	puzzle_chest	item	-	536	-831.29	138.96	3192.01	-	11.73	ambiguous	-	-	(536) Puzzle Chest
+830	17792	puzzle_chest	action	-	537	-834.05	132.88	3204.27	-	-	none	-	-	(537) Hit Here With Pyro
+831	17793	puzzle_chest	action	-	537	-878.15	105.18	3179.99	-	-	none	-	-	(537) Hit Here With Pyro
+832	17794	puzzle_chest	action	-	537	-907.89	116.63	3218.09	-	-	none	-	-	(537) Hit Here With Pyro
+833	17795	puzzle_chest	item	-	537	-840.45	82.82	3241.00	-	24.76	none	-	-	(537) Puzzle Chest
+834	17796	puzzle_chest	action	-	538	-682.32	102.77	2288.38	-	-	none	-	-	(538) Hit Here With Pyro
+835	17797	puzzle_chest	action	-	538	-636.87	103.70	2292.69	-	-	none	-	-	(538) Hit Here With Pyro
+836	17798	puzzle_chest	action	-	538	-662.24	103.85	2256.18	-	-	none	-	-	(538) Hit Here With Pyro
+837	17799	puzzle_chest	item	-	538	-658.89	104.02	2277.05	-	-	none	-	-	(538) Puzzle Chest
+838	17800	puzzle_chest	action	-	539	-54.80	246.84	2335.63	-	-	none	-	-	(539) Hit Here With Pyro
+839	17801	puzzle_chest	action	-	539	-56.39	245.11	2345.87	-	-	none	-	-	(539) Hit Here With Pyro
+840	17802	puzzle_chest	action	-	539	-76.47	246.10	2328.70	-	-	none	-	-	(539) Hit Here With Pyro
+841	17803	puzzle_chest	action	-	539	-80.24	245.31	2345.22	-	-	none	-	-	(539) Hit Here With Pyro
+842	17804	puzzle_chest	action	-	539	-66.78	245.02	2339.89	-	-	none	-	-	(539) Stand Here & Kill The Enemies
+843	17805	puzzle_chest	item	-	539	-55.64	245.13	2339.68	-	-	none	-	-	(539) Puzzle Chest
+844	17806	puzzle_chest	action	-	540	136.37	400.38	2093.16	-	-	none	-	-	(540) Dendrogranum
+845	17807	puzzle_chest	action	other	540	151.87	397.32	2116.99	-	-	none	-	-	(540) Hit Here - Hit Here With Pyro
+846	17808	puzzle_chest	action	-	540	132.90	400.77	2099.25	-	-	none	-	-	(540) Hit Here With Pyro
+847	17809	puzzle_chest	action	-	540	123.43	400.05	2120.17	-	-	none	-	-	(540) Hit Here With Pyro
+848	17810	puzzle_chest	action	-	540	125.19	400.42	2115.19	-	-	none	-	-	(540) Stand Here & Kill The Enemies
+849	17811	puzzle_chest	item	-	540	104.39	402.74	2118.99	-	-	none	-	-	(540) Puzzle Chest
+850	17812	puzzle_chest	action	-	541	-87.72	279.10	2791.62	-	-	none	-	-	(541) Dendrogranum
+851	17813	puzzle_chest	action	other	541	-84.55	277.60	2814.35	-	-	none	-	-	(541) Hit Here - Hit Here With Pyro
+852	17814	puzzle_chest	action	-	541	-64.86	283.66	2813.28	-	-	none	-	-	(541) Hit Here With Pyro
+853	17815	puzzle_chest	action	-	541	-70.77	280.53	2788.98	-	-	none	-	-	(541) Hit Here With Pyro
+854	17816	puzzle_chest	item	-	541	-74.43	280.16	2798.96	-	-	none	-	-	(541) Puzzle Chest
+855	17817	puzzle_chest	action	other	542	-518.90	158.29	3616.68	-	-	none	-	-	(542) Play The Lyre Here - Dendrogranum
+856	17818	puzzle_chest	action	other	542	-442.80	167.24	3564.29	-	-	none	-	-	(542) Hit Here - Hit Here With Pyro
+857	17819	puzzle_chest	action	-	542	-412.68	203.23	3584.17	-	-	none	-	-	(542) Hit Here With Pyro
+858	17820	puzzle_chest	action	-	542	-484.59	158.42	3619.51	-	-	none	-	-	(542) Hit Here With Pyro
+859	17821	puzzle_chest	action	-	542	-443.98	154.96	3582.96	-	-	none	-	-	(542) Stand Here & Kill The Enemies
+860	17822	puzzle_chest	item	-	542	-456.20	155.53	3589.10	-	-	none	-	-	(542) Puzzle Chest
+861	17823	puzzle_chest	action	-	543	-920.60	173.32	3671.25	-	-	none	-	-	(543) Dendrogranum
+862	17824	puzzle_chest	action	other	543	-926.09	172.10	3670.84	-	-	none	-	-	(543) Hit Here - Hit Here With Pyro
+863	17825	puzzle_chest	action	other	543	-938.23	178.97	3691.46	-	-	none	-	-	(543) Hit Here - Hit Here With Pyro
+864	17823	puzzle_chest	action	-	543	-920.60	173.32	3671.25	-	-	none	-	-	(543) Dendrogranum
+865	17826	puzzle_chest	action	other	543	-915.48	172.08	3699.58	-	-	none	-	-	(543) Hit Here - Hit Here With Pyro
+866	17827	puzzle_chest	item	-	543	-918.74	172.35	3689.61	-	-	none	-	-	(543) Puzzle Chest
+867	17828	puzzle_chest	action	-	544	-1126.40	267.53	3371.44	-	-	none	-	-	(544) Dendrogranum
+868	17829	puzzle_chest	action	other	544	-1134.95	280.28	3398.68	-	-	none	-	-	(544) Hit Here - Hit Here With Pyro
+869	17830	puzzle_chest	action	-	544	-1107.34	270.97	3389.88	-	-	none	-	-	(544) Hit Here With Pyro
+870	17831	puzzle_chest	action	-	544	-1132.30	274.28	3379.23	-	-	none	-	-	(544) Hit Here With Pyro
+871	17832	puzzle_chest	item	-	544	-1123.05	269.51	3389.98	-	-	none	-	-	(544) Puzzle Chest
+872	17833	puzzle_chest	action	-	545	-1619.77	290.15	3603.01	-	-	none	-	-	(545) Dendrogranum
+873	17834	puzzle_chest	action	other	545	-1618.69	287.85	3580.01	-	-	none	-	-	(545) Hit Here - Hit Here With Pyro
+874	17835	puzzle_chest	action	-	545	-1633.21	298.21	3591.31	-	-	none	-	-	(545) Hit Here With Pyro
+875	17836	puzzle_chest	action	-	545	-1604.11	285.19	3596.58	-	-	none	-	-	(545) Hit Here With Pyro
+876	17837	puzzle_chest	item	-	545	-1616.91	287.04	3589.62	-	-	none	-	-	(545) Puzzle Chest
+877	17838	puzzle_chest	action	-	546	-1824.49	323.22	3668.67	-	-	none	-	-	(546) Dendrogranum
+878	17839	puzzle_chest	action	other	546	-1831.54	321.64	3694.06	-	-	none	-	-	(546) Hit Here - Hit Here With Pyro
+879	17840	puzzle_chest	action	other	546	-1827.73	327.30	3653.11	-	-	none	-	-	(546) Hit Here - Hit Here With Pyro
+880	17841	puzzle_chest	action	-	546	-1795.55	361.13	3703.38	-	-	none	-	-	(546) Hit Here With Pyro
+881	17842	puzzle_chest	item	-	546	-1831.44	322.26	3678.40	-	-	none	-	-	(546) Puzzle Chest
+882	17843	puzzle_chest	action	-	547	-1732.67	125.51	3317.82	-	-	none	-	-	(547) Change To Sunny Weather
+883	17844	puzzle_chest	action	-	547	-1589.30	257.39	3104.38	-	-	none	-	-	(547) Hit Here With Pyro
+884	17845	puzzle_chest	action	-	547	-1565.00	256.78	3121.60	-	-	none	-	-	(547) Hit Here With Pyro
+885	17846	puzzle_chest	action	-	547	-1550.45	259.59	3094.73	-	-	none	-	-	(547) Hit Here With Pyro
+886	17847	puzzle_chest	action	-	547	-1575.09	259.83	3090.38	-	-	none	-	-	(547) Hit Here With Pyro
+887	17848	puzzle_chest	item	-	547	-1566.76	256.05	3101.85	-	-	none	-	-	(547) Puzzle Chest
+888	17849	puzzle_chest	action	-	548	-1478.72	224.56	2760.80	-	-	none	-	-	(548) Hit Here With Pyro
+889	17850	puzzle_chest	action	-	548	-1499.67	222.24	2775.55	-	-	none	-	-	(548) Hit Here With Pyro
+890	17851	puzzle_chest	action	-	548	-1476.02	228.17	2785.15	-	-	none	-	-	(548) Hit Here With Pyro
+891	17852	puzzle_chest	action	-	548	-1484.14	223.55	2778.04	-	-	none	-	-	(548) Stand Here & Kill The Enemies
+892	17853	puzzle_chest	item	-	548	-1490.94	222.95	2782.39	-	-	none	-	-	(548) Puzzle Chest
+893	17854	puzzle_chest	action	other	549	-1125.21	152.01	2244.24	-	-	none	-	-	(549) Rock Pile - Hit Here With Pyro
+894	17855	puzzle_chest	action	-	549	-1152.69	150.89	2255.93	-	-	none	-	-	(549) Hit Here With Pyro
+895	17856	puzzle_chest	action	-	549	-1173.00	150.89	2231.88	-	-	none	-	-	(549) Hit Here With Pyro
+896	17857	puzzle_chest	action	-	549	-1151.60	150.98	2201.94	-	-	none	-	-	(549) Hit Here With Pyro
+897	17858	puzzle_chest	item	-	549	-1152.90	151.00	2228.15	-	-	none	-	-	(549) Puzzle Chest
+898	17859	puzzle_chest	action	-	550	-1316.89	104.41	2265.33	-	-	none	-	-	(550) Dendrogranum
+899	17860	puzzle_chest	action	other	550	-1350.40	104.91	2307.37	-	-	none	-	-	(550) Hit Here - Hit Here With Pyro
+900	17861	puzzle_chest	action	-	550	-1329.27	105.73	2323.92	-	-	none	-	-	(550) Hit Here With Pyro
+901	17862	puzzle_chest	action	-	550	-1323.19	104.15	2287.71	-	-	none	-	-	(550) Hit Here With Pyro
+902	17863	puzzle_chest	item	-	550	-1333.25	104.78	2307.42	-	-	none	-	-	(550) Puzzle Chest
+903	17864	puzzle_chest	action	-	551	-1640.57	92.90	2191.13	-	-	none	-	-	(551) Hit Here With Pyro
+904	17865	puzzle_chest	action	-	551	-1595.71	92.60	2183.63	-	-	none	-	-	(551) Hit Here With Pyro
+905	17866	puzzle_chest	action	-	551	-1629.99	93.63	2145.73	-	-	none	-	-	(551) Hit Here With Pyro
+906	17867	puzzle_chest	item	-	551	-1628.86	91.80	2170.17	-	-	none	-	-	(551) Puzzle Chest
+907	17868	puzzle_chest	action	-	552	-869.67	313.28	3322.17	-	-	none	-	-	(552) Dendrogranum
+908	17869	puzzle_chest	action	-	552	-904.97	307.03	3295.75	-	-	none	-	-	(552) Hit Here
+909	17870	puzzle_chest	action	-	552	-898.82	275.84	3248.76	-	-	none	-	-	(552) Hit Here With Pyro
+910	17871	puzzle_chest	action	-	552	-938.43	272.22	3273.24	-	-	none	-	-	(552) Hit Here With Pyro
+911	17872	puzzle_chest	action	-	552	-906.11	276.63	3283.48	-	-	none	-	-	(552) Hit Here With Pyro
+912	17873	puzzle_chest	item	-	552	-898.27	269.05	3289.77	-	-	none	-	-	(552) Puzzle Chest
+913	17874	puzzle_chest	action	-	-	-819.44	182.77	3280.24	-	-	none	-	-	Teleport Here To Trigger Quest
+914	17875	puzzle_chest	action	-	-	-877.04	43.27	3149.50	-	-	none	-	-	Teleport Here To Trigger Quest
+915	17876	puzzle_chest	action	other	553	-913.03	46.40	3131.45	-	-	none	-	-	(553) Play The Lyre Here - Pass Through
+916	17877	puzzle_chest	action	-	553	-906.75	46.74	3131.87	-	-	none	-	-	(553) Interact
+917	17878	puzzle_chest	item	-	553	-909.87	46.53	3131.69	-	8.75	ambiguous	-	-	(553) Puzzle Chest
+918	17879	puzzle_chest	action	-	554	-807.55	21.04	3299.97	-	-	none	-	-	(554) Activate The Monument
+919	17880	puzzle_chest	action	-	554	-825.68	29.04	3326.57	-	-	none	-	-	(554) Dendrogranum
+920	17881	puzzle_chest	action	-	554	-840.37	36.83	3318.47	-	-	none	-	-	(554) Hit Here
+921	17882	puzzle_chest	action	-	554	-830.24	44.49	3338.84	-	-	none	-	-	(554) Hit Here
+922	17883	puzzle_chest	action	-	554	-837.11	54.50	3322.69	-	-	none	-	-	(554) Hit Here
+923	17884	puzzle_chest	action	other	554	-850.63	35.80	3342.46	-	-	none	-	-	(554) Stand Here & Kill The Enemies - Interact
+924	17885	puzzle_chest	item	-	554	-848.40	35.02	3340.34	-	-	none	-	-	(554) Puzzle Chest
+925	17886	puzzle_chest	action	-	-	-904.19	-5.63	3156.36	-	-	none	-	-	Teleport Here To Trigger Quest
+926	17887	puzzle_chest	action	-	-	-893.58	-5.63	3146.84	-	-	none	-	-	Hit Here With Pyro
+927	17888	puzzle_chest	action	-	-	-911.72	-5.63	3131.61	-	-	none	-	-	Hit Here With Pyro
+928	17889	puzzle_chest	action	-	-	-916.59	-5.63	3152.03	-	-	none	-	-	Hit Here With Pyro
+929	17890	puzzle_chest	action	-	-	-905.33	-5.62	3148.10	-	-	none	-	-	Stand Here & Kill The Enemies
+930	17891	puzzle_chest	action	-	-	-890.24	-5.63	3155.84	-	-	none	-	-	Play The Lyre Here
+931	17892	puzzle_chest	action	-	555	-905.65	-5.63	3128.16	-	-	none	-	-	(555) Talk To NPC
+932	17890	puzzle_chest	action	-	555	-905.33	-5.62	3148.10	-	-	none	-	-	(555) Stand Here & Kill The Enemies
+933	17893	puzzle_chest	item	-	555	-907.82	-5.63	3127.77	-	8.85	ambiguous	-	-	(555) Puzzle Chest
+934	17894	puzzle_chest	action	-	556	-905.13	-5.63	3158.20	-	-	none	-	-	(556) Talk To NPC
+935	17890	puzzle_chest	action	-	556	-905.33	-5.62	3148.10	-	-	none	-	-	(556) Stand Here & Kill The Enemies
+936	17895	puzzle_chest	item	-	556	-902.98	-5.63	3158.52	-	2.98	ambiguous	-	-	(556) Puzzle Chest
+937	17896	puzzle_chest	action	-	557	-890.44	-5.63	3142.89	-	-	none	-	-	(557) Talk To NPC
+938	17890	puzzle_chest	action	-	557	-905.33	-5.62	3148.10	-	-	none	-	-	(557) Stand Here & Kill The Enemies
+939	17897	puzzle_chest	item	-	557	-890.18	-5.63	3140.66	-	2.81	ambiguous	-	-	(557) Puzzle Chest
+940	17898	puzzle_chest	action	-	558	-920.48	-5.63	3143.40	-	-	none	-	-	(558) Talk To NPC
+941	17890	puzzle_chest	action	-	558	-905.33	-5.62	3148.10	-	-	none	-	-	(558) Stand Here & Kill The Enemies
+942	17899	puzzle_chest	item	-	558	-920.89	-5.62	3145.38	-	5.34	ambiguous	-	-	(558) Puzzle Chest
+943	17891	puzzle_chest	action	-	-	-890.24	-5.63	3155.84	-	-	none	-	-	Play The Lyre Here
+944	17900	puzzle_chest	action	-	-	-823.47	-29.72	3142.54	-	-	none	-	-	If It Is Flooded Here, Relog Game
+945	17901	puzzle_chest	item	other	559	-830.45	-42.51	3165.98	-	18.82	none	-	-	(559) Hit Here With Pyro - Puzzle Chest
+946	17902	puzzle_chest	action	-	560	-817.26	-41.76	3180.49	-	-	none	-	-	(560) Hit Here With Pyro
+947	17903	puzzle_chest	action	other	560	-813.06	-41.68	3176.20	-	-	none	-	-	(560) Hit Here With Dendro - Hit Here With Electro
+948	17904	puzzle_chest	action	-	560	-814.80	-41.51	3170.23	-	-	none	-	-	(560) Hit Here With Dendro
+949	17905	puzzle_chest	item	-	560	-819.42	-42.16	3175.98	-	6.11	ambiguous	-	-	(560) Puzzle Chest
+950	17906	puzzle_chest	action	-	561	-268.06	251.06	2214.78	-	-	none	-	-	(561) Challenge
+951	17907	puzzle_chest	action	-	561	-262.38	245.83	2204.21	-	-	none	-	-	(561) Pick Up
+952	17908	puzzle_chest	action	-	561	-227.47	251.33	2210.79	-	-	none	-	-	(561) Pick Up
+953	17909	puzzle_chest	action	-	561	-267.15	251.06	2213.17	-	-	none	-	-	(561) Interact
+954	17910	puzzle_chest	item	-	561	-266.32	251.06	2211.50	-	-	none	-	-	(561) Puzzle Chest
+955	17911	puzzle_chest	action	-	562	-86.87	251.27	2906.08	-	-	none	-	-	(562) Challenge
+956	17912	puzzle_chest	action	-	562	-93.37	251.96	2890.09	-	-	none	-	-	(562) Pick Up
+957	17913	puzzle_chest	action	-	562	-68.94	259.70	2901.41	-	-	none	-	-	(562) Pick Up
+958	17914	puzzle_chest	action	-	562	-84.71	251.41	2905.37	-	-	none	-	-	(562) Interact
+959	17915	puzzle_chest	item	-	562	-82.31	251.52	2904.90	-	20.99	none	-	-	(562) Puzzle Chest
+960	17916	puzzle_chest	action	-	563	-413.18	282.85	4004.50	-	-	none	-	-	(563) Challenge
+961	17917	puzzle_chest	action	-	563	-402.03	277.45	4003.38	-	-	none	-	-	(563) Pick Up
+962	17918	puzzle_chest	action	-	563	-411.12	273.61	4011.77	-	-	none	-	-	(563) Pick Up
+963	17919	puzzle_chest	action	-	563	-378.96	282.96	4017.72	-	-	none	-	-	(563) Pick Up
+964	17920	puzzle_chest	action	-	563	-410.72	282.85	4004.74	-	-	none	-	-	(563) Interact
+965	17921	puzzle_chest	item	-	563	-407.13	282.85	4005.12	-	-	none	-	-	(563) Puzzle Chest
+966	17922	puzzle_chest	action	-	564	-1150.99	286.47	2160.84	-	-	none	-	-	(564) Challenge
+967	17923	puzzle_chest	action	-	564	-1173.23	293.18	2141.98	-	-	none	-	-	(564) Pick Up
+968	17924	puzzle_chest	action	-	564	-1161.57	298.70	2130.75	-	-	none	-	-	(564) Pick Up
+969	17925	puzzle_chest	action	-	564	-1152.08	286.37	2157.10	-	-	none	-	-	(564) Interact
+970	17926	puzzle_chest	item	-	564	-1158.64	288.26	2159.44	-	-	none	-	-	(564) Puzzle Chest
+971	17927	puzzle_chest	action	-	565	-1930.65	209.58	2909.86	-	-	none	-	-	(565) Challenge
+972	17928	puzzle_chest	action	-	565	-1938.56	215.37	2886.65	-	-	none	-	-	(565) Pick Up
+973	17929	puzzle_chest	action	-	565	-1914.06	210.64	2911.38	-	-	none	-	-	(565) Pick Up
+974	17930	puzzle_chest	action	-	565	-1930.58	209.79	2907.04	-	-	none	-	-	(565) Interact
+975	17931	puzzle_chest	item	-	565	-1930.79	209.52	2900.27	-	-	none	-	-	(565) Puzzle Chest
+976	17932	puzzle_chest	action	-	566	-1984.35	288.49	3369.95	-	-	none	-	-	(566) Challenge
+977	17933	puzzle_chest	action	-	566	-2005.01	284.61	3389.24	-	-	none	-	-	(566) Pick Up
+978	17934	puzzle_chest	action	-	566	-1989.65	283.09	3370.95	-	-	none	-	-	(566) Pick Up
+979	17935	puzzle_chest	action	-	566	-1988.40	288.49	3369.91	-	-	none	-	-	(566) Interact
+980	17936	puzzle_chest	item	-	566	-1987.83	288.48	3369.51	-	-	none	-	-	(566) Puzzle Chest
+981	17937	puzzle_chest	action	-	567	-1069.60	339.65	3986.87	-	-	none	-	-	(567) Challenge
+982	17938	puzzle_chest	action	-	567	-1051.61	342.57	4008.33	-	-	none	-	-	(567) Pick Up
+983	17939	puzzle_chest	action	-	567	-1096.56	341.15	3999.19	-	-	none	-	-	(567) Pick Up
+984	17940	puzzle_chest	action	-	567	-1046.84	347.90	4014.73	-	-	none	-	-	(567) Pick Up
+985	17941	puzzle_chest	action	-	567	-1067.75	340.08	3989.90	-	-	none	-	-	(567) Interact
+986	17942	puzzle_chest	item	-	567	-1060.56	342.00	3996.04	-	23.10	none	-	-	(567) Puzzle Chest
+987	17943	puzzle_chest	action	-	568	-1092.54	340.98	4002.88	-	-	none	-	-	(568) Interact
+988	17944	puzzle_chest	item	-	568	-1093.64	341.15	3997.45	28859	11.91	sure	-	-	(568) Puzzle Chest
+989	17945	puzzle_chest	action	-	569	-1254.40	249.17	3726.40	-	-	none	-	-	(569) Challenge
+990	17946	puzzle_chest	action	-	569	-1256.44	243.79	3724.85	-	-	none	-	-	(569) Pick Up
+991	17947	puzzle_chest	action	-	569	-1264.81	237.49	3756.62	-	-	none	-	-	(569) Pick Up
+992	17948	puzzle_chest	action	-	569	-1255.96	249.17	3725.09	-	-	none	-	-	(569) Interact
+993	17949	puzzle_chest	item	-	569	-1254.92	249.17	3725.35	-	-	none	-	-	(569) Puzzle Chest
+994	17950	puzzle_chest	action	-	570	-458.90	166.72	2419.23	-	-	none	-	-	(570) Stand Here & Kill The Enemies
+995	17951	puzzle_chest	action	-	570	-468.33	169.49	2411.06	-	-	none	-	-	(570) This Chest Takes 5 Days To Get
+996	17952	puzzle_chest	action	-	570	-468.48	169.39	2413.46	-	-	none	-	-	(570) Come Back For 4 More Days, Defeat Enemies Here
+997	17953	puzzle_chest	action	-	570	-457.21	167.72	2424.65	-	-	none	-	-	(570) (Left To Right) Whichever One Is Active Is The Day You Are On
+998	17954	puzzle_chest	action	-	571	78.94	583.92	3751.00	-	-	none	-	-	(571) Hit Here
+999	17955	puzzle_chest	action	wiii	571	81.09	587.29	3748.17	-	-	none	-	-	(571) Wiiii
+1000	17956	puzzle_chest	action	wiii	571	73.94	586.93	3750.67	-	-	none	-	-	(571) Wiiii
+1001	17957	puzzle_chest	action	wiii	571	79.41	589.31	3755.15	-	-	none	-	-	(571) Wiiii
+1002	17958	puzzle_chest	item	-	571	76.91	583.81	3748.41	-	-	none	-	-	(571) Puzzle Chest

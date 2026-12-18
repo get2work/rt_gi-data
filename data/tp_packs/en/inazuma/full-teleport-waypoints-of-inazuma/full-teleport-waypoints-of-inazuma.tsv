@@ -1,0 +1,59 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Teleport Waypoints Of Inazuma / Full Teleport Waypoints Of Inazuma; from pxtk08/Electro-Cat-App-Data Data/Full Teleport Waypoints Of Inazuma.zip (zip sha256 9d21d732785d2e3f22f6b2cd256fbf9301ff6658bdc545ed95bba93cfd455a7a); format: README.md
+0	22685	waypoint	item	other	1	-3561.16	201.47	-766.32	15944	0.53	sure	3	321	(1) Inazuma - Teleport Waypoint
+1	22686	waypoint	item	other	2	-3796.88	164.49	-762.30	15942	3.47	sure	3	322	(2) Inazuma - Teleport Waypoint
+2	22687	statue	item	other	3	-3831.89	242.98	-578.34	15938	3.44	sure	3	318	(3) Inazuma - Statue Of The Seven
+3	22688	waypoint	item	other	4	-4003.46	212.38	-757.01	15940	2.77	sure	3	320	(4) Inazuma - Teleport Waypoint
+4	22689	waypoint	item	other	5	-3948.70	204.73	-1059.01	15947	3.05	sure	3	319	(5) Inazuma - Teleport Waypoint
+5	22690	waypoint	item	other	6	-3771.43	207.43	-1316.32	15951	4.94	sure	3	332	(6) Inazuma - Teleport Waypoint
+6	22691	waypoint	item	other	7	-3570.35	216.26	-1962.63	12696	2.46	sure	3	255	(7) Inazuma - Teleport Waypoint
+7	22692	waypoint	item	other	8	-3486.21	215.07	-2196.61	12704	0.42	sure	3	256	(8) Inazuma - Teleport Waypoint
+8	22693	statue	item	other	9	-3701.80	243.45	-2215.79	12749	2.85	sure	3	236	(9) Inazuma - Statue Of The Seven
+9	22694	waypoint	item	other	10	-4128.51	200.93	-2397.93	12711	2.94	sure	3	253	(10) Inazuma - Teleport Waypoint
+10	22695	waypoint	item	other	11	-3922.46	345.18	-2402.48	12714	4.03	sure	3	257	(11) Inazuma - Teleport Waypoint
+11	22696	other	item	other	12	-3772.47	250.80	-2366.63	12791	7.36	sure	-	-	(12) Inazuma - Domain
+12	22697	waypoint	item	other	13	-3541.53	200.83	-2538.46	12716	3.40	sure	3	252	(13) Inazuma - Teleport Waypoint
+13	22698	waypoint	item	other	14	-3409.38	200.36	-2741.46	12717	6.59	sure	3	258	(14) Inazuma - Teleport Waypoint
+14	22699	waypoint	item	other	15	-3620.39	234.31	-3020.53	12718	5.89	sure	3	254	(15) Inazuma - Teleport Waypoint
+15	22700	waypoint	item	other	16	-3890.40	363.75	-3155.67	12715	2.66	sure	3	250	(16) Inazuma - Teleport Waypoint
+16	22701	waypoint	item	other	17	-3752.08	206.16	-3478.41	12720	3.97	sure	3	307	(17) Inazuma - Teleport Waypoint
+17	22702	waypoint	item	other	18	-3554.99	237.16	-3397.41	13670	4.80	sure	3	249	(18) Inazuma - Teleport Waypoint
+18	22703	waypoint	item	other	19	-3653.10	273.72	-3292.34	12719	2.73	sure	3	251	(19) Inazuma - Teleport Waypoint
+19	22704	statue	item	other	20	-3531.96	236.38	-3239.44	12745	2.15	sure	3	235	(20) Inazuma - Statue Of The Seven
+20	22705	waypoint	item	other	21	-3314.44	232.15	-3437.71	13429	2.07	sure	3	247	(21) Inazuma - Teleport Waypoint
+21	22706	waypoint	item	other	22	-3159.87	209.70	-3233.65	13669	5.27	sure	3	248	(22) Inazuma - Teleport Waypoint
+22	22707	waypoint	item	other	23	-2530.43	202.12	-3635.22	13652	3.30	sure	3	241	(23) Inazuma - Teleport Waypoint
+23	22708	waypoint	item	other	24	-2548.61	213.33	-3808.67	12731	1.79	sure	3	331	(24) Inazuma - Teleport Waypoint
+24	5586	statue	item	other	25	-2425.88	258.34	-3902.64	12740	4.60	sure	3	234	(25) Inazuma - Statue Of The Seven
+25	22709	waypoint	item	other	26	-1768.87	226.36	-4123.29	12746	4.58	sure	3	301	(26) Inazuma - Teleport Waypoint
+26	22710	waypoint	item	other	27	-2147.01	170.60	-4353.58	-	3.38	ambiguous	3	304	(27) Inazuma - Teleport Waypoint
+27	22711	waypoint	item	other	28	-2398.96	286.66	-4221.13	12735	3.11	sure	3	245	(28) Inazuma - Teleport Waypoint
+28	22712	waypoint	item	other	29	-2657.83	206.70	-4041.04	12729	1.48	sure	3	305	(29) Inazuma - Teleport Waypoint
+29	22713	waypoint	item	other	30	-2753.49	205.50	-4123.47	12728	5.85	sure	3	296	(30) Inazuma - Teleport Waypoint
+30	22714	waypoint	item	other	31	-2501.10	443.74	-4379.50	12733	3.00	sure	3	244	(31) Inazuma - Teleport Waypoint
+31	22715	other	item	other	32	-2399.61	256.29	-4406.45	12781	3.54	sure	-	-	(32) Inazuma - Domain
+32	22716	waypoint	item	other	33	-2580.96	273.97	-4583.44	12738	5.97	sure	3	246	(33) Inazuma - Teleport Waypoint
+33	22717	waypoint	item	other	34	-2801.61	223.54	-4429.93	12726	1.87	sure	3	298	(34) Inazuma - Teleport Waypoint
+34	22718	waypoint	item	other	35	-3050.65	247.21	-4399.75	12724	6.71	sure	3	242	(35) Inazuma - Teleport Waypoint
+35	22719	waypoint	item	other	36	-3218.68	265.57	-4495.78	12722	2.51	sure	3	306	(36) Inazuma - Teleport Waypoint
+36	22720	waypoint	item	other	37	-3003.73	207.90	-4220.87	12725	2.14	sure	3	302	(37) Inazuma - Teleport Waypoint
+37	22721	other	item	other	38	-3203.50	204.00	-3934.23	12784	2.05	sure	-	-	(38) Inazuma - Domain
+38	22722	waypoint	item	other	39	-4281.45	201.37	-3679.00	16014	2.17	sure	3	326	(39) Inazuma - Teleport Waypoint
+39	22723	waypoint	item	other	40	-4394.75	248.54	-3891.99	16026	2.57	sure	3	327	(40) Inazuma - Teleport Waypoint
+40	22724	statue	item	other	41	-4434.70	219.19	-4028.25	16022	4.63	sure	3	293	(41) Inazuma - Statue Of The Seven
+41	22725	waypoint	item	other	42	-4386.93	249.40	-4189.77	16027	1.43	sure	3	328	(42) Inazuma - Teleport Waypoint
+42	22726	other	item	other	43	-4298.50	203.58	-4210.82	-	5.83	ambiguous	-	-	(43) Inazuma - Domain
+43	22727	waypoint	item	other	44	-4247.52	203.59	-4189.64	16030	3.27	sure	3	324	(44) Inazuma - Teleport Waypoint
+44	22728	waypoint	item	other	45	-4285.25	218.10	-4445.89	16029	2.65	sure	3	329	(45) Inazuma - Teleport Waypoint
+45	22729	waypoint	item	other	46	-4576.03	200.53	-4477.56	16020	8.49	sure	3	330	(46) Inazuma - Teleport Waypoint
+46	22730	waypoint	item	other	47	-4792.10	512.78	-4253.17	16018	4.72	sure	3	366	(47) Inazuma - Teleport Waypoint
+47	22731	waypoint	item	other	48	-4570.67	418.04	-4167.62	16024	1.26	sure	3	365	(48) Inazuma - Teleport Waypoint
+48	22732	waypoint	item	other	49	-4688.54	215.48	-3699.32	16012	1.27	sure	3	325	(49) Inazuma - Teleport Waypoint
+49	22733	statue	item	other	50	-6132.54	212.91	-3269.97	18584	3.61	sure	3	316	(50) Inazuma - Statue Of The Seven
+50	22734	waypoint	item	other	51	-6272.89	204.84	-3104.53	18586	2.78	sure	3	380	(51) Inazuma - Teleport Waypoint
+51	22735	waypoint	item	other	52	-6044.17	207.06	-2807.46	18587	3.32	sure	3	381	(52) Inazuma - Teleport Waypoint
+52	22736	waypoint	item	other	53	-6002.23	282.62	-2550.03	18591	1.84	sure	3	383	(53) Inazuma - Teleport Waypoint
+53	22737	waypoint	item	other	54	-6213.89	245.48	-2611.10	18593	1.88	sure	3	382	(54) Inazuma - Teleport Waypoint
+54	22738	waypoint	item	other	55	-6287.33	240.20	-2840.10	18589	0.56	sure	3	432	(55) Inazuma - Teleport Waypoint
+55	22739	waypoint	item	other	56	-6501.11	250.17	-2610.43	18599	1.83	sure	3	384	(56) Inazuma - Teleport Waypoint
+56	22740	waypoint	item	other	57	-6692.33	227.02	-2599.77	18601	3.16	sure	3	435	(57) Inazuma - Teleport Waypoint

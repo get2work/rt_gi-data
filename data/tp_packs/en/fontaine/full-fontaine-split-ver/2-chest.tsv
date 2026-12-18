@@ -1,0 +1,132 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Fontaine Split Ver / 2. Chest; from pxtk08/Electro-Cat-App-Data Data/Full Fontaine Split Ver.zip (zip sha256 6248f70bb71091811639765be9272b3ad0078becf906c502cc41f75e17a68342); format: README.md
+0	1290	seelie	item	-	1	2188.00	466.87	4574.14	-	9.38	ambiguous	-	-	(1) Chest
+1	1291	chest	item	-	2	2160.13	440.97	4398.32	50180	8.40	sure	-	-	(2) Chest
+2	1292	chest	item	-	3	2447.85	439.78	4425.65	50211	6.15	sure	-	-	(3) Chest
+3	1293	chest	item	-	4	2223.15	440.50	4214.61	50213	9.88	sure	-	-	(4) Chest
+4	1294	chest	item	-	5	2818.34	463.66	4117.65	-	1.28	ambiguous	-	-	(5) Chest
+5	1295	chest	item	-	6	2746.84	361.69	4195.74	-	13.84	none	-	-	(6) Chest
+6	1296	chest	item	-	7	2838.75	410.15	4146.32	-	4.13	ambiguous	-	-	(7) Chest
+7	1297	chest	item	-	8	3144.69	458.36	5086.53	-	10.22	none	-	-	(8) Chest
+8	1298	chest	item	-	9	2501.69	248.36	4603.21	-	7.06	ambiguous	-	-	(9) Chest
+9	1299	chest	item	-	10	3416.27	430.49	3935.13	-	4.67	ambiguous	-	-	(10) Chest
+10	1300	chest	item	-	11	3442.47	430.69	4189.89	-	7.33	ambiguous	-	-	(11) Chest
+11	1301	chest	action	-	12	3801.72	408.38	4179.52	-	-	none	-	-	(12) If Chest Doesn't Appear, Teleport Next
+12	1302	chest	action	-	12	3823.40	411.04	4166.62	-	-	none	-	-	(12) Crawl Down Here Then Swim Up
+13	1303	chest	item	-	12	3804.32	406.52	4184.51	-	6.11	ambiguous	-	-	(12) Chest
+14	1304	chest	item	-	13	3608.70	428.57	4607.67	50345	6.63	sure	-	-	(13) Chest
+15	1305	chest	item	-	14	3618.19	475.46	4511.50	50358	8.58	sure	-	-	(14) Chest
+16	1306	chest	item	-	15	3573.64	427.41	4494.70	50357	3.83	sure	-	-	(15) Chest
+17	1307	chest	item	-	16	3524.53	448.47	4414.73	50356	4.97	sure	-	-	(16) Chest
+18	1308	chest	item	-	17	3557.49	476.48	4672.02	50346	5.62	sure	-	-	(17) Chest
+19	1309	chest	item	-	18	3500.53	429.88	4628.90	50348	8.02	sure	-	-	(18) Chest
+20	1310	chest	item	-	19	3505.86	480.27	4578.69	-	4.13	ambiguous	-	-	(19) Chest
+21	1311	chest	item	-	20	3384.06	491.82	4569.48	50353	6.47	sure	-	-	(20) Chest
+22	1312	chest	item	-	21	3406.73	475.86	4423.57	50376	8.75	sure	-	-	(21) Chest
+23	1313	chest	item	-	22	3528.52	302.31	4635.98	-	8.56	ambiguous	-	-	(22) Chest
+24	1314	chest	item	-	23	3489.11	276.92	4532.17	-	3.88	ambiguous	-	-	(23) Chest
+25	1315	chest	item	-	24	3496.64	332.53	4529.83	-	4.95	ambiguous	-	-	(24) Chest
+26	1316	chest	item	-	25	3483.66	320.08	4576.54	-	7.22	ambiguous	-	-	(25) Chest
+27	1317	chest	item	-	26	3674.57	450.87	4556.00	50359	6.25	sure	-	-	(26) Chest
+28	1318	chest	item	-	27	3407.21	460.93	3661.79	50372	6.23	sure	-	-	(27) Chest
+29	1319	chest	item	-	28	3472.54	472.35	3728.52	50371	6.05	sure	-	-	(28) Chest
+30	1320	chest	item	-	29	3397.49	477.11	3752.95	50373	6.37	sure	-	-	(29) Chest
+31	1321	chest	item	other	30	3806.61	449.61	3894.08	53018	8.28	sure	-	-	(30) Dig Up - Chest
+32	1322	chest	item	-	31	3669.74	611.59	4677.15	-	7.09	ambiguous	-	-	(31) Chest
+33	1323	chest	item	-	32	3663.58	276.51	5046.25	-	6.94	ambiguous	-	-	(32) Chest
+34	1324	chest	item	other	33	3653.97	277.09	5035.39	-	3.97	ambiguous	-	-	(33) Break This - Chest
+35	1325	chest	item	other	34	3789.93	272.30	5034.02	-	7.82	ambiguous	-	-	(34) Break This - Chest
+36	1326	chest	item	-	35	3800.94	341.50	4983.70	-	3.80	ambiguous	-	-	(35) Chest
+37	1327	chest	item	-	36	3800.13	318.19	4983.94	-	4.62	ambiguous	-	-	(36) Chest
+38	681	chest	item	-	37Q	3811.49	249.88	4983.94	-	1.78	ambiguous	-	-	(37Q) Chest
+39	1328	chest	item	other	38	3682.22	328.60	5016.61	-	4.86	ambiguous	-	-	(38) Break This - Chest
+40	1329	chest	action	-	39	3645.62	316.41	4929.67	-	-	none	-	-	(39) Stand Here
+41	1330	chest	action	-	39	3641.39	316.41	4927.56	-	-	none	-	-	(39) Stand Here
+42	1331	chest	action	-	39	3635.25	316.41	4924.15	-	-	none	-	-	(39) Stand Here
+43	1332	chest	item	other	39	3628.04	316.41	4920.55	-	25.20	none	-	-	(39) Break This - Chest
+44	1333	chest	item	other	40	3690.56	272.38	4917.80	-	4.57	ambiguous	-	-	(40) Break This - Chest
+45	1334	chest	action	-	41	3158.25	438.91	4306.39	-	-	none	-	-	(41) Dive Down To Open Chest
+46	1335	chest	item	-	41	3158.22	430.95	4305.30	-	6.78	ambiguous	-	-	(41) Chest
+47	1277	chest	action	-	42	3256.29	274.12	4153.06	-	-	none	-	-	(42) Interact
+48	1336	chest	item	-	42	3263.29	275.63	4154.88	-	7.83	ambiguous	-	-	(42) Chest
+49	1337	chest	item	-	43	3110.09	239.62	4180.09	-	1.60	ambiguous	-	-	(43) Chest
+50	1338	chest	item	-	44	2613.35	244.40	4813.85	-	12.98	none	-	-	(44) Chest
+51	1339	chest	item	-	45	2376.44	259.20	4973.63	-	5.33	ambiguous	-	-	(45) Chest
+52	1340	chest	item	-	46	2363.90	268.02	4966.26	-	11.51	none	-	-	(46) Chest
+53	1341	chest	item	-	47	2384.09	248.31	5007.16	-	9.65	ambiguous	-	-	(47) Chest
+54	1342	chest	item	-	48	2664.72	251.22	5010.87	-	7.81	ambiguous	-	-	(48) Chest
+55	1343	chest	item	-	49	2464.63	245.29	4788.53	-	7.26	ambiguous	-	-	(49) Chest
+56	1344	chest	item	-	50	2369.18	233.45	4680.11	-	11.53	none	-	-	(50) Chest
+57	1345	chest	item	-	51	2307.50	280.20	5044.77	-	-	none	-	-	(51) Chest
+58	1346	chest	item	-	52	2575.38	229.26	4672.89	-	5.39	ambiguous	-	-	(52) Chest
+59	1347	chest	item	-	53	2562.01	232.08	4703.62	-	7.04	ambiguous	-	-	(53) Chest
+60	1348	chest	item	-	54	2560.03	232.12	4702.85	-	8.94	ambiguous	-	-	(54) Chest
+61	1349	chest	item	-	55	2557.55	232.20	4704.29	-	11.56	none	-	-	(55) Chest
+62	554	chest	item	-	56Q	2628.99	245.54	4784.44	-	21.31	none	-	-	(56Q) Chest
+63	557	chest	item	-	57Q	2177.79	553.13	4812.52	85051	7.69	sure	-	-	(57Q) Chest
+64	555	chest	item	-	58Q	3013.95	511.97	5081.23	-	-	none	-	-	(58Q) Chest
+65	624	chest	item	-	59Q	3756.24	374.93	4980.11	-	3.21	ambiguous	-	-	(59Q) Chest
+66	637	chest	item	-	60Q	3809.03	-156.85	4837.14	-	3.26	ambiguous	-	-	(60Q) Chest
+67	641	chest	item	-	61Q	3884.31	-135.86	4925.92	-	1.72	ambiguous	-	-	(61Q) Chest
+68	651	chest	item	-	62Q	3809.06	-171.84	4817.63	-	3.46	ambiguous	-	-	(62Q) Chest
+69	660	chest	item	-	63Q	3809.02	-186.85	4787.88	-	11.71	none	-	-	(63Q) Chest
+70	669	chest	item	-	64Q	3694.56	-560.07	4611.34	-	-	none	-	-	(64Q) Chest
+71	689	chest	item	-	65Q	3321.26	304.91	4524.93	-	5.51	ambiguous	-	-	(65Q) Chest
+72	690	chest	item	-	66Q	3296.18	323.64	4503.54	-	3.60	ambiguous	-	-	(66Q) Chest
+73	1350	chest	item	-	67	3748.40	331.90	3673.87	-	7.30	ambiguous	-	-	(67) Chest
+74	1351	chest	item	other	68	4109.99	450.21	4521.28	-	-	none	-	-	(68) Break This - Chest
+75	1352	chest	item	-	69	4634.43	298.03	4695.71	-	3.79	ambiguous	-	-	(69) Chest
+76	1353	chest	item	-	70	4343.54	342.50	5040.45	-	6.10	ambiguous	-	-	(70) Chest
+77	1354	chest	item	-	71	4648.33	562.13	5129.00	-	25.99	none	-	-	(71) Chest
+78	1355	chest	item	-	72	4670.44	523.81	5132.87	53969	4.37	sure	-	-	(72) Chest
+79	1356	chest	item	-	73	4369.86	514.52	3962.23	-	-	none	-	-	(73) Chest
+80	1357	chest	item	-	74	4344.96	558.38	3606.98	54038	4.98	sure	-	-	(74) Chest
+81	1358	chest	item	-	75	4520.85	562.11	3671.64	-	10.31	none	-	-	(75) Chest
+82	1359	chest	item	-	76	4732.67	683.16	3871.30	-	5.19	ambiguous	-	-	(76) Chest
+83	1360	chest	item	-	77	4952.78	522.72	3987.84	53946	6.78	sure	-	-	(77) Chest
+84	1361	chest	item	-	78	5055.26	434.82	3751.68	54019	6.32	sure	-	-	(78) Chest
+85	1362	chest	item	-	79	5047.68	435.53	3769.55	53944	5.98	sure	-	-	(79) Chest
+86	1363	chest	item	-	80	4859.05	463.98	3956.17	-	-	none	-	-	(80) Chest
+87	1364	chest	item	-	81	4923.77	577.28	4402.46	-	4.35	ambiguous	-	-	(81) Chest
+88	1365	chest	item	-	82	4406.29	152.52	4759.70	-	2.14	ambiguous	-	-	(82) Chest
+89	1366	chest	item	-	83	4541.02	153.75	4593.17	-	3.51	ambiguous	-	-	(83) Chest
+90	1367	chest	item	-	84	4496.00	131.90	4595.89	-	1.43	ambiguous	-	-	(84) Chest
+91	1368	chest	item	-	85	4600.54	-45.86	4797.66	-	3.63	ambiguous	-	-	(85) Chest
+92	1369	chest	item	-	86	4525.21	-46.31	4700.28	-	2.67	ambiguous	-	-	(86) Chest
+93	1370	chest	item	-	87	4824.78	195.74	4881.70	-	4.12	ambiguous	-	-	(87) Chest
+94	1371	chest	item	-	88	4848.41	284.53	4503.05	-	0.61	ambiguous	-	-	(88) Chest
+95	1372	chest	item	-	89	4907.72	288.58	4550.27	-	-	none	-	-	(89) Chest
+96	1373	chest	item	-	90	4936.87	371.92	4421.20	-	1.09	ambiguous	-	-	(90) Chest
+97	1374	chest	item	-	91	4206.06	166.19	4374.78	-	1.73	ambiguous	-	-	(91) Chest
+98	1375	chest	item	-	92	4241.03	528.64	3953.28	-	2.75	ambiguous	-	-	(92) Chest
+99	1376	chest	item	-	93,94	4257.02	528.79	3965.51	-	2.97	ambiguous	-	-	(93,94) 2 Chests
+100	1377	chest	item	-	95	5043.87	529.37	4014.71	54030	6.03	sure	-	-	(95) Chest
+101	788	chest	item	-	96Q	4591.84	-46.31	4589.87	-	2.41	ambiguous	-	-	(96Q) Chest
+102	1378	chest	item	-	97	4118.00	504.43	3291.40	-	9.89	ambiguous	-	-	(97) Chest
+103	1379	chest	item	-	98	3748.07	460.37	3201.89	-	10.34	none	-	-	(98) Chest
+104	1380	chest	item	-	99	3748.05	460.72	3198.75	-	9.50	ambiguous	-	-	(99) Chest
+105	1381	chest	item	-	100	3745.23	460.59	3198.41	-	12.27	none	-	-	(100) Chest
+106	1382	chest	item	-	101	3806.02	415.43	3168.07	-	-	none	-	-	(101) Chest
+107	1383	chest	item	-	102	3256.84	412.14	3091.20	-	6.30	ambiguous	-	-	(102) Chest
+108	1384	chest	item	-	103	3079.94	380.14	3085.47	-	6.50	ambiguous	-	-	(103) Chest
+109	1385	chest	item	-	104	3076.23	385.21	3085.88	-	8.13	ambiguous	-	-	(104) Chest
+110	1386	chest	item	-	105	3113.86	296.36	3685.15	-	7.15	ambiguous	-	-	(105) Chest
+111	1387	chest	item	-	106	2380.02	323.88	3385.20	-	6.24	ambiguous	-	-	(106) Chest
+112	1388	chest	item	-	107	2362.17	300.79	3403.52	-	25.08	none	-	-	(107) Chest
+113	1389	chest	item	-	108	2339.37	298.53	3369.61	-	31.04	none	-	-	(108) Chest
+114	1390	chest	action	-	109	2339.47	323.02	3371.84	-	-	none	-	-	(109) Interact
+115	1391	chest	item	-	109	2335.64	325.51	3426.08	-	3.80	ambiguous	-	-	(109) Chest
+116	1392	chest	action	-	110	2632.96	255.86	3627.74	-	-	none	-	-	(110) Enter
+117	1393	chest	action	-	110	2332.61	343.27	4008.04	-	-	none	-	-	(110) Enter
+118	1394	chest	item	-	110	2654.81	325.71	3622.21	-	9.29	ambiguous	-	-	(110) Chest
+119	1395	chest	item	-	111	2661.64	301.50	3654.65	-	20.55	none	-	-	(111) Chest
+120	1396	chest	item	-	112	2725.97	224.74	3672.09	-	6.88	ambiguous	-	-	(112) Chest
+121	1397	chest	item	-	113	2608.24	263.37	3661.33	-	5.44	ambiguous	-	-	(113) Chest
+122	1398	chest	item	-	114	2631.68	238.43	3694.79	-	3.13	ambiguous	-	-	(114) Chest
+123	1399	chest	item	-	115	2398.42	380.03	4037.03	-	-	none	-	-	(115) Chest
+124	1400	chest	item	-	116	2345.92	380.65	4053.83	-	8.39	ambiguous	-	-	(116) Chest
+125	1401	chest	item	-	117	2300.99	368.09	4027.87	-	-	none	-	-	(117) Chest
+126	1402	chest	item	-	118	2888.54	384.87	3332.40	-	3.16	ambiguous	-	-	(118) Chest
+127	1037	chest	item	-	119Q	2894.60	366.92	3340.29	-	4.48	ambiguous	-	-	(119Q) Chest
+128	1222	chest	item	-	120Q	3027.88	440.00	3351.12	55875	1.75	sure	-	-	(120Q) Chest
+129	1224	chest	item	-	121Q	2910.72	439.99	3125.04	55877	6.14	sure	-	-	(121Q) Chest

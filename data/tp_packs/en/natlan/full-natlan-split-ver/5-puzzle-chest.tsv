@@ -1,0 +1,1431 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Natlan Split Ver / 5. Puzzle Chest; from pxtk08/Electro-Cat-App-Data Data/Full Natlan Split Ver.zip (zip sha256 4cdd608db47011c18546bcc1090bbbaeacd39a22e6c636fd2c29b5b198b6a36f); format: README.md
+0	9770	puzzle_chest	action	-	434	-1452.64	275.86	7745.41	-	-	none	-	-	(434) Stand Here Wait A Moment Then Fly With The Wind Current
+1	9771	puzzle_chest	item	-	434	-1525.20	93.10	7964.58	-	31.89	none	-	-	(434) Puzzle Chest
+2	9772	puzzle_chest	action	-	435	-1418.19	111.92	7820.31	-	-	none	-	-	(435) Indwell Saurian To Solve Puzzle
+3	9773	puzzle_chest	item	-	435	-1525.07	102.11	7924.99	-	18.68	none	-	-	(435) Puzzle Chest
+4	9774	puzzle_chest	action	-	436	-1504.02	175.72	7696.15	-	-	none	-	-	(436) Hit Here With Anemo
+5	9775	puzzle_chest	item	-	436	-1485.96	178.26	7709.06	-	-	none	-	-	(436) Puzzle Chest
+6	9776	puzzle_chest	action	-	437	-1585.01	163.25	7744.13	-	-	none	-	-	(437) Indwell Saurian To Solve Puzzle
+7	9777	puzzle_chest	item	-	437	-1615.06	164.75	7776.44	-	-	none	-	-	(437) Puzzle Chest
+8	9778	puzzle_chest	action	-	438	-1981.19	226.77	7574.81	-	-	none	-	-	(438) Indwell Saurian To Solve Puzzle
+9	9779	puzzle_chest	item	-	438	-1984.57	226.49	7570.51	72098	5.77	sure	-	-	(438) Puzzle Chest
+10	9780	puzzle_chest	action	-	439	-1606.71	120.57	8012.90	-	-	none	-	-	(439) Indwell Saurian To Solve Puzzle
+11	9781	puzzle_chest	item	-	439	-1587.13	120.21	8009.38	-	9.27	ambiguous	-	-	(439) Puzzle Chest
+12	9782	puzzle_chest	action	-	440	-1828.46	197.13	7917.38	-	-	none	-	-	(440) Adjust Viewing Angle To Connect The Patterns On The Stones
+13	9783	puzzle_chest	action	-	440	-1805.96	193.53	7914.53	-	-	none	-	-	(440) Adjust Viewing Angle To Connect The Patterns On The Stones
+14	9784	puzzle_chest	item	-	440	-1804.36	185.52	7887.74	-	25.63	none	-	-	(440) Puzzle Chest
+15	9785	puzzle_chest	action	-	441	-2113.31	267.87	7841.37	-	-	none	-	-	(441) Interact
+16	9786	puzzle_chest	action	-	441	-2108.46	267.95	7850.56	-	-	none	-	-	(441) Interact
+17	9787	puzzle_chest	action	-	441	-2104.21	267.80	7845.07	-	-	none	-	-	(441) Interact
+18	9788	puzzle_chest	item	-	441	-2107.08	267.76	7843.61	-	-	none	-	-	(441) Puzzle Chest
+19	9789	puzzle_chest	action	-	442	-2178.71	231.42	7890.60	-	-	none	-	-	(442) Break This
+20	9790	puzzle_chest	action	-	442	-2185.77	231.00	7881.58	-	-	none	-	-	(442) Indwell Saurian To Solve Puzzle
+21	9791	puzzle_chest	action	-	442	-2180.62	231.57	7895.78	-	-	none	-	-	(442) Interact
+22	9792	puzzle_chest	item	-	442	-2205.57	231.37	7848.93	-	-	none	-	-	(442) Puzzle Chest
+23	9793	puzzle_chest	action	-	443	-2345.66	278.04	7904.54	-	-	none	-	-	(443) Shoot Slimes
+24	9794	puzzle_chest	item	-	443	-2348.55	277.54	7912.11	-	-	none	-	-	(443) Puzzle Chest
+25	9795	puzzle_chest	action	-	444	-2340.49	278.27	7937.00	-	-	none	-	-	(444) 1
+26	9796	puzzle_chest	action	-	444	-2343.12	279.11	7963.90	-	-	none	-	-	(444) 2
+27	9797	puzzle_chest	action	-	444	-2334.28	279.04	7948.62	-	-	none	-	-	(444) 3
+28	9798	puzzle_chest	item	-	444	-2337.54	278.85	7954.20	-	-	none	-	-	(444) Puzzle Chest
+29	9799	puzzle_chest	action	-	445	-2126.53	215.55	8013.30	-	-	none	-	-	(445) Puzzle Area
+30	9800	puzzle_chest	action	-	445	-2119.90	254.66	8055.01	-	-	none	-	-	(445) Indwell Saurian To Solve Puzzle
+31	9801	puzzle_chest	item	-	445	-2119.48	215.70	8011.30	-	15.28	none	-	-	(445) Puzzle Chest
+32	9802	puzzle_chest	action	-	446	-2262.44	212.72	8046.15	-	-	none	-	-	(446) Interact
+33	9803	puzzle_chest	item	-	446	-2165.56	254.68	8070.89	-	-	none	-	-	(446) Puzzle Chest
+34	9804	puzzle_chest	action	-	447	-2216.94	175.87	8054.92	-	-	none	-	-	(447) Puzzle Area
+35	9805	puzzle_chest	action	-	447	-2155.58	162.17	8007.64	-	-	none	-	-	(447) Indwell Saurian To Solve Puzzle
+36	9806	puzzle_chest	item	-	447	-2220.88	252.81	8067.78	-	-	none	-	-	(447) Puzzle Chest
+37	9807	puzzle_chest	action	-	448,449	-2518.97	203.11	7845.78	-	-	none	-	-	(448,449) Indwell Saurian To Solve Puzzle
+38	9808	puzzle_chest	action	-	448,449	-2526.68	200.14	7848.84	-	-	none	-	-	(448,449) Interact
+39	9809	puzzle_chest	item	-	448,449	-2529.02	199.97	7854.86	-	7.28	ambiguous	-	-	(448,449) Puzzle Chest
+40	9810	puzzle_chest	action	-	450	-2608.45	202.94	7966.61	-	-	none	-	-	(450) Indwell Saurian To Solve Puzzle
+41	9811	puzzle_chest	item	-	450	-2674.66	209.27	7926.12	-	-	none	-	-	(450) Puzzle Chest
+42	9812	challenge	action	-	451	-2769.13	200.10	7725.54	-	-	none	-	-	(451) Challenge
+43	9813	challenge	action	-	451	-2797.94	208.76	7717.90	-	-	none	-	-	(451) Interact
+44	9814	challenge	action	-	451	-2763.88	201.70	7720.49	-	-	none	-	-	(451) Indwell Saurian To Solve Puzzle
+45	9815	challenge	action	-	451	-2818.49	298.60	7695.16	-	-	none	-	-	(451) Interact
+46	9816	challenge	item	-	451	-2817.97	298.51	7694.16	-	-	none	-	-	(451) Challenge Chest
+47	9817	puzzle_chest	action	-	452	-2193.65	211.88	7986.61	-	-	none	-	-	(452) Indwell Saurian To Solve Puzzle
+48	9818	puzzle_chest	item	-	452	-2195.40	212.55	7979.46	-	21.16	none	-	-	(452) Puzzle Chest
+49	9819	puzzle_chest	action	-	453	-2208.48	200.44	7902.20	-	-	none	-	-	(453) Pick Up This
+50	9820	puzzle_chest	action	-	453	-2211.07	200.47	7935.49	-	-	none	-	-	(453) Shoot Here
+51	9821	puzzle_chest	action	-	453	-2199.08	200.43	7902.34	-	-	none	-	-	(453) Pull This
+52	9822	puzzle_chest	action	-	453	-2208.20	209.94	7958.83	-	-	none	-	-	(453) Indwell Saurian To Solve Puzzle
+53	9823	puzzle_chest	item	-	453	-2203.28	200.46	7899.82	-	-	none	-	-	(453) Puzzle Chest
+54	9824	puzzle_chest	action	-	454	-2236.61	185.53	8001.41	-	-	none	-	-	(454) Hit Here
+55	9825	puzzle_chest	action	-	454	-2239.24	185.18	8009.85	-	-	none	-	-	(454) Pick Up This
+56	9826	puzzle_chest	action	other	454	-2238.72	185.52	8001.07	-	-	none	-	-	(454) Shoot Here - Hit Here
+57	9827	puzzle_chest	action	-	454	-2198.19	211.97	7985.54	-	-	none	-	-	(454) Indwell Saurian To Solve Puzzle
+58	9828	puzzle_chest	item	-	454	-2291.83	198.33	7986.71	-	-	none	-	-	(454) Puzzle Chest
+59	9829	puzzle_chest	action	-	-	-2279.70	196.65	7966.58	-	-	none	-	-	Stand Here
+60	9830	puzzle_chest	action	-	-	-2238.16	208.80	7958.29	-	-	none	-	-	Stand Here
+61	9831	puzzle_chest	action	-	-	-2279.18	196.69	7964.10	-	-	none	-	-	Interact
+62	9832	puzzle_chest	action	-	-	-2316.39	106.37	7959.17	-	-	none	-	-	Stand Here
+63	9833	puzzle_chest	action	other	-	-2431.65	113.24	7866.66	-	-	none	-	-	Interact - Interact 1 More Time When The Light Turns Red
+64	9834	puzzle_chest	action	other	-	-2467.35	119.32	7876.87	-	-	none	-	-	Interact - Interact 1 More Time When The Light Turns Red
+65	9835	puzzle_chest	action	-	-	-2444.83	114.24	7904.67	-	-	none	-	-	Interact
+66	9836	puzzle_chest	action	other	-	-2444.77	114.38	7911.02	-	-	none	-	-	Interact - Interact 1 More Time When The Light Turns Red
+67	9837	puzzle_chest	action	-	-	-2427.77	110.28	7891.75	-	-	none	-	-	Interact
+68	9838	puzzle_chest	action	-	-	-2553.82	52.48	7855.87	-	-	none	-	-	Stand Here
+69	9839	puzzle_chest	action	-	-	-2561.67	54.30	7853.75	-	-	none	-	-	Interact
+70	9840	puzzle_chest	item	-	455	-2556.19	52.54	7855.18	-	6.72	ambiguous	-	-	(455) Puzzle Chest
+71	9841	puzzle_chest	item	-	456	-2470.12	54.43	7879.68	-	4.60	ambiguous	-	-	(456) Puzzle Chest
+72	9842	puzzle_chest	action	-	457	-2275.26	326.11	8079.70	-	-	none	-	-	(457) Stand Here
+73	9843	puzzle_chest	item	-	457	-2315.03	295.87	8032.52	-	-	none	-	-	(457) Puzzle Chest
+74	9844	puzzle_chest	action	other	458,459,460	-2235.88	322.68	8152.93	-	-	none	-	-	(458,459,460) Interact - Try To Get Full Score On The First Try
+75	9845	puzzle_chest	item	-	458,459,460	-2235.21	324.29	8163.92	-	28.35	none	-	-	(458,459,460) Puzzle Chest
+76	9846	puzzle_chest	action	-	461	-2146.23	327.36	8057.28	-	-	none	-	-	(461) Follow Monetoo
+77	9847	puzzle_chest	item	-	461	-2148.46	262.28	8050.17	-	-	none	-	-	(461) Puzzle Chest
+78	9848	puzzle_chest	action	-	462	-2184.79	324.22	8171.74	-	-	none	-	-	(462) Puzzle Area
+79	9849	puzzle_chest	action	-	462	-2207.53	327.22	8148.67	-	-	none	-	-	(462) Indwell Saurian To Solve Puzzle
+80	9850	puzzle_chest	item	-	462	-2189.77	330.35	8178.33	72062	8.79	sure	-	-	(462) Puzzle Chest
+81	9851	puzzle_chest	action	-	463	-2129.56	310.74	8131.39	-	-	none	-	-	(463) Light The Torches
+82	9852	puzzle_chest	action	-	463	-2126.65	305.66	8111.84	-	-	none	-	-	(463) Light The Torches
+83	9853	puzzle_chest	action	-	463	-2131.58	300.00	8080.29	-	-	none	-	-	(463) Light The Torches
+84	9854	puzzle_chest	action	-	463	-2108.97	320.17	8039.00	-	-	none	-	-	(463) Light The Torches
+85	9855	puzzle_chest	item	-	463	-2095.39	322.54	8040.72	-	-	none	-	-	(463) Puzzle Chest
+86	9856	puzzle_chest	action	-	464	-2094.25	233.19	7933.31	-	-	none	-	-	(464) Stand Here & Kill The Enemies
+87	9857	puzzle_chest	action	-	464	-2107.84	228.77	7912.32	-	-	none	-	-	(464) Follow Monetoo
+88	9858	puzzle_chest	item	-	464	-2127.03	234.46	7894.66	-	-	none	-	-	(464) Puzzle Chest
+89	9859	puzzle_chest	action	other	465,466,467	-2113.67	230.42	7922.10	-	-	none	-	-	(465,466,467) Interact - Suggestion: Use Magnetizer And Kill Aura
+90	9860	puzzle_chest	item	-	465,466,467	-2111.67	230.46	7924.26	-	-	none	-	-	(465,466,467) Puzzle Chest
+91	9861	puzzle_chest	action	other	468	-1980.88	250.98	7897.19	-	-	none	-	-	(468) Hit Here - Shoot Slimes
+92	9862	puzzle_chest	item	-	468	-1987.36	239.75	7891.33	72083	4.41	sure	-	-	(468) Puzzle Chest
+93	9863	puzzle_chest	action	-	469	-2203.94	332.53	8272.98	-	-	none	-	-	(469) Follow Monetoo
+94	9864	puzzle_chest	action	-	469	-2172.18	333.66	8242.51	-	-	none	-	-	(469) Puzzle Area
+95	9865	puzzle_chest	action	-	469	-2217.23	324.27	8225.81	-	-	none	-	-	(469) Use Saurian To Solve Puzzle
+96	9866	puzzle_chest	action	-	469	-2171.95	333.69	8244.69	-	-	none	-	-	(469) Interact
+97	9867	puzzle_chest	action	other	469	-2182.95	323.32	8238.00	-	-	none	-	-	(469) Interact - Use Saurian To Solve Puzzle
+98	9868	puzzle_chest	action	-	469	-2179.97	323.26	8235.30	-	-	none	-	-	(469) Interact
+99	9869	puzzle_chest	action	-	469	-2176.10	345.60	8251.83	-	-	none	-	-	(469) Interact
+100	9870	puzzle_chest	item	-	469	-2186.49	346.62	8254.64	71962	11.79	sure	-	-	(469) Puzzle Chest
+101	9871	puzzle_chest	action	-	-	-2073.46	345.96	8186.02	-	-	none	-	-	Stand Here & Kill The Enemies
+102	9872	puzzle_chest	action	-	-	-2069.84	345.99	8187.19	-	-	none	-	-	Interact
+103	9873	puzzle_chest	action	-	-	-2068.72	346.20	8191.12	-	-	none	-	-	Follow NPC
+104	9874	puzzle_chest	action	other	-	-2049.45	342.57	8217.40	-	-	none	-	-	Hit Here - Pick Up
+105	9875	puzzle_chest	action	other	-	-2056.82	343.66	8207.23	-	-	none	-	-	Hit Here - Pick Up
+106	9876	puzzle_chest	action	other	-	-2071.90	346.26	8205.59	-	-	none	-	-	Hit Here - Pick Up
+107	9877	puzzle_chest	action	-	-	-2068.00	345.95	8187.18	-	-	none	-	-	Interact x3
+108	9878	puzzle_chest	action	-	-	-2055.74	346.12	8196.09	-	-	none	-	-	Pick Up
+109	9879	puzzle_chest	action	-	470	-2113.95	344.37	8180.88	-	-	none	-	-	(470) Stand Here & Kill The Enemies
+110	9880	puzzle_chest	item	-	470	-2123.77	344.59	8178.51	72038	4.57	sure	-	-	(470) Puzzle Chest
+111	9881	puzzle_chest	action	other	471	-2029.02	362.76	8110.58	-	-	none	-	-	(471) Interact - Follow Monetoo
+112	9882	puzzle_chest	action	-	471	-2024.74	363.65	8095.22	-	-	none	-	-	(471) Investigate
+113	9883	puzzle_chest	action	-	471	-2027.52	362.37	8110.61	-	-	none	-	-	(471) Follow Monetoo
+114	9884	puzzle_chest	item	-	471	-2023.00	363.96	8092.14	-	-	none	-	-	(471) Puzzle Chest
+115	9885	puzzle_chest	action	other	472,473,474	-1954.06	289.01	7948.47	-	-	none	-	-	(472,473,474) Interact - Try To Get Full Score On The First Try
+116	9886	puzzle_chest	item	-	472,473,474	-1951.51	289.06	7949.28	-	-	none	-	-	(472,473,474) Puzzle Chest
+117	9887	puzzle_chest	action	-	475	-1888.68	123.11	8264.01	-	-	none	-	-	(475) Hit Here
+118	9888	puzzle_chest	item	-	475	-1888.89	112.42	8269.55	-	-	none	-	-	(475) Puzzle Chest
+119	9889	puzzle_chest	action	other	476,477	-2265.51	348.02	8321.93	-	-	none	-	-	(476,477) Interact - Indwell Saurian To Solve Puzzle
+120	9890	puzzle_chest	item	-	476,477	-2264.53	349.55	8308.18	-	2.66	ambiguous	-	-	(476,477) Puzzle Chest
+121	9891	puzzle_chest	action	-	478	-2292.27	351.78	8379.42	-	-	none	-	-	(478) Hit Here
+122	9892	puzzle_chest	item	-	478	-2258.90	349.50	8343.19	-	34.26	none	-	-	(478) Puzzle Chest
+123	9893	puzzle_chest	action	-	479	-2174.12	350.47	8418.57	-	-	none	-	-	(479) 1
+124	9894	puzzle_chest	action	-	479	-2175.23	350.82	8414.81	-	-	none	-	-	(479) 2
+125	9895	puzzle_chest	item	-	479	-2177.26	352.46	8412.61	-	27.48	none	-	-	(479) Puzzle Chest
+126	9896	puzzle_chest	action	-	480	-2396.44	231.21	8544.21	-	-	none	-	-	(480) Follow Monetoo
+127	9897	puzzle_chest	item	-	480	-2347.20	251.01	8551.43	-	-	none	-	-	(480) Puzzle Chest
+128	9898	puzzle_chest	action	-	481	-2460.48	288.91	8407.48	-	-	none	-	-	(481) Shoot Slimes
+129	9899	puzzle_chest	item	-	481	-2457.36	288.83	8409.09	-	33.45	none	-	-	(481) Puzzle Chest
+130	9900	puzzle_chest	action	-	482	-2557.60	199.84	8451.11	-	-	none	-	-	(482) Stand Here & Kill The Enemies
+131	9901	puzzle_chest	action	-	482	-2561.26	200.33	8454.23	-	-	none	-	-	(482) Follow Monetoo
+132	9902	puzzle_chest	item	-	482	-2596.63	199.03	8474.85	-	-	none	-	-	(482) Puzzle Chest
+133	9903	puzzle_chest	action	-	483	-2831.20	34.33	8591.10	-	-	none	-	-	(483) Follow Monetoo
+134	9904	puzzle_chest	action	-	483	-2817.56	25.18	8569.08	-	-	none	-	-	(483) Interact
+135	9905	puzzle_chest	item	-	483	-2802.04	24.37	8537.26	-	8.93	ambiguous	-	-	(483) Puzzle Chest
+136	9906	puzzle_chest	action	-	484	-2796.44	22.46	8532.49	-	-	none	-	-	(484) Interact
+137	9907	puzzle_chest	item	-	484	-2799.45	23.23	8556.62	-	14.56	ambiguous	-	-	(484) Puzzle Chest
+138	9908	puzzle_chest	action	-	485	-2882.32	378.41	8701.41	-	-	none	-	-	(485) Follow Monetoo
+139	9909	puzzle_chest	item	-	485	-2878.29	388.66	8688.15	-	-	none	-	-	(485) Puzzle Chest
+140	9910	puzzle_chest	action	-	-	-2922.26	200.40	8394.31	-	-	none	-	-	Interact
+141	9911	puzzle_chest	action	-	-	-2916.13	200.35	8401.61	-	-	none	-	-	Use Saurian To Push The Birds Into The Water
+142	9912	puzzle_chest	action	-	-	-2933.57	203.34	8408.78	-	-	none	-	-	Pick Up
+143	9913	puzzle_chest	action	other	-	-2927.27	257.49	8310.49	-	-	none	-	-	Pick Up - Place Here
+144	9914	puzzle_chest	action	-	-	-2921.77	200.21	8393.35	-	-	none	-	-	Interact
+145	9915	puzzle_chest	action	-	-	-2926.58	199.77	8390.72	-	-	none	-	-	Adjust Time To Next Morning
+146	9916	puzzle_chest	action	-	-	-2914.67	200.36	8400.38	-	-	none	-	-	Interact
+147	9917	puzzle_chest	item	-	486,487	-2920.15	200.37	8390.01	-	9.42	ambiguous	-	-	(486,487) Puzzle Chest
+148	9918	puzzle_chest	action	-	-	-2946.76	200.41	8507.51	-	-	none	-	-	Interact
+149	9919	puzzle_chest	action	-	-	-2936.58	200.02	8489.92	-	-	none	-	-	Indwell Saurian, Push 3 Birds Onto The Shore
+150	9920	puzzle_chest	item	-	488	-2947.76	200.24	8503.75	71956	12.18	sure	-	-	(488) Puzzle Chest
+151	9921	puzzle_chest	action	-	-	-2147.55	118.16	7675.90	-	-	none	-	-	Interact
+152	9922	puzzle_chest	action	-	-	-2131.86	116.27	7676.62	-	-	none	-	-	Must Use Saurian To Continue Solving Puzzle
+153	9923	puzzle_chest	action	-	489	-2209.67	98.25	7596.27	-	-	none	-	-	(489) Interact
+154	9924	puzzle_chest	item	-	489	-2210.60	99.81	7598.87	-	10.24	ambiguous	-	-	(489) Puzzle Chest
+155	9925	puzzle_chest	action	-	-	-2200.18	100.99	7503.27	-	-	none	-	-	Interact
+156	9926	puzzle_chest	action	-	-	-2193.39	100.87	7511.67	-	-	none	-	-	Interact
+157	9927	puzzle_chest	action	-	-	-2179.56	101.60	7503.66	-	-	none	-	-	Interact
+158	9928	puzzle_chest	action	-	-	-2181.29	101.62	7506.95	-	-	none	-	-	Pull This Barrel 2 Times
+159	9929	puzzle_chest	action	-	-	-2177.69	101.65	7508.04	-	-	none	-	-	Pick Up This One
+160	9930	puzzle_chest	action	-	-	-2162.19	97.00	7579.90	-	-	none	-	-	Hit Here
+161	9931	puzzle_chest	action	-	-	-2183.39	103.55	7486.15	-	-	none	-	-	Use Saurian To Solve Puzzle
+162	9932	puzzle_chest	action	-	-	-2196.09	97.33	7575.44	-	-	none	-	-	Stand Here & Kill The Enemies
+163	9933	puzzle_chest	action	-	-	-2243.65	120.28	7638.57	-	-	none	-	-	Use Saurian To Swing From Here To Over There
+164	9934	puzzle_chest	action	-	-	-2266.92	120.94	7646.83	-	-	none	-	-	Pick Up This One Then Go Back Along The Path Behind You
+165	9935	puzzle_chest	action	-	-	-2208.41	119.54	7639.98	-	-	none	-	-	Shoot Here
+166	9936	puzzle_chest	action	-	-	-2199.90	116.70	7626.16	-	-	none	-	-	Go Out Here, Pick Up That One Then Run Straight Ahead
+167	9937	puzzle_chest	action	-	-	-2154.31	97.03	7580.72	-	-	none	-	-	Hit Here
+168	9938	puzzle_chest	action	-	-	-2157.26	97.04	7581.12	-	-	none	-	-	Rotate 2 Times
+169	9939	puzzle_chest	action	-	-	-2156.08	92.70	7607.42	-	-	none	-	-	Stand Here & Kill The Enemies
+170	9940	puzzle_chest	item	-	490	-2156.71	92.77	7604.56	-	6.32	ambiguous	-	-	(490) Puzzle Chest
+171	9941	puzzle_chest	action	-	491	-2254.60	112.08	7649.52	-	-	none	-	-	(491) Interact
+172	9942	puzzle_chest	action	-	491	-2266.45	109.00	7645.54	-	-	none	-	-	(491) Continue With Saurian For The Chest To Appear
+173	9943	puzzle_chest	item	-	491	-2301.41	277.65	7873.56	-	-	none	-	-	(491) Puzzle Chest
+174	9944	puzzle_chest	action	other	492,493	-3010.60	207.79	8785.23	-	-	none	-	-	(492,493) Interact - Follow Monetoo
+175	9945	puzzle_chest	action	-	492,493	-3004.68	200.73	8849.53	-	-	none	-	-	(492,493) Interact
+176	9946	puzzle_chest	action	-	492,493	-2996.82	200.46	8839.24	-	-	none	-	-	(492,493) Interact
+177	9947	puzzle_chest	action	-	492,493	-3018.46	202.63	8841.11	-	-	none	-	-	(492,493) Use Saurian To Solve Puzzle
+178	9948	puzzle_chest	action	other	492,493	-3049.82	241.75	8751.98	-	-	none	-	-	(492,493) Stand Here & Kill The Enemies - Follow Monetoo
+179	9949	puzzle_chest	item	-	492,493	-3006.71	202.33	8761.44	-	7.06	ambiguous	-	-	(492,493) Puzzle Chest
+180	9950	puzzle_chest	action	-	494,495	-2984.80	198.70	8669.16	-	-	none	-	-	(494,495) Interact
+181	9951	puzzle_chest	action	-	494,495	-3000.39	198.73	8692.74	-	-	none	-	-	(494,495) Interact
+182	9952	puzzle_chest	action	-	494,495	-2974.04	198.92	8728.99	-	-	none	-	-	(494,495) Use Saurian To Solve Puzzle
+183	9953	puzzle_chest	item	-	494,495	-2990.91	200.19	8729.92	-	1.18	ambiguous	-	-	(494,495) Puzzle Chest
+184	9954	puzzle_chest	action	other	496,497,498	-2857.23	201.03	8635.40	-	-	none	-	-	(496,497,498) Interact - Try To Get Full Score On The First Try
+185	9955	puzzle_chest	item	-	496,497,498	-2853.02	200.84	8634.05	-	26.30	none	-	-	(496,497,498) Puzzle Chest
+186	9956	puzzle_chest	action	other	499,500,501	-2567.67	209.71	8658.28	-	-	none	-	-	(499,500,501) Interact - Try To Get Full Score On The First Try
+187	9957	puzzle_chest	item	-	499,500,501	-2570.98	208.70	8655.59	-	-	none	-	-	(499,500,501) Puzzle Chest
+188	9958	puzzle_chest	action	-	502	-2462.35	207.97	9078.98	-	-	none	-	-	(502) Pick Up
+189	9959	puzzle_chest	action	-	502	-2449.62	204.85	9090.54	-	-	none	-	-	(502) Pick Up
+190	9960	puzzle_chest	action	-	502	-2469.61	204.68	9076.27	-	-	none	-	-	(502) Interact
+191	9961	puzzle_chest	item	-	502	-2518.29	205.58	9064.67	71953	4.18	sure	-	-	(502) Puzzle Chest
+192	9962	puzzle_chest	action	other	503	-2431.17	207.84	8869.81	-	-	none	-	-	(503) Break This - Follow Monetoo
+193	9963	puzzle_chest	item	-	503	-2464.35	206.31	8806.17	-	-	none	-	-	(503) Puzzle Chest
+194	9964	puzzle_chest	action	-	504	-2340.69	202.94	8712.60	-	-	none	-	-	(504) Puzzle Area
+195	9965	puzzle_chest	action	-	504	-2330.13	203.26	8739.99	-	-	none	-	-	(504) Use Saurian To Solve Puzzle
+196	9966	puzzle_chest	item	-	504	-2347.02	211.06	8790.48	-	-	none	-	-	(504) Puzzle Chest
+197	9967	challenge	action	-	505	-2447.18	202.31	8787.16	-	-	none	-	-	(505) Challenge
+198	9968	challenge	action	-	505	-2516.83	202.51	8747.01	-	-	none	-	-	(505) Use Saurian To Solve Puzzle
+199	9969	challenge	item	-	505	-2446.28	203.76	8793.97	-	-	none	-	-	(505) Challenge Chest
+200	9970	puzzle_chest	action	-	506	-2255.93	180.11	8837.83	-	-	none	-	-	(506) Follow Monetoo
+201	9971	puzzle_chest	item	-	506	-2267.18	234.15	8942.57	-	26.25	none	-	-	(506) Puzzle Chest
+202	9972	puzzle_chest	action	-	507	-2175.61	119.87	9046.71	-	-	none	-	-	(507) 1
+203	9973	puzzle_chest	action	-	507	-2171.41	119.97	9043.02	-	-	none	-	-	(507) 2
+204	9974	puzzle_chest	action	-	507	-2176.79	120.18	9040.20	-	-	none	-	-	(507) 3
+205	9975	puzzle_chest	item	-	507	-2175.55	120.03	9043.82	-	-	none	-	-	(507) Puzzle Chest
+206	9976	puzzle_chest	action	-	508	-2176.01	120.13	8882.40	-	-	none	-	-	(508) Puzzle Area
+207	9977	puzzle_chest	action	-	508	-2152.12	120.11	8880.59	-	-	none	-	-	(508) Use Saurian To Solve Puzzle
+208	9978	puzzle_chest	item	-	508	-2178.14	120.22	8883.53	-	5.05	ambiguous	-	-	(508) Puzzle Chest
+209	9979	puzzle_chest	action	-	-	-2168.68	120.58	8891.90	-	-	none	-	-	Use Saurian To Solve Puzzle
+210	9980	puzzle_chest	action	-	-	-2189.00	116.25	8891.71	-	-	none	-	-	Rock Pile
+211	9981	puzzle_chest	action	-	-	-2340.09	41.73	8964.78	-	-	none	-	-	Interact
+212	9982	puzzle_chest	action	-	509	-2353.71	39.36	9001.62	-	-	none	-	-	(509) Puzzle Area
+213	9983	puzzle_chest	action	-	509	-2359.66	38.99	8952.70	-	-	none	-	-	(509) Use Saurian To Solve Puzzle
+214	9984	puzzle_chest	item	-	509	-2365.44	43.05	9033.25	-	1.03	ambiguous	-	-	(509) Puzzle Chest
+215	9985	puzzle_chest	action	-	-	-2360.18	39.05	8950.22	-	-	none	-	-	Use Saurian To Climb Up There
+216	9986	puzzle_chest	action	-	-	-2399.65	73.90	8964.95	-	-	none	-	-	Follow Monetoo
+217	9987	puzzle_chest	action	-	-	-2430.12	73.61	8956.72	-	-	none	-	-	Interact
+218	9988	puzzle_chest	action	-	-	-2399.80	63.50	8921.69	-	-	none	-	-	Interact
+219	9989	puzzle_chest	action	other	-	-2251.49	42.95	8863.44	-	-	none	-	-	Interact - Follow Monetoo
+220	9990	puzzle_chest	action	-	-	-2272.71	41.26	8885.86	-	-	none	-	-	Interact
+221	9991	puzzle_chest	item	-	510,511,512	-2279.55	40.35	8887.22	-	2.00	ambiguous	-	-	(510,511,512) Puzzle Chest
+222	9992	puzzle_chest	action	-	513	-2098.15	136.16	8723.75	-	-	none	-	-	(513) Pick Up
+223	9993	puzzle_chest	action	-	513	-2087.28	123.86	8737.44	-	-	none	-	-	(513) Pick Up
+224	9994	puzzle_chest	action	-	513	-2089.49	124.21	8744.80	-	-	none	-	-	(513) Interact
+225	9995	puzzle_chest	item	-	513	-2090.92	124.32	8744.00	-	29.54	none	-	-	(513) Puzzle Chest
+226	9996	puzzle_chest	action	-	514	-2214.58	233.76	8725.06	-	-	none	-	-	(514) 1
+227	9997	puzzle_chest	action	-	514	-2236.30	234.20	8731.32	-	-	none	-	-	(514) 2
+228	9998	puzzle_chest	action	-	514	-2253.39	238.68	8712.98	-	-	none	-	-	(514) 3
+229	9999	puzzle_chest	item	-	514	-2253.84	239.67	8708.00	72060	2.38	sure	-	-	(514) Puzzle Chest
+230	10000	puzzle_chest	action	-	515	-2275.21	270.94	8625.77	-	-	none	-	-	(515) Break This x5
+231	10001	puzzle_chest	item	-	515	-2275.29	271.48	8621.92	-	-	none	-	-	(515) Puzzle Chest
+232	10002	puzzle_chest	action	-	516	-2012.94	109.78	8599.08	-	-	none	-	-	(516) Light The Torches
+233	10003	puzzle_chest	item	-	516	-2013.04	109.59	8603.07	72046	2.55	sure	-	-	(516) Puzzle Chest
+234	10004	puzzle_chest	action	-	517	-1959.15	105.73	8678.20	-	-	none	-	-	(517) Follow Monetoo
+235	10005	puzzle_chest	item	-	517	-1981.85	104.69	8743.38	-	4.94	ambiguous	-	-	(517) Puzzle Chest
+236	10006	puzzle_chest	item	other	518	-1927.46	94.54	8784.23	-	-	none	-	-	(518) Hit Here With Pyro - Puzzle Chest
+237	10007	puzzle_chest	action	other	519,520,521	-1913.03	74.60	8807.45	-	-	none	-	-	(519,520,521) Interact - Try To Get Full Score On The First Try
+238	10008	puzzle_chest	item	-	519,520,521	-1914.32	74.94	8803.89	-	-	none	-	-	(519,520,521) Puzzle Chest
+239	10009	puzzle_chest	action	other	522	-1853.89	24.93	8845.81	-	-	none	-	-	(522) Indwell Saurian To Solve Puzzle - Exit Then Press Tele
+240	10010	puzzle_chest	action	-	522	-1955.94	47.78	8980.81	-	-	none	-	-	(522) Stand Here
+241	10011	puzzle_chest	item	-	522	-1957.00	48.00	8981.22	-	25.61	none	-	-	(522) Puzzle Chest
+242	10012	puzzle_chest	action	-	-	-2076.57	118.41	8757.79	-	-	none	-	-	Stand Here
+243	10013	puzzle_chest	action	other	-	-2126.52	89.15	8776.19	-	-	none	-	-	Rock Pile - Indwell Saurian To Solve Puzzle
+244	10014	puzzle_chest	action	-	-	-2097.97	88.66	8763.80	-	-	none	-	-	Stand Here Wait For NPC
+245	10015	puzzle_chest	action	-	-	-2097.78	88.64	8766.95	-	-	none	-	-	Interact
+246	10016	puzzle_chest	action	-	-	-2096.67	88.29	8778.68	-	-	none	-	-	Use Saurian To Solve Puzzle
+247	10017	puzzle_chest	action	-	-	-2097.71	88.33	8776.22	-	-	none	-	-	Interact
+248	10018	puzzle_chest	action	-	-	-2094.61	88.21	8782.68	-	-	none	-	-	Use Saurian To Solve Puzzle
+249	10019	puzzle_chest	action	-	-	-2095.38	88.24	8784.84	-	-	none	-	-	Interact
+250	10020	puzzle_chest	item	-	523	-2084.23	100.25	8768.86	71947	4.28	sure	-	-	(523) Puzzle Chest
+251	10021	puzzle_chest	action	-	524	-1937.16	112.80	8592.44	72293	5.61	sure	-	-	(524) Puzzle Area
+252	10022	puzzle_chest	action	-	524	-1949.17	88.10	8569.68	-	-	none	-	-	(524) Use Saurian To Solve Puzzle
+253	10021	puzzle_chest	item	-	524	-1937.16	112.80	8592.44	72293	5.61	sure	-	-	(524) Puzzle Chest
+254	10023	specialty	action	-	525	-1775.07	32.98	8363.49	-	-	none	-	-	(525) Pick Up
+255	10024	puzzle_chest	action	-	525	-1782.84	33.67	8359.57	-	-	none	-	-	(525) Place 1 Quenepa Berry Here
+256	10025	puzzle_chest	item	-	525	-1779.98	33.00	8362.68	-	-	none	-	-	(525) Puzzle Chest
+257	10026	puzzle_chest	action	-	526	-1754.98	32.56	8360.43	-	-	none	-	-	(526) Interact
+258	10027	puzzle_chest	item	-	526	-1878.22	83.81	8431.13	72796	4.93	sure	-	-	(526) Puzzle Chest
+259	10028	puzzle_chest	item	other	527	-1898.61	71.20	8522.94	-	-	none	-	-	(527) Pick Up x5 - Puzzle Chest
+260	10029	puzzle_chest	action	-	528	-1930.55	75.39	8471.94	-	-	none	-	-	(528) Pick Up x5
+261	10030	puzzle_chest	item	-	528	-1933.34	75.61	8471.94	-	-	none	-	-	(528) Puzzle Chest
+262	10031	puzzle_chest	action	-	529	-1859.29	42.51	8425.65	-	-	none	-	-	(529) Stand Here
+263	10032	puzzle_chest	item	-	529	-1857.76	43.08	8437.47	-	17.28	none	-	-	(529) Puzzle Chest
+264	10033	puzzle_chest	item	other	530	-1636.09	63.61	8081.69	-	28.89	none	-	-	(530) Pick Up x2 - Puzzle Chest
+265	10034	puzzle_chest	action	-	531	-1651.11	51.33	8154.84	-	-	none	-	-	(531) Pick Up x2
+266	10035	puzzle_chest	item	-	531	-1655.40	51.31	8160.34	-	-	none	-	-	(531) Puzzle Chest
+267	10036	puzzle_chest	action	-	532	-1711.76	57.71	8063.05	-	-	none	-	-	(532) Follow Monetoo
+268	10037	puzzle_chest	item	-	532	-1753.39	55.63	7999.71	-	-	none	-	-	(532) Puzzle Chest
+269	10038	puzzle_chest	item	other	533	-1715.42	57.57	8057.68	-	-	none	-	-	(533) Interact - Puzzle Chest
+270	10039	puzzle_chest	action	-	534	-1418.63	138.98	7956.44	-	-	none	-	-	(534) Use Saurian To Solve Puzzle
+271	10040	puzzle_chest	item	-	534	-1410.48	140.58	7945.96	72292	2.90	sure	-	-	(534) Puzzle Chest
+272	10041	puzzle_chest	action	other	535	-1514.72	66.04	8313.12	-	-	none	-	-	(535) Pyroculus - Puzzle Area
+273	10042	puzzle_chest	action	-	535	-1499.95	64.97	8277.90	-	-	none	-	-	(535) Use Saurian To Solve Puzzle
+274	10043	puzzle_chest	item	-	535	-1521.94	70.96	8327.19	-	21.65	none	-	-	(535) Puzzle Chest
+275	10044	puzzle_chest	action	other	536,537,538	-1472.74	48.05	8217.34	-	-	none	-	-	(536,537,538) Interact - Try To Get Full Score On The First Try
+276	10045	puzzle_chest	item	-	536,537,538	-1472.66	48.00	8213.65	-	-	none	-	-	(536,537,538) Puzzle Chest
+277	10046	puzzle_chest	action	-	539	-1581.47	117.35	8222.61	-	-	none	-	-	(539) Puzzle Area
+278	10047	puzzle_chest	action	-	539	-1546.17	117.73	8199.03	-	-	none	-	-	(539) Use Saurian To Solve Puzzle
+279	10048	puzzle_chest	item	-	539	-1584.80	117.32	8225.50	-	24.81	none	-	-	(539) Puzzle Chest
+280	10049	puzzle_chest	action	-	540	-1563.08	117.05	8199.02	-	-	none	-	-	(540) Follow Monetoo
+281	10050	puzzle_chest	item	-	540	-1639.53	114.58	8234.13	-	10.97	ambiguous	-	-	(540) Puzzle Chest
+282	10051	puzzle_chest	action	-	541	-1643.70	115.03	8235.54	-	-	none	-	-	(541) Stand Here About 5s
+283	10052	puzzle_chest	item	-	541	-1642.54	116.18	8235.07	-	12.78	ambiguous	-	-	(541) Puzzle Chest
+284	10053	puzzle_chest	action	-	542	-1487.00	20.22	8338.86	-	-	none	-	-	(542) Puzzle Area
+285	10054	puzzle_chest	action	-	542	-1502.40	18.01	8334.53	-	-	none	-	-	(542) Use Saurian To Solve Puzzle
+286	10055	puzzle_chest	item	-	542	-1513.30	13.16	8339.57	-	22.55	none	-	-	(542) Puzzle Chest
+287	10056	puzzle_chest	action	-	543	-1439.83	19.91	8367.54	-	-	none	-	-	(543) Use Saurian To Solve Puzzle
+288	10057	puzzle_chest	item	-	543	-1438.33	19.78	8368.27	72290	1.50	sure	-	-	(543) Puzzle Chest
+289	10058	puzzle_chest	action	-	544	-1599.75	99.31	8495.08	-	-	none	-	-	(544) Follow Monetoo
+290	10059	puzzle_chest	item	-	544	-1605.01	126.94	8494.35	-	-	none	-	-	(544) Puzzle Chest
+291	10060	puzzle_chest	action	-	545	-1552.81	89.72	8433.50	-	-	none	-	-	(545) Puzzle Area
+292	10061	puzzle_chest	action	-	545	-1531.65	71.04	8432.78	-	-	none	-	-	(545) Use Saurian To Solve Puzzle
+293	10062	puzzle_chest	item	-	545	-1551.05	123.15	8439.02	-	28.38	none	-	-	(545) Puzzle Chest
+294	10063	puzzle_chest	action	-	546	-1545.97	71.96	8493.99	-	-	none	-	-	(546) Puzzle Area
+295	10064	puzzle_chest	action	-	546	-1532.03	71.21	8438.39	-	-	none	-	-	(546) Use Saurian To Solve Puzzle
+296	10065	puzzle_chest	item	-	546	-1516.10	123.09	8536.98	-	17.40	none	-	-	(546) Puzzle Chest
+297	10066	puzzle_chest	action	-	547	-1495.08	69.72	8468.96	-	-	none	-	-	(547) Puzzle Area
+298	10067	puzzle_chest	action	-	547	-1507.06	65.73	8523.98	-	-	none	-	-	(547) Use Saurian To Solve Puzzle
+299	10068	puzzle_chest	item	-	547	-1490.59	70.24	8458.97	-	3.35	ambiguous	-	-	(547) Puzzle Chest
+300	10069	puzzle_chest	item	-	548	-1503.72	70.73	8463.12	-	6.70	ambiguous	-	-	(548) Puzzle Chest
+301	10070	puzzle_chest	action	-	549	-1476.64	125.28	8452.82	-	-	none	-	-	(549) Turn Off Kill Aura
+302	10071	puzzle_chest	action	-	549	-1495.84	123.83	8447.79	-	-	none	-	-	(549) Stand Here
+303	10072	puzzle_chest	action	-	549	-1528.18	123.07	8444.06	-	-	none	-	-	(549) Hit Here
+304	10073	puzzle_chest	action	-	549	-1513.74	123.07	8481.92	-	-	none	-	-	(549) Use Saurian To Solve Puzzle
+305	10074	puzzle_chest	item	-	549	-1497.37	124.02	8447.27	-	5.86	ambiguous	-	-	(549) Puzzle Chest
+306	10075	puzzle_chest	action	-	550	-1496.56	123.92	8445.74	-	-	none	-	-	(550) Use Saurian To Solve Puzzle
+307	10076	puzzle_chest	item	-	550	-1498.12	124.08	8446.66	-	6.10	ambiguous	-	-	(550) Puzzle Chest
+308	10077	puzzle_chest	action	-	551	-1398.66	66.05	8479.61	-	-	none	-	-	(551) Puzzle Area
+309	10078	puzzle_chest	action	-	551	-1457.04	126.45	8468.72	-	-	none	-	-	(551) Use Saurian To Solve Puzzle
+310	10079	puzzle_chest	item	-	551	-1395.49	66.03	8479.96	-	-	none	-	-	(551) Puzzle Chest
+311	10080	puzzle_chest	item	-	552	-1264.54	254.19	8677.14	-	6.96	ambiguous	-	-	(552) Puzzle Chest
+312	10081	puzzle_chest	action	-	553	-1368.20	153.31	8679.78	-	-	none	-	-	(553) Use Saurian To Swing Across And Activate Puzzle
+313	10082	puzzle_chest	action	-	553	-1354.44	154.22	8673.61	-	-	none	-	-	(553) Use Saurian To Solve Puzzle
+314	10083	puzzle_chest	item	-	553	-1485.61	137.50	8669.47	-	-	none	-	-	(553) Puzzle Chest
+315	10084	puzzle_chest	action	-	554	-1412.47	164.80	8626.54	-	-	none	-	-	(554) Puzzle Area
+316	10085	puzzle_chest	action	-	554	-1418.41	145.31	8636.14	-	-	none	-	-	(554) Use Saurian To Solve Puzzle
+317	10086	puzzle_chest	item	-	554	-1408.82	164.92	8623.09	-	1.76	ambiguous	-	-	(554) Puzzle Chest
+318	10087	oculus	action	-	555	-1318.00	149.12	8405.46	-	-	none	-	-	(555) Interact
+319	10088	puzzle_chest	action	-	555	-1300.79	153.06	8451.00	-	-	none	-	-	(555) Interact
+320	10089	puzzle_chest	action	-	555	-1301.58	153.32	8452.30	-	-	none	-	-	(555) Interact
+321	10090	puzzle_chest	action	-	555	-1302.54	150.23	8397.01	-	-	none	-	-	(555) Stand Here & Kill The Enemies
+322	10091	puzzle_chest	action	-	555	-1253.17	157.22	8365.95	-	-	none	-	-	(555) Stand Here & Kill The Enemies
+323	10092	puzzle_chest	item	-	555	-1208.57	189.01	8380.18	-	2.13	ambiguous	-	-	(555) Puzzle Chest
+324	10093	puzzle_chest	action	-	556	-1184.86	174.35	8346.37	-	-	none	-	-	(556) Puzzle Area
+325	10094	puzzle_chest	action	-	556	-1220.40	165.21	8378.46	-	-	none	-	-	(556) Use Saurian To Solve Puzzle
+326	10095	puzzle_chest	item	-	556	-1213.43	190.61	8386.07	-	5.02	ambiguous	-	-	(556) Puzzle Chest
+327	10096	puzzle_chest	action	-	557	-1230.67	162.47	8376.75	-	-	none	-	-	(557) Pick Up x3
+328	10097	puzzle_chest	action	-	557	-1233.81	162.93	8347.08	-	-	none	-	-	(557) Place Here
+329	10098	puzzle_chest	action	-	557	-1249.41	166.20	8353.76	-	-	none	-	-	(557) Place Here
+330	10099	puzzle_chest	action	-	557	-1252.61	171.37	8351.60	-	-	none	-	-	(557) Place Here
+331	10100	puzzle_chest	item	-	557	-1231.53	162.17	8376.26	-	24.48	none	-	-	(557) Puzzle Chest
+332	10101	puzzle_chest	action	other	558	-1544.84	121.98	8318.12	-	-	none	-	-	(558) Hit Here - Pick Up
+333	10102	puzzle_chest	action	-	558	-1467.10	139.09	8266.35	-	-	none	-	-	(558) Interact
+334	10103	puzzle_chest	item	-	558	-1452.41	139.73	8269.40	-	6.38	ambiguous	-	-	(558) Puzzle Chest
+335	10104	puzzle_chest	item	-	559	-1453.79	140.00	8263.62	-	7.75	ambiguous	-	-	(559) Puzzle Chest
+336	10105	puzzle_chest	action	-	560	-1456.95	139.54	8267.36	-	-	none	-	-	(560) Interact
+337	10106	puzzle_chest	item	-	560	-1450.52	140.12	8265.77	-	4.44	ambiguous	-	-	(560) Puzzle Chest
+338	10107	puzzle_chest	action	-	561	-1363.87	121.43	8406.07	-	-	none	-	-	(561) Puzzle Area
+339	10108	puzzle_chest	action	-	561	-1360.43	120.60	8440.73	-	-	none	-	-	(561) Use Saurian To Solve Puzzle
+340	10109	puzzle_chest	item	-	561	-1355.98	123.18	8418.01	-	-	none	-	-	(561) Puzzle Chest
+341	10110	puzzle_chest	item	other	562	-1617.33	-74.25	8101.32	-	3.51	ambiguous	-	-	(562) Use Kachina To Solve Puzzle - Puzzle Chest
+342	10111	puzzle_chest	action	-	563	-1383.39	70.44	8425.93	-	-	none	-	-	(563) Puzzle Area
+343	10112	puzzle_chest	action	-	563	-1367.74	67.07	8352.07	-	-	none	-	-	(563) Use Saurian To Solve Puzzle
+344	10113	puzzle_chest	item	-	563	-1376.51	70.12	8432.65	-	-	none	-	-	(563) Puzzle Chest
+345	10114	puzzle_chest	action	-	564	-1568.23	31.93	8634.19	-	-	none	-	-	(564) Puzzle Area
+346	10115	puzzle_chest	action	-	564	-1558.74	26.59	8664.71	-	-	none	-	-	(564) Use Saurian To Solve Puzzle
+347	10116	puzzle_chest	item	-	564	-1569.52	32.43	8631.86	-	26.09	none	-	-	(564) Puzzle Chest
+348	10117	puzzle_chest	action	-	565,566,567	-1690.07	46.33	8694.37	-	-	none	-	-	(565,566,567) Pick Up
+349	10118	puzzle_chest	action	-	565,566,567	-1546.50	10.82	8743.68	-	-	none	-	-	(565,566,567) Interact
+350	10119	puzzle_chest	item	-	565	-1548.61	8.72	8755.02	-	3.96	ambiguous	-	-	(565) Puzzle Chest
+351	10120	puzzle_chest	item	-	566,567	-1552.18	8.69	8757.31	-	6.22	ambiguous	-	-	(566,567) Puzzle Chest
+352	10121	puzzle_chest	action	-	568	-1604.83	127.68	8560.30	-	-	none	-	-	(568) 1
+353	10122	puzzle_chest	action	-	568	-1612.23	128.14	8559.38	-	-	none	-	-	(568) 2
+354	10123	puzzle_chest	action	-	568	-1612.85	128.14	8548.48	-	-	none	-	-	(568) 3
+355	10124	puzzle_chest	item	-	568	-1607.56	127.63	8553.07	-	-	none	-	-	(568) Puzzle Chest
+356	10125	puzzle_chest	action	other	569,570,571	-1658.93	114.63	8383.24	-	-	none	-	-	(569,570,571) Interact - Try To Get Full Score On The First Try
+357	10126	puzzle_chest	item	-	569,570,571	-1656.94	114.82	8381.95	-	-	none	-	-	(569,570,571) Puzzle Chest
+358	10127	puzzle_chest	action	other	572	-1618.49	118.12	8368.91	-	-	none	-	-	(572) Interact - Follow Monetoo
+359	10128	puzzle_chest	action	other	572	-1555.88	120.98	8321.13	-	-	none	-	-	(572) Hit Here - Follow Monetoo
+360	10129	puzzle_chest	action	-	572	-1509.54	123.78	8351.70	-	-	none	-	-	(572) Puzzle Area
+361	10130	puzzle_chest	action	-	572	-1611.16	118.48	8374.52	-	-	none	-	-	(572) Use Saurian To Solve Puzzle
+362	10131	puzzle_chest	item	-	572	-1546.39	121.81	8351.49	-	5.15	ambiguous	-	-	(572) Puzzle Chest
+363	10132	puzzle_chest	action	other	573	-1671.60	52.66	8357.88	-	-	none	-	-	(573) Hit Here - Follow Monetoo
+364	10133	puzzle_chest	item	-	573	-1654.54	73.60	8406.46	-	-	none	-	-	(573) Puzzle Chest
+365	10134	puzzle_chest	action	-	574	-1804.35	124.20	8712.76	-	-	none	-	-	(574) 1
+366	10135	puzzle_chest	action	-	574	-1779.58	123.70	8721.65	-	-	none	-	-	(574) 2
+367	10136	puzzle_chest	action	-	574	-1786.53	125.99	8708.23	-	-	none	-	-	(574) 3
+368	10137	puzzle_chest	action	-	574	-1799.38	122.79	8722.47	-	-	none	-	-	(574) 4
+369	10138	puzzle_chest	item	-	574	-1793.51	123.77	8716.43	73839	10.88	sure	-	-	(574) Puzzle Chest
+370	10139	puzzle_chest	action	-	575	-1515.34	229.67	8968.00	-	-	none	-	-	(575) Shoot Slimes
+371	10140	puzzle_chest	item	-	575	-1519.56	215.07	8963.22	-	-	none	-	-	(575) Puzzle Chest
+372	10141	puzzle_chest	action	-	576	-1295.83	188.54	8865.45	-	-	none	-	-	(576) Puzzle Area
+373	10142	puzzle_chest	action	-	576	-1323.39	191.97	8883.30	-	-	none	-	-	(576) Indwell Saurian To Solve Puzzle
+374	10143	puzzle_chest	action	-	576	-1264.69	190.53	8931.77	-	-	none	-	-	(576) Break This x5
+375	10144	puzzle_chest	action	-	576	-1256.66	188.74	8919.27	-	-	none	-	-	(576) Interact
+376	10145	puzzle_chest	action	-	576	-1264.81	188.67	8913.24	-	-	none	-	-	(576) Interact
+377	10146	puzzle_chest	action	-	576	-1279.48	192.09	8951.73	-	-	none	-	-	(576) Interact
+378	10147	puzzle_chest	action	-	576	-1288.45	191.32	8945.50	-	-	none	-	-	(576) Interact
+379	10142	puzzle_chest	action	-	576	-1323.39	191.97	8883.30	-	-	none	-	-	(576) Indwell Saurian To Solve Puzzle
+380	10148	puzzle_chest	action	-	576	-1281.53	191.88	8950.59	-	-	none	-	-	(576) Pick Up All The Bugs In Here
+381	10149	puzzle_chest	item	-	576	-1288.53	188.92	8913.21	-	26.70	none	-	-	(576) Puzzle Chest
+382	10150	puzzle_chest	action	other	577,578,579	-1538.15	142.56	8777.14	-	-	none	-	-	(577,578,579) Break This - Use Saurian To Solve Puzzle
+383	10151	puzzle_chest	action	-	577,578,579	-1523.57	191.30	8838.84	-	-	none	-	-	(577,578,579) Follow Monetoo
+384	10152	puzzle_chest	action	-	577,578,579	-1559.60	139.97	8815.74	-	-	none	-	-	(577,578,579) Follow Monetoo
+385	10153	puzzle_chest	item	-	577	-1460.38	151.35	8824.08	-	3.22	ambiguous	-	-	(577) Chest
+386	10154	puzzle_chest	item	-	578	-1463.91	152.46	8827.67	-	0.23	ambiguous	-	-	(578) Chest
+387	10155	puzzle_chest	item	-	579	-1467.47	152.50	8828.61	-	3.87	ambiguous	-	-	(579) Chest
+388	10156	puzzle_chest	action	-	580	-1672.21	142.29	8908.93	-	-	none	-	-	(580) Hit Here
+389	10157	puzzle_chest	item	-	580	-1670.12	125.96	8902.70	-	-	none	-	-	(580) Puzzle Chest
+390	10158	puzzle_chest	action	-	581	-1573.53	148.48	8922.89	-	-	none	-	-	(581) Interact x2
+391	10159	puzzle_chest	item	-	581	-1571.16	148.55	8921.77	-	37.97	none	-	-	(581) Puzzle Chest
+392	10160	puzzle_chest	action	-	582	-1641.91	136.90	9094.14	-	-	none	-	-	(582) Hit Here (Right To Left)
+393	10161	puzzle_chest	item	-	582	-1646.34	136.88	9095.61	72057	5.29	sure	-	-	(582) Puzzle Chest
+394	10162	puzzle_chest	action	other	583,584,585	-1579.67	153.13	9106.74	-	-	none	-	-	(583,584,585) Interact - Try To Get Full Score On The First Try
+395	10163	puzzle_chest	item	-	583,584,585	-1582.05	153.05	9109.67	-	-	none	-	-	(583,584,585) Puzzle Chest
+396	10164	puzzle_chest	action	other	586	-1725.48	135.95	9017.22	-	-	none	-	-	(586) Shoot Slimes - Follow Monetoo
+397	10165	puzzle_chest	item	-	586	-1700.94	123.87	8956.77	-	-	none	-	-	(586) Puzzle Chest
+398	10166	puzzle_chest	action	-	-	-2054.91	1.44	9036.36	-	-	none	-	-	Interact x2
+399	10167	puzzle_chest	action	-	-	-1877.89	-235.79	9064.12	-	-	none	-	-	Interact
+400	10168	puzzle_chest	action	-	-	-1872.16	-236.49	9051.37	-	-	none	-	-	Stand Here & Kill The Enemies
+401	10169	puzzle_chest	item	-	587	-1883.29	-235.93	9050.53	-	19.77	none	-	-	(587) Puzzle Chest
+402	10170	puzzle_chest	item	-	588	-1885.22	-235.56	9047.26	-	18.66	none	-	-	(588) Puzzle Chest
+403	10171	puzzle_chest	item	-	589	-1854.47	-235.96	9057.60	-	26.07	none	-	-	(589) Puzzle Chest
+404	10172	puzzle_chest	item	-	590	-1854.75	-234.60	9063.64	-	22.50	none	-	-	(590) Puzzle Chest
+405	10173	puzzle_chest	item	-	591	-1878.35	-235.22	9065.45	-	31.45	none	-	-	(591) Puzzle Chest
+406	10174	puzzle_chest	action	-	-	42.57	-0.32	23.57	-	-	none	-	-	Interact
+407	10175	puzzle_chest	action	-	592	-2314.22	355.45	8412.43	-	-	none	-	-	(592) Stop When The Rotating Ring Forms A Complete Circle
+408	10176	puzzle_chest	item	-	592	-2327.30	351.60	8390.10	-	13.25	ambiguous	-	-	(592) Puzzle Chest
+409	10177	puzzle_chest	action	-	593	-2228.31	171.70	7840.92	-	-	none	-	-	(593) Use Saurian To Solve Puzzle
+410	10178	puzzle_chest	item	-	593	-2225.81	172.38	7839.62	-	-	none	-	-	(593) Puzzle Chest
+411	10179	puzzle_chest	action	other	594	-2019.27	300.71	8006.45	-	-	none	-	-	(594) Interact - Shoot Slimes
+412	10180	puzzle_chest	item	-	594	-2011.11	302.66	8013.84	-	6.34	ambiguous	-	-	(594) Puzzle Chest
+413	10181	puzzle_chest	action	-	595	-1969.46	85.56	8525.32	-	-	none	-	-	(595) Place Quenepa Berry Here
+414	10182	puzzle_chest	item	-	595	-1967.59	85.39	8526.52	-	-	none	-	-	(595) Puzzle Chest
+415	10183	puzzle_chest	action	-	596	-2495.58	216.99	8881.28	-	-	none	-	-	(596) Break This
+416	10184	puzzle_chest	action	-	596	-2499.26	216.71	8878.26	-	-	none	-	-	(596) Interact
+417	10185	puzzle_chest	action	-	596	-2496.79	216.85	8870.50	-	-	none	-	-	(596) Interact
+418	10186	puzzle_chest	action	-	596	-2489.46	216.86	8873.81	-	-	none	-	-	(596) Interact
+419	10187	puzzle_chest	action	-	596	-2485.50	217.13	8872.89	-	-	none	-	-	(596) Puzzle Area
+420	10188	puzzle_chest	action	-	596	-2452.57	207.05	8879.03	-	-	none	-	-	(596) Use Saurian To Solve Puzzle
+421	10189	puzzle_chest	item	-	596	-2482.54	218.05	8870.91	-	28.39	none	-	-	(596) Puzzle Chest
+422	10190	puzzle_chest	action	-	597	-1491.31	38.92	8571.01	-	-	none	-	-	(597) Puzzle Area
+423	10191	puzzle_chest	action	-	597	-1464.94	38.45	8559.22	-	-	none	-	-	(597) Use Saurian To Solve Puzzle
+424	10192	puzzle_chest	item	-	597	-1501.66	40.20	8590.51	-	6.98	ambiguous	-	-	(597) Puzzle Chest
+425	10193	puzzle_chest	action	-	-	-2352.16	266.46	8308.83	-	-	none	-	-	Interact x6
+426	10194	puzzle_chest	action	-	598	-2333.92	264.27	8305.74	-	-	none	-	-	(598) Follow Monetoo
+427	10195	puzzle_chest	item	-	598	-2303.47	259.88	8273.40	-	13.88	ambiguous	-	-	(598) Puzzle Chest
+428	10196	puzzle_chest	action	other	599	-2333.49	265.25	8276.67	-	-	none	-	-	(599) Interact - Follow Monetoo
+429	10197	puzzle_chest	action	-	599	-2296.02	281.50	8259.78	-	-	none	-	-	(599) Follow Monetoo
+430	10198	puzzle_chest	action	-	599	-2275.29	275.72	8264.40	-	-	none	-	-	(599) Follow Monetoo
+431	10199	puzzle_chest	item	-	599	-2295.65	267.10	8267.21	-	4.04	ambiguous	-	-	(599) Puzzle Chest
+432	10200	puzzle_chest	action	-	600	-2249.48	297.43	8378.31	-	-	none	-	-	(600) Hit Here With Pyro
+433	10201	puzzle_chest	item	-	600	-2250.76	297.47	8380.27	-	3.27	ambiguous	-	-	(600) Puzzle Chest
+434	10202	puzzle_chest	action	-	601	-2248.76	216.67	8137.20	-	-	none	-	-	(601) Hit Here
+435	10203	puzzle_chest	action	-	601	-2241.03	216.74	8095.22	-	-	none	-	-	(601) Hit Here
+436	10204	puzzle_chest	action	-	601	-2196.19	216.65	8141.41	-	-	none	-	-	(601) Puzzle Area
+437	10205	puzzle_chest	action	-	601	-2211.87	202.32	8138.41	-	-	none	-	-	(601) Use Saurian To Solve Puzzle
+438	10206	puzzle_chest	item	-	601	-2198.78	216.67	8139.30	-	16.98	none	-	-	(601) Puzzle Chest
+439	10207	puzzle_chest	action	-	-	-2228.01	228.71	8108.54	-	-	none	-	-	Interact
+440	10208	puzzle_chest	action	-	602	-2393.74	211.83	8154.46	-	-	none	-	-	(602) Talk To NPC And Give Various Ores For 3 Days
+441	10209	puzzle_chest	action	-	602	-2391.94	212.09	8155.10	-	-	none	-	-	(602) On Day 4 You Won't See The NPC Anymore
+442	10210	puzzle_chest	action	-	602	-2390.03	212.30	8155.85	-	-	none	-	-	(602) Run Straight Ahead
+443	10211	puzzle_chest	action	-	602	-2387.95	212.50	8156.54	-	-	none	-	-	(602) Defeat Enemies To Get This Chest
+444	10212	puzzle_chest	action	other	603,604,605	-1919.24	96.04	9358.44	-	-	none	-	-	(603,604,605) Interact - Try To Get Full Score On The First Try
+445	10213	puzzle_chest	item	-	603,604,605	-1921.32	96.20	9352.02	-	-	none	-	-	(603,604,605) Puzzle Chest
+446	10214	puzzle_chest	action	-	606	-1846.91	97.40	9318.45	-	-	none	-	-	(606) Hold Left Click
+447	10215	puzzle_chest	action	-	606	-1845.50	93.43	9319.06	-	-	none	-	-	(606) Place Here
+448	10216	puzzle_chest	action	-	606	-1838.00	92.82	9325.88	-	-	none	-	-	(606) Use Saurian To Solve Puzzle
+449	10217	puzzle_chest	item	-	606	-1838.70	93.49	9320.11	79357	2.30	sure	-	-	(606) Puzzle Chest
+450	10218	puzzle_chest	action	-	607	-1716.04	37.97	9306.62	-	-	none	-	-	(607) Hold Left Click
+451	10219	puzzle_chest	action	-	607	-1730.75	37.99	9311.53	-	-	none	-	-	(607) Place Here
+452	10220	puzzle_chest	action	-	607	-1717.61	37.88	9311.87	-	-	none	-	-	(607) Use Saurian To Solve Puzzle
+453	10221	puzzle_chest	item	-	607	-1734.75	35.65	9314.35	79457	5.96	sure	-	-	(607) Puzzle Chest
+454	10222	puzzle_chest	action	-	608	-1824.52	117.05	9393.24	-	-	none	-	-	(608) Hold Left Click
+455	10223	puzzle_chest	action	-	608	-1820.23	117.11	9399.02	-	-	none	-	-	(608) Place Here
+456	10224	puzzle_chest	action	-	608	-1807.74	124.27	9434.00	-	-	none	-	-	(608) Use Saurian To Solve Puzzle
+457	10225	puzzle_chest	action	-	608	-1822.94	116.60	9392.92	-	-	none	-	-	(608) Interact
+458	10226	puzzle_chest	item	-	608	-1805.74	118.99	9404.37	-	-	none	-	-	(608) Puzzle Chest
+459	10227	puzzle_chest	action	other	609	-1745.33	60.67	9405.17	-	-	none	-	-	(609) Interact - Hit Here
+460	10228	puzzle_chest	action	-	609	-1758.91	62.62	9414.05	-	-	none	-	-	(609) Interact
+461	10229	puzzle_chest	action	-	609	-1737.07	60.18	9409.81	-	-	none	-	-	(609) Shoot Yellow Here
+462	10230	puzzle_chest	action	-	609	-1755.67	62.29	9410.80	-	-	none	-	-	(609) Pick Up
+463	10231	puzzle_chest	action	-	609	-1740.81	60.34	9407.59	-	-	none	-	-	(609) Hit Here
+464	10232	puzzle_chest	action	-	609	-1734.30	60.00	9413.60	-	-	none	-	-	(609) Pick Up
+465	10233	puzzle_chest	action	-	609	-1736.08	60.13	9410.63	-	-	none	-	-	(609) Hit Here
+466	10234	puzzle_chest	action	-	609	-1736.95	61.27	9422.92	-	-	none	-	-	(609) Shoot Yellow Here
+467	10235	puzzle_chest	action	-	609	-1737.41	61.17	9422.05	-	-	none	-	-	(609) Interact
+468	10236	puzzle_chest	item	-	609	-1737.98	60.69	9419.23	-	-	none	-	-	(609) Puzzle Chest
+469	10237	puzzle_chest	action	-	610,611,612	-1815.84	144.19	9591.04	-	-	none	-	-	(610,611,612) Interact
+470	10238	puzzle_chest	action	-	610,611,612	-1811.79	144.28	9588.51	-	-	none	-	-	(610,611,612) Shoot Blue Here
+471	10239	puzzle_chest	action	-	610,611,612	-1807.15	144.18	9589.49	-	-	none	-	-	(610,611,612) Pick Up
+472	10237	puzzle_chest	action	-	610,611,612	-1815.84	144.19	9591.04	-	-	none	-	-	(610,611,612) Interact
+473	10237	puzzle_chest	action	-	610,611,612	-1815.84	144.19	9591.04	-	-	none	-	-	(610,611,612) Interact
+474	10240	puzzle_chest	action	-	610,611,612	-1814.24	144.28	9589.53	-	-	none	-	-	(610,611,612) Shoot Red Here
+475	10241	puzzle_chest	action	-	610,611,612	-1820.21	144.16	9591.08	-	-	none	-	-	(610,611,612) Pick Up
+476	10242	puzzle_chest	action	-	610,611,612	-1810.84	144.28	9587.71	-	-	none	-	-	(610,611,612) Shoot Yellow Here
+477	10243	puzzle_chest	action	-	610,611,612	-1804.98	144.20	9580.52	-	-	none	-	-	(610,611,612) Pick Up
+478	10237	puzzle_chest	action	-	610,611,612	-1815.84	144.19	9591.04	-	-	none	-	-	(610,611,612) Interact
+479	10237	puzzle_chest	action	-	610,611,612	-1815.84	144.19	9591.04	-	-	none	-	-	(610,611,612) Interact
+480	10244	puzzle_chest	action	-	610,611,612	-1809.28	144.28	9585.84	-	-	none	-	-	(610,611,612) Shoot Red Here
+481	10241	puzzle_chest	action	-	610,611,612	-1820.21	144.16	9591.08	-	-	none	-	-	(610,611,612) Pick Up
+482	10245	puzzle_chest	action	-	610,611,612	-1812.58	144.27	9587.24	-	-	none	-	-	(610,611,612) Shoot Yellow Here
+483	10243	puzzle_chest	action	-	610,611,612	-1804.98	144.20	9580.52	-	-	none	-	-	(610,611,612) Pick Up
+484	10246	puzzle_chest	action	-	610,611,612	-1814.21	144.28	9588.03	-	-	none	-	-	(610,611,612) Shoot Blue Here
+485	10239	puzzle_chest	action	-	610,611,612	-1807.15	144.18	9589.49	-	-	none	-	-	(610,611,612) Pick Up
+486	10237	puzzle_chest	action	-	610,611,612	-1815.84	144.19	9591.04	-	-	none	-	-	(610,611,612) Interact
+487	10247	puzzle_chest	action	-	610,611,612	-1821.17	146.33	9581.96	-	-	none	-	-	(610,611,612) Investigate
+488	10248	puzzle_chest	action	-	610,611,612	-1810.07	144.85	9575.56	-	-	none	-	-	(610,611,612) Interact
+489	10249	puzzle_chest	action	-	610,611,612	-1793.17	145.65	9581.91	-	-	none	-	-	(610,611,612) Use Saurian To Talk To Saurian
+490	10250	puzzle_chest	action	-	610,611,612	-1808.79	144.28	9587.07	-	-	none	-	-	(610,611,612) Shoot Blue Here
+491	10239	puzzle_chest	action	-	610,611,612	-1807.15	144.18	9589.49	-	-	none	-	-	(610,611,612) Pick Up
+492	10237	puzzle_chest	action	-	610,611,612	-1815.84	144.19	9591.04	-	-	none	-	-	(610,611,612) Interact
+493	10251	puzzle_chest	item	-	610,611	-1813.83	145.06	9579.64	-	3.96	ambiguous	-	-	(610,611) Puzzle Chest
+494	10252	puzzle_chest	item	-	612	-1817.94	145.04	9582.07	-	6.09	ambiguous	-	-	(612) Puzzle Chest
+495	10253	puzzle_chest	action	-	613	-1683.98	237.42	9480.03	-	-	none	-	-	(613) Hold Left Click
+496	10254	puzzle_chest	action	-	613	-1692.15	239.02	9482.33	-	-	none	-	-	(613) Place Here
+497	10255	puzzle_chest	action	-	613	-1734.93	231.55	9516.53	-	-	none	-	-	(613) Use Saurian To Solve Puzzle
+498	10256	puzzle_chest	item	-	613	-1697.56	235.94	9485.46	-	34.69	none	-	-	(613) Puzzle Chest
+499	10257	puzzle_chest	action	-	-	-1508.57	24.41	9332.40	-	-	none	-	-	Break This
+500	10258	puzzle_chest	action	other	-	-1477.20	24.85	9292.86	-	-	none	-	-	Use Elemental Sight - Hold Left Click
+501	10259	puzzle_chest	action	-	614	-1410.62	18.78	9265.29	-	-	none	-	-	(614) Investigate
+502	10260	puzzle_chest	item	-	614	-1407.11	18.87	9266.04	-	8.23	ambiguous	-	-	(614) Puzzle Chest
+503	10261	puzzle_chest	action	-	615	-1415.77	22.74	9223.34	-	-	none	-	-	(615) Shoot Red Here
+504	10262	puzzle_chest	action	-	615	-1414.35	23.11	9278.77	-	-	none	-	-	(615) Pick Up
+505	10263	puzzle_chest	action	-	615	-1413.68	22.55	9222.15	-	-	none	-	-	(615) Shoot Blue Here
+506	10264	puzzle_chest	action	-	615	-1402.81	17.80	9232.11	-	-	none	-	-	(615) Pick Up
+507	10265	puzzle_chest	action	-	615	-1410.31	22.13	9221.42	-	-	none	-	-	(615) Shoot Yellow Here
+508	10266	puzzle_chest	action	-	615	-1425.56	17.40	9257.12	-	-	none	-	-	(615) Pick Up
+509	10267	puzzle_chest	item	-	615	-1417.60	17.77	9188.58	-	2.97	ambiguous	-	-	(615) Puzzle Chest
+510	10268	puzzle_chest	action	-	706	-1519.52	59.26	9142.08	-	-	none	-	-	(706) Stand Here
+511	10269	puzzle_chest	action	-	706	-1534.88	66.57	9127.20	-	-	none	-	-	(706) Hold Left Click
+512	10270	puzzle_chest	action	-	706	-1529.17	59.52	9135.83	-	-	none	-	-	(706) Place Here
+513	10271	puzzle_chest	action	-	706	-1524.86	60.83	9131.04	-	-	none	-	-	(706) Use Saurian To Solve Puzzle
+514	10272	puzzle_chest	action	-	706	-1503.69	63.06	9143.61	-	-	none	-	-	(706) Hold Left Click
+515	10273	puzzle_chest	action	-	706	-1527.29	59.70	9133.92	-	-	none	-	-	(706) Place Here
+516	10271	puzzle_chest	action	-	706	-1524.86	60.83	9131.04	-	-	none	-	-	(706) Use Saurian To Solve Puzzle
+517	10274	puzzle_chest	action	-	706	-1511.61	59.00	9157.18	-	-	none	-	-	(706) Shoot Yellow Here
+518	10275	puzzle_chest	action	-	706	-1521.16	60.67	9132.92	-	-	none	-	-	(706) Pick Up
+519	10276	puzzle_chest	action	-	706	-1522.86	59.79	9147.80	-	-	none	-	-	(706) Shoot Green Here
+520	10277	puzzle_chest	action	other	706	-1525.95	59.65	9145.67	-	-	none	-	-	(706) Pick Up Blue - Pick Up Yellow
+521	10278	puzzle_chest	action	-	706	-1526.33	59.90	9133.05	-	-	none	-	-	(706) Shoot Blue Here
+522	10279	puzzle_chest	action	-	706	-1524.21	59.67	9140.02	-	-	none	-	-	(706) Pick Up
+523	10280	puzzle_chest	item	-	706 - Counted In Version 5.0	-1528.53	30.24	9150.28	-	-	none	-	-	(706 - Counted In Version 5.0) Puzzle Chest
+524	10281	puzzle_chest	action	-	616	-1580.46	29.56	9199.90	-	-	none	-	-	(616) Stand Here
+525	10282	puzzle_chest	action	-	616	-1588.94	33.74	9232.12	-	-	none	-	-	(616) Interact
+526	10283	puzzle_chest	item	-	616	-1587.24	33.79	9231.73	-	-	none	-	-	(616) Puzzle Chest
+527	10284	puzzle_chest	action	other	617	-1575.88	37.39	9423.06	-	-	none	-	-	(617) Break This - Hold Left Click
+528	10285	puzzle_chest	action	-	617	-1580.71	37.01	9427.09	-	-	none	-	-	(617) Place Here
+529	10286	puzzle_chest	action	-	617	-1642.17	37.20	9435.05	-	-	none	-	-	(617) Use Saurian To Solve Puzzle
+530	10287	puzzle_chest	action	-	617	-1574.25	37.25	9423.44	-	-	none	-	-	(617) Hold Left Click
+531	10288	puzzle_chest	action	-	617	-1593.33	35.88	9448.84	-	-	none	-	-	(617) Place Here
+532	10289	puzzle_chest	action	-	617	-1586.69	36.63	9482.33	-	-	none	-	-	(617) Hold Left Click
+533	10290	puzzle_chest	item	-	617	-1589.78	36.58	9457.57	79453	12.03	sure	-	-	(617) Puzzle Chest
+534	10291	puzzle_chest	action	-	618,619,620	-1539.29	188.45	9305.19	-	-	none	-	-	(618,619,620) Stand Here
+535	10292	puzzle_chest	action	-	618,619,620	-1538.11	187.60	9302.80	-	-	none	-	-	(618,619,620) Stand Here
+536	10293	puzzle_chest	action	-	618,619,620	-1524.27	190.78	9303.23	-	-	none	-	-	(618,619,620) Use Saurian To Talk To Saurian
+537	10294	puzzle_chest	action	other	618,619,620	-1536.22	248.06	9304.69	-	-	none	-	-	(618,619,620) Interact - Try To Get Full Score On The First Try
+538	10295	puzzle_chest	item	-	618,619,620	-1537.81	248.06	9306.97	-	-	none	-	-	(618,619,620) Puzzle Chest
+539	10296	puzzle_chest	action	-	621	-1454.00	151.86	9488.92	-	-	none	-	-	(621) Interact
+540	10297	puzzle_chest	action	-	621	-1428.82	151.71	9469.56	-	-	none	-	-	(621) Interact
+541	10298	puzzle_chest	action	-	621	-1429.28	150.27	9487.16	-	-	none	-	-	(621) Interact
+542	10299	puzzle_chest	action	-	621	-1449.71	150.54	9478.24	-	-	none	-	-	(621) Interact
+543	10300	puzzle_chest	action	-	621	-1447.76	150.30	9483.54	-	-	none	-	-	(621) Interact
+544	10301	puzzle_chest	action	-	621	-1444.19	150.44	9503.29	-	-	none	-	-	(621) Interact
+545	10302	puzzle_chest	action	-	621	-1434.74	150.27	9489.43	-	-	none	-	-	(621) Stand Here & Kill The Enemies
+546	10303	puzzle_chest	item	-	621	-1442.42	150.59	9510.43	-	4.39	ambiguous	-	-	(621) Puzzle Chest
+547	10304	puzzle_chest	action	-	622	-1333.72	247.80	9513.09	-	-	none	-	-	(622) Interact
+548	10305	puzzle_chest	action	-	622	-1323.62	249.74	9513.96	-	-	none	-	-	(622) Hold Left Click
+549	10306	puzzle_chest	action	other	622	-1330.72	247.78	9514.78	-	-	none	-	-	(622) Place Here - Break This
+550	10307	puzzle_chest	action	-	622	-1322.90	248.36	9521.56	-	-	none	-	-	(622) Use Saurian To Solve Puzzle
+551	10308	puzzle_chest	item	-	622	-1336.42	247.68	9514.63	-	-	none	-	-	(622) Puzzle Chest
+552	10309	mora	action	-	623	-1204.67	305.79	9457.39	-	-	none	-	-	(623) Interact
+553	10310	mora	action	-	623	-1203.20	305.77	9444.54	-	-	none	-	-	(623) Interact
+554	10311	mora	action	-	623	-1200.49	305.79	9453.75	-	-	none	-	-	(623) Interact
+555	10310	mora	action	-	623	-1203.20	305.77	9444.54	-	-	none	-	-	(623) Interact
+556	10312	puzzle_chest	action	-	623	-1208.74	305.80	9457.28	-	-	none	-	-	(623) Interact
+557	10313	puzzle_chest	item	-	623	-1202.43	305.75	9449.86	79248	11.70	sure	-	-	(623) Puzzle Chest
+558	10314	puzzle_chest	action	-	624	-1223.63	306.33	9452.61	-	-	none	-	-	(624) Interact
+559	10315	puzzle_chest	action	-	624	-1234.03	306.04	9436.33	-	-	none	-	-	(624) Interact
+560	10316	puzzle_chest	item	-	624	-1242.23	294.20	9590.80	-	-	none	-	-	(624) Puzzle Chest
+561	10317	puzzle_chest	action	-	625	-1856.10	67.03	9091.42	-	-	none	-	-	(625) Buy 3 Wheat And 2 Milk
+562	10318	puzzle_chest	action	-	625	-1873.94	54.15	9108.06	-	-	none	-	-	(625) Buy 2 Butter
+563	10319	puzzle_chest	action	-	625	-1870.81	54.16	9101.88	-	-	none	-	-	(625) Cook Saurus Crackers
+564	10320	puzzle_chest	action	-	625	-1117.24	267.35	9386.57	-	-	none	-	-	(625) Interact
+565	10321	puzzle_chest	action	-	625	-1123.42	268.32	9372.99	-	-	none	-	-	(625) Hold Left Click
+566	10322	puzzle_chest	action	-	625	-1153.25	272.71	9384.80	-	-	none	-	-	(625) Use Saurian To Solve Puzzle
+567	10323	puzzle_chest	action	-	625	-1129.62	267.16	9383.67	-	-	none	-	-	(625) Interact
+568	10324	puzzle_chest	item	-	625	-1130.49	267.26	9381.38	-	-	none	-	-	(625) Puzzle Chest
+569	10325	puzzle_chest	action	-	626	-1124.66	267.84	9373.20	-	-	none	-	-	(626) Hold Left Click
+570	10326	puzzle_chest	action	-	626	-1090.78	265.30	9399.05	-	-	none	-	-	(626) Place Here
+571	10327	puzzle_chest	action	-	626	-1136.60	267.54	9383.74	-	-	none	-	-	(626) Use Saurian To Solve Puzzle
+572	10328	puzzle_chest	item	-	626	-1091.05	265.19	9400.85	-	-	none	-	-	(626) Puzzle Chest
+573	10329	puzzle_chest	action	-	627	-1092.25	266.92	9297.55	-	-	none	-	-	(627) Interact
+574	10330	puzzle_chest	action	-	627	-1083.97	268.48	9295.92	-	-	none	-	-	(627) Interact
+575	10331	puzzle_chest	action	-	627	-1090.69	266.92	9299.14	-	-	none	-	-	(627) Interact
+576	10332	puzzle_chest	item	-	627	-1087.74	266.92	9291.67	-	27.09	none	-	-	(627) Puzzle Chest
+577	10333	puzzle_chest	action	-	628	-1062.56	200.46	9407.27	-	-	none	-	-	(628) Place Apple Here
+578	10334	puzzle_chest	item	-	628	-1062.60	200.37	9404.55	-	-	none	-	-	(628) Puzzle Chest
+579	10335	puzzle_chest	action	-	629	-1085.10	201.96	9429.23	-	-	none	-	-	(629) Stand Here
+580	10336	puzzle_chest	action	-	629	-1077.00	202.58	9423.10	-	-	none	-	-	(629) Hold Left Click
+581	10337	puzzle_chest	action	-	629	-1086.94	201.98	9428.25	-	-	none	-	-	(629) Place Here
+582	10338	puzzle_chest	action	-	629	-1096.07	201.88	9438.19	-	-	none	-	-	(629) Use Saurian To Solve Puzzle
+583	10339	puzzle_chest	item	-	629	-1087.31	203.45	9422.00	-	-	none	-	-	(629) Puzzle Chest
+584	10340	puzzle_chest	action	-	630	-1080.41	200.44	9523.85	-	-	none	-	-	(630) Interact
+585	10341	puzzle_chest	action	-	630	-1077.19	200.00	9523.72	-	-	none	-	-	(630) Interact
+586	10342	puzzle_chest	item	-	630	-1084.82	200.07	9498.86	-	-	none	-	-	(630) Puzzle Chest
+587	10343	puzzle_chest	action	-	631	-1067.33	203.69	9503.53	-	-	none	-	-	(631) Interact
+588	10344	puzzle_chest	item	-	631	-1089.76	201.40	9463.87	-	-	none	-	-	(631) Puzzle Chest
+589	10345	puzzle_chest	action	-	632	-1821.87	159.84	9725.98	-	-	none	-	-	(632) Puzzle Area
+590	10346	puzzle_chest	action	-	632	-1768.68	140.87	9760.79	-	-	none	-	-	(632) Use Saurian To Solve Puzzle
+591	10347	puzzle_chest	action	-	632	-1825.02	134.23	9766.21	-	-	none	-	-	(632) Use Saurian To Solve Puzzle
+592	10348	puzzle_chest	action	-	632	-1848.38	197.13	9725.47	-	-	none	-	-	(632) Interact
+593	10349	puzzle_chest	action	-	632	-1790.18	135.01	9751.14	-	-	none	-	-	(632) Stand Here
+594	10350	puzzle_chest	item	-	632	-1784.91	135.09	9752.86	-	6.92	ambiguous	-	-	(632) Puzzle Chest
+595	10351	puzzle_chest	action	-	633	-1788.68	118.13	9724.68	-	-	none	-	-	(633) Interact
+596	10352	puzzle_chest	action	-	633	-1775.23	115.66	9712.36	-	-	none	-	-	(633) Interact
+597	10353	puzzle_chest	action	-	633	-1797.67	119.96	9719.47	-	-	none	-	-	(633) Use Saurian To Solve Puzzle
+598	10354	puzzle_chest	item	-	633	-1775.14	119.14	9731.60	-	3.18	ambiguous	-	-	(633) Puzzle Chest
+599	10355	puzzle_chest	action	-	634	-1819.15	119.77	9716.60	-	-	none	-	-	(634) Interact
+600	10356	puzzle_chest	action	-	634	-1834.51	120.42	9710.73	-	-	none	-	-	(634) Interact
+601	10357	puzzle_chest	action	-	634	-1799.79	120.42	9718.82	-	-	none	-	-	(634) Use Saurian To Solve Puzzle
+602	10358	puzzle_chest	item	-	634	-1816.79	120.02	9716.80	79378	7.33	sure	-	-	(634) Puzzle Chest
+603	10359	puzzle_chest	action	-	635	-1862.89	146.28	9752.62	-	-	none	-	-	(635) Interact
+604	10360	puzzle_chest	item	-	635	-1864.64	146.67	9749.96	-	-	none	-	-	(635) Puzzle Chest
+605	10361	puzzle_chest	action	-	636,637,638	-1927.92	249.16	9713.91	-	-	none	-	-	(636,637,638) Stand Here
+606	10362	puzzle_chest	action	other	636,637,638	-1926.51	249.12	9715.37	-	-	none	-	-	(636,637,638) Interact - Try To Get Full Score On The First Try
+607	10363	puzzle_chest	item	-	636,637,638	-1929.18	249.21	9711.54	-	-	none	-	-	(636,637,638) Puzzle Chest
+608	10364	puzzle_chest	action	-	639	-1935.83	164.64	9614.38	-	-	none	-	-	(639) Shoot Red Here
+609	10365	puzzle_chest	action	-	639	-1951.33	161.18	9622.75	-	-	none	-	-	(639) Pick Up
+610	10366	puzzle_chest	item	-	639	-1939.75	160.92	9614.64	79714	3.46	sure	-	-	(639) Puzzle Chest
+611	10367	puzzle_chest	action	-	640,641,642	-1705.72	235.49	9910.62	-	-	none	-	-	(640,641,642) Stand Here
+612	10368	puzzle_chest	action	other	640,641,642	-1706.75	235.47	9904.71	-	-	none	-	-	(640,641,642) Interact - Try To Get Full Score On The First Try
+613	10369	puzzle_chest	item	-	640,641,642	-1709.75	235.46	9905.83	-	-	none	-	-	(640,641,642) Puzzle Chest
+614	10370	puzzle_chest	action	-	643	-1461.27	59.95	9794.69	-	-	none	-	-	(643) Stand Here & Kill The Enemies
+615	10371	puzzle_chest	action	-	643	-1422.75	61.80	9755.55	-	-	none	-	-	(643) Hold Left Click
+616	10372	puzzle_chest	action	-	643	-1429.89	63.80	9755.29	-	-	none	-	-	(643) Place Here
+617	10373	puzzle_chest	action	-	643	-1377.19	65.17	9755.86	-	-	none	-	-	(643) Use Saurian To Solve Puzzle
+618	10374	puzzle_chest	action	-	643	-1453.54	60.27	9768.35	-	-	none	-	-	(643) Hold Left Click
+619	10375	puzzle_chest	action	-	643	-1426.07	59.90	9758.53	-	-	none	-	-	(643) Use Saurian To Solve Puzzle
+620	10376	puzzle_chest	action	other	643	-1433.01	60.65	9774.42	-	-	none	-	-	(643) Stand Here - Hold E
+621	10377	puzzle_chest	item	-	643	-1424.22	62.26	9777.25	-	5.46	ambiguous	-	-	(643) Puzzle Chest
+622	10378	puzzle_chest	action	other	644,645,646	-1397.61	65.73	9757.84	-	-	none	-	-	(644,645,646) Interact - Try To Get Full Score On The First Try
+623	10379	puzzle_chest	item	-	644,645,646	-1386.88	65.37	9759.20	-	-	none	-	-	(644,645,646) Puzzle Chest
+624	10380	puzzle_chest	action	-	647	-1380.77	94.56	9741.77	-	-	none	-	-	(647) Hold Left Click
+625	10381	puzzle_chest	action	-	647	-1383.81	91.93	9743.43	-	-	none	-	-	(647) Place Here
+626	10382	puzzle_chest	action	-	647	-1406.76	90.49	9714.30	-	-	none	-	-	(647) Use Saurian To Solve Puzzle
+627	10383	puzzle_chest	item	-	647	-1389.99	107.05	9791.75	-	-	none	-	-	(647) Puzzle Chest
+628	10384	puzzle_chest	action	-	648	-1478.92	124.98	9855.70	-	-	none	-	-	(648) Puzzle Area
+629	10385	puzzle_chest	action	-	648	-1429.44	101.65	9811.92	-	-	none	-	-	(648) Use Saurian To Solve Puzzle
+630	10386	puzzle_chest	item	-	648	-1457.93	120.36	9856.32	-	16.31	none	-	-	(648) Puzzle Chest
+631	10387	puzzle_chest	action	-	649	-1800.80	178.62	9801.22	-	-	none	-	-	(649) Shoot Red Here
+632	10388	puzzle_chest	action	-	649	-1800.75	179.79	9794.00	-	-	none	-	-	(649) Pick Up
+633	10389	puzzle_chest	action	-	649	-1801.26	179.19	9795.37	-	-	none	-	-	(649) Pick Up
+634	10390	puzzle_chest	action	-	649	-1806.58	178.72	9804.93	-	-	none	-	-	(649) Pick Up
+635	10391	puzzle_chest	action	-	649	-1802.94	177.95	9818.33	-	-	none	-	-	(649) Shoot Purple Here
+636	10392	puzzle_chest	action	-	649	-1813.63	179.42	9797.27	-	-	none	-	-	(649) Shoot Blue Here
+637	10393	puzzle_chest	action	-	649	-1801.26	177.85	9818.30	-	-	none	-	-	(649) Pick Up
+638	10394	puzzle_chest	item	-	649	-1806.79	179.43	9794.04	-	-	none	-	-	(649) Puzzle Chest
+639	10395	puzzle_chest	action	-	650	-1880.96	189.39	9816.09	-	-	none	-	-	(650) Follow NPC
+640	10396	puzzle_chest	action	-	650	-1910.39	230.12	9884.25	-	-	none	-	-	(650) Interact
+641	10397	puzzle_chest	action	-	650	-1912.53	220.22	9888.29	-	-	none	-	-	(650) Interact
+642	10398	puzzle_chest	action	-	650	-1900.22	220.33	9904.33	-	-	none	-	-	(650) Hold Left Click
+643	10399	puzzle_chest	action	-	650	-1908.29	219.73	9901.63	-	-	none	-	-	(650) Place Here
+644	10400	puzzle_chest	action	-	650	-1917.96	219.71	9910.27	-	-	none	-	-	(650) Use Saurian To Solve Puzzle
+645	10401	puzzle_chest	action	-	650	-1908.26	228.22	9901.85	-	-	none	-	-	(650) Interact
+646	10398	puzzle_chest	action	-	650	-1900.22	220.33	9904.33	-	-	none	-	-	(650) Hold Left Click
+647	10402	puzzle_chest	action	-	650	-1906.09	221.69	9918.39	-	-	none	-	-	(650) Place Here
+648	10400	puzzle_chest	action	-	650	-1917.96	219.71	9910.27	-	-	none	-	-	(650) Use Saurian To Solve Puzzle
+649	10403	puzzle_chest	action	-	650	-1907.50	231.34	9917.97	-	-	none	-	-	(650) Interact
+650	10398	puzzle_chest	action	-	650	-1900.22	220.33	9904.33	-	-	none	-	-	(650) Hold Left Click
+651	10404	puzzle_chest	action	-	650	-1910.16	217.99	9911.91	-	-	none	-	-	(650) Place Here
+652	10400	puzzle_chest	action	-	650	-1917.96	219.71	9910.27	-	-	none	-	-	(650) Use Saurian To Solve Puzzle
+653	10405	puzzle_chest	action	-	650	-1910.50	222.57	9911.05	-	-	none	-	-	(650) Interact
+654	10406	puzzle_chest	item	-	650	-1907.02	204.48	9910.81	-	-	none	-	-	(650) Puzzle Chest
+655	10407	mora	action	-	651	-1911.84	203.40	9912.84	-	-	none	-	-	(651) Interact
+656	10408	puzzle_chest	action	-	651	757.48	-704.65	10666.26	-	-	none	-	-	(651) Interact
+657	10409	puzzle_chest	action	-	651	758.22	-671.16	10648.76	-	-	none	-	-	(651) Stand Here
+658	10410	puzzle_chest	item	-	651	774.48	-672.22	10636.51	-	7.56	ambiguous	-	-	(651) Puzzle Chest
+659	10411	puzzle_chest	action	-	652	-1825.03	204.96	9961.51	-	-	none	-	-	(652) 1
+660	10412	puzzle_chest	action	-	652	-1822.24	204.58	9967.33	-	-	none	-	-	(652) 2
+661	10413	puzzle_chest	action	-	652	-1827.87	203.96	9965.48	-	-	none	-	-	(652) 3
+662	10414	puzzle_chest	item	-	652	-1822.79	205.01	9961.58	-	-	none	-	-	(652) Puzzle Chest
+663	10415	puzzle_chest	action	-	-	-1626.11	171.49	9609.63	-	-	none	-	-	If You Haven't Done The Tribe's Quest You Won't See The NPC Here
+664	10416	puzzle_chest	action	-	-	-1624.21	171.66	9609.95	-	-	none	-	-	The Quest Is Called "Calling From The Masters Of The Night-Wind"
+665	10417	puzzle_chest	action	other	653,654,655	-1620.44	172.67	9610.27	-	-	none	-	-	(653,654,655) Interact - Try To Get Full Score On The First Try
+666	10418	puzzle_chest	item	-	653,654,655	-1628.08	171.31	9609.21	-	-	none	-	-	(653,654,655) Puzzle Chest
+667	10419	puzzle_chest	action	-	656	-1673.01	94.89	9649.18	-	-	none	-	-	(656) Hold Left Click
+668	10420	puzzle_chest	action	-	656	-1668.10	93.91	9651.62	-	-	none	-	-	(656) Place Here
+669	10421	puzzle_chest	action	-	656	-1648.90	84.89	9622.94	-	-	none	-	-	(656) Use Saurian To Solve Puzzle
+670	10422	puzzle_chest	item	-	656	-1663.91	88.63	9646.68	79381	8.12	sure	-	-	(656) Puzzle Chest
+671	10423	puzzle_chest	action	-	657	-1652.15	98.89	9692.11	-	-	none	-	-	(657) Break This
+672	10424	puzzle_chest	action	other	657	-1642.99	98.70	9685.74	-	-	none	-	-	(657) Break This - Hold Left Click
+673	10425	puzzle_chest	action	-	657	-1697.79	105.69	9671.51	-	-	none	-	-	(657) Use Saurian To Solve Puzzle
+674	10426	puzzle_chest	action	-	657	-1643.62	98.36	9688.91	-	-	none	-	-	(657) Pick Up
+675	10427	puzzle_chest	action	-	657	-1653.06	99.40	9692.72	-	-	none	-	-	(657) Pick Up
+676	10428	puzzle_chest	action	-	657	-1642.85	98.56	9692.83	-	-	none	-	-	(657) Shoot Green Here
+677	10429	puzzle_chest	item	-	657	-1647.31	98.58	9689.81	-	8.40	ambiguous	-	-	(657) Puzzle Chest
+678	10430	combat_chest	action	-	658	-1658.14	102.82	9717.91	-	-	none	-	-	(658) Interact
+679	10431	combat_chest	action	-	658	-1657.00	104.34	9716.97	-	-	none	-	-	(658) Hold Left Click
+680	10432	combat_chest	action	-	658	-1696.81	106.15	9674.04	-	-	none	-	-	(658) Use Saurian To Solve Puzzle
+681	10433	combat_chest	action	-	658	-1650.43	102.92	9712.10	-	-	none	-	-	(658) Stand Here & Kill The Enemies
+682	10434	combat_chest	item	-	658	-1644.34	103.96	9707.73	-	15.87	none	-	-	(658) Combat Chest
+683	10435	puzzle_chest	action	other	659	-1635.61	110.28	9820.10	-	-	none	-	-	(659) Interact - Hit Here
+684	10436	puzzle_chest	action	-	659	-1643.01	113.46	9808.36	-	-	none	-	-	(659) Hold Left Click
+685	10437	puzzle_chest	action	-	659	-1637.08	110.56	9807.63	-	-	none	-	-	(659) Hit Here
+686	10438	puzzle_chest	action	-	659	-1658.26	115.30	9797.98	-	-	none	-	-	(659) Put In Here
+687	10439	puzzle_chest	action	-	659	-1645.19	113.77	9795.51	-	-	none	-	-	(659) Use Saurian To Solve Puzzle
+688	10440	puzzle_chest	action	-	659	-1659.06	115.07	9795.22	-	-	none	-	-	(659) Hit Here
+689	10441	puzzle_chest	action	-	659	-1684.91	115.32	9813.24	-	-	none	-	-	(659) Interact
+690	10442	puzzle_chest	action	-	659	-1684.29	115.31	9816.68	-	-	none	-	-	(659) Shoot Red Here
+691	10443	puzzle_chest	action	-	659	-1673.93	115.62	9802.65	-	-	none	-	-	(659) Pick Up
+692	10444	puzzle_chest	action	-	659	-1684.79	115.31	9816.36	-	-	none	-	-	(659) Interact
+693	10445	puzzle_chest	item	-	659	-1683.67	115.31	9814.24	-	-	none	-	-	(659) Puzzle Chest
+694	10446	puzzle_chest	action	-	660	-1639.22	200.23	10051.38	-	-	none	-	-	(660) Talk To NPC
+695	10447	puzzle_chest	action	-	660	-1644.50	199.57	10059.97	-	-	none	-	-	(660) Scan Sigils To Get Floaties, Then Trap Flowcurrent Birds
+696	10448	puzzle_chest	action	-	660	-1616.31	212.42	10018.72	-	-	none	-	-	(660) Use Saurian To Solve Puzzle
+697	10449	puzzle_chest	item	-	660	-1642.44	200.19	10054.74	-	-	none	-	-	(660) Puzzle Chest
+698	10450	puzzle_chest	action	other	661	-1619.37	54.81	9555.64	-	-	none	-	-	(661) Interact - Sit
+699	10451	puzzle_chest	item	-	661	-1616.07	54.81	9556.68	-	-	none	-	-	(661) Puzzle Chest
+700	10452	puzzle_chest	action	-	661	-1532.36	29.92	9158.60	-	-	none	-	-	(661) If The Chest Doesn't Appear Come Here To Fight Enemies
+701	10453	mora	action	-	662	-1542.05	36.65	9621.34	-	-	none	-	-	(662) Interact
+702	10454	puzzle_chest	action	-	662	837.32	-682.39	10571.95	-	-	none	-	-	(662) Hold Left Click
+703	10455	puzzle_chest	action	-	662	826.44	-681.80	10587.35	-	-	none	-	-	(662) Hold Left Click
+704	10456	puzzle_chest	action	-	662	823.16	-682.18	10582.20	-	-	none	-	-	(662) Hold Left Click
+705	10457	puzzle_chest	action	-	662	911.60	-672.09	10559.48	-	-	none	-	-	(662) Use Saurian To Solve Puzzle
+706	10458	puzzle_chest	action	-	662	791.96	-672.22	10614.97	-	-	none	-	-	(662) Stand Here
+707	10459	puzzle_chest	item	-	662	779.48	-672.13	10631.71	-	1.28	ambiguous	-	-	(662) Puzzle Chest
+708	10460	puzzle_chest	item	-	663	772.76	-577.23	10640.47	-	11.79	ambiguous	-	-	(663) Puzzle Chest
+709	10461	puzzle_chest	action	-	664	-1408.18	180.64	9841.64	-	-	none	-	-	(664) Interact
+710	10462	puzzle_chest	action	-	664	-1399.42	181.62	9839.48	-	-	none	-	-	(664) Hold Left Click
+711	10463	puzzle_chest	action	-	664	-1405.64	180.55	9847.67	-	-	none	-	-	(664) Place Here
+712	10464	puzzle_chest	action	-	664	-1412.40	180.47	9852.97	-	-	none	-	-	(664) Use Saurian To Solve Puzzle
+713	10461	puzzle_chest	action	-	664	-1408.18	180.64	9841.64	-	-	none	-	-	(664) Interact
+714	10465	puzzle_chest	action	-	664	-1410.34	180.63	9844.09	-	-	none	-	-	(664) Interact
+715	10466	puzzle_chest	item	-	664	-1402.50	180.54	9845.76	-	-	none	-	-	(664) Puzzle Chest
+716	10467	puzzle_chest	action	-	665	-1348.93	200.37	9993.11	-	-	none	-	-	(665) Hold Left Click
+717	10468	puzzle_chest	action	-	665	-1352.40	200.10	9990.93	-	-	none	-	-	(665) Place Here
+718	10469	puzzle_chest	action	-	665	-1346.73	201.30	9988.72	-	-	none	-	-	(665) Use Saurian To Solve Puzzle
+719	10470	puzzle_chest	item	-	665	-1349.52	200.16	9989.29	-	-	none	-	-	(665) Puzzle Chest
+720	10471	puzzle_chest	action	-	666	-1343.48	205.68	10694.27	-	-	none	-	-	(666) Hold Left Click
+721	10472	puzzle_chest	action	-	666	-1355.82	203.04	10701.25	-	-	none	-	-	(666) Place Here
+722	10473	puzzle_chest	action	-	666	-1367.46	199.88	10717.01	-	-	none	-	-	(666) Use Saurian To Solve Puzzle
+723	10474	puzzle_chest	item	-	666	-1352.46	203.06	10703.27	-	-	none	-	-	(666) Puzzle Chest
+724	10475	puzzle_chest	action	-	667	-1361.92	204.52	10574.00	-	-	none	-	-	(667) Hold Left Click
+725	10476	puzzle_chest	action	-	667	-1362.09	200.11	10592.11	-	-	none	-	-	(667) Place Here
+726	10477	puzzle_chest	action	-	667	-1363.74	201.14	10597.56	-	-	none	-	-	(667) Use Saurian To Solve Puzzle
+727	10478	puzzle_chest	item	-	667	-1361.86	200.10	10593.03	-	-	none	-	-	(667) Puzzle Chest
+728	10479	puzzle_chest	action	-	668	-1599.04	213.60	10628.99	-	-	none	-	-	(668) Hold Left Click
+729	10480	puzzle_chest	action	-	668	-1601.23	211.05	10637.35	-	-	none	-	-	(668) Place Here
+730	10481	puzzle_chest	action	-	668	-1606.12	210.69	10638.34	-	-	none	-	-	(668) Use Saurian To Solve Puzzle
+731	10482	puzzle_chest	item	-	668	-1600.57	210.88	10637.82	-	-	none	-	-	(668) Puzzle Chest
+732	10483	puzzle_chest	action	-	-	-1266.33	207.79	9957.08	-	-	none	-	-	Interact
+733	10484	puzzle_chest	action	-	669	-989.88	202.99	9753.84	-	-	none	-	-	(669) Stand Here
+734	10485	puzzle_chest	action	-	669	-991.31	203.00	9751.81	-	-	none	-	-	(669) Use Saurian To Solve Puzzle
+735	10486	puzzle_chest	item	-	669	-992.02	203.09	9749.27	79366	6.09	sure	-	-	(669) Puzzle Chest
+736	10487	puzzle_chest	action	-	670	-1025.04	257.79	9749.74	-	-	none	-	-	(670) Interact
+737	10488	puzzle_chest	item	-	670	-1018.31	257.28	9751.78	-	31.86	none	-	-	(670) Puzzle Chest
+738	10489	puzzle_chest	action	-	671	-1037.61	252.37	9857.95	-	-	none	-	-	(671) Hit Here x3
+739	10490	puzzle_chest	action	-	671	-1048.50	252.99	9843.96	-	-	none	-	-	(671) Use Saurian To Solve Puzzle
+740	10491	puzzle_chest	item	-	671	-716.31	244.33	10006.90	-	-	none	-	-	(671) Puzzle Chest
+741	10492	puzzle_chest	action	-	672	-624.21	201.68	10185.65	-	-	none	-	-	(672) Interact
+742	10493	puzzle_chest	action	-	672	-613.14	201.64	10118.68	-	-	none	-	-	(672) Interact
+743	10494	puzzle_chest	action	-	672	-538.55	199.68	10155.93	-	-	none	-	-	(672) Interact
+744	10495	puzzle_chest	action	-	672	-670.28	201.03	10153.49	-	-	none	-	-	(672) Interact
+745	10496	puzzle_chest	item	-	672	-666.50	200.95	10152.22	-	-	none	-	-	(672) Puzzle Chest
+746	10497	challenge	action	-	673	-660.18	207.05	9766.97	-	-	none	-	-	(673) Challenge
+747	10498	challenge	action	-	673	-663.26	207.75	9757.66	-	-	none	-	-	(673) Use Saurian To Solve Puzzle
+748	10499	challenge	item	-	673	-528.73	274.48	9859.99	-	26.67	none	-	-	(673) Challenge Chest
+749	10500	puzzle_chest	action	-	674	-507.98	203.47	9751.85	-	-	none	-	-	(674) Hold Left Click
+750	10501	puzzle_chest	action	-	674	-508.11	199.93	9758.57	-	-	none	-	-	(674) Place Here
+751	10502	puzzle_chest	action	-	674	-514.49	200.02	9751.88	-	-	none	-	-	(674) Use Saurian To Solve Puzzle
+752	10503	puzzle_chest	action	-	674	-516.90	200.52	9763.40	-	-	none	-	-	(674) Interact
+753	10504	puzzle_chest	item	-	674	-501.62	199.94	9756.73	79435	3.33	sure	-	-	(674) Puzzle Chest
+754	10505	puzzle_chest	action	-	675	-369.01	143.06	9883.27	-	-	none	-	-	(675) Interact
+755	10506	puzzle_chest	action	-	675	-372.38	146.28	9897.07	-	-	none	-	-	(675) Hold Left Click
+756	10507	puzzle_chest	action	-	675	-361.80	138.73	9891.43	-	-	none	-	-	(675) Place Here
+757	10505	puzzle_chest	action	-	675	-369.01	143.06	9883.27	-	-	none	-	-	(675) Interact
+758	10508	puzzle_chest	action	-	675	-370.01	142.90	9879.78	-	-	none	-	-	(675) Use Saurian To Solve Puzzle
+759	10509	puzzle_chest	item	-	675	-362.20	140.13	9892.37	-	1.26	ambiguous	-	-	(675) Puzzle Chest
+760	10510	puzzle_chest	action	-	-	-338.66	142.98	9873.51	-	-	none	-	-	Interact
+761	10511	puzzle_chest	action	-	-	-400.92	-9.67	9682.25	-	-	none	-	-	Stand Here Wait For Dialogue To Appear
+762	10512	puzzle_chest	action	-	-	-391.84	-9.30	9665.94	-	-	none	-	-	Stand Here Wait For Dialogue To Appear
+763	10513	puzzle_chest	action	-	676	-386.94	-0.28	9532.96	-	-	none	-	-	(676) Interact
+764	10514	puzzle_chest	action	-	676	-374.04	-0.27	9524.20	-	-	none	-	-	(676) Interact
+765	10515	puzzle_chest	action	-	676	-391.93	5.14	9502.41	-	-	none	-	-	(676) Move Left 1 Time
+766	10516	puzzle_chest	item	-	676	-392.82	-0.18	9530.37	-	-	none	-	-	(676) Puzzle Chest
+767	10517	puzzle_chest	action	-	-	-347.53	-48.53	9628.93	-	-	none	-	-	Pick Up
+768	10518	puzzle_chest	action	-	677	-202.08	-42.81	9628.28	-	-	none	-	-	(677) Hold Left Click
+769	10519	puzzle_chest	action	-	677	-185.83	-44.65	9655.62	-	-	none	-	-	(677) Place Here
+770	10520	puzzle_chest	action	-	677	-199.69	-44.73	9638.87	-	-	none	-	-	(677) Use Saurian To Solve Puzzle
+771	10521	puzzle_chest	item	-	677	-185.23	-43.96	9660.91	-	1.69	ambiguous	-	-	(677) Puzzle Chest
+772	10522	puzzle_chest	item	-	678	-184.95	-51.91	9661.60	-	1.52	ambiguous	-	-	(678) Puzzle Chest
+773	10523	puzzle_chest	action	other	679	-148.78	-18.63	9627.30	-	-	none	-	-	(679) Turn Right 1 Time - Move Up 1 Time
+774	10524	puzzle_chest	item	-	679	-176.33	-66.34	9613.95	-	-	none	-	-	(679) Puzzle Chest
+775	10525	puzzle_chest	action	-	-	-507.22	-66.78	9599.31	-	-	none	-	-	Attack To Break This
+776	10526	puzzle_chest	action	-	680	-563.97	-56.78	9640.99	-	-	none	-	-	(680) Puzzle Area
+777	10527	puzzle_chest	item	-	680	-563.70	-56.33	9643.22	-	6.08	ambiguous	-	-	(680) Puzzle Chest
+778	10528	puzzle_chest	action	-	681	-515.55	-50.68	9676.17	-	-	none	-	-	(681) Stand Here
+779	10529	puzzle_chest	action	other	681	-452.85	-50.33	9646.10	-	-	none	-	-	(681) Move Down 1 Time - Turn Right 1 Time
+780	10530	puzzle_chest	item	-	681	-440.57	-48.97	9631.68	-	4.40	ambiguous	-	-	(681) Puzzle Chest
+781	10531	puzzle_chest	action	-	-	-391.97	-82.49	9587.51	-	-	none	-	-	Stand Here
+782	10532	puzzle_chest	action	-	-	-401.73	-82.40	9600.96	-	-	none	-	-	Pick Up
+783	10533	puzzle_chest	action	-	-	-180.36	-69.13	9595.58	-	-	none	-	-	Pick Up
+784	10534	puzzle_chest	action	-	-	-391.97	-82.51	9583.28	-	-	none	-	-	Stand Here
+785	10535	puzzle_chest	action	-	-	-394.36	-55.12	9570.73	-	-	none	-	-	Interact
+786	10536	puzzle_chest	item	-	682	-391.94	-85.09	9717.62	-	3.02	ambiguous	-	-	(682) Puzzle Chest
+787	10537	puzzle_chest	action	-	-	-392.47	-84.29	9711.60	-	-	none	-	-	Interact
+788	10538	challenge	action	-	683	-290.45	226.69	9810.75	-	-	none	-	-	(683) Challenge
+789	10539	challenge	action	-	683	-220.56	217.62	9721.46	-	-	none	-	-	(683) Hold Left Click
+790	10540	challenge	action	-	683	-213.42	217.64	9719.39	-	-	none	-	-	(683) Place Here
+791	10541	challenge	action	-	683	-259.26	225.57	9742.87	-	-	none	-	-	(683) Use Saurian To Solve Puzzle
+792	10542	challenge	item	-	683	-210.95	217.71	9718.55	-	-	none	-	-	(683) Challenge Chest
+793	10543	puzzle_chest	action	-	684	-136.98	202.76	9856.87	-	-	none	-	-	(684) Hold Left Click
+794	10544	puzzle_chest	action	other	684	-140.53	199.83	9859.62	-	-	none	-	-	(684) Place Here - Break This
+795	10545	puzzle_chest	action	-	684	-127.78	201.06	9839.61	-	-	none	-	-	(684) Use Saurian To Solve Puzzle
+796	10546	puzzle_chest	item	-	684	-145.73	199.97	9874.80	-	0.39	ambiguous	-	-	(684) Puzzle Chest
+797	10547	puzzle_chest	action	-	685	-373.15	209.58	10044.51	-	-	none	-	-	(685) Interact
+798	10548	puzzle_chest	action	-	685	-364.74	210.12	10034.82	-	-	none	-	-	(685) Interact
+799	10549	puzzle_chest	item	-	685	-362.73	210.42	10031.31	-	-	none	-	-	(685) Puzzle Chest
+800	10550	puzzle_chest	action	-	686	-362.03	212.07	10029.31	-	-	none	-	-	(686) Interact
+801	10551	puzzle_chest	action	-	686	-449.13	206.26	10043.35	-	-	none	-	-	(686) Rock Pile
+802	10552	puzzle_chest	action	-	686	-448.03	203.93	10044.45	-	-	none	-	-	(686) Interact
+803	10553	puzzle_chest	action	-	686	-410.09	201.41	10125.24	-	-	none	-	-	(686) Interact
+804	10554	puzzle_chest	action	other	686	-362.91	220.27	10100.78	-	-	none	-	-	(686) Use Saurian To Solve Puzzle - Interact
+805	10555	puzzle_chest	item	-	686	-429.17	198.91	10096.56	-	-	none	-	-	(686) Puzzle Chest
+806	10556	puzzle_chest	action	-	687	-403.36	259.89	9952.27	-	-	none	-	-	(687) Stand Here
+807	10557	puzzle_chest	action	-	687	-385.81	258.39	9954.57	-	-	none	-	-	(687) Stand Here & Kill The Enemies
+808	10558	puzzle_chest	item	-	687	-374.93	259.63	9944.00	-	-	none	-	-	(687) Puzzle Chest
+809	10559	puzzle_chest	action	-	688	-425.90	126.63	10285.21	-	-	none	-	-	(688) Stand Here
+810	10560	puzzle_chest	action	-	688	-413.53	127.60	10280.23	-	-	none	-	-	(688) Pull This
+811	10561	puzzle_chest	action	-	688	-395.56	127.49	10282.54	-	-	none	-	-	(688) Pull This
+812	10562	puzzle_chest	action	-	688	-440.07	137.35	10284.96	-	-	none	-	-	(688) Shoot Here
+813	10563	puzzle_chest	item	-	688	-467.20	139.47	10286.69	-	3.54	ambiguous	-	-	(688) Puzzle Chest
+814	10564	puzzle_chest	action	-	689	-457.19	79.38	10285.11	-	-	none	-	-	(689) Stand Here
+815	10565	puzzle_chest	action	-	689	-425.74	77.99	10274.81	-	-	none	-	-	(689) Interact
+816	10566	puzzle_chest	action	-	689	-419.44	79.42	10305.24	-	-	none	-	-	(689) Stand Here
+817	10567	puzzle_chest	action	-	689	-427.24	86.09	10304.11	-	-	none	-	-	(689) Shoot Here
+818	10568	puzzle_chest	action	-	689	-452.57	79.30	10285.12	-	-	none	-	-	(689) Pick Up
+819	10569	puzzle_chest	action	-	689	-410.59	79.98	10310.38	-	-	none	-	-	(689) Pull This
+820	10570	puzzle_chest	action	-	689	-446.53	77.72	10289.93	-	-	none	-	-	(689) Use Saurian To Solve Puzzle
+821	10571	puzzle_chest	action	-	689	-385.88	79.06	10305.17	-	-	none	-	-	(689) Stand Here
+822	10572	puzzle_chest	action	-	689	-420.81	79.42	10306.13	-	-	none	-	-	(689) Stand Here
+823	10573	puzzle_chest	action	-	689	-425.94	85.73	10266.44	-	-	none	-	-	(689) Shoot Here
+824	10568	puzzle_chest	action	-	689	-452.57	79.30	10285.12	-	-	none	-	-	(689) Pick Up
+825	10574	puzzle_chest	action	-	689	-425.44	88.13	10276.68	-	-	none	-	-	(689) Pull This
+826	10570	puzzle_chest	action	-	689	-446.53	77.72	10289.93	-	-	none	-	-	(689) Use Saurian To Solve Puzzle
+827	10575	puzzle_chest	action	-	689	-385.79	79.46	10285.16	-	-	none	-	-	(689) Stand Here
+828	10576	puzzle_chest	item	-	689	-417.90	77.15	10285.06	-	-	none	-	-	(689) Puzzle Chest
+829	10577	puzzle_chest	action	-	690	-154.25	104.29	10329.14	-	-	none	-	-	(690) Puzzle Area
+830	10578	puzzle_chest	action	-	690	-135.56	117.17	10334.86	-	-	none	-	-	(690) Use Saurian To Solve Puzzle
+831	10579	puzzle_chest	item	-	690	-153.02	104.38	10325.66	-	-	none	-	-	(690) Puzzle Chest
+832	10580	puzzle_chest	action	-	691	-167.05	104.47	10292.16	-	-	none	-	-	(691) Use Saurian To Solve Puzzle
+833	10581	puzzle_chest	action	-	691	-214.20	100.62	10328.56	-	-	none	-	-	(691) Interact
+834	10582	puzzle_chest	action	-	691	-201.99	99.95	10348.12	-	-	none	-	-	(691) Stand Here & Kill The Enemies
+835	10583	puzzle_chest	item	-	691	-197.86	102.95	10361.01	-	-	none	-	-	(691) Puzzle Chest
+836	10584	puzzle_chest	action	-	692	-194.32	104.50	10371.93	-	-	none	-	-	(692) Interact
+837	10585	puzzle_chest	action	-	692	-201.10	115.91	10368.68	-	-	none	-	-	(692) Interact
+838	10586	puzzle_chest	action	-	692	-197.97	127.04	10364.59	-	-	none	-	-	(692) Interact
+839	10587	puzzle_chest	action	-	692	-210.09	103.92	10375.40	-	-	none	-	-	(692) Interact
+840	10588	puzzle_chest	action	-	692	-190.89	127.20	10362.00	-	-	none	-	-	(692) Interact
+841	10589	puzzle_chest	item	-	692	-193.48	127.51	10374.76	-	-	none	-	-	(692) Puzzle Chest
+842	10590	puzzle_chest	action	-	693	-79.63	355.13	10110.73	-	-	none	-	-	(693) Interact
+843	10591	puzzle_chest	action	-	693	-105.46	375.43	10133.47	-	-	none	-	-	(693) Hold Left Click
+844	10592	puzzle_chest	action	-	693	-76.98	355.53	10105.15	-	-	none	-	-	(693) Use Saurian To Solve Puzzle
+845	10593	puzzle_chest	item	-	693	-105.93	371.06	10128.51	79115	2.55	sure	-	-	(693) Puzzle Chest
+846	10594	puzzle_chest	action	-	694	-9.64	294.76	10027.01	-	-	none	-	-	(694) Interact
+847	10595	puzzle_chest	action	-	694	-44.27	292.43	10023.66	-	-	none	-	-	(694) Hit Here
+848	10596	puzzle_chest	item	other	694	-50.41	292.60	10028.88	-	-	none	-	-	(694) Interact - Puzzle Chest
+849	10597	puzzle_chest	action	-	695	205.65	207.79	10033.77	-	-	none	-	-	(695) Hold Left Click
+850	10598	puzzle_chest	action	-	695	197.29	200.19	10033.18	-	-	none	-	-	(695) Use Saurian To Solve Puzzle
+851	10599	puzzle_chest	item	-	695	217.26	200.12	10034.25	79294	4.17	sure	-	-	(695) Puzzle Chest
+852	10600	puzzle_chest	action	-	696	216.71	158.18	10074.69	-	-	none	-	-	(696) Interact
+853	10601	puzzle_chest	action	-	696	216.02	101.36	10039.23	-	-	none	-	-	(696) Stand Here
+854	10602	puzzle_chest	action	-	696	216.52	110.60	10018.67	-	-	none	-	-	(696) Hold Left Click
+855	10603	puzzle_chest	action	-	696	213.52	101.52	10037.09	-	-	none	-	-	(696) Use Saurian To Solve Puzzle
+856	10604	puzzle_chest	action	-	696	216.41	118.35	10020.57	-	-	none	-	-	(696) Interact
+857	10605	puzzle_chest	item	-	696	236.59	682.18	9974.58	-	-	none	-	-	(696) Puzzle Chest
+858	10606	puzzle_chest	action	-	697	213.37	116.48	9993.37	-	-	none	-	-	(697) Interact
+859	10607	puzzle_chest	item	-	697	216.73	116.80	9985.68	-	-	none	-	-	(697) Puzzle Chest
+860	10608	puzzle_chest	action	-	698	-84.12	629.56	9800.31	-	-	none	-	-	(698) Pull This
+861	10609	puzzle_chest	action	-	698	-105.79	635.14	9774.39	-	-	none	-	-	(698) Shoot Here
+862	10610	puzzle_chest	action	-	698	-90.14	628.78	9785.09	-	-	none	-	-	(698) Pick Up
+863	10611	puzzle_chest	action	-	698	-74.76	628.85	9781.99	-	-	none	-	-	(698) Pull This
+864	10612	puzzle_chest	action	-	698	-87.27	628.78	9787.98	-	-	none	-	-	(698) Use Saurian To Solve Puzzle
+865	10613	puzzle_chest	item	-	698	-83.07	628.81	9786.84	-	-	none	-	-	(698) Puzzle Chest
+866	10614	puzzle_chest	action	-	699	-60.42	613.80	9813.13	-	-	none	-	-	(699) Shoot Here
+867	10615	puzzle_chest	action	-	699	-55.44	607.57	9833.00	-	-	none	-	-	(699) Pick Up
+868	10616	puzzle_chest	action	-	699	-61.99	607.78	9816.79	-	-	none	-	-	(699) Pull This
+869	10617	puzzle_chest	action	-	699	-60.44	607.78	9829.93	-	-	none	-	-	(699) Use Saurian To Solve Puzzle
+870	10618	puzzle_chest	item	-	699	-60.14	607.77	9826.96	-	-	none	-	-	(699) Puzzle Chest
+871	10619	puzzle_chest	action	-	700	179.78	245.92	9664.65	-	-	none	-	-	(700) Hold Left Click
+872	10620	puzzle_chest	action	-	700	176.07	243.88	9675.30	-	-	none	-	-	(700) Use Saurian To Solve Puzzle
+873	10621	puzzle_chest	action	-	700	225.65	248.47	9725.22	-	-	none	-	-	(700) Interact
+874	10622	puzzle_chest	action	-	700	152.65	234.00	9624.42	-	-	none	-	-	(700) Stand Here & Kill The Enemies
+875	10623	puzzle_chest	action	-	700	156.72	234.02	9626.25	-	-	none	-	-	(700) Interact
+876	10624	puzzle_chest	action	-	700	196.56	360.04	9655.95	-	-	none	-	-	(700) Interact
+877	10625	puzzle_chest	action	-	700	223.71	261.37	9657.52	-	-	none	-	-	(700) Hold Left Click
+878	10620	puzzle_chest	action	-	700	176.07	243.88	9675.30	-	-	none	-	-	(700) Use Saurian To Solve Puzzle
+879	10626	puzzle_chest	item	-	700	223.58	238.00	9645.78	-	1.01	ambiguous	-	-	(700) Puzzle Chest
+880	10627	puzzle_chest	action	-	-	230.41	237.95	9643.49	-	-	none	-	-	Interact
+881	10628	puzzle_chest	action	-	-	223.75	239.39	9637.18	-	-	none	-	-	Interact
+882	10629	puzzle_chest	action	-	-	219.64	238.02	9644.33	-	-	none	-	-	Stand Here & Kill The Enemies
+883	10630	puzzle_chest	action	-	701	-383.51	264.41	9336.54	-	-	none	-	-	(701) Interact
+884	10631	puzzle_chest	item	-	701	-332.72	295.23	9438.13	-	-	none	-	-	(701) Puzzle Chest
+885	10632	puzzle_chest	action	-	702	-597.12	258.30	9145.10	-	-	none	-	-	(702) Interact
+886	10633	puzzle_chest	action	-	702	-595.99	312.02	9174.17	-	-	none	-	-	(702) Interact
+887	10634	puzzle_chest	action	-	702	-568.35	249.97	9213.14	-	-	none	-	-	(702) Interact
+888	10632	puzzle_chest	action	-	702	-597.12	258.30	9145.10	-	-	none	-	-	(702) Interact
+889	10635	puzzle_chest	item	-	702	-603.36	261.36	9127.92	-	-	none	-	-	(702) Puzzle Chest
+890	10636	puzzle_chest	action	-	703	-323.15	263.07	9071.36	-	-	none	-	-	(703) Interact
+891	10637	puzzle_chest	action	-	703	-281.31	200.86	9043.28	-	-	none	-	-	(703) Use Saurian To Solve Puzzle
+892	10638	puzzle_chest	action	-	703	-267.65	200.09	9063.65	-	-	none	-	-	(703) Exit Saurian And Tele Next To Go Faster
+893	10639	puzzle_chest	action	-	703	-47.38	681.92	9181.60	-	-	none	-	-	(703) Interact
+894	10640	puzzle_chest	item	-	703	-272.96	201.86	9037.68	-	-	none	-	-	(703) Puzzle Chest
+895	10641	puzzle_chest	action	-	704	-197.12	284.87	9843.01	-	-	none	-	-	(704) Interact
+896	10642	puzzle_chest	item	-	704	-188.59	992.66	10022.64	-	5.65	ambiguous	-	-	(704) Puzzle Chest
+897	10643	puzzle_chest	action	-	-	-179.14	992.94	10014.63	-	-	none	-	-	Interact
+898	10644	puzzle_chest	action	-	705	-180.23	289.38	9986.63	-	-	none	-	-	(705) Interact
+899	10645	puzzle_chest	action	-	705	-173.63	257.29	9976.15	-	-	none	-	-	(705) Rock Pile
+900	10646	puzzle_chest	action	-	705	-171.32	254.14	9975.39	-	-	none	-	-	(705) Interact
+901	10647	puzzle_chest	action	-	705	-173.82	257.65	10011.00	-	-	none	-	-	(705) Stand Here & Kill The Enemies
+902	10648	puzzle_chest	item	-	705	-175.66	257.59	10016.86	-	2.32	ambiguous	-	-	(705) Puzzle Chest
+903	10649	puzzle_chest	action	-	707	-2262.16	132.23	9205.27	-	-	none	-	-	(707) Use Saurian To Solve Puzzle
+904	10650	puzzle_chest	item	-	707	-2270.38	155.58	9285.93	-	-	none	-	-	(707) Puzzle Chest
+905	10651	puzzle_chest	action	-	708	-2214.38	160.22	9311.64	-	-	none	-	-	(708) Charge Into This x2
+906	10652	puzzle_chest	action	-	708	-2223.98	164.67	9338.09	-	-	none	-	-	(708) Use Saurian To Solve Puzzle
+907	10653	puzzle_chest	item	-	708	-2210.35	159.90	9309.70	-	-	none	-	-	(708) Puzzle Chest
+908	10654	puzzle_chest	action	-	709	-2205.36	200.52	9642.68	-	-	none	-	-	(709) Use Saurian To Solve Puzzle
+909	10655	puzzle_chest	item	-	709	-2196.12	204.97	9646.49	-	-	none	-	-	(709) Puzzle Chest
+910	10656	puzzle_chest	action	-	710	-2147.43	237.64	9711.23	-	-	none	-	-	(710) Use Saurian To Solve Puzzle
+911	10657	puzzle_chest	item	-	710	-2099.34	235.64	9736.48	-	30.91	none	-	-	(710) Puzzle Chest
+912	10658	puzzle_chest	action	-	711	-2326.79	204.13	9784.04	-	-	none	-	-	(711) Puzzle Area
+913	10659	puzzle_chest	action	-	711	-2300.70	200.37	9830.83	-	-	none	-	-	(711) Use Saurian To Solve Puzzle
+914	10660	puzzle_chest	item	-	711	-2328.74	205.19	9781.43	-	-	none	-	-	(711) Puzzle Chest
+915	10661	puzzle_chest	action	-	712	-2266.27	202.73	9788.80	-	-	none	-	-	(712) Turn Off Kill Aura
+916	10662	puzzle_chest	action	-	712	-2259.56	202.26	9805.94	-	-	none	-	-	(712) Hold Left Click
+917	10663	puzzle_chest	action	-	712	-2262.78	200.59	9805.92	-	-	none	-	-	(712) Use Saurian To Solve Puzzle
+918	10664	puzzle_chest	item	-	712	-2264.50	200.23	9806.03	-	-	none	-	-	(712) Puzzle Chest
+919	10665	puzzle_chest	action	-	-	-2429.40	219.85	9680.72	-	-	none	-	-	Stand Here & Kill The Enemies
+920	10666	puzzle_chest	action	-	-	-2372.01	216.06	9647.12	-	-	none	-	-	Interact
+921	10667	combat_chest	action	-	714	-2381.09	202.67	9586.42	-	-	none	-	-	(714) Puzzle Area
+922	10668	puzzle_chest	action	-	713	-2397.44	205.56	9622.10	-	-	none	-	-	(713) Use Saurian To Solve Puzzle
+923	10669	puzzle_chest	item	-	713	-2390.63	206.25	9621.75	-	-	none	-	-	(713) Puzzle Chest
+924	10670	puzzle_chest	action	-	-	-2475.91	208.22	9643.25	-	-	none	-	-	Stand Here & Kill The Enemies
+925	10671	combat_chest	action	-	714	-2574.20	200.87	9627.89	-	-	none	-	-	(714) Stand Here & Kill The Enemies
+926	10672	combat_chest	item	-	714	-2571.65	203.81	9639.61	-	16.41	none	-	-	(714) Combat Chest
+927	10673	puzzle_chest	action	-	715	-2673.77	200.73	9501.81	-	-	none	-	-	(715) Puzzle Area
+928	10674	puzzle_chest	action	-	715	-2679.47	200.14	9471.23	-	-	none	-	-	(715) Use Saurian To Solve Puzzle
+929	10675	puzzle_chest	item	-	715	-2683.69	203.07	9498.73	-	-	none	-	-	(715) Puzzle Chest
+930	10676	puzzle_chest	action	-	716,717,718	-2789.91	199.80	9675.02	-	-	none	-	-	(716,717,718) Stand Here & Kill The Enemies
+931	10677	puzzle_chest	action	-	716,717,718	-2794.54	200.22	9677.99	-	-	none	-	-	(716,717,718) Interact
+932	10678	puzzle_chest	action	-	716,717,718	-2783.66	199.95	9663.00	-	-	none	-	-	(716,717,718) Stand Here & Kill The Enemies
+933	10679	puzzle_chest	action	-	716,717,718	-2759.37	215.07	9671.04	-	-	none	-	-	(716,717,718) Stand Here & Kill The Enemies
+934	10680	puzzle_chest	item	-	716	-2787.28	200.96	9669.78	-	15.31	none	-	-	(716) Puzzle Chest
+935	10681	puzzle_chest	item	-	717	-2793.66	200.11	9667.64	-	22.02	none	-	-	(717) Puzzle Chest
+936	10682	puzzle_chest	item	-	718	-2793.31	200.03	9671.28	-	21.04	none	-	-	(718) Puzzle Chest
+937	10683	puzzle_chest	action	-	719	-2746.84	226.37	9698.49	-	-	none	-	-	(719) Charge Into This x2
+938	10684	puzzle_chest	action	-	719	-2752.93	227.09	9721.23	-	-	none	-	-	(719) Use Saurian To Solve Puzzle
+939	10685	puzzle_chest	action	-	719	-2750.65	226.42	9693.85	-	-	none	-	-	(719) Interact
+940	10686	puzzle_chest	item	-	719	-2745.65	227.40	9691.04	-	31.62	none	-	-	(719) Puzzle Chest
+941	10687	puzzle_chest	action	-	720	-2657.17	242.09	9696.57	-	-	none	-	-	(720) Use Saurian To Solve Puzzle
+942	10688	puzzle_chest	item	-	720	-2524.93	341.76	9679.05	-	-	none	-	-	(720) Puzzle Chest
+943	10689	puzzle_chest	action	-	-	-2482.08	218.44	9750.03	-	-	none	-	-	Charge Into This x2
+944	10690	puzzle_chest	action	-	-	-2475.04	221.05	9725.98	-	-	none	-	-	Use Saurian To Solve Puzzle
+945	10691	puzzle_chest	action	-	721,722,723	-2393.98	223.23	9737.61	-	-	none	-	-	(721,722,723) Interact
+946	10692	puzzle_chest	item	-	721,722,723	-2397.60	223.01	9737.73	-	-	none	-	-	(721,722,723) Puzzle Chest
+947	10693	puzzle_chest	action	other	724,725,726	-2397.17	225.32	9765.65	-	-	none	-	-	(724,725,726) Interact - Try To Get Full Score On The First Try
+948	10694	puzzle_chest	item	-	724,725,726	-2398.86	225.36	9769.17	-	-	none	-	-	(724,725,726) Puzzle Chest
+949	10695	puzzle_chest	action	-	727	-2708.67	178.18	9664.93	-	-	none	-	-	(727) Stand Here
+950	10696	puzzle_chest	action	-	727	-2763.89	161.02	9622.39	-	-	none	-	-	(727) Stand Here
+951	10697	puzzle_chest	action	-	727	-2813.46	113.04	9645.67	-	-	none	-	-	(727) Stand Here
+952	10698	puzzle_chest	item	-	727	-2820.09	112.90	9645.17	-	7.21	ambiguous	-	-	(727) Puzzle Chest
+953	10699	puzzle_chest	action	-	728	-2828.08	113.96	9603.41	-	-	none	-	-	(728) Puzzle Area
+954	10700	puzzle_chest	action	-	728	-2844.55	111.58	9603.56	-	-	none	-	-	(728) Use Saurian To Solve Puzzle
+955	10701	puzzle_chest	item	-	728	-2832.71	112.66	9594.58	-	7.07	ambiguous	-	-	(728) Puzzle Chest
+956	10702	puzzle_chest	action	-	729	-2862.54	112.47	9616.26	-	-	none	-	-	(729) Stand Here
+957	10703	puzzle_chest	item	-	729	-2847.35	112.90	9636.99	-	4.26	ambiguous	-	-	(729) Puzzle Chest
+958	10704	puzzle_chest	action	-	730	-2864.50	121.11	9625.58	-	-	none	-	-	(730) Interact
+959	10705	puzzle_chest	action	-	730	-2856.52	109.26	9616.64	-	-	none	-	-	(730) Puzzle Area
+960	10706	puzzle_chest	action	-	730	-2846.21	111.46	9605.65	-	-	none	-	-	(730) Use Saurian To Solve Puzzle
+961	10707	puzzle_chest	action	-	730	-2862.46	94.52	9618.38	-	-	none	-	-	(730) Interact
+962	10708	puzzle_chest	action	-	730	-2922.15	107.02	9618.74	-	-	none	-	-	(730) Interact
+963	10709	puzzle_chest	action	-	730	-2866.18	94.44	9620.54	-	-	none	-	-	(730) Stand Here
+964	10710	puzzle_chest	action	-	730	-2885.41	93.49	9628.15	-	-	none	-	-	(730) Stand Here
+965	10711	puzzle_chest	item	-	730	-2892.83	94.51	9633.73	-	-	none	-	-	(730) Puzzle Chest
+966	10712	puzzle_chest	action	-	-	-2886.79	93.77	9637.41	-	-	none	-	-	Interact
+967	10713	puzzle_chest	action	-	-	-2881.07	96.12	9632.24	-	-	none	-	-	Interact
+968	10714	puzzle_chest	action	-	731	-2816.70	252.87	9897.83	-	-	none	-	-	(731) Interact
+969	10715	puzzle_chest	action	-	731	-2804.77	256.31	9906.78	-	-	none	-	-	(731) Interact x2
+970	10716	puzzle_chest	item	-	731	-2806.35	255.83	9905.71	-	-	none	-	-	(731) Puzzle Chest
+971	10717	puzzle_chest	action	-	732,733,734	-2990.42	286.35	9972.22	-	-	none	-	-	(732,733,734) Stand Here & Kill The Enemies
+972	10718	puzzle_chest	item	-	732,733,734	-2984.66	283.55	9966.96	-	-	none	-	-	(732,733,734) Puzzle Chest
+973	10719	puzzle_chest	action	-	735	-2945.18	203.94	9785.07	-	-	none	-	-	(735) Interact
+974	10720	puzzle_chest	item	-	735	-2947.33	203.94	9787.58	-	-	none	-	-	(735) Puzzle Chest
+975	10721	puzzle_chest	action	-	736	-3046.34	300.16	10163.09	-	-	none	-	-	(736) Interact
+976	10722	puzzle_chest	action	-	736	-3073.86	294.28	10110.68	-	-	none	-	-	(736) Puzzle Area
+977	10723	puzzle_chest	action	-	736	-3055.84	295.99	10133.45	-	-	none	-	-	(736) Use Saurian To Solve Puzzle
+978	10724	puzzle_chest	action	-	736	-3072.25	296.42	10106.14	-	-	none	-	-	(736) Interact
+979	10725	puzzle_chest	action	-	736	-3097.38	289.29	10139.15	-	-	none	-	-	(736) Use Saurian To Solve Puzzle
+980	10726	puzzle_chest	action	-	736	-3090.90	288.42	10140.86	-	-	none	-	-	(736) Interact x2
+981	10727	puzzle_chest	action	-	736	-3087.72	293.93	10159.18	-	-	none	-	-	(736) Puzzle Area
+982	10725	puzzle_chest	action	-	736	-3097.38	289.29	10139.15	-	-	none	-	-	(736) Use Saurian To Solve Puzzle
+983	10728	puzzle_chest	action	-	736	-3090.83	296.61	10163.99	-	-	none	-	-	(736) Interact
+984	10729	puzzle_chest	item	-	736	-3042.72	294.73	10141.25	-	-	none	-	-	(736) Puzzle Chest
+985	10730	puzzle_chest	action	-	-	-3053.19	296.08	10142.98	-	-	none	-	-	Stand Here
+986	10731	puzzle_chest	action	-	737	-2836.37	321.07	10123.24	-	-	none	-	-	(737) Charge Into This x2
+987	10732	puzzle_chest	action	-	737	-2733.08	293.84	10108.57	-	-	none	-	-	(737) Use Saurian To Solve Puzzle
+988	10733	puzzle_chest	item	-	737	-2848.90	325.44	10133.82	-	-	none	-	-	(737) Puzzle Chest
+989	10734	puzzle_chest	action	-	738	-3300.33	204.82	9814.33	-	-	none	-	-	(738) Use Saurian To Solve Puzzle
+990	10735	puzzle_chest	item	-	738	-3220.37	199.95	9946.49	-	36.61	none	-	-	(738) Puzzle Chest
+991	10736	puzzle_chest	action	other	739,740,741	-3369.10	244.22	10288.98	-	-	none	-	-	(739,740,741) Interact - Try To Get Full Score On The First Try
+992	10737	puzzle_chest	item	-	739,740,741	-3372.53	244.39	10287.20	-	-	none	-	-	(739,740,741) Puzzle Chest
+993	10738	puzzle_chest	action	-	742	-3328.44	226.75	10332.93	-	-	none	-	-	(742) Interact
+994	10739	puzzle_chest	action	-	742	-3319.90	226.95	10314.61	-	-	none	-	-	(742) Stand Here
+995	10740	puzzle_chest	action	-	742	-3320.83	236.77	10292.17	-	-	none	-	-	(742) Stand Here
+996	10741	puzzle_chest	action	-	742	-3323.97	244.20	10270.54	-	-	none	-	-	(742) Stand Here
+997	10742	puzzle_chest	action	-	742	-3316.53	249.97	10254.61	-	-	none	-	-	(742) Stand Here
+998	10743	puzzle_chest	action	-	742	-3297.00	262.16	10231.95	-	-	none	-	-	(742) Stand Here
+999	10744	puzzle_chest	action	-	742	-3274.16	270.86	10218.47	-	-	none	-	-	(742) Stand Here
+1000	10745	puzzle_chest	action	-	742	-3242.16	280.47	10211.11	-	-	none	-	-	(742) Stand Here
+1001	10746	puzzle_chest	action	-	742	-3219.77	286.72	10207.52	-	-	none	-	-	(742) Stand Here
+1002	10747	puzzle_chest	action	-	742	-3185.89	293.60	10205.21	-	-	none	-	-	(742) Stand Here
+1003	10748	puzzle_chest	action	-	742	-3147.48	298.08	10201.20	-	-	none	-	-	(742) Stand Here
+1004	10749	puzzle_chest	item	-	742	-3145.19	298.11	10202.43	-	-	none	-	-	(742) Puzzle Chest
+1005	10750	puzzle_chest	action	-	743	-3154.07	310.65	10133.09	-	-	none	-	-	(743) Interact
+1006	10751	puzzle_chest	item	-	743	-3160.65	311.11	10134.04	-	-	none	-	-	(743) Puzzle Chest
+1007	10752	puzzle_chest	action	-	744	-3354.92	202.38	10379.82	-	-	none	-	-	(744) Use Saurian To Solve Puzzle
+1008	10753	puzzle_chest	item	-	744	-3490.75	203.79	10282.22	-	-	none	-	-	(744) Puzzle Chest
+1009	10754	puzzle_chest	action	-	745	-3243.94	202.42	10667.97	-	-	none	-	-	(745) Puzzle Area
+1010	10755	puzzle_chest	action	-	745	-3282.76	201.48	10640.62	-	-	none	-	-	(745) Use Saurian To Solve Puzzle
+1011	10756	puzzle_chest	item	-	745	-3242.42	203.22	10661.58	-	-	none	-	-	(745) Puzzle Chest
+1012	10757	puzzle_chest	action	-	746	-3387.75	199.64	10638.49	-	-	none	-	-	(746) Use Saurian To Solve Puzzle
+1013	10758	puzzle_chest	item	-	746	-3358.47	201.13	10570.88	-	-	none	-	-	(746) Puzzle Chest
+1014	10759	puzzle_chest	action	-	747	-3109.48	231.47	10827.20	-	-	none	-	-	(747) Interact
+1015	10760	puzzle_chest	item	-	747	-3112.02	231.50	10827.66	-	-	none	-	-	(747) Puzzle Chest
+1016	10761	puzzle_chest	action	-	748	-3289.02	200.74	10928.14	-	-	none	-	-	(748) Use Saurian To Charge Into Dragon's Launchers
+1017	10762	puzzle_chest	item	-	748	-3360.55	205.69	10979.22	-	-	none	-	-	(748) Puzzle Chest
+1018	10763	puzzle_chest	action	-	749	-3871.24	207.48	11019.83	-	-	none	-	-	(749) Interact
+1019	10764	puzzle_chest	action	-	749	-3868.01	208.12	11036.79	-	-	none	-	-	(749) Interact
+1020	10765	puzzle_chest	action	-	749	-3883.51	209.00	11044.62	-	-	none	-	-	(749) Stand Under Light Patches To Shoot The Dragon
+1021	10766	puzzle_chest	item	-	749	-3873.72	207.48	11019.96	-	-	none	-	-	(749) Puzzle Chest
+1022	10767	puzzle_chest	action	-	750	-2976.21	264.29	10764.67	-	-	none	-	-	(750) Puzzle Area
+1023	10768	puzzle_chest	action	-	750	-2958.76	265.24	10775.44	-	-	none	-	-	(750) Use Saurian To Solve Puzzle
+1024	10769	puzzle_chest	item	-	750	-2983.51	262.53	10774.54	-	-	none	-	-	(750) Puzzle Chest
+1025	10770	puzzle_chest	action	-	-	-2992.94	259.86	10779.11	-	-	none	-	-	This Part Is Related To Ancient Sacred Mountain, Go There
+1026	10771	puzzle_chest	action	other	-	562.14	819.01	-45.30	-	-	none	-	-	Pick Up - Return To Teyvat
+1027	10772	puzzle_chest	action	-	-	-2765.06	281.98	10434.84	-	-	none	-	-	Interact
+1028	10773	puzzle_chest	item	-	751	-2743.09	291.54	10390.44	-	-	none	-	-	(751) Puzzle Chest
+1029	10774	puzzle_chest	action	-	752	-2384.93	204.24	10692.57	-	-	none	-	-	(752) Shoot Slimes
+1030	10775	puzzle_chest	item	-	752	-2381.31	205.70	10691.82	-	-	none	-	-	(752) Puzzle Chest
+1031	10776	puzzle_chest	action	-	753	-2330.15	200.44	10704.58	-	-	none	-	-	(753) Interact
+1032	10777	puzzle_chest	item	-	753	-2328.94	198.91	10699.78	-	-	none	-	-	(753) Puzzle Chest
+1033	10778	puzzle_chest	action	-	754	-2311.35	199.85	10804.09	-	-	none	-	-	(754) Puzzle Area
+1034	10779	puzzle_chest	action	-	754	-2340.83	199.87	10816.48	-	-	none	-	-	(754) Use Saurian To Solve Puzzle
+1035	10780	puzzle_chest	item	-	754	-2355.90	218.58	10925.18	-	-	none	-	-	(754) Puzzle Chest
+1036	10781	puzzle_chest	action	-	755	-2606.78	253.29	9932.80	-	-	none	-	-	(755) Use Saurian To Solve Puzzle
+1037	10782	puzzle_chest	item	-	755	-2603.13	271.13	9999.18	-	-	none	-	-	(755) Puzzle Chest
+1038	10783	puzzle_chest	action	-	756	-2517.51	273.59	10350.99	-	-	none	-	-	(756) Investigate
+1039	10784	puzzle_chest	item	-	756	-2512.73	272.79	10342.48	-	-	none	-	-	(756) Puzzle Chest
+1040	10785	puzzle_chest	action	-	757	-2552.56	266.65	10379.38	-	-	none	-	-	(757) Stand Here To Catch All 4 At Once
+1041	10786	puzzle_chest	item	-	757	-2549.76	266.28	10378.58	-	-	none	-	-	(757) Puzzle Chest
+1042	10787	puzzle_chest	action	-	758	-2474.65	258.03	10385.61	-	-	none	-	-	(758) Interact
+1043	10788	puzzle_chest	action	-	758	-2492.48	258.97	10372.76	-	-	none	-	-	(758) 1
+1044	10789	puzzle_chest	action	-	758	-2474.78	256.10	10341.93	-	-	none	-	-	(758) 2
+1045	10790	puzzle_chest	action	-	758	-2461.04	255.51	10367.72	-	-	none	-	-	(758) 3
+1046	10787	puzzle_chest	action	-	758	-2474.65	258.03	10385.61	-	-	none	-	-	(758) Interact
+1047	10791	puzzle_chest	item	-	758	-2472.42	258.09	10383.58	-	-	none	-	-	(758) Puzzle Chest
+1048	10792	puzzle_chest	action	-	759	-2458.82	248.92	10435.42	-	-	none	-	-	(759) Break All Rock Piles Here
+1049	10793	puzzle_chest	action	-	759	-2520.14	261.99	10426.31	-	-	none	-	-	(759) Use Saurian To Solve Puzzle
+1050	10794	puzzle_chest	action	-	759	-2459.11	248.48	10433.44	-	-	none	-	-	(759) Stand Here & Kill The Enemies
+1051	10795	puzzle_chest	item	-	759	-2485.92	251.34	10434.15	-	-	none	-	-	(759) Puzzle Chest
+1052	10796	puzzle_chest	action	-	-	-2872.99	287.24	10722.50	-	-	none	-	-	Interact
+1053	10797	puzzle_chest	action	-	-	-2895.58	288.16	10754.52	-	-	none	-	-	Use Saurian To Solve Puzzle
+1054	10798	puzzle_chest	action	-	-	-2883.57	289.33	10739.32	-	-	none	-	-	Interact
+1055	10799	puzzle_chest	action	other	760,761,762	-2468.94	258.12	10482.93	-	-	none	-	-	(760,761,762) Interact - Try To Get Full Score On The First Try
+1056	10800	puzzle_chest	item	-	760,761,762	-2466.00	258.16	10481.06	-	-	none	-	-	(760,761,762) Puzzle Chest
+1057	10801	puzzle_chest	action	-	763,764	-2954.76	617.69	10558.55	-	-	none	-	-	(763,764) Interact
+1058	10802	puzzle_chest	action	-	763,764	-2922.14	634.05	10609.31	-	-	none	-	-	(763,764) Interact
+1059	10803	puzzle_chest	action	-	763,764	-2967.60	610.11	10508.99	-	-	none	-	-	(763,764) Interact
+1060	10804	puzzle_chest	item	-	763,764	-2948.60	618.07	10563.38	-	-	none	-	-	(763,764) Puzzle Chest
+1061	10805	puzzle_chest	action	-	765	-2869.98	797.43	10291.75	-	-	none	-	-	(765) Interact
+1062	10806	puzzle_chest	action	-	765	-2933.45	796.75	10323.24	-	-	none	-	-	(765) Interact
+1063	10807	puzzle_chest	action	-	765	-2963.47	784.69	10368.73	-	-	none	-	-	(765) Interact
+1064	10808	puzzle_chest	action	-	765	-2868.25	763.80	10453.85	-	-	none	-	-	(765) Interact
+1065	10809	puzzle_chest	item	-	765	-2831.64	766.96	10445.53	-	-	none	-	-	(765) Puzzle Chest
+1066	10810	puzzle_chest	action	-	766	-225.34	200.22	13711.08	-	-	none	-	-	(766) Investigate
+1067	10811	puzzle_chest	action	-	766	-201.40	200.08	13790.51	-	-	none	-	-	(766) Interact x2
+1068	10812	puzzle_chest	item	-	766	-199.42	200.10	13791.26	-	-	none	-	-	(766) Puzzle Chest
+1069	10813	puzzle_chest	action	-	767	-94.47	207.51	13621.06	-	-	none	-	-	(767) Paint
+1070	10814	puzzle_chest	item	-	767	-93.88	207.51	13611.62	-	-	none	-	-	(767) Puzzle Chest
+1071	10815	puzzle_chest	action	-	768	-68.53	200.27	13685.51	-	-	none	-	-	(768) Paint
+1072	10816	puzzle_chest	item	-	768	-73.45	200.05	13683.62	-	-	none	-	-	(768) Puzzle Chest
+1073	10817	puzzle_chest	action	-	769,770	23.31	280.86	13708.30	-	-	none	-	-	(769,770) Interact
+1074	10818	puzzle_chest	action	-	769,770	46.72	269.46	13667.26	-	-	none	-	-	(769,770) Stand Here
+1075	10819	puzzle_chest	action	-	769,770	73.61	250.37	13646.80	-	-	none	-	-	(769,770) Stand Here
+1076	10820	puzzle_chest	action	-	769,770	64.85	228.86	13597.07	-	-	none	-	-	(769,770) Stand Here
+1077	10821	puzzle_chest	action	-	769,770	39.70	228.49	13581.22	-	-	none	-	-	(769,770) Stand Here
+1078	10822	puzzle_chest	action	-	769,770	-5.07	231.76	13593.59	-	-	none	-	-	(769,770) Stand Here
+1079	10823	puzzle_chest	action	-	769,770	-33.86	227.58	13586.23	-	-	none	-	-	(769,770) Stand Here
+1080	10824	puzzle_chest	action	-	769,770	-69.25	220.67	13582.55	-	-	none	-	-	(769,770) Stand Here
+1081	10825	puzzle_chest	action	-	769,770	-71.95	225.02	13600.81	-	-	none	-	-	(769,770) Stand Here
+1082	10826	puzzle_chest	action	-	769,770	-37.38	238.81	13616.03	-	-	none	-	-	(769,770) Stand Here
+1083	10827	puzzle_chest	action	-	769,770	-11.90	247.65	13626.38	-	-	none	-	-	(769,770) Stand Here
+1084	10828	puzzle_chest	action	-	769,770	4.39	264.76	13660.59	-	-	none	-	-	(769,770) Stand Here
+1085	10829	puzzle_chest	action	-	769,770	19.13	278.81	13699.76	-	-	none	-	-	(769,770) Stand Here
+1086	10817	puzzle_chest	action	-	769,770	23.31	280.86	13708.30	-	-	none	-	-	(769,770) Interact
+1087	10818	puzzle_chest	action	-	769,770	46.72	269.46	13667.26	-	-	none	-	-	(769,770) Stand Here
+1088	10819	puzzle_chest	action	-	769,770	73.61	250.37	13646.80	-	-	none	-	-	(769,770) Stand Here
+1089	10820	puzzle_chest	action	-	769,770	64.85	228.86	13597.07	-	-	none	-	-	(769,770) Stand Here
+1090	10821	puzzle_chest	action	-	769,770	39.70	228.49	13581.22	-	-	none	-	-	(769,770) Stand Here
+1091	10822	puzzle_chest	action	-	769,770	-5.07	231.76	13593.59	-	-	none	-	-	(769,770) Stand Here
+1092	10823	puzzle_chest	action	-	769,770	-33.86	227.58	13586.23	-	-	none	-	-	(769,770) Stand Here
+1093	10824	puzzle_chest	action	-	769,770	-69.25	220.67	13582.55	-	-	none	-	-	(769,770) Stand Here
+1094	10825	puzzle_chest	action	-	769,770	-71.95	225.02	13600.81	-	-	none	-	-	(769,770) Stand Here
+1095	10826	puzzle_chest	action	-	769,770	-37.38	238.81	13616.03	-	-	none	-	-	(769,770) Stand Here
+1096	10827	puzzle_chest	action	-	769,770	-11.90	247.65	13626.38	-	-	none	-	-	(769,770) Stand Here
+1097	10828	puzzle_chest	action	-	769,770	4.39	264.76	13660.59	-	-	none	-	-	(769,770) Stand Here
+1098	10829	puzzle_chest	action	-	769,770	19.13	278.81	13699.76	-	-	none	-	-	(769,770) Stand Here
+1099	10830	puzzle_chest	item	-	769,770	23.27	282.44	13712.59	-	-	none	-	-	(769,770) Puzzle Chest
+1100	10831	puzzle_chest	action	-	771	99.38	209.58	13731.48	-	-	none	-	-	(771) Paint
+1101	10832	puzzle_chest	action	-	771	96.30	205.13	13749.28	-	-	none	-	-	(771) Use Asha To Solve Puzzle
+1102	10833	puzzle_chest	item	-	771	99.15	203.67	13731.36	-	-	none	-	-	(771) Puzzle Chest
+1103	10834	puzzle_chest	action	-	772	197.07	211.79	13759.54	-	-	none	-	-	(772) Paint
+1104	10835	puzzle_chest	action	-	772	193.60	202.27	13755.97	-	-	none	-	-	(772) Asha
+1105	10836	puzzle_chest	item	-	772	197.96	202.27	13760.31	-	-	none	-	-	(772) Puzzle Chest
+1106	10837	puzzle_chest	action	-	773	397.54	239.80	13682.07	-	-	none	-	-	(773) Pick Up
+1107	10838	puzzle_chest	item	-	773	388.84	238.48	13678.54	-	-	none	-	-	(773) Puzzle Chest
+1108	10839	puzzle_chest	item	-	774	348.38	351.02	13756.06	-	30.24	none	-	-	(774) Puzzle Chest
+1109	10840	puzzle_chest	action	-	774	378.50	265.35	13679.72	-	-	none	-	-	(774) Interact
+1110	10841	puzzle_chest	action	-	775	150.01	173.98	13671.44	-	-	none	-	-	(775) Stand Here & Kill The Enemies
+1111	10842	puzzle_chest	action	-	775	140.44	172.75	13676.01	-	-	none	-	-	(775) Stand Here & Kill The Enemies
+1112	10843	puzzle_chest	action	-	775	119.38	173.64	13678.71	-	-	none	-	-	(775) Interact
+1113	10844	puzzle_chest	item	-	775	98.90	175.79	13693.13	-	-	none	-	-	(775) Puzzle Chest
+1114	10845	puzzle_chest	action	other	-	102.39	172.91	13688.51	-	-	none	-	-	Interact - Follow NPC
+1115	10846	puzzle_chest	action	-	776	397.22	204.44	13768.98	-	-	none	-	-	(776) Interact
+1116	10847	puzzle_chest	item	-	776	394.60	205.49	13769.24	-	-	none	-	-	(776) Puzzle Chest
+1117	10848	puzzle_chest	action	-	777	376.31	208.25	13799.57	-	-	none	-	-	(777) Paint
+1118	10849	puzzle_chest	action	-	777	399.00	207.66	13821.40	-	-	none	-	-	(777) Paint
+1119	10850	puzzle_chest	action	-	777	399.50	205.62	13854.08	-	-	none	-	-	(777) Paint
+1120	10851	puzzle_chest	action	-	777	376.04	208.43	13795.82	-	-	none	-	-	(777) Asha
+1121	10852	puzzle_chest	item	-	777	393.23	205.60	13863.79	-	-	none	-	-	(777) Puzzle Chest
+1122	10853	puzzle_chest	item	-	778	271.89	236.07	13952.31	-	-	none	-	-	(778) Puzzle Chest
+1123	10854	puzzle_chest	action	-	779	169.23	245.87	13830.99	-	-	none	-	-	(779) Interact
+1124	10855	puzzle_chest	action	-	779	163.37	247.65	13825.48	-	-	none	-	-	(779) Investigate
+1125	10854	puzzle_chest	action	-	779	169.23	245.87	13830.99	-	-	none	-	-	(779) Interact
+1126	10856	puzzle_chest	action	-	779	163.88	247.12	13830.07	-	-	none	-	-	(779) Stand Here & Kill The Enemies
+1127	10857	puzzle_chest	item	-	779	166.92	248.17	13818.59	-	-	none	-	-	(779) Puzzle Chest
+1128	10858	puzzle_chest	action	-	780	98.01	270.79	13781.78	-	-	none	-	-	(780) Interact
+1129	10859	puzzle_chest	item	-	780	718.37	218.72	14189.79	-	-	none	-	-	(780) Puzzle Chest
+1130	10860	puzzle_chest	action	-	781	267.46	199.28	14098.05	-	-	none	-	-	(781) Stand Here & Kill The Enemies
+1131	10861	puzzle_chest	action	-	781	247.32	220.99	14113.22	-	-	none	-	-	(781) Stand Here
+1132	10862	puzzle_chest	item	-	781	276.33	200.04	14099.35	-	-	none	-	-	(781) Puzzle Chest
+1133	10863	puzzle_chest	action	-	782	282.27	200.70	14221.22	-	-	none	-	-	(782) Paint Red
+1134	10864	puzzle_chest	action	-	782	283.08	200.73	14216.95	-	-	none	-	-	(782) Paint Yellow
+1135	10865	puzzle_chest	action	-	782	283.00	200.75	14214.12	-	-	none	-	-	(782) Paint Blue
+1136	10866	puzzle_chest	action	-	782	274.61	200.41	14228.92	-	-	none	-	-	(782) Asha
+1137	10867	puzzle_chest	item	-	782	278.02	200.50	14225.55	-	-	none	-	-	(782) Puzzle Chest
+1138	10868	puzzle_chest	action	-	783,784	276.38	200.33	14261.58	-	-	none	-	-	(783,784) Interact x3
+1139	10869	puzzle_chest	item	-	783,784	276.65	200.43	14255.68	-	-	none	-	-	(783,784) Puzzle Chest
+1140	10870	puzzle_chest	action	-	785	394.48	238.92	13908.95	-	-	none	-	-	(785) Interact
+1141	10871	puzzle_chest	item	-	785	451.84	237.61	13988.37	-	-	none	-	-	(785) Puzzle Chest
+1142	10872	puzzle_chest	action	-	786	590.87	200.89	14033.14	-	-	none	-	-	(786) Interact
+1143	10873	puzzle_chest	item	-	786	596.10	200.89	14029.94	-	34.66	none	-	-	(786) Puzzle Chest
+1144	10874	puzzle_chest	action	-	787	663.91	200.77	14051.23	-	-	none	-	-	(787) Paint
+1145	10875	puzzle_chest	action	-	787	674.08	200.78	14053.52	-	-	none	-	-	(787) Wipe Off The Stains
+1146	10876	puzzle_chest	action	-	787	682.53	200.81	14054.20	-	-	none	-	-	(787) Wipe Off The Stains
+1147	10877	puzzle_chest	action	-	787	690.53	200.77	14061.69	-	-	none	-	-	(787) Wipe Off The Stains
+1148	10878	puzzle_chest	action	-	787	643.12	200.79	14055.90	-	-	none	-	-	(787) Asha
+1149	10879	puzzle_chest	item	-	787	702.35	200.89	14072.21	-	-	none	-	-	(787) Puzzle Chest
+1150	10880	puzzle_chest	action	-	788,789	334.71	261.53	14057.10	-	-	none	-	-	(788,789) Interact x2
+1151	10881	puzzle_chest	item	-	788	333.57	261.53	14060.32	-	-	none	-	-	(788) Puzzle Chest
+1152	10882	puzzle_chest	item	-	789	338.42	261.48	14062.82	-	-	none	-	-	(789) Puzzle Chest
+1153	10883	puzzle_chest	action	-	790	407.30	246.81	14038.17	-	-	none	-	-	(790) Interact
+1154	10884	puzzle_chest	action	-	790	405.67	249.46	14031.26	-	-	none	-	-	(790) Paint
+1155	10885	puzzle_chest	action	-	790	406.92	253.17	14035.84	-	-	none	-	-	(790) Paint
+1156	10886	puzzle_chest	item	-	790	405.94	247.26	14033.04	-	-	none	-	-	(790) Puzzle Chest
+1157	10887	puzzle_chest	action	-	791	460.25	237.10	14098.67	-	-	none	-	-	(791) Interact
+1158	10888	puzzle_chest	item	-	791	495.31	240.08	14114.48	-	-	none	-	-	(791) Puzzle Chest
+1159	10889	puzzle_chest	action	-	792	424.19	208.63	14183.42	-	-	none	-	-	(792) Interact
+1160	10890	puzzle_chest	action	-	792	435.80	200.83	14156.93	-	-	none	-	-	(792) Use Saurian To Solve Puzzle
+1161	10891	puzzle_chest	item	-	792	424.24	208.63	14185.27	-	-	none	-	-	(792) Puzzle Chest
+1162	10892	puzzle_chest	action	-	793	485.73	200.76	13934.36	-	-	none	-	-	(793) Interact
+1163	10893	puzzle_chest	item	-	793	485.13	200.77	13936.63	-	-	none	-	-	(793) Puzzle Chest
+1164	10894	puzzle_chest	action	-	794	649.35	244.42	13911.68	-	-	none	-	-	(794) Adjust Clock To Next Day
+1165	10895	puzzle_chest	action	-	794	636.33	244.35	13912.07	-	-	none	-	-	(794) Paint Blue
+1166	10896	puzzle_chest	action	-	794	639.41	244.35	13914.44	-	-	none	-	-	(794) Paint Red
+1167	10897	puzzle_chest	action	other	794	641.54	244.32	13919.67	-	-	none	-	-	(794) Paint Yellow - Paint Blue - Paint Red
+1168	10898	puzzle_chest	action	-	794	642.26	244.33	13921.16	-	-	none	-	-	(794) Paint Blue
+1169	10899	puzzle_chest	action	-	794	639.72	244.34	13915.56	-	-	none	-	-	(794) Paint Red
+1170	10900	puzzle_chest	action	-	794	637.04	244.34	13913.77	-	-	none	-	-	(794) Paint Yellow
+1171	10901	puzzle_chest	item	-	794	638.56	245.15	13917.09	-	-	none	-	-	(794) Puzzle Chest
+1172	10902	puzzle_chest	action	-	795	693.83	242.00	13823.59	-	-	none	-	-	(795) Puzzle Area
+1173	10903	puzzle_chest	action	-	795	656.10	241.33	13832.80	-	-	none	-	-	(795) Use Saurian To Solve Puzzle
+1174	10904	puzzle_chest	item	-	795	709.75	242.61	13811.71	-	29.61	none	-	-	(795) Puzzle Chest
+1175	10905	puzzle_chest	action	-	796	646.58	248.66	13836.77	-	-	none	-	-	(796) Stand Here
+1176	10906	puzzle_chest	item	-	796	646.81	249.00	13831.43	-	-	none	-	-	(796) Puzzle Chest
+1177	10907	puzzle_chest	action	-	797	521.63	270.85	13757.73	-	-	none	-	-	(797) Paint Red
+1178	10908	puzzle_chest	action	-	797	514.15	264.74	13763.61	-	-	none	-	-	(797) Asha
+1179	10909	puzzle_chest	action	-	797	515.67	264.72	13761.11	-	-	none	-	-	(797) Exit Asha Then Talk To NPC
+1180	10910	puzzle_chest	item	-	797	515.55	264.68	13764.02	-	-	none	-	-	(797) Puzzle Chest
+1181	10911	puzzle_chest	action	-	798	563.70	232.20	13876.05	-	-	none	-	-	(798) Paint
+1182	10912	puzzle_chest	action	-	798	566.58	230.64	13869.43	-	-	none	-	-	(798) Stand Here & Kill The Enemies
+1183	10913	puzzle_chest	item	-	798	570.46	231.42	13866.35	-	-	none	-	-	(798) Puzzle Chest
+1184	10914	puzzle_chest	action	-	799	807.04	237.64	14094.45	-	-	none	-	-	(799) Dive Into The Water
+1185	10915	puzzle_chest	item	-	799	792.45	232.33	14097.90	-	-	none	-	-	(799) Puzzle Chest
+1186	10916	puzzle_chest	action	-	800	823.53	254.26	13987.97	-	-	none	-	-	(800) Paint Red
+1187	10917	puzzle_chest	action	-	800	796.91	260.18	13984.90	-	-	none	-	-	(800) Paint Yellow
+1188	10918	puzzle_chest	action	-	800	806.19	257.13	13961.98	-	-	none	-	-	(800) Paint Blue
+1189	10919	puzzle_chest	action	-	800	822.64	245.97	14018.13	-	-	none	-	-	(800) Asha
+1190	10920	puzzle_chest	item	-	800	802.13	254.66	13976.51	-	-	none	-	-	(800) Puzzle Chest
+1191	10921	puzzle_chest	action	-	801	760.05	251.30	13919.48	-	-	none	-	-	(801) Paint
+1192	10922	puzzle_chest	action	-	801	765.73	251.17	13922.17	-	-	none	-	-	(801) Asha
+1193	10923	puzzle_chest	item	-	801	763.42	284.61	13910.72	-	-	none	-	-	(801) Puzzle Chest
+1194	10924	puzzle_chest	action	-	802	683.29	205.50	14270.91	-	-	none	-	-	(802) Stand Here
+1195	10925	puzzle_chest	action	-	802	708.98	201.38	14279.48	-	-	none	-	-	(802) Stand Here
+1196	10926	puzzle_chest	item	-	802	711.42	201.38	14282.13	-	-	none	-	-	(802) Puzzle Chest
+1197	10927	puzzle_chest	action	-	803	575.74	235.22	14187.17	-	-	none	-	-	(803) Stand Here
+1198	10928	puzzle_chest	action	-	803	528.89	252.45	14182.80	-	-	none	-	-	(803) Interact
+1199	10929	puzzle_chest	item	-	803	529.32	252.46	14177.43	-	39.48	none	-	-	(803) Puzzle Chest
+1200	10930	puzzle_chest	action	-	804	639.56	228.96	14243.42	-	-	none	-	-	(804) Stand Here
+1201	10931	puzzle_chest	action	-	804	626.79	231.19	14251.48	-	-	none	-	-	(804) Choose Options 1-2-2-2-3 | 1-1-2-1-3
+1202	10932	puzzle_chest	item	-	804	638.21	228.98	14242.58	-	-	none	-	-	(804) Puzzle Chest
+1203	10933	puzzle_chest	action	-	805	712.10	204.02	14271.65	-	-	none	-	-	(805) Stand Here
+1204	10934	puzzle_chest	action	-	805	717.22	201.38	14277.89	-	-	none	-	-	(805) AFK
+1205	10935	puzzle_chest	item	-	805	711.10	201.39	14279.17	-	-	none	-	-	(805) Puzzle Chest
+1206	10936	puzzle_chest	action	-	-	687.49	204.96	14273.53	-	-	none	-	-	Adjust Time To The Next Day
+1207	10937	puzzle_chest	action	-	806	473.70	240.76	14254.54	-	-	none	-	-	(806) Paint Red
+1208	10938	puzzle_chest	action	-	806	474.85	240.39	14258.24	-	-	none	-	-	(806) Paint Blue
+1209	10939	puzzle_chest	action	-	806	476.95	240.55	14261.71	-	-	none	-	-	(806) Paint Yellow
+1210	10940	puzzle_chest	action	-	806	482.60	236.68	14261.52	-	-	none	-	-	(806) Asha
+1211	10941	puzzle_chest	item	-	806	480.33	236.68	14260.50	-	-	none	-	-	(806) Puzzle Chest
+1212	10942	puzzle_chest	action	-	807	533.47	238.77	14297.62	-	-	none	-	-	(807) Interact
+1213	10943	puzzle_chest	item	-	807	548.02	259.95	14641.79	-	-	none	-	-	(807) Puzzle Chest
+1214	10944	puzzle_chest	action	-	808	619.91	203.21	14347.68	-	-	none	-	-	(808) Use Asha To Follow Monetoo
+1215	10945	puzzle_chest	action	-	808	603.40	210.54	14317.39	-	-	none	-	-	(808) Paint Yellow
+1216	10946	puzzle_chest	action	-	808	608.46	216.98	14301.19	-	-	none	-	-	(808) Paint Red
+1217	10947	puzzle_chest	item	-	808	606.07	200.46	14402.84	-	-	none	-	-	(808) Puzzle Chest
+1218	10948	puzzle_chest	action	-	809	687.22	230.67	14396.84	-	-	none	-	-	(809) Interact
+1219	10949	puzzle_chest	action	-	809	675.44	227.67	14401.88	-	-	none	-	-	(809) 1
+1220	10950	puzzle_chest	action	-	809	673.17	227.59	14390.93	-	-	none	-	-	(809) 2
+1221	10951	puzzle_chest	action	-	809	675.29	227.56	14400.01	-	-	none	-	-	(809) 3
+1222	10952	puzzle_chest	action	-	809	672.70	227.69	14389.05	-	-	none	-	-	(809) 4
+1223	10953	puzzle_chest	item	-	809	685.41	230.74	14401.20	-	27.79	none	-	-	(809) Puzzle Chest
+1224	10954	puzzle_chest	action	-	810	627.28	227.67	14376.10	-	-	none	-	-	(810) Paint
+1225	10955	puzzle_chest	action	-	810	639.43	222.71	14370.82	-	-	none	-	-	(810) Asha
+1226	10956	puzzle_chest	action	-	810	560.57	222.49	14376.89	-	-	none	-	-	(810) Paint Blue
+1227	10957	puzzle_chest	action	-	810	561.98	227.91	14406.78	-	-	none	-	-	(810) Paint Yellow
+1228	10958	puzzle_chest	action	-	810	567.73	219.48	14415.38	-	-	none	-	-	(810) Paint Blue
+1229	10959	puzzle_chest	item	-	810	600.03	200.59	14392.75	-	-	none	-	-	(810) Puzzle Chest
+1230	10960	puzzle_chest	action	-	811	610.36	212.56	14464.61	-	-	none	-	-	(811) Interact
+1231	10961	puzzle_chest	action	-	811	601.18	200.98	14400.02	-	-	none	-	-	(811) Sit Down
+1232	10962	puzzle_chest	item	-	811	605.58	200.45	14399.75	-	-	none	-	-	(811) Puzzle Chest
+1233	10963	puzzle_chest	action	-	812	752.69	200.17	14199.43	-	-	none	-	-	(812) Interact
+1234	10964	puzzle_chest	item	-	812	750.78	200.16	14199.25	-	-	none	-	-	(812) Puzzle Chest
+1235	10965	puzzle_chest	action	-	813	830.65	200.60	14185.64	-	-	none	-	-	(813) Interact
+1236	10966	puzzle_chest	item	-	813	867.48	200.29	14093.61	-	-	none	-	-	(813) Puzzle Chest
+1237	10967	puzzle_chest	action	-	814	821.44	203.02	13846.45	-	-	none	-	-	(814) Challenge
+1238	10968	puzzle_chest	item	-	814	998.36	205.35	13783.13	-	-	none	-	-	(814) Puzzle Chest
+1239	10969	puzzle_chest	action	-	815	983.60	201.11	14278.18	-	-	none	-	-	(815) Interact
+1240	10970	puzzle_chest	action	-	815	989.46	200.55	14272.91	-	-	none	-	-	(815) Stand Here
+1241	10971	puzzle_chest	action	-	815	1001.20	200.61	14275.83	-	-	none	-	-	(815) Stand Here
+1242	10972	puzzle_chest	action	-	815	1010.37	200.61	14271.61	-	-	none	-	-	(815) Stand Here
+1243	10973	puzzle_chest	action	-	815	1017.97	206.46	14261.85	-	-	none	-	-	(815) Stand Here
+1244	10974	puzzle_chest	action	-	815	1011.72	210.37	14252.46	-	-	none	-	-	(815) Stand Here
+1245	10975	puzzle_chest	action	-	815	1000.21	215.37	14247.12	-	-	none	-	-	(815) Stand Here
+1246	10976	puzzle_chest	action	-	815	969.50	232.12	14284.96	-	-	none	-	-	(815) Stand Here
+1247	10977	puzzle_chest	item	-	815	982.51	201.11	14270.63	-	-	none	-	-	(815) Puzzle Chest
+1248	10978	puzzle_chest	action	-	816	807.73	201.15	14530.26	-	-	none	-	-	(816) Hold Left Click
+1249	10979	puzzle_chest	action	-	816	823.67	199.99	14529.60	-	-	none	-	-	(816) Place Here
+1250	10980	puzzle_chest	action	-	816	804.33	199.60	14525.23	-	-	none	-	-	(816) Use Saurian To Solve Puzzle
+1251	10981	puzzle_chest	item	-	816	808.16	200.19	14533.54	-	-	none	-	-	(816) Puzzle Chest
+1252	10982	puzzle_chest	action	-	817	738.32	261.93	14542.48	-	-	none	-	-	(817) Interact
+1253	10983	puzzle_chest	item	-	817	673.91	238.82	14585.23	-	-	none	-	-	(817) Puzzle Chest
+1254	10984	puzzle_chest	action	-	818	710.72	200.33	14440.23	-	-	none	-	-	(818) Interact
+1255	10985	puzzle_chest	item	-	818	710.23	200.33	14438.41	-	-	none	-	-	(818) Puzzle Chest
+1256	10986	puzzle_chest	action	-	819	727.77	204.17	14352.25	-	-	none	-	-	(819) Interact
+1257	10987	puzzle_chest	action	-	819	738.26	200.06	14297.60	-	-	none	-	-	(819) Interact
+1258	10988	puzzle_chest	item	-	819	738.33	200.07	14295.79	-	-	none	-	-	(819) Puzzle Chest
+1259	10989	puzzle_chest	action	-	820	782.70	201.83	14292.16	-	-	none	-	-	(820) Interact
+1260	10990	puzzle_chest	item	-	820	782.25	201.83	14290.32	-	-	none	-	-	(820) Puzzle Chest
+1261	10991	puzzle_chest	action	-	821	787.38	206.15	14349.23	-	-	none	-	-	(821) Interact
+1262	10992	puzzle_chest	item	-	821	785.34	206.17	14352.53	-	-	none	-	-	(821) Puzzle Chest
+1263	10993	puzzle_chest	action	-	822,823	913.27	227.78	14454.65	-	-	none	-	-	(822,823) Interact
+1264	10994	puzzle_chest	item	-	822	907.56	224.81	14460.02	-	-	none	-	-	(822) Puzzle Chest
+1265	10995	puzzle_chest	item	-	823	902.90	224.65	14455.19	-	-	none	-	-	(823) Puzzle Chest
+1266	10996	puzzle_chest	action	-	824	963.14	200.30	14528.53	-	-	none	-	-	(824) Interact
+1267	10997	puzzle_chest	item	-	824	975.38	201.59	14533.38	-	-	none	-	-	(824) Puzzle Chest
+1268	10998	puzzle_chest	action	-	825,826,827	863.27	203.02	14607.16	-	-	none	-	-	(825,826,827) Interact x3
+1269	10999	puzzle_chest	item	-	825	855.10	203.93	14610.14	-	-	none	-	-	(825) Puzzle Chest
+1270	11000	puzzle_chest	item	-	826	853.33	203.94	14605.48	-	-	none	-	-	(826) Puzzle Chest
+1271	11001	puzzle_chest	item	-	827	850.46	203.94	14603.16	-	-	none	-	-	(827) Puzzle Chest
+1272	11002	puzzle_chest	action	-	828	965.50	298.46	14639.50	-	-	none	-	-	(828) Interact
+1273	11003	puzzle_chest	action	-	828	977.65	298.44	14642.28	-	-	none	-	-	(828) Asha
+1274	11004	puzzle_chest	item	-	828	964.95	298.41	14637.18	-	-	none	-	-	(828) Puzzle Chest
+1275	11005	puzzle_chest	action	-	829	842.17	257.88	14669.50	-	-	none	-	-	(829) Interact
+1276	11006	puzzle_chest	item	-	829	844.73	257.89	14669.27	-	-	none	-	-	(829) Puzzle Chest
+1277	11007	puzzle_chest	action	-	830	847.79	241.78	14785.00	-	-	none	-	-	(830) Paint Red
+1278	11008	puzzle_chest	action	-	830	839.22	243.75	14779.14	-	-	none	-	-	(830) Asha
+1279	11009	puzzle_chest	item	-	830	846.80	241.93	14784.36	-	-	none	-	-	(830) Puzzle Chest
+1280	11010	puzzle_chest	action	-	-	962.44	201.01	14767.60	-	-	none	-	-	Pick Up
+1281	11011	puzzle_chest	action	-	831	849.94	202.43	14843.36	-	-	none	-	-	(831) Interact
+1282	11012	puzzle_chest	item	-	831	850.13	202.14	14840.28	-	-	none	-	-	(831) Puzzle Chest
+1283	11013	puzzle_chest	action	-	-	872.73	200.26	14723.12	-	-	none	-	-	Interact
+1284	11014	puzzle_chest	action	-	-	813.51	200.43	14757.60	-	-	none	-	-	Interact
+1285	11015	puzzle_chest	action	-	832	825.89	200.54	14754.59	-	-	none	-	-	(832) Interact
+1286	11016	puzzle_chest	item	-	832	829.15	202.03	14756.27	-	-	none	-	-	(832) Puzzle Chest
+1287	11017	puzzle_chest	action	-	833	816.55	203.28	14745.15	-	-	none	-	-	(833) Interact
+1288	11018	puzzle_chest	item	-	833	812.85	204.75	14745.39	-	-	none	-	-	(833) Puzzle Chest
+1289	11019	puzzle_chest	action	-	834	814.82	206.17	14756.29	-	-	none	-	-	(834) Interact
+1290	11020	puzzle_chest	item	-	834	813.40	207.83	14759.54	-	-	none	-	-	(834) Puzzle Chest
+1291	11021	puzzle_chest	action	-	835	710.97	210.75	14891.14	-	-	none	-	-	(835) Follow Monetoo
+1292	11022	puzzle_chest	action	-	835	680.94	206.03	14935.90	-	-	none	-	-	(835) Break This
+1293	11023	puzzle_chest	item	-	835	703.16	205.09	14910.17	-	-	none	-	-	(835) Puzzle Chest
+1294	11024	puzzle_chest	action	-	836	1116.90	200.36	14067.46	-	-	none	-	-	(836) Interact
+1295	11025	puzzle_chest	item	-	836	1119.78	200.26	14069.42	-	-	none	-	-	(836) Puzzle Chest
+1296	11026	puzzle_chest	action	-	837	1211.59	200.08	14102.69	-	-	none	-	-	(837) Stand Here
+1297	11027	puzzle_chest	action	-	837	1214.84	200.19	14121.47	-	-	none	-	-	(837) Use Asha To Paint All The Stone Tablets Here Blue
+1298	11028	puzzle_chest	action	-	837	1211.65	200.14	14085.85	-	-	none	-	-	(837) Asha
+1299	11029	puzzle_chest	item	-	837	1214.26	200.16	14115.58	-	-	none	-	-	(837) Puzzle Chest
+1300	11030	puzzle_chest	action	-	838	1233.54	248.06	13997.32	-	-	none	-	-	(838) Paint Red
+1301	11031	puzzle_chest	action	-	838	1221.77	248.12	13997.43	-	-	none	-	-	(838) Asha
+1302	11032	puzzle_chest	item	-	838	1264.57	429.75	14045.02	-	-	none	-	-	(838) Puzzle Chest
+1303	11033	puzzle_chest	action	-	839	1214.77	255.77	14034.81	-	-	none	-	-	(839) Interact
+1304	11034	puzzle_chest	action	-	839	1210.47	250.51	14010.48	-	-	none	-	-	(839) Interact
+1305	11035	puzzle_chest	item	-	839	1189.94	249.06	14013.48	-	-	none	-	-	(839) Puzzle Chest
+1306	11036	puzzle_chest	action	-	840	1131.89	200.31	13976.50	-	-	none	-	-	(840) Interact
+1307	11037	puzzle_chest	action	-	840	1140.21	200.96	13949.58	-	-	none	-	-	(840) Stand Here
+1308	11038	puzzle_chest	action	-	840	1240.18	199.12	13989.41	-	-	none	-	-	(840) Stand Here
+1309	11039	puzzle_chest	item	-	840	1261.27	200.03	13995.57	-	25.10	none	-	-	(840) Puzzle Chest
+1310	11040	puzzle_chest	action	other	841	1269.91	134.72	13962.47	-	-	none	-	-	(841) Interact - Stand Here Wait For A While
+1311	11041	puzzle_chest	item	-	841	1272.54	134.72	13961.75	-	25.46	none	-	-	(841) Puzzle Chest
+1312	11042	puzzle_chest	action	-	842	1298.36	134.51	13966.58	-	-	none	-	-	(842) Interact
+1313	11043	puzzle_chest	item	-	842	1303.49	134.86	13970.14	-	27.19	none	-	-	(842) Puzzle Chest
+1314	11044	puzzle_chest	action	-	843	1454.33	40.94	14148.70	-	-	none	-	-	(843) Interact
+1315	11045	puzzle_chest	action	-	843	1451.74	40.91	14145.44	-	-	none	-	-	(843) Interact
+1316	11046	puzzle_chest	action	-	843	1465.91	57.36	14160.83	-	-	none	-	-	(843) Interact
+1317	11047	puzzle_chest	item	-	843	1465.57	57.32	14159.71	-	-	none	-	-	(843) Puzzle Chest
+1318	11048	puzzle_chest	action	-	844	1357.52	88.66	14175.88	-	-	none	-	-	(844) Dig And Wait For A While
+1319	11049	puzzle_chest	action	-	844	1358.38	89.94	14166.99	-	-	none	-	-	(844) Asha
+1320	11050	puzzle_chest	item	-	844	1356.82	88.67	14175.65	-	36.91	none	-	-	(844) Puzzle Chest
+1321	11051	puzzle_chest	action	-	845	1379.44	41.69	14234.16	-	-	none	-	-	(845) Interact
+1322	11052	puzzle_chest	action	-	845	1377.99	46.49	14263.00	-	-	none	-	-	(845) Stand Here
+1323	11053	puzzle_chest	action	-	845	1351.52	41.04	14213.03	-	-	none	-	-	(845) Stand Here
+1324	11054	puzzle_chest	item	-	845	1348.47	40.89	14214.46	-	-	none	-	-	(845) Puzzle Chest
+1325	11055	puzzle_chest	action	-	846	1287.43	58.02	14194.39	-	-	none	-	-	(846) Stand Here
+1326	11056	puzzle_chest	item	-	846	1293.14	58.05	14193.18	-	-	none	-	-	(846) Puzzle Chest
+1327	11057	puzzle_chest	action	-	847	1272.78	85.06	14254.03	-	-	none	-	-	(847) Paint
+1328	11058	puzzle_chest	action	-	847	1271.43	87.53	14261.14	-	-	none	-	-	(847) Paint
+1329	11059	puzzle_chest	action	-	847	1275.65	87.78	14268.39	-	-	none	-	-	(847) Asha
+1330	11060	puzzle_chest	item	-	847	1269.22	87.48	14260.40	-	-	none	-	-	(847) Puzzle Chest
+1331	11061	puzzle_chest	action	-	848	1420.34	210.56	15024.99	-	-	none	-	-	(848) Interact x2
+1332	11062	puzzle_chest	item	-	848	1418.99	210.56	15025.78	-	-	none	-	-	(848) Puzzle Chest
+1333	11063	puzzle_chest	action	-	849	1476.54	220.26	14997.49	-	-	none	-	-	(849) Paint
+1334	11064	puzzle_chest	action	-	849	1462.94	219.03	15019.36	-	-	none	-	-	(849) Asha
+1335	11065	puzzle_chest	item	-	849	1465.25	210.03	15003.76	-	-	none	-	-	(849) Puzzle Chest
+1336	11066	puzzle_chest	action	-	850	1447.62	202.70	15028.20	-	-	none	-	-	(850) Interact
+1337	11067	puzzle_chest	action	-	850	1504.37	200.99	15006.12	-	-	none	-	-	(850) Interact
+1338	11068	puzzle_chest	action	-	850	1504.51	209.56	15001.28	-	-	none	-	-	(850) Hit Here
+1339	11069	puzzle_chest	action	-	850	1505.48	200.78	15004.85	-	-	none	-	-	(850) Interact
+1340	11070	puzzle_chest	item	-	850	1499.98	200.98	15006.72	-	-	none	-	-	(850) Puzzle Chest
+1341	11071	puzzle_chest	action	-	851	1488.90	249.94	15047.30	-	-	none	-	-	(851) Stand Here & Kill The Enemies
+1342	11072	puzzle_chest	item	-	851	1503.89	251.53	15048.81	-	-	none	-	-	(851) Puzzle Chest
+1343	11073	puzzle_chest	action	-	852	1345.76	204.07	15139.65	-	-	none	-	-	(852) Interact
+1344	11074	puzzle_chest	item	-	852	1345.45	204.07	15142.21	-	-	none	-	-	(852) Puzzle Chest
+1345	11075	puzzle_chest	action	other	853	1199.63	200.03	15081.94	-	-	none	-	-	(853) Follow Monetoo - Interact With The Water Bubbles
+1346	11076	puzzle_chest	action	-	853	1202.63	200.01	15079.74	-	-	none	-	-	(853) Interact
+1347	11077	puzzle_chest	item	-	853	1204.84	200.02	15079.53	-	-	none	-	-	(853) Puzzle Chest
+1348	11078	puzzle_chest	action	-	854	1588.78	214.33	15200.98	-	-	none	-	-	(854) Interact
+1349	11079	puzzle_chest	item	-	854	1593.47	214.51	15200.37	-	-	none	-	-	(854) Puzzle Chest
+1350	11080	puzzle_chest	action	-	855	1534.94	220.30	14976.28	-	-	none	-	-	(855) Interact
+1351	11081	puzzle_chest	action	-	855	1619.37	200.23	14982.39	-	-	none	-	-	(855) Interact
+1352	11082	puzzle_chest	action	-	855	1614.34	200.20	14986.92	-	-	none	-	-	(855) Stand Here & Kill The Enemies
+1353	11083	puzzle_chest	action	-	855	1595.29	204.10	15023.04	-	-	none	-	-	(855) Interact
+1354	11084	puzzle_chest	action	-	855	1577.07	209.41	15057.35	-	-	none	-	-	(855) Interact
+1355	11085	puzzle_chest	action	-	855	1535.34	220.26	14975.84	-	-	none	-	-	(855) Interact
+1356	11086	puzzle_chest	item	-	855	1534.44	220.43	14977.74	-	-	none	-	-	(855) Puzzle Chest
+1357	11087	puzzle_chest	action	-	856	1480.84	236.02	14951.31	-	-	none	-	-	(856) Shoot Slimes
+1358	11088	puzzle_chest	action	-	856	1465.50	242.06	14965.22	-	-	none	-	-	(856) Stand Here
+1359	11089	puzzle_chest	action	-	856	1422.32	261.32	14966.34	-	-	none	-	-	(856) Stand Here & Kill The Enemies
+1360	11090	puzzle_chest	action	-	856	1368.36	285.33	15005.71	-	-	none	-	-	(856) Stand Here & Kill The Enemies
+1361	11091	puzzle_chest	item	-	856	1350.41	287.26	15023.53	-	-	none	-	-	(856) Puzzle Chest
+1362	11092	puzzle_chest	action	-	857	1619.23	242.60	15227.60	-	-	none	-	-	(857) Interact
+1363	11093	puzzle_chest	action	-	857	1620.77	242.58	15221.32	-	-	none	-	-	(857) Interact
+1364	11094	puzzle_chest	action	-	857	1612.14	240.46	15216.77	-	-	none	-	-	(857) Interact With The Flowers That Haven't Closed
+1365	11095	puzzle_chest	action	-	857	1616.92	242.43	15220.05	-	-	none	-	-	(857) Interact
+1366	11096	puzzle_chest	action	-	857	1617.01	242.31	15198.04	-	-	none	-	-	(857) Interact With The Flowers That Haven't Closed x2
+1367	11097	puzzle_chest	action	-	857	1612.24	244.89	15192.23	-	-	none	-	-	(857) Interact
+1368	11098	puzzle_chest	action	-	857	1591.95	240.46	15208.90	-	-	none	-	-	(857) Interact With The Flowers That Haven't Closed
+1369	11099	puzzle_chest	action	-	857	1579.89	240.37	15209.57	-	-	none	-	-	(857) Stand Here & Kill The Enemies
+1370	11098	puzzle_chest	action	-	857	1591.95	240.46	15208.90	-	-	none	-	-	(857) Interact With The Flowers That Haven't Closed
+1371	11100	puzzle_chest	action	-	857	1586.50	242.59	15215.03	-	-	none	-	-	(857) Interact
+1372	11101	puzzle_chest	action	-	857	1583.94	240.85	15211.10	-	-	none	-	-	(857) Adjust Time To Next Morning
+1373	11102	puzzle_chest	action	-	857	1628.97	242.44	15224.21	-	-	none	-	-	(857) Interact
+1374	11103	puzzle_chest	item	-	857	1626.17	242.47	15225.04	-	-	none	-	-	(857) Puzzle Chest
+1375	11104	puzzle_chest	item	other	858	1727.02	202.86	15057.18	-	-	none	-	-	(858) Dig Up - Puzzle Chest
+1376	11105	puzzle_chest	action	-	859	1623.44	221.70	15114.97	-	-	none	-	-	(859) Interact
+1377	11106	puzzle_chest	item	-	859	1622.08	221.66	15116.96	-	-	none	-	-	(859) Puzzle Chest
+1378	11107	puzzle_chest	action	-	860	1621.26	224.57	15088.72	-	-	none	-	-	(860) Paint
+1379	11108	puzzle_chest	action	-	860	1611.35	228.94	15074.66	-	-	none	-	-	(860) Paint
+1380	11109	puzzle_chest	action	-	860	1602.09	229.93	15072.94	-	-	none	-	-	(860) Paint
+1381	11110	puzzle_chest	action	-	860	1627.63	225.73	15090.28	-	-	none	-	-	(860) Asha
+1382	11111	puzzle_chest	item	-	860	1599.01	229.43	15078.18	-	-	none	-	-	(860) Puzzle Chest
+1383	11112	puzzle_chest	action	-	861	1537.13	259.84	15148.24	-	-	none	-	-	(861) Puzzle Area
+1384	11113	puzzle_chest	action	-	861	1546.54	263.66	15133.76	-	-	none	-	-	(861) Interact
+1385	11114	puzzle_chest	item	-	861	1545.73	263.84	15132.36	-	-	none	-	-	(861) Puzzle Chest
+1386	11115	puzzle_chest	action	-	862	1548.86	244.87	15204.82	-	-	none	-	-	(862) Interact
+1387	11116	puzzle_chest	action	-	862	1545.89	244.41	15204.49	-	-	none	-	-	(862) Interact
+1388	11115	puzzle_chest	action	-	862	1548.86	244.87	15204.82	-	-	none	-	-	(862) Interact
+1389	11115	puzzle_chest	action	-	862	1548.86	244.87	15204.82	-	-	none	-	-	(862) Interact
+1390	11117	puzzle_chest	item	-	862	1552.31	244.18	15205.50	-	-	none	-	-	(862) Puzzle Chest
+1391	11118	puzzle_chest	action	-	863	1477.43	204.07	15248.00	-	-	none	-	-	(863) Wipe Off The Stains
+1392	11119	puzzle_chest	action	-	863	1470.14	203.07	15240.51	-	-	none	-	-	(863) Asha
+1393	11120	puzzle_chest	item	-	863	1477.06	203.59	15251.01	-	23.28	none	-	-	(863) Puzzle Chest
+1394	11121	puzzle_chest	action	-	864	1474.46	200.40	15321.27	-	-	none	-	-	(864) Use Saurian To Solve Puzzle
+1395	11122	puzzle_chest	item	-	864	1399.37	199.82	15367.35	-	-	none	-	-	(864) Puzzle Chest
+1396	11123	puzzle_chest	action	-	865	1418.16	202.22	15299.64	-	-	none	-	-	(865) Hold Left Click
+1397	11124	puzzle_chest	action	-	865	1410.31	200.36	15304.80	-	-	none	-	-	(865) Place Here
+1398	11125	puzzle_chest	action	-	865	1420.95	201.46	15304.90	-	-	none	-	-	(865) Use Saurian To Solve Puzzle
+1399	11126	puzzle_chest	item	-	865	1415.66	200.86	15302.30	-	-	none	-	-	(865) Puzzle Chest
+1400	11127	mora	action	-	866	1425.84	208.63	15250.99	-	-	none	-	-	(866) Interact x3
+1401	11128	puzzle_chest	action	-	866	1418.14	209.98	15250.33	-	-	none	-	-	(866) Interact
+1402	11129	puzzle_chest	action	-	866	1420.15	210.56	15246.46	-	-	none	-	-	(866) Interact
+1403	11130	puzzle_chest	item	-	866	1431.26	211.04	15231.02	-	-	none	-	-	(866) Puzzle Chest
+1404	11131	puzzle_chest	action	-	867	1367.70	228.04	15234.99	-	-	none	-	-	(867) Interact
+1405	11132	puzzle_chest	item	-	867	1368.84	227.90	15234.16	-	-	none	-	-	(867) Puzzle Chest
+1406	11133	puzzle_chest	action	-	868,869,870	457.00	226.22	13991.71	-	-	none	-	-	(868,869,870) Paint Each Color In Turn In This Cell
+1407	11134	puzzle_chest	action	-	868,869,870	463.95	221.61	13981.84	-	-	none	-	-	(868,869,870) Asha
+1408	11135	puzzle_chest	item	-	868,869,870	456.58	221.69	13988.00	-	-	none	-	-	(868,869,870) Puzzle Chest
+1409	11136	puzzle_chest	action	-	-	457.13	221.61	13985.50	-	-	none	-	-	These Chests Also Count Toward Liyue's Achievement
+1410	11137	puzzle_chest	action	-	-	-1782.08	159.14	9517.51	-	-	none	-	-	Open The Pyroculus File To Run It
+1411	11138	puzzle_chest	action	-	-	-1778.48	160.91	9520.19	-	-	none	-	-	Offer All 271 Pyroculus
+1412	11139	puzzle_chest	action	-	-	-1917.19	49.62	9007.07	-	-	none	-	-	Offer All Pyro Sigils
+1413	11140	puzzle_chest	action	-	-	-1412.79	116.57	7517.59	-	-	none	-	-	Tribal Treasure
+1414	11141	puzzle_chest	action	-	-	-2256.09	188.72	8546.46	-	-	none	-	-	Tribal Treasure
+1415	11142	puzzle_chest	action	-	-	-2773.85	193.70	8878.10	-	-	none	-	-	Tribal Treasure
+1416	11143	puzzle_chest	action	-	-	-1767.79	137.07	9544.55	-	-	none	-	-	Tribal Treasure
+1417	11144	puzzle_chest	action	-	-	-1189.04	273.96	9450.04	-	-	none	-	-	Tribal Treasure
+1418	11145	puzzle_chest	action	-	-	-2751.06	317.99	10342.78	-	-	none	-	-	Tribal Treasure
+1419	11146	other	item	-	-	-1834.06	263.20	7724.18	72243	7.92	sure	-	-	Shrine Of Depths
+1420	11147	other	item	-	-	-1535.25	123.89	8459.52	72242	7.31	sure	-	-	Shrine Of Depths
+1421	11148	other	item	-	-	-1503.65	248.91	9068.72	72241	3.70	sure	-	-	Shrine Of Depths
+1422	11149	other	item	-	-	-2839.44	202.47	8759.70	72244	8.90	sure	-	-	Shrine Of Depths
+1423	11150	other	item	-	-	-3273.48	257.00	10549.52	-	15.25	none	-	-	Shrine Of Depths
+1424	11151	other	item	-	-	-2331.84	201.44	10999.91	82695	10.03	sure	-	-	Shrine Of Depths
+1425	11152	other	item	-	-	-784.06	201.06	9465.55	78895	6.51	sure	-	-	Shrine Of Depths
+1426	11153	other	item	-	-	-512.87	207.39	10293.93	78902	1.36	sure	-	-	Shrine Of Depths
+1427	11154	other	item	-	-	107.44	251.22	13697.58	-	-	none	-	-	Shrine Of Depths
+1428	11155	other	item	-	-	570.70	208.56	14788.25	-	-	none	-	-	Shrine Of Depths

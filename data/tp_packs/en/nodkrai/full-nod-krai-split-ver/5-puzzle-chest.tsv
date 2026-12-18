@@ -1,0 +1,588 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Nod-Krai Split Ver / 5. Puzzle Chest; from pxtk08/Electro-Cat-App-Data Data/Full Nod-Krai Split Ver.zip (zip sha256 caa17f667d2f94d0a98a6ed009c766dcf91ee81a368f04588c5c48cbec8e0e76); format: README.md
+0	12093	puzzle_chest	action	-	337	1458.40	204.20	9389.81	-	-	none	-	-	(337) Interact
+1	12094	puzzle_chest	item	-	337	1451.41	204.42	9394.14	-	-	none	-	-	(337) Puzzle Chest
+2	12095	puzzle_chest	action	other	338	1638.27	227.94	9463.07	-	-	none	-	-	(338) Turn Off Auto Dialogs - Talk To NPC x4
+3	12096	puzzle_chest	item	-	338	1634.97	227.85	9463.00	-	6.45	ambiguous	-	-	(338) Puzzle Chest
+4	12097	puzzle_chest	action	-	339	1782.26	183.26	9716.68	-	-	none	-	-	(339) Stand Here
+5	12098	puzzle_chest	action	-	339	1768.15	182.70	9720.64	-	-	none	-	-	(339) Stand Here
+6	12099	puzzle_chest	action	-	339	1768.95	183.16	9725.92	-	-	none	-	-	(339) Interact
+7	12100	puzzle_chest	action	-	339	1747.24	183.28	9742.44	-	-	none	-	-	(339) Interact
+8	12101	puzzle_chest	action	-	339	1750.09	182.98	9739.88	-	-	none	-	-	(339) Enter Kuuhenki Then Return To The Start To Solve Puzzle
+9	12102	puzzle_chest	action	-	339	1783.61	183.28	9719.02	-	-	none	-	-	(339) Interact
+10	12103	puzzle_chest	item	-	339	1785.30	183.68	9722.15	-	-	none	-	-	(339) Puzzle Chest
+11	12104	puzzle_chest	item	other	340	1792.71	231.35	9704.76	-	-	none	-	-	(340) Investigate - Puzzle Chest
+12	12105	puzzle_chest	action	-	341	1793.19	252.60	9715.88	-	-	none	-	-	(341) Pick Up
+13	12106	puzzle_chest	action	-	341	1772.90	229.89	9775.54	-	-	none	-	-	(341) Interact
+14	12107	puzzle_chest	item	-	341	1772.21	230.68	9778.23	-	-	none	-	-	(341) Puzzle Chest
+15	12108	puzzle_chest	action	-	342	1705.65	200.78	9829.22	-	-	none	-	-	(342) Interact
+16	12109	puzzle_chest	item	-	342	1708.78	199.75	9837.78	-	-	none	-	-	(342) Puzzle Chest
+17	12110	puzzle_chest	action	-	343	1897.91	200.82	9590.52	-	-	none	-	-	(343) Interact
+18	12111	puzzle_chest	action	-	343	1910.88	200.43	9599.25	-	-	none	-	-	(343) Interact
+19	12112	puzzle_chest	action	-	343	1926.14	201.27	9612.47	-	-	none	-	-	(343) Interact
+20	12113	puzzle_chest	action	-	343	1923.86	199.68	9607.75	-	-	none	-	-	(343) Interact
+21	12114	puzzle_chest	action	-	343	1896.20	200.97	9606.29	-	-	none	-	-	(343) Interact
+22	12115	puzzle_chest	item	-	343	1896.80	200.97	9609.10	-	-	none	-	-	(343) Puzzle Chest
+23	12116	puzzle_chest	action	-	344	2082.61	200.67	9903.62	-	-	none	-	-	(344) Talk To NPC
+24	12117	puzzle_chest	item	-	344	2081.01	200.80	9904.42	-	-	none	-	-	(344) Puzzle Chest
+25	12118	puzzle_chest	action	-	345	1773.79	270.17	9876.39	-	-	none	-	-	(345) Stand Here
+26	12119	puzzle_chest	action	-	345	1784.11	266.29	9852.93	-	-	none	-	-	(345) Stand Here
+27	12120	puzzle_chest	action	-	345	1798.15	269.35	9855.86	-	-	none	-	-	(345) Interact
+28	12121	puzzle_chest	action	-	345	1785.52	267.71	9859.46	-	-	none	-	-	(345) Interact
+29	12122	puzzle_chest	item	-	345	1783.86	269.88	9872.18	-	-	none	-	-	(345) Puzzle Chest
+30	12123	puzzle_chest	action	-	346	1771.13	256.37	9795.61	-	-	none	-	-	(346) Investigate
+31	12124	puzzle_chest	action	-	346	1790.48	259.70	9783.45	-	-	none	-	-	(346) Stand Here
+32	12125	puzzle_chest	action	-	346	1798.61	261.98	9784.68	-	-	none	-	-	(346) Interact
+33	12126	puzzle_chest	action	-	346	1776.34	256.21	9781.07	-	-	none	-	-	(346) Interact
+34	12127	puzzle_chest	item	-	346	1774.76	256.85	9795.69	-	-	none	-	-	(346) Puzzle Chest
+35	12128	puzzle_chest	action	-	347	1536.92	231.99	9986.77	-	-	none	-	-	(347) Stand Here
+36	12129	puzzle_chest	item	-	347	1536.25	231.49	9988.23	-	-	none	-	-	(347) Puzzle Chest
+37	12130	puzzle_chest	action	-	348	1601.38	232.05	10026.70	-	-	none	-	-	(348) Stand Here
+38	12131	puzzle_chest	action	-	348	1606.28	230.55	10045.58	-	-	none	-	-	(348) Interact
+39	12132	puzzle_chest	action	-	348	1609.48	231.21	10041.50	-	-	none	-	-	(348) Interact
+40	12133	puzzle_chest	action	-	348	1596.00	230.79	10039.23	-	-	none	-	-	(348) Interact
+41	12134	puzzle_chest	action	-	348	1598.60	230.04	10044.57	-	-	none	-	-	(348) Interact
+42	12135	puzzle_chest	action	-	348	1599.35	229.78	10047.33	-	-	none	-	-	(348) Enter Kuuhenki To Solve Puzzle
+43	12136	puzzle_chest	item	-	348	1595.97	231.25	10036.02	-	-	none	-	-	(348) Puzzle Chest
+44	12137	puzzle_chest	action	-	349	1612.08	206.21	9884.01	-	-	none	-	-	(349) Interact
+45	12138	puzzle_chest	action	-	349	1607.49	206.71	9878.86	-	-	none	-	-	(349) Interact
+46	12139	puzzle_chest	action	-	349	1569.71	200.92	9873.85	-	-	none	-	-	(349) Interact
+47	12140	puzzle_chest	action	-	349	1573.07	201.21	9868.78	-	-	none	-	-	(349) Interact
+48	12141	puzzle_chest	action	-	349	1582.17	202.32	9885.74	-	-	none	-	-	(349) Stand Here
+49	12142	puzzle_chest	action	-	349	1572.45	202.25	9889.30	-	-	none	-	-	(349) Interact
+50	12143	puzzle_chest	item	-	349	1561.93	202.20	9893.22	-	-	none	-	-	(349) Puzzle Chest
+51	12144	puzzle_chest	action	-	350	1771.11	202.85	9954.78	-	-	none	-	-	(350) Shoot Over There
+52	12145	puzzle_chest	action	other	350	1742.26	201.90	9942.09	-	-	none	-	-	(350) Turn Around, Then Pick Up The Ball - Shoot Over There
+53	12146	puzzle_chest	action	other	350	1714.10	203.95	9922.15	-	-	none	-	-	(350) Turn Around, Then Pick Up The Ball - Interact
+54	12147	puzzle_chest	item	-	350	1714.14	207.25	9912.97	88312	1.79	sure	-	-	(350) Puzzle Chest
+55	12148	puzzle_chest	action	-	351	1635.17	200.44	10429.24	-	-	none	-	-	(351) Interact
+56	12149	puzzle_chest	item	-	351	1636.10	202.70	10411.49	-	-	none	-	-	(351) Puzzle Chest
+57	12150	puzzle_chest	action	-	352	1653.25	201.04	10334.21	-	-	none	-	-	(352) Stand Here
+58	12151	puzzle_chest	action	-	352	1662.92	200.20	10330.18	-	-	none	-	-	(352) Interact
+59	12152	puzzle_chest	action	-	352	1665.06	200.20	10329.59	-	-	none	-	-	(352) Interact
+60	12153	puzzle_chest	item	-	352	1664.31	200.27	10339.23	-	-	none	-	-	(352) Puzzle Chest
+61	12154	puzzle_chest	action	other	353	1747.97	201.46	10301.89	-	-	none	-	-	(353) Pick Up The Ball - Interact
+62	12155	puzzle_chest	item	-	353	1727.87	201.46	10306.85	-	-	none	-	-	(353) Puzzle Chest
+63	12156	puzzle_chest	action	-	354	1720.86	230.58	10375.66	-	-	none	-	-	(354) Stand Here
+64	12157	puzzle_chest	action	other	354	1731.80	223.37	10374.72	-	-	none	-	-	(354) Pull The Inner Cell - Interact
+65	12158	puzzle_chest	action	-	354	1734.96	224.52	10386.80	-	-	none	-	-	(354) Interact
+66	12159	puzzle_chest	item	-	354	1728.92	225.40	10379.90	-	-	none	-	-	(354) Puzzle Chest
+67	12160	puzzle_chest	action	-	355	1740.92	172.53	10487.95	-	-	none	-	-	(355) Pick Up
+68	12161	puzzle_chest	action	-	355	1746.44	175.60	10509.13	-	-	none	-	-	(355) Stand Here
+69	12162	puzzle_chest	item	-	355	1748.01	175.91	10481.51	-	-	none	-	-	(355) Puzzle Chest
+70	12163	puzzle_chest	item	other	356	1851.52	219.20	10450.85	-	-	none	-	-	(356) Interact - Puzzle Chest
+71	12164	puzzle_chest	action	-	357	1837.62	210.52	10508.75	-	-	none	-	-	(357) Interact
+72	12165	puzzle_chest	item	-	357	1835.39	209.75	10509.06	-	34.59	none	-	-	(357) Puzzle Chest
+73	12166	puzzle_chest	action	-	358	1868.80	241.61	10374.68	-	-	none	-	-	(358) Stand Here
+74	12167	puzzle_chest	action	-	358	1873.79	239.87	10382.01	-	-	none	-	-	(358) Interact
+75	12168	puzzle_chest	action	-	358	1877.27	240.78	10386.61	-	-	none	-	-	(358) Stand Here, Look At The Mirror
+76	12169	puzzle_chest	action	-	358	1886.42	242.45	10387.62	-	-	none	-	-	(358) Stand Here, Look At The Mirror
+77	12170	puzzle_chest	item	-	358	1898.61	246.88	10400.04	-	-	none	-	-	(358) Puzzle Chest
+78	12171	puzzle_chest	action	-	359	1944.12	260.04	10381.58	-	-	none	-	-	(359) Stand Here
+79	12172	puzzle_chest	action	-	359	1942.91	256.92	10385.74	-	-	none	-	-	(359) Stand Here, Pull The Block Inside The Red Mirror On The Right
+80	12173	puzzle_chest	action	-	359	1949.07	257.95	10390.56	-	-	none	-	-	(359) Interact
+81	12174	puzzle_chest	action	-	359	1936.99	255.53	10390.18	-	-	none	-	-	(359) Interact
+82	12175	puzzle_chest	item	-	359	1944.10	258.97	10382.11	-	-	none	-	-	(359) Puzzle Chest
+83	12176	puzzle_chest	action	-	360	2071.63	200.53	10583.16	-	-	none	-	-	(360) Stand Here
+84	12177	puzzle_chest	action	-	360	2075.61	200.90	10589.32	-	-	none	-	-	(360) Interact
+85	12178	puzzle_chest	action	-	360	2080.79	200.49	10585.25	-	-	none	-	-	(360) Look Up, Pull Twice
+86	12179	puzzle_chest	action	-	360	2079.57	200.46	10586.31	-	-	none	-	-	(360) Interact x2
+87	12180	puzzle_chest	action	-	360	2091.55	212.68	10575.86	-	-	none	-	-	(360) Interact
+88	12181	puzzle_chest	item	-	360	2081.22	212.47	10579.69	-	-	none	-	-	(360) Puzzle Chest
+89	12182	puzzle_chest	action	-	361	1648.57	202.00	10528.25	-	-	none	-	-	(361) Stand Here
+90	12183	puzzle_chest	action	-	361	1644.61	200.41	10535.20	-	-	none	-	-	(361) Interact
+91	12184	puzzle_chest	item	-	361	1443.81	206.38	10608.09	-	-	none	-	-	(361) Puzzle Chest
+92	12185	puzzle_chest	action	-	362	1656.54	200.02	10830.75	-	-	none	-	-	(362) Stand Here
+93	12186	puzzle_chest	action	-	362	1658.51	199.88	10829.35	-	-	none	-	-	(362) Push The Bottom Red Block Twice
+94	12187	puzzle_chest	action	-	362	1659.36	199.86	10827.00	-	-	none	-	-	(362) Push The Red Block On The Right Twice
+95	12188	puzzle_chest	action	-	362	1658.96	199.88	10828.17	-	-	none	-	-	(362) Pull The Bottom Blue Block In The Middle
+96	12189	puzzle_chest	action	-	362	1858.01	200.50	10836.37	-	-	none	-	-	(362) Stand Here
+97	12190	puzzle_chest	action	other	362	1857.85	200.24	10839.98	-	-	none	-	-	(362) Push The Lower Block - Push The Upper Block
+98	12191	puzzle_chest	action	-	362	1858.92	200.14	10841.31	-	-	none	-	-	(362) Look Slightly Left, Push The Red Block Three Times
+99	12192	puzzle_chest	action	-	362	1831.11	200.17	10984.15	-	-	none	-	-	(362) Stand Here
+100	12193	puzzle_chest	action	other	362	1827.69	200.11	10984.05	-	-	none	-	-	(362) Push The Red Block Below - The Upper Cell - The Lower Cell
+101	12194	puzzle_chest	item	-	362	1769.24	199.52	10878.62	-	-	none	-	-	(362) Puzzle Chest
+102	12195	puzzle_chest	action	-	363	1567.06	183.39	11105.05	-	-	none	-	-	(363) Interact x2
+103	12196	puzzle_chest	action	-	363	1595.16	185.90	11104.83	-	-	none	-	-	(363) Interact
+104	12197	puzzle_chest	item	-	363	1608.34	185.61	11102.06	-	-	none	-	-	(363) Puzzle Chest
+105	12198	puzzle_chest	action	other	364	2120.62	200.93	10859.48	-	-	none	-	-	(364) Turn Around, Then Pick Up The Ball - Shoot Over There
+106	12199	puzzle_chest	item	-	364	2113.30	207.21	10852.78	-	26.51	none	-	-	(364) Puzzle Chest
+107	12200	puzzle_chest	action	-	365	2100.44	201.07	10887.01	-	-	none	-	-	(365) Pick Up The Ball Then Shoot Over There
+108	12201	puzzle_chest	item	-	365	2084.17	202.09	10904.87	-	12.45	ambiguous	-	-	(365) Puzzle Chest
+109	12202	puzzle_chest	action	-	366	2211.06	199.72	10806.50	-	-	none	-	-	(366) Pick Up The Ball Then Shoot Over There x2
+110	12203	puzzle_chest	item	-	366	2185.06	202.50	10806.01	-	-	none	-	-	(366) Puzzle Chest
+111	12204	puzzle_chest	action	-	367	2247.51	212.28	10707.07	-	-	none	-	-	(367) Stand Here
+112	12205	puzzle_chest	action	-	367	2239.60	212.86	10703.67	-	-	none	-	-	(367) Stand Here
+113	12206	puzzle_chest	action	-	367	2241.95	212.13	10710.93	-	-	none	-	-	(367) Interact x2
+114	12207	puzzle_chest	action	-	367	2235.47	218.17	10688.14	-	-	none	-	-	(367) Interact
+115	12208	puzzle_chest	action	-	367	2222.84	241.01	10662.06	-	-	none	-	-	(367) Interact x2
+116	12209	puzzle_chest	action	other	367	2225.44	240.92	10660.61	-	-	none	-	-	(367) Push The Red One x2 - Pull The Blue One x2
+117	12210	puzzle_chest	action	-	367	2235.99	217.29	10653.96	-	-	none	-	-	(367) Interact x2
+118	12211	puzzle_chest	item	-	367	2235.71	217.32	10657.45	-	-	none	-	-	(367) Puzzle Chest
+119	12212	puzzle_chest	item	other	368	2028.23	304.45	10778.47	-	-	none	-	-	(368) Interact - Puzzle Chest
+120	12213	puzzle_chest	action	-	369	2054.76	307.53	10778.50	-	-	none	-	-	(369) Interact
+121	12214	puzzle_chest	item	-	369	2051.01	304.78	10779.24	-	32.64	none	-	-	(369) Puzzle Chest
+122	12215	puzzle_chest	item	other	370	1990.52	287.88	10748.10	-	7.87	ambiguous	-	-	(370) Interact - Puzzle Chest
+123	12216	puzzle_chest	action	other	371	2029.99	335.64	10647.00	-	-	none	-	-	(371) Stand Here - You Should Follow Kuuhenki
+124	12217	puzzle_chest	item	-	371	2143.54	414.53	10759.43	-	-	none	-	-	(371) Puzzle Chest
+125	12218	puzzle_chest	action	-	372	2099.81	326.26	10740.48	-	-	none	-	-	(372) Stand Here
+126	12219	puzzle_chest	action	-	372	2095.68	324.67	10736.31	-	-	none	-	-	(372) Interact
+127	12220	puzzle_chest	action	-	372	2083.98	323.24	10728.72	-	-	none	-	-	(372) Stand Here, Look Through The Mirror At The Block Over There
+128	12221	puzzle_chest	action	-	372	2084.33	323.29	10724.73	-	-	none	-	-	(372) Pull The Block On The Right Twice
+129	12222	puzzle_chest	item	-	372	2097.08	325.12	10728.80	-	35.72	none	-	-	(372) Puzzle Chest
+130	12223	puzzle_chest	action	-	373	2245.54	199.84	10801.43	-	-	none	-	-	(373) Pick Up The Ball
+131	12224	puzzle_chest	action	-	373	2262.13	200.01	10784.52	-	-	none	-	-	(373) Shoot Over There
+132	12225	puzzle_chest	item	-	373	2251.18	200.48	10769.32	-	37.60	none	-	-	(373) Puzzle Chest
+133	12226	puzzle_chest	action	-	374	1778.72	258.79	9430.17	-	-	none	-	-	(374) Interact
+134	12227	puzzle_chest	item	-	374	1778.36	258.46	9425.43	-	-	none	-	-	(374) Puzzle Chest
+135	12228	puzzle_chest	action	-	375	2017.52	200.98	9362.36	-	-	none	-	-	(375) Interact
+136	12229	puzzle_chest	action	-	375	2020.72	200.80	9369.30	-	-	none	-	-	(375) Interact
+137	12230	puzzle_chest	item	-	375	2012.10	200.82	9360.62	-	19.24	none	-	-	(375) Puzzle Chest
+138	12231	puzzle_chest	action	-	376	2087.02	298.80	9275.05	-	-	none	-	-	(376) Interact
+139	12232	puzzle_chest	action	-	376	2088.07	297.50	9292.56	-	-	none	-	-	(376) Enter Kuuhenki, Pick Up The Ball
+140	12233	puzzle_chest	item	-	376	2059.35	293.00	9281.19	-	-	none	-	-	(376) Puzzle Chest
+141	12234	puzzle_chest	action	-	377,378,379	2006.78	260.94	9406.07	-	-	none	-	-	(377,378,379) Interact
+142	12235	puzzle_chest	action	-	377,378,379	2012.91	261.92	9402.86	-	-	none	-	-	(377,378,379) Break This
+143	12236	puzzle_chest	action	-	377,378,379	2014.53	262.04	9407.04	-	-	none	-	-	(377,378,379) Follow Kuuhenki
+144	12237	puzzle_chest	action	manual	377,378,379	1944.16	255.63	9426.53	-	-	none	-	-	(377,378,379) Interact - Skill Issue
+145	12238	puzzle_chest	action	-	377,378,379	2462.14	-300.76	9503.46	-	-	none	-	-	(377,378,379) Stand Here & Kill The Enemies
+146	12239	puzzle_chest	action	other	377,378,379	2464.97	-300.68	9501.57	-	-	none	-	-	(377,378,379) Puzzle Chest - Return To Teyvat
+147	12240	puzzle_chest	action	-	380,381,382	2074.04	288.09	9378.30	-	-	none	-	-	(380,381,382) Interact
+148	12241	puzzle_chest	action	other	383	1959.55	253.93	9454.80	-	-	none	-	-	(383) Pick Up The Ball - Shoot Over There
+149	12242	puzzle_chest	item	-	383	1969.82	254.02	9460.62	-	13.01	ambiguous	-	-	(383) Puzzle Chest
+150	12243	puzzle_chest	action	-	380,381,382	1699.42	299.39	9421.82	-	-	none	-	-	(380,381,382) Stand Here
+151	12244	puzzle_chest	action	-	380,381,382	1708.74	295.12	9381.33	-	-	none	-	-	(380,381,382) Stand Here
+152	12245	puzzle_chest	action	other	380,381,382	1731.47	271.77	9367.08	-	-	none	-	-	(380,381,382) Pick Up The Ball - Shoot Over There
+153	12246	puzzle_chest	action	-	384	1905.17	235.67	9309.93	-	-	none	-	-	(384) Interact
+154	12247	puzzle_chest	item	-	384	1911.34	237.75	9313.59	-	-	none	-	-	(384) Puzzle Chest
+155	12248	puzzle_chest	action	-	380,381,382	1870.18	235.64	9340.89	-	-	none	-	-	(380,381,382) Interact
+156	12249	puzzle_chest	action	-	380,381,382	1870.89	235.77	9366.68	-	-	none	-	-	(380,381,382) Interact
+157	12250	puzzle_chest	item	-	380,381,382	1856.17	239.01	9354.61	-	32.89	none	-	-	(380,381,382) Puzzle Chest
+158	12251	puzzle_chest	action	-	385	2139.15	228.84	9550.51	-	-	none	-	-	(385) Pick Up The Ball Then Shoot The Drone
+159	12252	puzzle_chest	action	-	385	2155.10	201.40	9532.14	-	-	none	-	-	(385) Interact
+160	12253	puzzle_chest	action	-	385	2163.50	201.70	9573.67	-	-	none	-	-	(385) Interact
+161	12254	puzzle_chest	action	-	385	2150.13	200.53	9590.74	-	-	none	-	-	(385) Interact
+162	12255	puzzle_chest	action	-	385	2161.19	201.79	9554.60	-	-	none	-	-	(385) Interact
+163	12256	puzzle_chest	item	-	385	2161.16	201.09	9563.41	-	19.07	none	-	-	(385) Puzzle Chest
+164	12257	puzzle_chest	action	-	-	2260.47	202.20	9460.41	-	-	none	-	-	Pick Up
+165	12258	puzzle_chest	action	-	-	2300.29	200.28	9536.13	-	-	none	-	-	Pick Up
+166	12259	puzzle_chest	action	-	-	2363.50	200.33	9640.24	-	-	none	-	-	Pick Up
+167	12260	puzzle_chest	action	-	-	2185.39	204.42	9486.72	-	-	none	-	-	Pick Up
+168	12261	puzzle_chest	action	-	-	2138.64	228.83	9548.62	-	-	none	-	-	Talk To NPC x2
+169	12262	puzzle_chest	action	-	386	2284.03	268.84	9146.46	-	-	none	-	-	(386) Interact
+170	12263	puzzle_chest	action	-	386	2282.48	270.23	9111.92	-	-	none	-	-	(386) Interact
+171	12264	puzzle_chest	action	-	386	2248.96	267.13	9128.94	-	-	none	-	-	(386) Interact
+172	12265	puzzle_chest	action	-	386	2262.91	267.53	9109.56	-	-	none	-	-	(386) Stand Here
+173	12266	puzzle_chest	action	-	386	2262.13	269.85	9128.27	-	-	none	-	-	(386) Stand Here
+174	12267	puzzle_chest	action	-	386	2259.56	270.35	9129.00	-	-	none	-	-	(386) Interact
+175	12268	puzzle_chest	item	-	386	2257.22	270.85	9129.73	-	10.31	ambiguous	-	-	(386) Puzzle Chest
+176	12269	puzzle_chest	action	-	387	2147.24	272.27	9090.88	-	-	none	-	-	(387) Interact
+177	12270	puzzle_chest	item	-	387	2150.93	271.27	9078.78	-	-	none	-	-	(387) Puzzle Chest
+178	12271	puzzle_chest	action	-	388	2194.33	-190.94	8831.71	-	-	none	-	-	(388) Interact
+179	12272	puzzle_chest	item	-	388	2195.85	-191.01	8831.56	-	-	none	-	-	(388) Puzzle Chest
+180	12273	puzzle_chest	action	-	389	2199.83	-176.83	8720.39	-	-	none	-	-	(389) Interact
+181	12274	puzzle_chest	item	-	389	2195.90	-178.93	8716.76	-	38.33	none	-	-	(389) Puzzle Chest
+182	12275	puzzle_chest	action	-	390	2177.69	204.32	8802.01	-	-	none	-	-	(390) Pick Up The Ball Then Shoot Over There
+183	12276	puzzle_chest	item	-	390	2163.53	207.56	8788.21	-	26.68	none	-	-	(390) Puzzle Chest
+184	12277	puzzle_chest	action	-	391	2165.34	201.59	8762.84	-	-	none	-	-	(391) Pick Up The Ball Then Shoot Over There
+185	12278	puzzle_chest	item	-	391	2160.78	205.43	8778.37	-	31.69	none	-	-	(391) Puzzle Chest
+186	12279	puzzle_chest	action	-	392	2209.77	200.59	8789.04	-	-	none	-	-	(392) Pick Up The Ball Then Shoot Over There
+187	12280	puzzle_chest	item	-	392	2228.80	203.33	8792.99	-	38.52	none	-	-	(392) Puzzle Chest
+188	12281	puzzle_chest	action	-	393	2214.78	199.62	8747.71	-	-	none	-	-	(393) Pick Up The Ball Then Shoot Over There
+189	12282	puzzle_chest	item	-	393	2221.40	205.79	8723.76	-	-	none	-	-	(393) Puzzle Chest
+190	12283	puzzle_chest	action	-	394	2196.96	200.50	8728.97	-	-	none	-	-	(394) Pick Up The Ball Then Shoot Over There
+191	12284	puzzle_chest	item	-	394	2273.66	262.50	8758.78	88330	1.10	sure	-	-	(394) Puzzle Chest
+192	12285	puzzle_chest	action	-	395	2719.08	200.81	8946.59	-	-	none	-	-	(395) Stand Here
+193	12286	puzzle_chest	item	-	395	2724.53	200.45	8950.95	-	-	none	-	-	(395) Puzzle Chest
+194	12287	puzzle_chest	action	-	396,397,398	2539.74	330.20	8908.92	-	-	none	-	-	(396,397,398) Interact
+195	12288	puzzle_chest	action	-	396,397,398	2509.55	338.83	8997.22	-	-	none	-	-	(396,397,398) Interact
+196	12289	puzzle_chest	action	other	396,397,398	2518.44	338.43	9007.50	-	-	none	-	-	(396,397,398) Rotate - Place The Robot Here - Rotate
+197	12290	puzzle_chest	action	-	396,397,398	2504.87	339.92	9003.67	-	-	none	-	-	(396,397,398) Interact
+198	12291	puzzle_chest	action	-	396,397,398	2660.21	416.88	9046.23	-	-	none	-	-	(396,397,398) Interact
+199	12292	puzzle_chest	item	-	396,397,398	2579.73	352.80	8986.42	-	-	none	-	-	(396,397,398) Puzzle Chest
+200	12293	puzzle_chest	action	-	399	2445.00	299.38	9288.29	-	-	none	-	-	(399) Follow Kuuhenki
+201	12294	puzzle_chest	action	-	399	2441.34	301.34	9271.18	-	-	none	-	-	(399) Follow Kuuhenki
+202	12295	puzzle_chest	item	-	399	2474.86	333.41	9211.31	-	-	none	-	-	(399) Puzzle Chest
+203	12296	puzzle_chest	action	other	400	2475.20	340.64	9151.23	-	-	none	-	-	(400) Pick Up The Ball - Stand Here
+204	12297	puzzle_chest	item	-	400	2481.46	342.88	9150.76	88318	3.75	sure	-	-	(400) Puzzle Chest
+205	12298	puzzle_chest	action	-	401	2417.55	197.49	9142.76	-	-	none	-	-	(401) Interact
+206	12299	puzzle_chest	item	-	401	2423.94	197.04	9144.11	-	-	none	-	-	(401) Puzzle Chest
+207	12300	puzzle_chest	action	-	402	2570.91	349.23	9306.29	-	-	none	-	-	(402) Pick Up The Ball
+208	12301	puzzle_chest	action	-	402	2584.02	347.72	9302.12	-	-	none	-	-	(402) Stand Here
+209	12302	puzzle_chest	action	-	402	2577.95	342.63	9282.50	-	-	none	-	-	(402) Stand Here
+210	12303	puzzle_chest	action	-	402	2575.34	346.00	9295.62	-	-	none	-	-	(402) Shoot Here
+211	12304	puzzle_chest	action	other	402	2579.00	346.01	9295.38	-	-	none	-	-	(402) Pick Up The Ball - Stand Here
+212	12305	puzzle_chest	action	-	402	2570.77	345.94	9298.01	-	-	none	-	-	(402) Interact
+213	12306	puzzle_chest	item	-	402	2583.70	349.05	9294.56	-	33.12	none	-	-	(402) Puzzle Chest
+214	12307	puzzle_chest	action	-	403	2728.86	375.53	9345.46	-	-	none	-	-	(403) Stand Here & Kill The Enemies
+215	12308	puzzle_chest	action	-	403	2738.06	376.99	9344.16	-	-	none	-	-	(403) Stand Here
+216	12309	puzzle_chest	action	-	403	2669.26	348.73	9369.99	-	-	none	-	-	(403) Stand Here
+217	12310	puzzle_chest	item	-	403	2533.52	294.15	9345.95	-	17.07	none	-	-	(403) Puzzle Chest
+218	12311	puzzle_chest	action	-	404	2810.69	209.40	9123.50	-	-	none	-	-	(404) Interact
+219	12312	puzzle_chest	item	-	404	2807.61	209.23	9124.81	-	24.63	none	-	-	(404) Puzzle Chest
+220	12313	puzzle_chest	action	-	405	3311.13	200.53	9213.33	-	-	none	-	-	(405) Interact
+221	12314	puzzle_chest	item	-	405	3312.88	200.17	9219.96	-	-	none	-	-	(405) Puzzle Chest
+222	12315	puzzle_chest	action	-	406	3292.18	215.91	9245.90	-	-	none	-	-	(406) Interact x2
+223	12316	puzzle_chest	item	-	406	3292.30	200.09	9244.60	-	-	none	-	-	(406) Puzzle Chest
+224	12317	puzzle_chest	action	-	407	3288.45	199.88	9274.05	-	-	none	-	-	(407) Interact
+225	12318	puzzle_chest	item	-	407	3287.42	199.95	9281.59	-	30.39	none	-	-	(407) Puzzle Chest
+226	12319	puzzle_chest	action	-	-	3480.12	199.80	9400.17	-	-	none	-	-	Interact
+227	12320	puzzle_chest	action	-	408	3561.31	201.77	9386.69	-	-	none	-	-	(408) Interact
+228	12321	puzzle_chest	item	-	408	3246.95	221.78	9273.23	-	39.65	none	-	-	(408) Puzzle Chest
+229	12322	puzzle_chest	action	-	409	3799.13	200.03	9280.37	-	-	none	-	-	(409) Light The Torches x2
+230	12323	puzzle_chest	action	-	409	3797.57	200.03	9295.16	-	-	none	-	-	(409) Light The Torches x2
+231	12324	puzzle_chest	action	-	409	3795.94	200.55	9302.56	-	-	none	-	-	(409) Light The Torches
+232	12325	puzzle_chest	action	-	409	3787.86	200.34	9287.97	-	-	none	-	-	(409) Light The Torches
+233	12326	puzzle_chest	item	-	409	3778.44	204.36	9275.78	-	-	none	-	-	(409) Puzzle Chest
+234	12327	puzzle_chest	action	-	410	3130.01	210.15	9527.47	-	-	none	-	-	(410) Use Cleaning Bot + ID Card To Solve Puzzle
+235	12328	puzzle_chest	item	-	410	3134.78	210.50	9528.12	88304	3.82	sure	-	-	(410) Puzzle Chest
+236	12329	puzzle_chest	action	-	411	3203.46	206.16	9600.86	-	-	none	-	-	(411) Use Cleaning Bot + ID Card To Solve Puzzle
+237	12330	puzzle_chest	item	-	411	3181.98	204.91	9595.16	-	-	none	-	-	(411) Puzzle Chest
+238	12331	puzzle_chest	action	-	412	3440.06	201.09	9727.62	-	-	none	-	-	(412) Stand Here & Kill The Enemies
+239	12332	puzzle_chest	action	-	412	3427.11	201.00	9740.07	-	-	none	-	-	(412) Enter Kuuhenki To Solve Puzzle
+240	12333	puzzle_chest	item	-	412	3446.94	207.76	9761.99	-	-	none	-	-	(412) Puzzle Chest
+241	12334	puzzle_chest	action	-	413	3544.58	247.97	9883.15	-	-	none	-	-	(413) Use Cleaning Bot + ID Card To Solve Puzzle
+242	12335	puzzle_chest	action	-	413	3571.15	246.06	9872.85	-	-	none	-	-	(413) Use Cleaning Bot + ID Card To Solve Puzzle
+243	12336	puzzle_chest	item	-	413	3568.23	237.12	9871.18	-	-	none	-	-	(413) Puzzle Chest
+244	12337	puzzle_chest	action	-	414	3591.02	202.58	9941.49	-	-	none	-	-	(414) Interact
+245	12338	puzzle_chest	action	-	414	3591.22	204.56	9931.11	-	-	none	-	-	(414) Use Cleaning Bot + ID Card To Solve Puzzle
+246	12339	puzzle_chest	item	-	414	3574.52	202.72	9933.20	-	15.92	none	-	-	(414) Puzzle Chest
+247	12340	puzzle_chest	action	-	415	3273.88	153.12	10168.21	-	-	none	-	-	(415) Pick Up The Ball
+248	12341	puzzle_chest	action	-	415	3282.22	153.16	10173.12	-	-	none	-	-	(415) Shoot Here
+249	12342	puzzle_chest	item	-	415	3289.72	153.40	10175.25	-	-	none	-	-	(415) Puzzle Chest
+250	12343	puzzle_chest	action	-	416	3312.15	133.78	10133.71	-	-	none	-	-	(416) Use ID Card To Solve Puzzle
+251	12344	puzzle_chest	item	-	416	3299.17	133.81	10133.78	-	14.63	ambiguous	-	-	(416) Puzzle Chest
+252	12345	puzzle_chest	item	-	417	3373.39	204.95	10060.09	88305	1.92	sure	-	-	(417) Puzzle Chest
+253	12346	puzzle_chest	action	-	418	3081.39	201.50	10209.12	-	-	none	-	-	(418) Stand Here
+254	12347	puzzle_chest	action	-	418	3005.53	207.04	10421.95	-	-	none	-	-	(418) Stand Here
+255	12348	puzzle_chest	action	-	418	2999.99	203.34	10415.76	-	-	none	-	-	(418) This Part You Must Follow Along
+256	12349	puzzle_chest	item	-	418	3005.41	206.61	10419.98	-	-	none	-	-	(418) Puzzle Chest
+257	12350	puzzle_chest	action	-	419	2891.94	202.70	9946.72	-	-	none	-	-	(419) Interact
+258	12351	puzzle_chest	action	-	419	2893.80	202.68	9947.14	-	-	none	-	-	(419) Interact
+259	12352	puzzle_chest	action	-	419	2912.52	202.57	9940.48	-	-	none	-	-	(419) Interact
+260	12353	puzzle_chest	item	-	419	2895.74	203.77	9952.92	-	-	none	-	-	(419) Puzzle Chest
+261	12354	puzzle_chest	action	-	420	2883.01	219.51	9916.48	-	-	none	-	-	(420) Interact
+262	12355	puzzle_chest	item	-	420	2894.05	202.95	9916.54	-	-	none	-	-	(420) Puzzle Chest
+263	12356	puzzle_chest	action	other	421	2919.62	202.57	9899.62	-	-	none	-	-	(421) Turn Off Auto Dialogs - Option 2
+264	12357	puzzle_chest	item	-	421	2922.44	202.57	9899.57	-	17.64	none	-	-	(421) Puzzle Chest
+265	12358	puzzle_chest	action	-	422	2994.56	204.53	9840.72	-	-	none	-	-	(422) Use Cleaning Bot + ID Card To Solve Puzzle
+266	12359	puzzle_chest	item	-	422	2988.66	204.68	9829.06	-	-	none	-	-	(422) Puzzle Chest
+267	12360	puzzle_chest	action	-	423	3156.87	348.49	9888.49	-	-	none	-	-	(423) Interact
+268	12361	puzzle_chest	action	-	423	3150.76	348.50	9892.41	-	-	none	-	-	(423) Look Up, Shoot The ID Card Over There
+269	12362	puzzle_chest	item	-	423	3175.48	350.08	9890.47	-	36.50	none	-	-	(423) Puzzle Chest
+270	12363	puzzle_chest	action	-	424	3210.95	351.19	9848.27	-	-	none	-	-	(424) Interact
+271	12364	puzzle_chest	item	-	424	3184.06	351.20	9850.01	-	15.03	none	-	-	(424) Puzzle Chest
+272	12365	puzzle_chest	action	-	425,426	3290.20	407.27	9849.12	-	-	none	-	-	(425,426) Interact
+273	12366	puzzle_chest	action	-	425,426	3299.44	407.27	9861.03	-	-	none	-	-	(425,426) Use Cleaning Bot + ID Card To Solve Puzzle
+274	12367	puzzle_chest	item	-	425	3298.02	407.27	9846.92	-	1.36	ambiguous	-	-	(425) Puzzle Chest
+275	12368	puzzle_chest	item	-	426	3303.76	407.37	9855.93	-	9.56	ambiguous	-	-	(426) Puzzle Chest
+276	12369	puzzle_chest	action	-	-	1606.16	243.90	9451.97	-	-	none	-	-	Buy The Lakkaberry Madame And Nod-Krai Hot Dog Recipes
+277	12370	puzzle_chest	action	-	-	1598.24	222.62	9461.20	-	-	none	-	-	Enter
+278	12371	puzzle_chest	action	-	-	6.16	2.00	-5.64	-	-	none	-	-	Buy The Berries and Fried Meat Recipe
+279	12372	puzzle_chest	action	other	-	3709.00	221.82	9206.27	-	-	none	-	-	Cook Any 1 Dish - Wait For The Dialogue To Appear - Cook Any 1 Dish
+280	12373	puzzle_chest	action	-	-	3707.61	221.82	9206.15	-	-	none	-	-	Day 1: Cook Nod-Krai Hot Dog
+281	12374	puzzle_chest	action	-	-	3707.54	221.82	9205.01	-	-	none	-	-	Day 2: Cook Berries and Fried Meat
+282	12375	puzzle_chest	action	-	-	3708.79	221.82	9204.61	-	-	none	-	-	Day 3: Cook Lakkaberry Madame
+283	12376	puzzle_chest	item	-	427	3704.31	220.97	9216.22	-	-	none	-	-	(427) Puzzle Chest
+284	12377	puzzle_chest	action	-	-	3715.21	218.08	9217.20	-	-	none	-	-	If You Ran The Quest File, You Should Have 289 Chests
+285	12378	puzzle_chest	action	-	428	4970.17	218.31	9639.00	-	-	none	-	-	(428) Light Up The Pokemon
+286	12379	puzzle_chest	item	-	428	4967.51	219.52	9636.46	-	-	none	-	-	(428) Puzzle Chest
+287	12380	puzzle_chest	action	-	429	5215.55	242.49	9574.57	-	-	none	-	-	(429) Light Up The Pokemon
+288	12381	puzzle_chest	item	-	429	5212.69	242.34	9578.17	-	29.36	none	-	-	(429) Puzzle Chest
+289	12382	puzzle_chest	action	-	430,431	5264.41	242.56	9612.06	-	-	none	-	-	(430,431) Talk To NPC
+290	12383	puzzle_chest	action	-	430,431	5247.84	241.51	9615.22	-	-	none	-	-	(430,431) Investigate
+291	12384	puzzle_chest	action	-	430,431	5249.20	241.60	9621.57	-	-	none	-	-	(430,431) Investigate
+292	12385	puzzle_chest	action	-	430,431	5245.46	241.53	9620.45	-	-	none	-	-	(430,431) Investigate
+293	12386	puzzle_chest	action	-	430,431	5242.19	241.54	9619.16	-	-	none	-	-	(430,431) Investigate
+294	12387	puzzle_chest	action	-	430,431	5240.15	241.40	9623.02	-	-	none	-	-	(430,431) Investigate
+295	12388	puzzle_chest	action	-	430,431	5214.83	241.32	9618.09	-	-	none	-	-	(430,431) Stand Here
+296	12389	puzzle_chest	action	other	430,431	5199.63	240.67	9613.98	-	-	none	-	-	(430,431) Interact - Investigate
+297	12390	puzzle_chest	action	-	430,431	5216.03	240.65	9597.92	-	-	none	-	-	(430,431) Stand Here
+298	12391	puzzle_chest	action	-	430,431	5216.12	240.77	9595.02	-	-	none	-	-	(430,431) Investigate
+299	12392	puzzle_chest	action	-	430,431	5218.28	240.90	9595.85	-	-	none	-	-	(430,431) Investigate
+300	12393	puzzle_chest	action	-	430,431	5218.93	240.81	9599.19	-	-	none	-	-	(430,431) Investigate
+301	12394	puzzle_chest	action	-	430,431	5220.71	240.69	9600.92	-	-	none	-	-	(430,431) Investigate
+302	12395	puzzle_chest	action	-	430,431	5226.61	240.97	9598.28	-	-	none	-	-	(430,431) Investigate
+303	12382	puzzle_chest	action	-	430,431	5264.41	242.56	9612.06	-	-	none	-	-	(430,431) Talk To NPC
+304	12396	puzzle_chest	item	-	430,431	5263.95	242.53	9614.44	-	12.27	ambiguous	-	-	(430,431) Puzzle Chest
+305	12397	puzzle_chest	action	-	432	5267.90	242.55	9610.43	-	-	none	-	-	(432) Interact x3
+306	12398	puzzle_chest	action	-	432	5269.19	242.32	9574.02	-	-	none	-	-	(432) Talk To NPC x2
+307	12399	puzzle_chest	item	-	432	5271.41	242.17	9575.36	-	31.21	none	-	-	(432) Puzzle Chest
+308	12400	puzzle_chest	action	-	433	5246.84	201.59	9699.40	-	-	none	-	-	(433) Pick Up
+309	12401	puzzle_chest	action	-	433	5261.53	200.56	9703.49	-	-	none	-	-	(433) Light Up The Pokemon
+310	12402	puzzle_chest	action	-	433	5260.39	200.38	9710.43	-	-	none	-	-	(433) Place Here
+311	12403	puzzle_chest	action	-	433	5266.13	200.81	9712.62	-	-	none	-	-	(433) Place Here
+312	12404	puzzle_chest	item	-	433	5275.77	201.23	9717.37	-	-	none	-	-	(433) Puzzle Chest
+313	12405	puzzle_chest	action	-	434	5171.72	200.28	9405.19	-	-	none	-	-	(434) Stand Here
+314	12406	puzzle_chest	item	-	434	5025.36	201.59	9346.80	-	-	none	-	-	(434) Puzzle Chest
+315	12407	puzzle_chest	action	-	435	5009.61	201.25	9292.26	-	-	none	-	-	(435) Stand Here & Kill The Enemies
+316	12408	puzzle_chest	action	-	435	5003.74	201.13	9289.00	-	-	none	-	-	(435) Stand Here
+317	12409	puzzle_chest	action	-	435	4942.93	229.54	9312.55	-	-	none	-	-	(435) Interact
+318	12410	puzzle_chest	action	-	435	4926.00	232.10	9329.00	-	-	none	-	-	(435) Interact
+319	12411	puzzle_chest	action	-	435	4953.49	269.90	9322.79	-	-	none	-	-	(435) Interact
+320	12412	puzzle_chest	item	-	435	5008.35	201.47	9294.32	-	-	none	-	-	(435) Puzzle Chest
+321	12413	puzzle_chest	action	-	436	5389.97	232.43	9611.83	-	-	none	-	-	(436) Get Special Skill
+322	12414	puzzle_chest	action	-	436	5401.86	234.57	9623.86	-	-	none	-	-	(436) Stand Here & Kill The Enemies
+323	12415	puzzle_chest	action	-	436	5403.58	234.81	9623.36	-	-	none	-	-	(436) Hold LMB, Release When Projectile Is Near To Parry
+324	12416	puzzle_chest	item	-	436	5404.65	236.19	9634.39	-	-	none	-	-	(436) Puzzle Chest
+325	12417	puzzle_chest	action	-	437	5387.36	202.24	9690.51	-	-	none	-	-	(437) Shoot The Pokemon Over There
+326	12418	puzzle_chest	item	-	437	5395.77	203.54	9694.61	93001	2.48	sure	-	-	(437) Puzzle Chest
+327	12419	puzzle_chest	action	other	438	5396.77	226.60	9573.33	-	-	none	-	-	(438) Get Special Skill - Cut That
+328	12420	puzzle_chest	action	-	438	5417.35	226.63	9566.50	-	-	none	-	-	(438) Stand Here
+329	12421	puzzle_chest	item	-	438	5428.67	227.06	9559.71	-	-	none	-	-	(438) Puzzle Chest
+330	12422	puzzle_chest	action	-	439	5425.63	226.93	9559.84	-	-	none	-	-	(439) Pick Up The Pokemon
+331	12423	puzzle_chest	item	other	439	5448.29	229.09	9552.12	-	-	none	-	-	(439) Shoot Here - Puzzle Chest
+332	12424	puzzle_chest	action	other	440	5486.27	228.56	9531.34	-	-	none	-	-	(440) Stand Here & Kill The Enemies - Wait For The Flying Thing To Light Up The Pokemon
+333	12425	puzzle_chest	item	-	440	5490.75	228.85	9534.35	-	36.56	none	-	-	(440) Puzzle Chest
+334	12426	puzzle_chest	action	-	441	5511.51	225.44	9551.53	-	-	none	-	-	(441) Pick Up The Pokemon
+335	12427	puzzle_chest	action	-	441	5527.85	224.62	9524.71	-	-	none	-	-	(441) Shoot Here
+336	12428	puzzle_chest	item	-	441	5524.57	224.70	9524.43	-	-	none	-	-	(441) Puzzle Chest
+337	12429	puzzle_chest	action	other	442	5556.41	222.82	9527.74	-	-	none	-	-	(442) Pick Up - Shoot The Two Purple Cubes On Both Sides
+338	12430	puzzle_chest	item	-	442	5548.10	223.50	9529.72	-	-	none	-	-	(442) Puzzle Chest
+339	12431	puzzle_chest	action	-	443	5575.25	221.64	9525.28	-	-	none	-	-	(443) Follow The Flying Thing
+340	12432	puzzle_chest	item	-	443	5601.55	227.79	9508.49	-	-	none	-	-	(443) Puzzle Chest
+341	12433	puzzle_chest	action	-	444	5456.25	229.06	9599.27	-	-	none	-	-	(444) Follow The Flying Thing
+342	12434	puzzle_chest	item	-	444	5482.93	227.64	9604.67	-	-	none	-	-	(444) Puzzle Chest
+343	12435	puzzle_chest	action	-	445	5511.96	226.53	9606.41	-	-	none	-	-	(445) Pick Up
+344	12436	puzzle_chest	action	-	445	5500.50	227.91	9611.26	-	-	none	-	-	(445) Shoot Here
+345	12437	puzzle_chest	item	-	445	5495.75	227.85	9610.79	-	-	none	-	-	(445) Puzzle Chest
+346	12438	puzzle_chest	action	-	446	5508.28	226.49	9598.36	-	-	none	-	-	(446) Pick Up The Pokemon
+347	12439	puzzle_chest	action	other	446	5504.36	226.11	9606.57	-	-	none	-	-	(446) Shoot Here - Pick Up
+348	12440	puzzle_chest	action	-	446	5498.30	227.59	9599.92	-	-	none	-	-	(446) Shoot Here
+349	12441	puzzle_chest	item	-	446	5487.59	227.46	9597.21	-	-	none	-	-	(446) Puzzle Chest
+350	12442	puzzle_chest	action	other	447	5474.52	224.05	9572.37	-	-	none	-	-	(447) Pick Up - Shoot Here - Follow The Flying Thing
+351	12443	puzzle_chest	item	-	447	5492.36	226.54	9599.10	-	-	none	-	-	(447) Puzzle Chest
+352	12444	puzzle_chest	action	-	448	5520.44	227.47	9567.51	-	-	none	-	-	(448) Follow The Flying Thing
+353	12445	puzzle_chest	item	-	448	5514.76	233.83	9589.12	-	21.16	none	-	-	(448) Puzzle Chest
+354	12446	puzzle_chest	action	-	449	5524.72	226.37	9611.14	-	-	none	-	-	(449) Follow The Flying Thing
+355	12447	puzzle_chest	item	-	449	5546.33	226.82	9602.86	-	29.27	none	-	-	(449) Puzzle Chest
+356	12448	puzzle_chest	action	-	450	5597.12	237.62	9598.56	-	-	none	-	-	(450) Follow The Flying Thing
+357	12449	puzzle_chest	action	-	450	5561.74	219.65	9539.10	-	-	none	-	-	(450) Interact
+358	12450	puzzle_chest	item	-	450	5565.78	220.02	9537.47	-	36.06	none	-	-	(450) Puzzle Chest
+359	12451	puzzle_chest	action	-	451	5578.31	221.20	9537.66	-	-	none	-	-	(451) Pick Up
+360	12452	puzzle_chest	action	other	451	5577.92	220.65	9552.76	-	-	none	-	-	(451) Light Up The Pokemon - Shoot The Pokemon Over There
+361	12453	puzzle_chest	item	-	451	5593.00	219.93	9549.53	92997	6.98	sure	-	-	(451) Puzzle Chest
+362	12454	puzzle_chest	action	-	452	5596.78	220.07	9551.54	-	-	none	-	-	(452) Follow The Flying Thing
+363	12455	puzzle_chest	item	-	452	5614.26	221.94	9565.76	-	20.29	none	-	-	(452) Puzzle Chest
+364	12456	puzzle_chest	action	-	453,454	5467.11	253.56	9772.69	-	-	none	-	-	(453,454) Shoot Slimes
+365	12457	puzzle_chest	item	-	453,454	5465.13	253.15	9764.51	-	34.99	none	-	-	(453,454) Puzzle Chest
+366	12458	puzzle_chest	action	other	455,456,457	5470.25	254.89	9642.30	-	-	none	-	-	(455,456,457) Pick Up - Shoot Here - Pick Up
+367	12459	puzzle_chest	action	-	455,456,457	5486.59	258.21	9663.60	-	-	none	-	-	(455,456,457) Shoot Here
+368	12460	puzzle_chest	action	-	455,456,457	5472.20	254.83	9642.65	-	-	none	-	-	(455,456,457) Pick Up
+369	12459	puzzle_chest	action	-	455,456,457	5486.59	258.21	9663.60	-	-	none	-	-	(455,456,457) Shoot Here
+370	12461	puzzle_chest	action	-	455,456,457	5489.79	258.38	9667.25	-	-	none	-	-	(455,456,457) Pick Up The Pokemon
+371	12462	puzzle_chest	action	-	455,456,457	5474.55	257.94	9676.91	-	-	none	-	-	(455,456,457) Place Here
+372	12463	puzzle_chest	action	-	455,456,457	5449.91	258.86	9666.51	-	-	none	-	-	(455,456,457) Stand Here
+373	12464	puzzle_chest	action	-	455,456,457	5446.26	259.00	9665.68	-	-	none	-	-	(455,456,457) Pick Up The Pokemon
+374	12465	puzzle_chest	action	-	455,456,457	5473.54	258.15	9672.00	-	-	none	-	-	(455,456,457) Place Here
+375	12466	puzzle_chest	action	-	455,456,457	5453.70	258.20	9657.85	-	-	none	-	-	(455,456,457) Pick Up The Pokemon
+376	12467	puzzle_chest	action	-	455,456,457	5468.56	258.95	9671.52	-	-	none	-	-	(455,456,457) Place Here
+377	12468	puzzle_chest	item	-	455,456,457	5471.61	257.94	9676.33	-	33.97	none	-	-	(455,456,457) Puzzle Chest
+378	12469	puzzle_chest	action	-	458	5478.40	257.71	9671.83	-	-	none	-	-	(458) Pick Up The Pokemon
+379	12470	puzzle_chest	action	other	458	5489.16	258.37	9660.58	-	-	none	-	-	(458) Shoot Here - Pick Up
+380	12471	puzzle_chest	action	-	458	5478.27	256.99	9683.07	-	-	none	-	-	(458) Lead The Cow Here
+381	12472	puzzle_chest	action	-	458	5463.23	258.08	9695.45	-	-	none	-	-	(458) Lead The Cow Here
+382	12473	puzzle_chest	action	-	458	5441.87	250.81	9714.35	-	-	none	-	-	(458) Lead The Cow Here
+383	12474	puzzle_chest	action	-	458	5425.69	249.21	9727.23	-	-	none	-	-	(458) Lead The Cow Here
+384	12475	puzzle_chest	action	-	458	5417.43	249.37	9729.59	-	-	none	-	-	(458) Shoot Here
+385	12476	puzzle_chest	item	-	458	5421.15	249.08	9726.87	-	-	none	-	-	(458) Puzzle Chest
+386	12477	puzzle_chest	action	-	459	5379.59	11.61	9842.72	-	-	none	-	-	(459) Investigate
+387	12478	puzzle_chest	item	-	459	5405.07	11.59	9839.82	-	-	none	-	-	(459) Puzzle Chest
+388	12479	puzzle_chest	action	-	460	5455.10	7.61	9908.00	-	-	none	-	-	(460) Interact
+389	12480	puzzle_chest	action	-	460	5455.56	22.56	9918.37	-	-	none	-	-	(460) Pick Up
+390	12481	puzzle_chest	action	-	460	5454.19	23.61	9927.44	-	-	none	-	-	(460) Shoot Here
+391	12482	puzzle_chest	item	-	460	5453.92	23.68	9929.67	-	15.50	none	-	-	(460) Puzzle Chest
+392	12483	puzzle_chest	action	-	461	5391.56	11.59	9902.86	-	-	none	-	-	(461) Get Special Skill
+393	12484	puzzle_chest	action	-	461	5392.76	11.61	9879.64	-	-	none	-	-	(461) Hold LMB, Release When Projectile Is Near To Parry
+394	12485	puzzle_chest	item	-	461	5392.05	11.59	9874.83	-	-	none	-	-	(461) Puzzle Chest
+395	12486	puzzle_chest	action	-	462	5255.84	11.62	9829.46	-	-	none	-	-	(462) Pick Up
+396	12487	puzzle_chest	action	-	462	5264.87	18.15	9831.81	-	-	none	-	-	(462) Shoot Here
+397	12488	puzzle_chest	item	-	462	5266.65	11.59	9834.99	-	-	none	-	-	(462) Puzzle Chest
+398	12489	puzzle_chest	action	-	463	5221.00	-7.25	9842.08	-	-	none	-	-	(463) Pick Up
+399	12490	puzzle_chest	action	-	463	5210.62	-7.71	9845.03	-	-	none	-	-	(463) Shoot Here
+400	12491	puzzle_chest	item	-	463	5207.96	-7.69	9843.84	-	11.38	ambiguous	-	-	(463) Puzzle Chest
+401	12492	puzzle_chest	action	other	464	5565.42	204.36	9498.76	-	-	none	-	-	(464) Get Special Skill - Shoot Slimes
+402	12493	puzzle_chest	item	-	464	5567.31	204.35	9499.31	-	-	none	-	-	(464) Puzzle Chest
+403	12494	puzzle_chest	item	other	465	5647.94	127.30	9468.33	-	7.35	ambiguous	-	-	(465) Break This x2 - Dig Up - Puzzle Chest
+404	12495	puzzle_chest	item	other	466	5641.13	126.56	9460.68	-	2.68	ambiguous	-	-	(466) Dig Up x4 - Puzzle Chest
+405	12496	puzzle_chest	item	other	467	5635.73	128.99	9452.64	-	8.19	ambiguous	-	-	(467) Dig Up x2 - Puzzle Chest
+406	12497	puzzle_chest	item	other	468	5632.66	128.62	9460.46	-	9.49	ambiguous	-	-	(468) Dig Up x5 - Puzzle Chest
+407	12498	puzzle_chest	item	other	469	5640.20	128.41	9476.06	-	10.48	ambiguous	-	-	(469) Dig Up - Puzzle Chest
+408	12499	puzzle_chest	action	-	470	5742.49	234.84	9548.60	-	-	none	-	-	(470) Stand Here
+409	12500	puzzle_chest	item	-	470	5877.30	260.54	9542.15	-	31.57	none	-	-	(470) Puzzle Chest
+410	12501	puzzle_chest	action	-	471	5583.23	220.66	9780.59	-	-	none	-	-	(471) Get Special Skill
+411	12502	puzzle_chest	action	-	471	5555.20	233.10	9758.57	-	-	none	-	-	(471) Shoot Here x2
+412	12503	puzzle_chest	item	-	471	5553.55	233.90	9758.07	-	-	none	-	-	(471) Puzzle Chest
+413	12504	puzzle_chest	action	-	472	5583.51	220.50	9782.34	-	-	none	-	-	(472) Get Special Skill
+414	12505	puzzle_chest	action	-	472	5571.43	220.25	9792.85	-	-	none	-	-	(472) Hold LMB, Release When Projectile Is Near To Parry
+415	12506	puzzle_chest	item	-	472	5563.44	221.56	9805.43	-	-	none	-	-	(472) Puzzle Chest
+416	12507	puzzle_chest	action	-	473	5616.38	223.83	9836.80	-	-	none	-	-	(473) Pick Up The Pokemon
+417	12508	puzzle_chest	action	-	473	5635.78	229.21	9843.22	-	-	none	-	-	(473) Shoot Here
+418	12507	puzzle_chest	action	-	473	5616.38	223.83	9836.80	-	-	none	-	-	(473) Pick Up The Pokemon
+419	12508	puzzle_chest	action	-	473	5635.78	229.21	9843.22	-	-	none	-	-	(473) Shoot Here
+420	12509	puzzle_chest	item	-	473	5638.40	229.42	9842.80	-	-	none	-	-	(473) Puzzle Chest
+421	12510	puzzle_chest	action	other	474	5643.96	223.41	9812.23	-	-	none	-	-	(474) Pick Up - Shoot Here - Pick Up
+422	12511	puzzle_chest	action	-	474	5658.34	223.37	9821.74	-	-	none	-	-	(474) Shoot Here
+423	12512	puzzle_chest	action	-	474	5641.31	223.87	9813.70	-	-	none	-	-	(474) Pick Up
+424	12511	puzzle_chest	action	-	474	5658.34	223.37	9821.74	-	-	none	-	-	(474) Shoot Here
+425	12513	puzzle_chest	item	-	474	5661.05	224.11	9822.59	-	-	none	-	-	(474) Puzzle Chest
+426	12514	puzzle_chest	action	-	475	5678.10	228.32	9835.14	-	-	none	-	-	(475) Pick Up
+427	12515	puzzle_chest	action	-	475	5652.45	228.01	9861.24	-	-	none	-	-	(475) Shoot Here
+428	12516	puzzle_chest	item	-	475	5652.12	228.71	9864.63	-	-	none	-	-	(475) Puzzle Chest
+429	12517	puzzle_chest	action	-	476	5703.50	224.13	9886.86	-	-	none	-	-	(476) Get Special Skill
+430	12518	puzzle_chest	action	-	476	5725.47	231.29	9867.38	-	-	none	-	-	(476) Shoot Here
+431	12519	puzzle_chest	item	-	476	5725.25	229.84	9872.92	-	37.02	none	-	-	(476) Puzzle Chest
+432	12520	puzzle_chest	action	-	-	5702.48	223.62	9888.83	-	-	none	-	-	Get Special Skill
+433	12521	puzzle_chest	action	-	-	5699.09	223.29	9893.38	-	-	none	-	-	Shoot Here
+434	12522	puzzle_chest	action	other	477,478	5661.99	229.60	9940.59	-	-	none	-	-	(477,478) Get Special Skill - Cut That
+435	12523	puzzle_chest	item	-	477,478	5652.63	233.84	9924.43	-	20.21	none	-	-	(477,478) Puzzle Chest
+436	12524	puzzle_chest	action	-	479	5678.81	217.42	9978.10	-	-	none	-	-	(479) Stand Here & Kill The Enemies
+437	12525	puzzle_chest	item	-	479	5678.03	216.46	9985.74	93056	3.23	sure	-	-	(479) Puzzle Chest
+438	12526	puzzle_chest	item	-	480	5688.12	224.43	9938.64	-	16.08	none	-	-	(480) Puzzle Chest
+439	12527	puzzle_chest	action	-	481	5611.91	207.43	10040.35	-	-	none	-	-	(481) Get Special Skill
+440	12528	puzzle_chest	action	-	481	5599.56	204.57	10018.94	-	-	none	-	-	(481) Cut This
+441	12529	puzzle_chest	item	-	481	5590.59	203.01	10017.96	-	-	none	-	-	(481) Puzzle Chest
+442	12530	puzzle_chest	action	other	482	5560.39	201.61	9957.30	-	-	none	-	-	(482) Get Special Skill - Shoot Slimes
+443	12531	puzzle_chest	item	-	482	5543.22	198.89	9966.84	-	-	none	-	-	(482) Puzzle Chest
+444	12532	puzzle_chest	action	-	483	5533.07	200.09	9913.28	-	-	none	-	-	(483) Stand Here
+445	12533	puzzle_chest	action	-	483	5519.32	200.03	9913.84	-	-	none	-	-	(483) Stand Here
+446	12534	puzzle_chest	action	-	483	5507.18	200.13	9920.23	-	-	none	-	-	(483) Stand Here
+447	12535	puzzle_chest	action	-	483	5488.47	200.46	9927.01	-	-	none	-	-	(483) Stand Here
+448	12536	puzzle_chest	action	-	483	5470.64	200.60	9923.34	-	-	none	-	-	(483) Stand Here
+449	12537	puzzle_chest	action	-	483	5461.34	200.19	9907.17	-	-	none	-	-	(483) Stand Here
+450	12538	puzzle_chest	action	-	483	5453.73	200.25	9898.82	-	-	none	-	-	(483) Stand Here
+451	12539	puzzle_chest	item	-	483	5451.66	200.31	9896.68	-	30.18	none	-	-	(483) Puzzle Chest
+452	12540	puzzle_chest	action	other	484	5586.72	207.92	10065.18	-	-	none	-	-	(484) Get Special Skill - Shoot Slimes
+453	12541	puzzle_chest	item	-	484	5588.75	208.59	10068.20	-	-	none	-	-	(484) Puzzle Chest
+454	12542	puzzle_chest	action	other	485	5587.13	202.22	10186.51	-	-	none	-	-	(485) Pick Up The Pokemon - Shoot Here
+455	12543	puzzle_chest	action	other	485	5601.52	200.72	10196.94	-	-	none	-	-	(485) Pick Up The Pokemon - Shoot Here x3
+456	12544	puzzle_chest	action	-	485	5587.93	201.40	10200.26	-	-	none	-	-	(485) Place Here
+457	12545	puzzle_chest	action	-	485	5590.21	201.00	10209.41	-	-	none	-	-	(485) Place Here
+458	12546	puzzle_chest	action	-	485	5593.71	201.07	10215.75	-	-	none	-	-	(485) Place Here
+459	12547	puzzle_chest	action	-	485	5598.37	201.21	10218.84	-	-	none	-	-	(485) Place Here
+460	12548	puzzle_chest	item	-	485	5605.83	200.90	10222.65	-	-	none	-	-	(485) Puzzle Chest
+461	12549	puzzle_chest	action	-	486,487,488	5786.37	201.12	10218.39	-	-	none	-	-	(486,487,488) Interact
+462	12550	puzzle_chest	action	-	486,487,488	5764.22	202.94	10354.75	-	-	none	-	-	(486,487,488) Pick Up The Pokemon
+463	12551	puzzle_chest	action	other	486,487,488	5756.87	203.59	10353.81	-	-	none	-	-	(486,487,488) Shoot Here - Get Special Skill
+464	12552	puzzle_chest	action	-	-	5745.65	202.70	10364.09	-	-	none	-	-	Hold LMB, Release When Projectile Is Near To Parry
+465	12553	puzzle_chest	action	-	486,487,488	5785.78	201.88	10337.88	-	-	none	-	-	(486,487,488) Stand Here
+466	12554	puzzle_chest	action	-	486,487,488	5742.12	202.67	10372.94	-	-	none	-	-	(486,487,488) Stand Here
+467	12555	puzzle_chest	action	-	486,487,488	5754.24	202.80	10362.93	-	-	none	-	-	(486,487,488) You Must Follow Along
+468	12556	puzzle_chest	item	-	486,487,488	5764.23	203.98	10369.84	-	-	none	-	-	(486,487,488) Puzzle Chest
+469	12557	puzzle_chest	action	-	489	5657.08	213.01	10071.83	-	-	none	-	-	(489) Stand Here
+470	12558	puzzle_chest	item	-	489	5791.00	204.06	10033.47	-	-	none	-	-	(489) Puzzle Chest
+471	12559	puzzle_chest	action	other	490	5834.28	201.13	10136.22	-	-	none	-	-	(490) Dig Up - Pick Up
+472	12560	puzzle_chest	action	-	490	5815.96	206.90	10142.33	-	-	none	-	-	(490) Shoot Here
+473	12561	puzzle_chest	item	-	490	5811.88	206.98	10139.50	-	-	none	-	-	(490) Puzzle Chest
+474	12562	puzzle_chest	action	-	491	5667.01	278.67	9712.55	-	-	none	-	-	(491) Stand Here
+475	12563	puzzle_chest	action	-	491	5670.48	279.60	9722.14	-	-	none	-	-	(491) Interact
+476	12564	puzzle_chest	action	-	491	5676.74	279.73	9725.67	-	-	none	-	-	(491) Pick Up The Pokemon
+477	12565	puzzle_chest	action	-	491	5664.41	278.81	9714.24	-	-	none	-	-	(491) Shoot Here
+478	12564	puzzle_chest	action	-	491	5676.74	279.73	9725.67	-	-	none	-	-	(491) Pick Up The Pokemon
+479	12565	puzzle_chest	action	-	491	5664.41	278.81	9714.24	-	-	none	-	-	(491) Shoot Here
+480	12566	puzzle_chest	item	-	491	5662.70	278.69	9715.10	-	-	none	-	-	(491) Puzzle Chest
+481	12567	puzzle_chest	action	other	492	5622.61	221.94	9763.76	-	-	none	-	-	(492) Get Special Skill - Cut This
+482	12568	puzzle_chest	item	-	492	5615.32	220.34	9770.27	93004	4.07	sure	-	-	(492) Puzzle Chest
+483	12569	puzzle_chest	action	-	493	5751.17	269.68	9658.14	-	-	none	-	-	(493) Pick Up
+484	12570	puzzle_chest	action	-	493	5739.25	262.77	9682.87	-	-	none	-	-	(493) Shoot Here
+485	12571	puzzle_chest	item	-	493	5735.44	262.10	9682.62	92998	9.23	sure	-	-	(493) Puzzle Chest
+486	12572	puzzle_chest	action	-	494	5737.82	262.31	9684.20	-	-	none	-	-	(494) Pick Up
+487	12573	puzzle_chest	action	other	494	5712.63	262.03	9680.32	-	-	none	-	-	(494) Shoot Here - Interact - Follow The Wolf
+488	12574	puzzle_chest	item	-	494	5714.24	272.13	9594.93	-	38.76	none	-	-	(494) Puzzle Chest
+489	12575	puzzle_chest	action	other	495	5690.14	264.91	9626.23	-	-	none	-	-	(495) Interact - Follow The Wolf
+490	12576	puzzle_chest	item	-	495	5718.32	272.79	9595.38	-	-	none	-	-	(495) Puzzle Chest
+491	12577	puzzle_chest	action	other	496	5744.40	282.44	9787.44	-	-	none	-	-	(496) Interact - Set The Clock To Midnight
+492	12578	puzzle_chest	action	other	496	5736.45	284.67	9800.53	-	-	none	-	-	(496) Interact - Follow The Wolf
+493	12579	puzzle_chest	action	other	496	5743.04	276.90	9749.82	-	-	none	-	-	(496) Interact - Follow The Wolf
+494	12580	puzzle_chest	action	other	496	5766.13	279.81	9728.58	-	-	none	-	-	(496) Interact - Follow The Wolf
+495	12581	puzzle_chest	item	-	496	5717.95	271.83	9600.24	-	36.22	none	-	-	(496) Puzzle Chest
+496	12582	puzzle_chest	action	-	497	5715.56	271.73	9598.10	-	-	none	-	-	(497) Interact
+497	12583	puzzle_chest	action	-	497	5878.90	364.36	9617.91	-	-	none	-	-	(497) Interact
+498	12584	puzzle_chest	item	-	497	5880.09	362.94	9620.37	-	14.87	ambiguous	-	-	(497) Puzzle Chest
+499	12585	puzzle_chest	action	-	498,499	5862.76	227.14	9590.29	-	-	none	-	-	(498,499) Pick Up
+500	12586	puzzle_chest	action	-	498,499	5853.25	228.95	9586.36	-	-	none	-	-	(498,499) Place Here
+501	12587	puzzle_chest	action	-	498,499	5829.26	227.74	9639.58	-	-	none	-	-	(498,499) Pick Up
+502	12588	puzzle_chest	action	-	498,499	5841.32	227.68	9637.51	-	-	none	-	-	(498,499) Place Here
+503	12589	puzzle_chest	action	-	498,499	5837.86	227.08	9638.64	-	-	none	-	-	(498,499) Pick Up
+504	12590	puzzle_chest	action	-	498,499	5850.53	225.27	9621.00	-	-	none	-	-	(498,499) Lead The Cow Over There
+505	12591	puzzle_chest	action	-	498,499	5856.06	224.66	9599.91	-	-	none	-	-	(498,499) Lead The Cow Over There
+506	12592	puzzle_chest	action	other	498,499	5854.56	228.34	9589.38	-	-	none	-	-	(498,499) Lead The Cow Over There - Talk To NPC
+507	12593	puzzle_chest	item	-	498,499	5851.52	228.89	9587.60	-	29.28	none	-	-	(498,499) Puzzle Chest
+508	12594	puzzle_chest	action	-	500	5857.95	206.39	9614.80	-	-	none	-	-	(500) Dig Up
+509	12595	puzzle_chest	action	-	500	5837.05	193.88	9608.85	-	-	none	-	-	(500) Dig Up
+510	12596	puzzle_chest	action	-	500	5819.67	183.47	9625.20	-	-	none	-	-	(500) Dig Up x2
+511	12597	puzzle_chest	item	-	500	5820.41	183.28	9626.32	-	-	none	-	-	(500) Puzzle Chest
+512	12598	puzzle_chest	action	-	501	5831.86	263.73	9802.19	-	-	none	-	-	(501) Pick Up The Pokemon
+513	12599	puzzle_chest	action	-	501	5829.55	263.58	9808.97	-	-	none	-	-	(501) Shoot Here
+514	12600	puzzle_chest	action	-	501	5779.55	257.13	9853.01	-	-	none	-	-	(501) Hold LMB, Release When Projectile Is Near To Parry
+515	12601	puzzle_chest	item	-	501	5830.13	263.59	9809.88	-	39.56	none	-	-	(501) Puzzle Chest
+516	12602	puzzle_chest	action	-	502	5832.74	263.80	9803.93	-	-	none	-	-	(502) Pick Up
+517	12603	puzzle_chest	action	-	502	5830.12	263.29	9793.71	-	-	none	-	-	(502) Shoot Here
+518	12602	puzzle_chest	action	-	502	5832.74	263.80	9803.93	-	-	none	-	-	(502) Pick Up
+519	12604	puzzle_chest	action	-	502	5825.21	263.01	9816.87	-	-	none	-	-	(502) Shoot Here
+520	12602	puzzle_chest	action	-	502	5832.74	263.80	9803.93	-	-	none	-	-	(502) Pick Up
+521	12605	puzzle_chest	action	-	502	5813.61	264.53	9801.18	-	-	none	-	-	(502) Shoot Here
+522	12606	puzzle_chest	item	-	502	5815.97	264.55	9794.95	-	21.23	none	-	-	(502) Puzzle Chest
+523	12607	puzzle_chest	action	-	503	5801.03	253.13	9859.42	-	-	none	-	-	(503) Dig Up
+524	12608	puzzle_chest	action	-	503	5803.15	253.94	9854.19	-	-	none	-	-	(503) Enter Kuuhenki To Solve Puzzle
+525	12609	puzzle_chest	action	-	503	5835.30	249.31	9842.48	-	-	none	-	-	(503) Shoot Here
+526	12610	puzzle_chest	item	-	503	5834.10	249.47	9840.53	-	-	none	-	-	(503) Puzzle Chest
+527	12611	puzzle_chest	action	other	504	5917.99	244.31	9802.50	-	-	none	-	-	(504) Get Special Skill - Light Up The Pokemon
+528	12612	puzzle_chest	action	-	504	5936.25	244.20	9798.48	-	-	none	-	-	(504) Shoot Here
+529	12613	puzzle_chest	action	-	504	5920.86	244.15	9801.21	-	-	none	-	-	(504) Pick Up The Pokemon
+530	12614	puzzle_chest	action	-	504	5943.17	239.82	9808.97	-	-	none	-	-	(504) Place Here
+531	12615	puzzle_chest	action	-	504	5931.37	243.85	9796.74	-	-	none	-	-	(504) Pick Up
+532	12616	puzzle_chest	action	-	504	5940.34	241.42	9805.96	-	-	none	-	-	(504) Stand Here
+533	12617	puzzle_chest	item	-	504	5918.81	246.19	9787.92	-	-	none	-	-	(504) Puzzle Chest
+534	12618	puzzle_chest	action	-	505	6068.08	227.90	9803.49	-	-	none	-	-	(505) Enter Kuuhenki To Solve Puzzle
+535	12619	puzzle_chest	item	-	505	6080.40	228.90	9792.48	-	-	none	-	-	(505) Puzzle Chest
+536	12620	puzzle_chest	action	other	506	6097.86	223.06	9721.73	-	-	none	-	-	(506) Dig Up - Pick Up
+537	12621	puzzle_chest	action	other	506	6101.74	224.12	9714.04	-	-	none	-	-	(506) Shoot Here - Pick Up The Pokemon
+538	12622	puzzle_chest	action	other	506	6125.75	238.67	9677.83	-	-	none	-	-	(506) Shoot Here - Get Special Skill
+539	12623	puzzle_chest	action	-	506	6178.50	220.85	9680.68	-	-	none	-	-	(506) Shoot Here
+540	12624	puzzle_chest	action	-	506	6133.67	219.35	9699.39	-	-	none	-	-	(506) Interact
+541	12625	puzzle_chest	item	-	506	6134.20	219.24	9697.64	-	-	none	-	-	(506) Puzzle Chest
+542	12626	puzzle_chest	action	-	507,508	6397.99	410.29	9737.63	-	-	none	-	-	(507,508) Hold LMB, Release When Projectile Is Near To Parry
+543	12627	puzzle_chest	item	-	507,508	6398.78	410.29	9732.85	-	-	none	-	-	(507,508) Puzzle Chest
+544	12628	puzzle_chest	action	other	509	6185.63	215.25	10018.32	-	-	none	-	-	(509) Investigate - Pick Up The Pokemon
+545	12629	puzzle_chest	action	-	509	6176.16	215.07	10020.94	-	-	none	-	-	(509) Shoot Here
+546	12630	puzzle_chest	action	-	509	6176.95	213.80	10017.32	-	-	none	-	-	(509) Investigate
+547	12631	puzzle_chest	action	-	509	6190.14	214.06	10026.54	-	-	none	-	-	(509) Investigate
+548	12632	puzzle_chest	action	-	509	6202.01	215.79	10019.79	-	-	none	-	-	(509) Interact
+549	12633	puzzle_chest	item	-	509	6199.88	216.95	10018.71	-	32.29	none	-	-	(509) Puzzle Chest
+550	12634	puzzle_chest	action	-	510	6205.00	225.55	9968.20	-	-	none	-	-	(510) Pick Up
+551	12635	puzzle_chest	action	other	510	6196.48	224.87	9971.98	-	-	none	-	-	(510) Shoot Here - Pick Up The Pokemon
+552	12636	puzzle_chest	action	-	510	6195.53	224.13	9985.87	-	-	none	-	-	(510) Shoot Here
+553	12637	puzzle_chest	item	-	510	6189.76	224.21	9999.68	-	35.18	none	-	-	(510) Puzzle Chest
+554	12638	puzzle_chest	action	-	511,512	6239.39	216.75	10069.31	-	-	none	-	-	(511,512) Pick Up
+555	12639	puzzle_chest	action	other	511,512	6227.44	215.44	10069.03	-	-	none	-	-	(511,512) Shoot Here - Get Special Skill
+556	12640	puzzle_chest	action	-	511,512	6218.76	214.38	10065.42	-	-	none	-	-	(511,512) Hold LMB, Release When Projectile Is Near To Parry
+557	12641	puzzle_chest	item	-	511,512	6221.17	215.28	10072.64	-	-	none	-	-	(511,512) Puzzle Chest
+558	12642	puzzle_chest	action	-	513,514,515	6032.24	200.29	10070.86	-	-	none	-	-	(513,514,515) Shoot Slimes
+559	12643	puzzle_chest	action	other	513,514,515	6032.32	200.54	10111.95	-	-	none	-	-	(513,514,515) Pick Up The Pokemon - Shoot Over There - Get Special Skill
+560	12644	puzzle_chest	action	-	-	6032.36	200.83	10110.10	-	-	none	-	-	Hold LMB, Release When Projectile Is Near To Parry
+561	12645	puzzle_chest	action	-	513,514,515	6036.92	199.86	10113.62	-	-	none	-	-	(513,514,515) Shoot Slimes
+562	12646	puzzle_chest	item	-	513	6032.21	199.97	10117.86	-	-	none	-	-	(513) Puzzle Chest
+563	12647	puzzle_chest	item	-	514	6041.46	200.07	10120.68	-	-	none	-	-	(514) Puzzle Chest
+564	12648	puzzle_chest	item	-	515	6031.35	200.73	10075.92	-	-	none	-	-	(515) Puzzle Chest
+565	12649	puzzle_chest	action	-	-	1734.43	225.90	9490.17	-	-	none	-	-	Open The Oculus File And Run It
+566	12650	puzzle_chest	action	-	-	1732.62	226.05	9493.54	-	-	none	-	-	Offer All Oculi
+567	12651	puzzle_chest	action	-	-	1642.91	205.38	9951.90	-	-	none	-	-	Build The Meeting Point
+568	12652	puzzle_chest	action	-	-	1817.00	240.17	10363.29	-	-	none	-	-	Build The Meeting Point
+569	12653	puzzle_chest	action	-	-	3715.93	234.19	9186.52	-	-	none	-	-	Build The Meeting Point
+570	12654	puzzle_chest	action	-	-	5481.41	195.78	9717.60	-	-	none	-	-	Build The Meeting Point
+571	12655	puzzle_chest	action	-	-	5941.57	287.88	9722.67	-	-	none	-	-	Build The Meeting Point
+572	12656	puzzle_chest	action	-	-	6052.23	231.83	9920.01	-	-	none	-	-	Build The Meeting Point
+573	12657	other	item	-	-	2223.95	200.53	10797.73	88456	4.64	sure	-	-	Shrine Of Depths
+574	12658	other	item	-	-	1336.13	202.48	10074.88	88457	8.43	sure	-	-	Shrine Of Depths
+575	12659	other	item	-	-	2219.64	251.63	9371.37	88458	4.10	sure	-	-	Shrine Of Depths
+576	12660	other	item	-	-	3600.62	201.76	9348.43	88459	1.75	sure	-	-	Shrine Of Depths
+577	12661	other	item	-	-	5261.27	201.53	9314.48	93188	4.51	sure	-	-	Shrine Of Depths
+578	12662	other	item	-	-	5834.24	202.66	10168.73	93187	6.12	sure	-	-	Shrine Of Depths
+579	12663	other	item	-	-	6365.07	307.93	9598.80	93189	12.77	sure	-	-	Shrine Of Depths
+580	12664	puzzle_chest	action	-	-	1814.40	202.02	10327.65	-	-	none	-	-	Kuuhenki Treasure
+581	12665	puzzle_chest	action	-	-	1586.20	204.22	9480.04	-	-	none	-	-	Kuuhenki Treasure
+582	12666	puzzle_chest	action	-	-	3440.58	201.78	9441.85	-	-	none	-	-	Kuuhenki Treasure
+583	12667	puzzle_chest	action	-	-	5436.26	211.78	9692.12	-	-	none	-	-	Kuuhenki Treasure
+584	12668	puzzle_chest	action	-	-	5926.11	200.57	9504.28	-	-	none	-	-	Kuuhenki Treasure
+585	12669	puzzle_chest	action	-	-	6148.40	201.03	9814.12	-	-	none	-	-	Kuuhenki Treasure

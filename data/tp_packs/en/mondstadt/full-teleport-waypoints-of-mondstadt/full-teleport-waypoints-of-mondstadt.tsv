@@ -1,0 +1,30 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Teleport Waypoints Of Mondstadt / Full Teleport Waypoints Of Mondstadt; from pxtk08/Electro-Cat-App-Data Data/Full Teleport Waypoints Of Mondstadt.zip (zip sha256 87370414e686db29e35f099c9db9cd7874f97976a23725fb8865aeb7047d366f); format: README.md
+0	24574	waypoint	item	other	1	2722.49	252.47	-1270.85	8	3.62	sure	3	59	(1) Mondstadt - Teleport Waypoint
+1	24575	waypoint	item	other	2	2832.25	265.61	-1627.13	-	16.87	none	3	60	(2) Mondstadt - Teleport Waypoint
+2	24576	other	item	other	3	2491.38	264.52	-1560.19	7201	12.65	sure	-	-	(3) Mondstadt - Domain
+3	24577	waypoint	item	other	4	2297.60	264.99	-1508.82	-	15.09	none	3	11	(4) Mondstadt - Teleport Waypoint
+4	24578	waypoint	item	other	5	1975.57	237.06	-1531.18	15	1.36	sure	3	12	(5) Mondstadt - Teleport Waypoint
+5	24579	statue	item	other	6	1929.66	196.74	-1266.02	13	5.65	sure	3	4	(6) Mondstadt - Statue Of The Seven
+6	24580	waypoint	item	other	7	2197.44	214.99	-1121.50	3	11.61	sure	3	8	(7) Mondstadt - Teleport Waypoint
+7	24581	waypoint	item	other	8	1994.07	212.45	-873.73	16	7.99	sure	3	5	(8) Mondstadt - Teleport Waypoint
+8	24582	statue	item	other	9	1858.06	258.63	-576.22	19	4.69	sure	3	3	(9) Mondstadt - Statue Of The Seven
+9	24583	other	item	other	10	1702.50	256.35	-662.70	7137	8.29	sure	-	-	(10) Mondstadt - Domain
+10	24584	other	item	other	11	1679.75	264.10	-892.10	7149	9.27	sure	-	-	(11) Mondstadt - Domain
+11	24585	waypoint	item	other	12	1790.80	236.40	-912.44	14	2.48	sure	3	15	(12) Mondstadt - Teleport Waypoint
+12	24586	waypoint	item	other	13	1596.87	288.62	-1132.69	6538	4.29	sure	3	209	(13) Mondstadt - Teleport Waypoint
+13	24587	waypoint	item	other	14	1461.53	258.66	-1436.96	18	10.41	sure	3	14	(14) Mondstadt - Teleport Waypoint
+14	24588	other	item	other	15	1328.42	303.75	-1868.85	7210	7.73	sure	-	-	(15) Mondstadt - Domain
+15	24589	waypoint	item	other	16	1439.32	329.70	-2002.95	17	9.19	sure	3	13	(16) Mondstadt - Teleport Waypoint
+16	24590	waypoint	item	other	17	2376.39	227.41	34.66	28	9.58	sure	3	34	(17) Mondstadt - Teleport Waypoint
+17	24591	waypoint	item	other	18	2651.70	300.84	118.67	24	4.37	sure	3	33	(18) Mondstadt - Teleport Waypoint
+18	24592	statue	item	other	19	2644.07	262.71	176.50	25	6.60	sure	3	29	(19) Mondstadt - Statue Of The Seven
+19	24593	waypoint	item	other	20	2580.97	207.39	342.57	26	1.73	sure	3	37	(20) Mondstadt - Teleport Waypoint
+20	24594	waypoint	item	other	21	2920.27	209.48	268.88	27	2.76	sure	3	36	(21) Mondstadt - Teleport Waypoint
+21	24595	waypoint	item	other	22	2786.09	216.67	-89.02	23	2.95	sure	3	35	(22) Mondstadt - Teleport Waypoint
+22	24596	waypoint	item	other	23	2582.97	267.19	-435.48	22	2.00	sure	3	69	(23) Mondstadt - Teleport Waypoint
+23	24597	waypoint	item	other	24	2293.64	255.09	-385.03	21	7.55	sure	3	57	(24) Mondstadt - Teleport Waypoint
+24	24598	waypoint	item	other	25	1863.83	204.16	-203.28	116	5.86	sure	3	61	(25) Mondstadt - Teleport Waypoint
+25	24599	waypoint	item	other	26	2179.40	213.72	-524.29	20	7.85	sure	3	58	(26) Mondstadt - Teleport Waypoint
+26	24600	waypoint	item	other	27	2261.41	273.20	-747.97	55	2.34	sure	3	122	(27) Mondstadt - Teleport Waypoint
+27	24601	waypoint	item	other	28	2277.05	221.07	-876.57	57	6.45	sure	3	10	(28) Mondstadt - Teleport Waypoint

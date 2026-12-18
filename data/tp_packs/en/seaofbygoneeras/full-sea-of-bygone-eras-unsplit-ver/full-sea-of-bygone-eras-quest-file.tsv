@@ -1,0 +1,70 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Sea Of Bygone Eras Unsplit Ver / Full Sea Of Bygone Eras Quest File; from pxtk08/Electro-Cat-App-Data Data/Full Sea Of Bygone Eras Unsplit Ver.zip (zip sha256 8ec7b52fde130a41114ee4444794cc80aeba5073740b32360f04ebd0c2e71a5f); format: README.md
+0	29588	other	action	-	1	1231.95	281.77	4435.60	-	-	none	-	-	1. Teleport Here To Trigger Quest
+1	29589	other	action	-	2	1202.42	295.41	4353.63	-	-	none	-	-	2. Teleport Here To Trigger Quest
+2	29590	other	action	-	3	1221.93	278.63	4211.53	-	-	none	-	-	3. Stand Here & Kill The Enemies
+3	29591	other	action	-	4	1194.57	219.97	4201.84	-	-	none	-	-	4. Teleport Here To Trigger Quest
+4	29592	other	action	-	5	1230.92	80.79	4042.64	-	-	none	-	-	5. Teleport Here To Trigger Quest
+5	29593	waypoint	item	-	6	1227.70	81.44	4033.36	-	-	none	-	-	6. Unlock Teleport Waypoint
+6	29594	other	action	-	7	1245.84	84.83	3934.78	-	-	none	-	-	7. Teleport Here To Trigger Quest
+7	29595	other	action	-	8	1275.53	108.49	3877.79	-	-	none	-	-	8. Teleport Here To Trigger Quest
+8	29596	other	action	-	9	1272.86	108.46	3857.10	-	-	none	-	-	9. Teleport Here To Trigger Quest
+9	29597	waypoint	item	-	10	1287.91	108.94	3877.76	-	-	none	-	-	10. Unlock Teleport Waypoint
+10	29598	other	action	-	11	1248.14	108.86	3858.62	-	-	none	-	-	11. Teleport Here To Trigger Quest
+11	29599	waypoint	item	-	12	1232.78	111.97	3837.56	-	-	none	-	-	12. Unlock Teleport Waypoint
+12	29600	other	action	-	13	1248.19	96.51	3819.87	-	-	none	-	-	13. Teleport Here To Trigger Quest
+13	29601	other	action	-	14	1307.31	108.67	3858.82	-	-	none	-	-	14. Teleport Here To Trigger Quest
+14	29602	other	action	-	15	1307.42	107.11	3847.83	-	-	none	-	-	15. Level 1
+15	29603	other	action	-	16	1318.15	107.14	3858.76	-	-	none	-	-	16. Level 2
+16	29604	other	action	-	17	1315.33	107.16	3850.55	-	-	none	-	-	17. Pick Up
+17	29560	puzzle_chest	action	other	18	1245.44	96.38	3823.65	-	-	none	-	-	18. Turn Off Auto Dialogs - Interact
+18	29605	other	action	-	19	1257.72	96.40	3811.42	-	-	none	-	-	19. Stand Here & Kill The Enemies
+19	29606	other	action	-	20	1235.17	96.40	3811.13	-	-	none	-	-	20. Stand Here & Kill The Enemies
+20	29607	oculus	action	-	21	1256.62	97.62	3795.69	-	-	none	-	-	21. Enter
+21	29608	waypoint	item	-	22	1416.83	825.39	4849.57	-	-	none	-	-	22. Unlock Teleport Waypoint
+22	29609	other	action	-	23	1394.56	795.31	4807.71	-	-	none	-	-	23. Teleport Here To Trigger Quest
+23	29610	other	action	-	24	1497.09	709.08	4625.53	-	-	none	-	-	24. Teleport Here To Trigger Quest
+24	29611	other	action	-	25	1494.19	702.68	4593.16	-	-	none	-	-	25. Talk To NPC
+25	29612	waypoint	item	-	26	1547.11	676.13	4525.70	-	-	none	-	-	26. Unlock Teleport Waypoint
+26	29613	waypoint	item	-	27	1478.58	610.93	4548.41	-	-	none	-	-	27. Unlock Teleport Waypoint
+27	29614	other	action	-	28	1316.43	615.43	4569.73	-	-	none	-	-	28. Stand Here & Kill The Enemies
+28	29615	other	action	-	29	1304.44	631.19	4590.63	-	-	none	-	-	29. Interact
+29	29616	other	action	-	30	1641.70	588.25	4625.81	-	-	none	-	-	30. Teleport Here To Trigger Quest
+30	29617	other	action	-	31	1645.65	606.95	4650.74	-	-	none	-	-	31. Interact
+31	29618	waypoint	item	-	32	1572.57	572.71	4379.10	-	-	none	-	-	32. Unlock Teleport Waypoint
+32	29619	other	action	-	33	1552.26	552.96	4317.00	-	-	none	-	-	33. Wait For The Octopus To Come Here, Then Press E
+33	29620	other	action	-	34	1560.92	552.34	4312.17	-	-	none	-	-	34. Wait For The Octopus To Come Here, Then Press E
+34	29621	other	action	-	35	1580.06	556.41	4341.56	-	-	none	-	-	35. Wait For The Octopus To Come Here, Then Press E
+35	29622	other	action	-	36	1544.86	554.34	4351.46	-	-	none	-	-	36. Wait For The Octopus To Come Here, Then Press E
+36	29623	other	action	-	37	1556.63	578.10	4331.18	-	-	none	-	-	37. Interact
+37	29623	other	action	-	38	1556.63	578.10	4331.18	-	-	none	-	-	38. Interact
+38	29624	other	action	-	39	1556.70	671.56	4514.71	-	-	none	-	-	39. Teleport Here To Trigger Quest
+39	29625	waypoint	item	-	40	1461.08	254.18	3777.85	-	-	none	-	-	40. Unlock Teleport Waypoint
+40	29626	other	action	-	41	1565.99	346.51	3652.21	-	-	none	-	-	41. Teleport Here To Trigger Quest
+41	29627	other	action	-	42	1638.06	219.20	3900.89	-	-	none	-	-	42. Teleport Here To Trigger Quest
+42	29628	waypoint	item	-	43	1607.04	160.78	3973.63	-	-	none	-	-	43. Unlock Teleport Waypoint
+43	29629	other	action	-	44	1659.05	181.68	3964.27	-	-	none	-	-	44. Guide This Bird Back To Its Correct Place
+44	29630	other	action	-	45	1680.13	184.46	3947.82	-	-	none	-	-	45. Guide This Bird Back To Its Correct Place
+45	29631	other	action	-	46	1683.54	195.27	3942.32	-	-	none	-	-	46. Guide This Bird Back To Its Correct Place
+46	29632	other	action	other	47	1640.27	182.01	3945.86	-	-	none	-	-	47. Interact - Left 3 Times - Down 2 Times
+47	29633	other	action	-	48	1667.49	191.60	3932.42	-	-	none	-	-	48. Teleport Here To Trigger Quest
+48	29634	other	action	-	49	1417.01	152.74	3998.60	-	-	none	-	-	49. Teleport Here To Trigger Quest
+49	29635	waypoint	item	-	50	1335.51	129.96	4006.13	-	-	none	-	-	50. Unlock Teleport Waypoint
+50	29636	other	action	-	51	1343.79	127.65	4005.73	-	-	none	-	-	51. Follow NPC
+51	29637	other	action	-	52	1263.96	151.54	3925.63	-	-	none	-	-	52. Guide This Bird Back To Its Correct Place
+52	29638	other	action	-	53	1245.05	166.54	3938.66	-	-	none	-	-	53. Guide This Bird Back To Its Correct Place
+53	29639	other	action	other	54	1259.56	151.51	3958.45	-	-	none	-	-	54. Shoot Slimes - Guide This Bird Back To Its Correct Place x2
+54	29640	other	action	other	55	1274.46	150.64	3932.43	-	-	none	-	-	55. Interact - Right 3 Times - Up 1 Time
+55	29641	other	action	-	56	1260.59	159.86	3929.95	-	-	none	-	-	56. Follow NPC
+56	29642	waypoint	item	-	57	1360.05	223.47	3836.81	-	-	none	-	-	57. Unlock Teleport Waypoint
+57	29643	other	action	-	58	1575.03	346.83	3661.16	-	-	none	-	-	58. Interact
+58	29644	other	action	-	59	1537.95	-493.67	3566.44	-	-	none	-	-	59. Teleport Here To Trigger Quest
+59	29645	other	action	-	60	1529.41	-493.67	3566.41	-	-	none	-	-	60. Interact
+60	29646	waypoint	item	-	61	1524.26	-414.66	3574.73	-	-	none	-	-	61. Unlock Teleport Waypoint
+61	29647	other	action	-	62	1519.69	-414.61	3566.90	-	-	none	-	-	62. Teleport Here To Trigger Quest
+62	29648	other	action	-	63	1509.45	-414.68	3566.35	-	-	none	-	-	63. Interact
+63	29649	waypoint	item	-	64	1132.40	32.53	3856.89	-	-	none	-	-	64. Unlock Teleport Waypoint
+64	29607	oculus	action	-	65	1256.62	97.62	3795.69	-	-	none	-	-	65. Enter
+65	29650	waypoint	item	-	66	1669.96	550.55	4494.96	-	-	none	-	-	66. Unlock Teleport Waypoint
+66	29651	waypoint	item	-	67	1377.43	238.40	3538.87	-	-	none	-	-	67. Unlock Teleport Waypoint
+67	29652	waypoint	item	-	68	1356.09	339.36	3505.45	-	-	none	-	-	68. Unlock Teleport Waypoint

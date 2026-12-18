@@ -1,0 +1,415 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Mora Chests Of Fontaine / Full Mora Chests Of Fontaine; from pxtk08/Electro-Cat-App-Data Data/Full Mora Chests Of Fontaine.zip (zip sha256 9677a22d3c23abdbc20852dffc9a90a20d13c30505272bd04f3518a856e73b1a); format: README.md
+0	21071	mora	item	-	1	1480.41	283.97	4989.04	-	-	none	-	-	(1) Fontaine Mora Chest
+1	21072	mora	item	-	2	1956.25	445.22	4827.91	-	14.25	none	-	-	(2) Fontaine Mora Chest
+2	21073	mora	action	-	-	1962.05	434.49	4854.46	-	-	none	-	-	Puzzle
+3	21074	mora	item	-	3	1955.35	432.64	4842.36	-	14.79	none	-	-	(3) Fontaine Mora Chest (Puzzle)
+4	21075	mora	action	-	-	1926.47	444.61	4723.42	-	-	none	-	-	Puzzle
+5	21076	mora	item	-	4	1929.52	436.23	4723.41	-	8.62	ambiguous	-	-	(4) Fontaine Mora Chest (Puzzle)
+6	21077	mora	action	-	-	1944.14	433.82	4681.55	-	-	none	-	-	Puzzle
+7	21078	mora	item	-	5	1932.93	434.27	4674.60	-	2.68	ambiguous	-	-	(5) Fontaine Mora Chest (Puzzle)
+8	21079	mora	action	-	-	1979.49	440.20	4610.02	-	-	none	-	-	Puzzle
+9	21080	mora	item	-	6	1976.83	440.30	4613.17	-	12.17	none	-	-	(6) Fontaine Mora Chest (Puzzle)
+10	21081	mora	item	-	7	2050.95	441.01	4480.39	-	11.64	none	-	-	(7) Fontaine Mora Chest
+11	21082	mora	item	-	8	2147.19	443.36	4376.28	-	11.50	none	-	-	(8) Fontaine Mora Chest
+12	21083	mora	item	-	9	2223.59	438.86	4456.37	-	7.15	ambiguous	-	-	(9) Wooden Mora Chest
+13	21084	mora	item	-	10	2310.05	425.71	4436.79	-	2.30	ambiguous	-	-	(10) Fontaine Mora Chest
+14	21085	mora	item	-	11	2326.91	438.86	4442.23	-	5.76	ambiguous	-	-	(11) Wooden Mora Chest
+15	21086	mora	item	-	12	2364.99	431.31	4427.68	-	15.33	none	-	-	(12) Fontaine Mora Chest
+16	21087	mora	action	-	-	2426.18	426.67	4461.37	-	-	none	-	-	Puzzle
+17	21088	mora	item	-	13	2396.86	427.83	4463.90	-	4.46	ambiguous	-	-	(13) Fontaine Mora Chest (Puzzle)
+18	21089	mora	item	-	14	2455.98	438.86	4508.20	-	4.23	ambiguous	-	-	(14) Wooden Mora Chest
+19	21090	mora	item	-	15	2454.39	427.25	4529.09	-	4.11	ambiguous	-	-	(15) Fontaine Mora Chest
+20	21091	mora	action	-	-	2380.74	476.05	4667.27	-	-	none	-	-	Puzzle
+21	21092	mora	action	-	-	2379.78	475.80	4663.83	-	-	none	-	-	Puzzle
+22	21093	mora	action	-	-	2384.51	475.63	4668.29	-	-	none	-	-	Puzzle
+23	21094	mora	action	-	-	2377.86	477.05	4670.50	-	-	none	-	-	Puzzle
+24	21095	mora	action	-	-	2384.72	475.13	4663.03	-	-	none	-	-	Puzzle
+25	21096	mora	action	-	-	2383.02	476.80	4674.85	-	-	none	-	-	Puzzle
+26	21097	mora	action	-	-	2373.37	477.01	4666.36	-	-	none	-	-	Puzzle
+27	21098	mora	item	-	16	2372.60	477.47	4668.02	-	18.77	none	-	-	(16) Fontaine Mora Chest
+28	21099	mora	item	-	17	2516.38	446.53	4703.54	-	8.25	ambiguous	-	-	(17) Wooden Mora Chest
+29	21100	mora	item	-	18	2489.74	443.00	4694.47	-	10.65	none	-	-	(18) Fontaine Mora Chest
+30	21101	mora	item	-	19	2487.84	446.53	4689.75	-	13.44	none	-	-	(19) Wooden Mora Chest
+31	21102	mora	item	-	20	2246.78	-382.82	4792.92	-	-	none	-	-	(20) Gravel Mora Chest
+32	21103	mora	item	-	21	2269.19	-379.22	4824.79	-	-	none	-	-	(21) Gravel Mora Chest
+33	21104	mora	action	-	-	2586.71	486.52	4816.20	-	-	none	-	-	Puzzle
+34	21105	mora	item	-	22	2577.51	478.06	4813.67	52181	8.69	sure	-	-	(22) Fontaine Mora Chest
+35	21106	mora	item	-	23	2519.18	450.90	4784.59	-	8.03	ambiguous	-	-	(23) Fontaine Mora Chest
+36	21107	mora	action	-	-	2416.41	490.44	4801.47	-	-	none	-	-	Puzzle
+37	21108	mora	action	-	-	2411.43	492.91	4802.26	-	-	none	-	-	Puzzle
+38	21109	mora	action	-	-	2412.12	493.42	4805.43	-	-	none	-	-	Puzzle
+39	21110	mora	action	-	-	2412.62	494.09	4808.98	-	-	none	-	-	Puzzle
+40	21111	mora	action	-	-	2411.51	496.07	4813.88	-	-	none	-	-	Puzzle
+41	21112	mora	action	-	-	2406.11	497.43	4809.65	-	-	none	-	-	Puzzle
+42	21113	mora	item	-	24	2404.65	495.91	4800.92	52179	8.75	sure	-	-	(24) Fontaine Mora Chest
+43	21114	mora	action	-	-	2188.64	508.99	4911.35	-	-	none	-	-	Puzzle
+44	21115	mora	item	-	25	2164.51	505.43	4926.66	52180	9.74	sure	-	-	(25) Fontaine Mora Chest
+45	21116	mora	item	-	26	2371.19	500.98	4990.64	52177	9.14	sure	-	-	(26) Fontaine Mora Chest
+46	21117	mora	item	-	27	2367.69	515.80	4972.78	52176	7.84	sure	-	-	(27) Fontaine Mora Chest
+47	21118	mora	item	-	28	2424.99	243.07	4957.72	-	8.90	ambiguous	-	-	(28) Wooden Mora Chest
+48	21119	mora	action	-	-	2431.39	450.58	5031.91	-	-	none	-	-	Puzzle
+49	21120	mora	item	-	29	2462.97	460.46	5016.01	-	11.90	none	-	-	(29) Fontaine Mora Chest
+50	21121	mora	item	-	30	2142.76	-361.76	4997.99	-	-	none	-	-	(30) Gravel Mora Chest
+51	21122	mora	item	-	31	2511.32	249.36	4613.91	-	3.30	ambiguous	-	-	(31) Fontaine Mora Chest
+52	21123	mora	item	-	32	2512.94	251.06	4616.36	-	0.89	ambiguous	-	-	(32) Fontaine Mora Chest
+53	21124	mora	item	-	33	2513.91	252.71	4614.36	-	2.62	ambiguous	-	-	(33) Fontaine Mora Chest
+54	21125	mora	item	-	34	2596.07	438.85	4522.18	-	7.67	ambiguous	-	-	(34) Wooden Mora Chest
+55	21126	mora	item	-	35	2602.12	438.85	4525.66	-	3.44	ambiguous	-	-	(35) Wooden Mora Chest
+56	21127	mora	item	-	36	2622.87	315.63	4505.70	-	9.07	ambiguous	-	-	(36) Fontaine Mora Chest
+57	21128	mora	item	-	37	2611.26	327.22	4495.78	-	10.43	none	-	-	(37) Fontaine Mora Chest
+58	21129	mora	item	-	38	2604.35	319.73	4476.83	-	11.37	none	-	-	(38) Fontaine Mora Chest
+59	21130	mora	item	-	39	2640.96	354.82	4515.84	-	8.01	ambiguous	-	-	(39) Fontaine Mora Chest
+60	21131	mora	item	-	40	2615.25	292.97	4532.79	-	12.86	none	-	-	(40) Fontaine Mora Chest
+61	21132	mora	item	-	41	2635.79	425.95	4544.15	-	7.33	ambiguous	-	-	(41) Fontaine Mora Chest
+62	21133	mora	item	-	42	2698.76	423.45	4556.77	-	12.70	none	-	-	(42) Fontaine Mora Chest
+63	21134	mora	item	-	43	2676.10	414.68	4518.52	-	5.91	ambiguous	-	-	(43) Fontaine Mora Chest
+64	21135	mora	item	-	44	2701.58	350.80	4465.05	-	10.15	none	-	-	(44) Fontaine Mora Chest
+65	21136	mora	item	-	45	2736.63	360.96	4434.16	-	5.31	ambiguous	-	-	(45) Fontaine Mora Chest
+66	21137	mora	item	-	46	2794.25	438.85	4428.75	-	3.15	ambiguous	-	-	(46) Wooden Mora Chest
+67	21138	mora	item	-	47	2837.36	369.95	4447.72	-	9.22	ambiguous	-	-	(47) Fontaine Mora Chest (Puzzle)
+68	21139	mora	item	-	48	2897.54	438.85	4474.34	-	4.76	ambiguous	-	-	(48) Wooden Mora Chest
+69	21140	mora	item	-	49	2912.42	379.98	4450.72	-	5.66	ambiguous	-	-	(49) Fontaine Mora Chest
+70	21141	mora	item	-	50	3032.96	381.01	4460.19	-	23.66	none	-	-	(50) Fontaine Mora Chest
+71	21142	mora	item	-	51	3097.86	438.89	4496.55	-	5.66	ambiguous	-	-	(51) Wooden Mora Chest
+72	21143	mora	action	-	-	3087.78	382.89	4600.39	-	-	none	-	-	Puzzle
+73	21144	mora	item	-	52	3036.58	394.78	4613.51	-	3.07	ambiguous	-	-	(52) Fontaine Mora Chest
+74	21145	mora	action	-	-	2959.37	454.19	4641.51	-	-	none	-	-	Puzzle
+75	21146	mora	item	-	53	2976.28	441.30	4658.89	52175	8.93	sure	-	-	(53) Fontaine Mora Chest
+76	21147	mora	item	-	54	3061.78	438.85	4640.92	-	1.18	ambiguous	-	-	(54) Wooden Mora Chest
+77	21148	mora	item	-	55	3151.67	438.88	4605.61	-	11.31	none	-	-	(55) Wooden Mora Chest
+78	21149	mora	item	-	56	3126.69	380.53	4600.68	-	9.87	ambiguous	-	-	(56) Fontaine Mora Chest
+79	21150	mora	item	-	57	3149.68	386.94	4628.41	-	8.49	ambiguous	-	-	(57) Fontaine Mora Chest
+80	21151	mora	item	-	58	3129.64	409.44	4651.32	-	9.22	ambiguous	-	-	(58) Fontaine Mora Chest
+81	21152	mora	item	-	59	3178.03	392.54	4655.37	-	9.09	ambiguous	-	-	(59) Fontaine Mora Chest
+82	21153	mora	item	-	60	3159.07	428.28	4730.94	-	11.26	none	-	-	(60) Fontaine Mora Chest
+83	21154	mora	item	-	61	3075.71	423.08	4742.69	-	10.16	none	-	-	(61) Fontaine Mora Chest (Collected In Chest File Already)
+84	21155	mora	action	-	-	3053.07	424.90	4763.13	-	-	none	-	-	Puzzle
+85	21156	mora	item	-	62	3027.97	432.45	4761.54	-	8.27	ambiguous	-	-	(62) Fontaine Mora Chest (Turn Off Invincible)
+86	21157	mora	item	-	63	3003.72	498.90	4973.86	-	11.07	none	-	-	(63) Fontaine Mora Chest
+87	21158	mora	item	-	64	3071.27	477.73	5013.42	52173	3.77	sure	-	-	(64) Fontaine Mora Chest
+88	21159	mora	item	-	65	3125.86	478.66	5172.15	52172	4.69	sure	-	-	(65) Fontaine Mora Chest
+89	21160	mora	item	-	66	3218.32	440.55	5151.20	52171	4.68	sure	-	-	(66) Fontaine Mora Chest
+90	21161	mora	item	-	67	3381.02	387.55	4929.17	-	7.07	ambiguous	-	-	(67) Fontaine Mora Chest
+91	21162	mora	item	-	68	3418.29	379.06	4947.24	-	7.31	ambiguous	-	-	(68) Fontaine Mora Chest
+92	21163	mora	item	-	69	3505.38	330.50	4997.80	-	7.55	ambiguous	-	-	(69) Fontaine Mora Chest
+93	21164	mora	item	-	70	3638.37	440.53	5059.38	52161	8.05	sure	-	-	(70) Fontaine Mora Chest
+94	21165	mora	item	-	71	3694.19	267.11	5027.79	-	5.06	ambiguous	-	-	(71) Fontaine Mora Chest
+95	21166	mora	item	-	72	3629.41	439.64	4980.79	-	11.50	none	-	-	(72) Fontaine Mora Chest
+96	21167	mora	item	-	73	3653.03	321.22	4934.68	-	7.55	ambiguous	-	-	(73) Fontaine Mora Chest
+97	21168	mora	item	-	74	3632.29	263.74	4986.86	-	11.05	none	-	-	(74) Fontaine Mora Chest
+98	21169	mora	item	-	75	3649.49	297.77	5028.19	-	4.06	ambiguous	-	-	(75) Fontaine Mora Chest
+99	21170	mora	item	-	76	3639.36	285.17	5037.44	-	8.56	ambiguous	-	-	(76) Fontaine Mora Chest
+100	21171	mora	item	-	77	3654.93	306.91	5060.48	-	8.55	ambiguous	-	-	(77) Fontaine Mora Chest
+101	21172	mora	item	-	78	3705.84	278.95	5068.37	-	6.43	ambiguous	-	-	(78) Fontaine Mora Chest
+102	21173	mora	item	-	79	3705.71	281.74	5064.58	-	5.71	ambiguous	-	-	(79) Fontaine Mora Chest
+103	21174	mora	item	-	80	3716.58	316.65	5065.22	-	4.93	ambiguous	-	-	(80) Fontaine Mora Chest
+104	21175	mora	item	-	81	3730.72	295.11	5043.34	-	8.03	ambiguous	-	-	(81) Fontaine Mora Chest
+105	21176	mora	item	-	82	3713.66	346.98	5038.38	-	6.90	ambiguous	-	-	(82) Fontaine Mora Chest
+106	21177	mora	item	-	83	3736.54	269.62	5053.93	-	5.81	ambiguous	-	-	(83) Fontaine Mora Chest
+107	21178	mora	item	-	84	3744.95	326.56	5054.67	-	5.99	ambiguous	-	-	(84) Fontaine Mora Chest
+108	21179	mora	item	-	85	3739.57	304.18	5061.10	-	6.64	ambiguous	-	-	(85) Fontaine Mora Chest
+109	21180	mora	item	-	86	3750.88	260.47	5030.21	-	7.07	ambiguous	-	-	(86) Fontaine Mora Chest
+110	21181	mora	item	-	87	3752.62	383.93	5008.11	-	3.93	ambiguous	-	-	(87) Fontaine Mora Chest
+111	21182	mora	item	-	88	3753.95	365.64	5015.80	-	2.48	ambiguous	-	-	(88) Fontaine Mora Chest
+112	21183	mora	item	-	89,90,91	3819.13	270.02	4994.48	-	6.97	ambiguous	-	-	(89,90,91) Fontaine Mora Chest
+113	21184	mora	item	-	92,93	3727.80	351.67	4938.11	-	8.90	ambiguous	-	-	(92,93) Fontaine Mora Chest
+114	21185	mora	item	-	94	3764.42	389.82	4971.12	-	5.79	ambiguous	-	-	(94) Fontaine Mora Chest
+115	21186	mora	item	-	95	3906.62	-153.88	4897.57	-	12.92	none	-	-	(95) Fontaine Mora Chest
+116	2426	mora	item	-	96	3752.73	479.62	4670.68	52165	5.73	sure	-	-	(96) Fontaine Mora Chest
+117	21187	mora	item	-	97	3592.82	435.08	4519.93	53213	7.80	sure	-	-	(97) Fontaine Mora Chest
+118	21188	mora	item	-	98	3500.84	283.05	4569.02	-	6.64	ambiguous	-	-	(98) Fontaine Mora Chest
+119	21189	mora	item	-	99	3486.08	278.38	4579.33	-	10.15	none	-	-	(99) Fontaine Mora Chest
+120	21190	mora	item	-	100	3454.89	305.03	4543.88	-	10.56	none	-	-	(100) Fontaine Mora Chest
+121	21191	mora	item	-	101	3474.18	274.55	4519.79	-	5.88	ambiguous	-	-	(101) Wooden Mora Chest
+122	21192	mora	item	-	102	3465.42	274.54	4525.17	-	11.47	none	-	-	(102) Wooden Mora Chest
+123	21193	mora	item	-	103	3420.95	293.54	4461.24	-	4.46	ambiguous	-	-	(103) Fontaine Mora Chest
+124	21194	mora	item	-	104	3327.58	319.30	4505.13	-	6.51	ambiguous	-	-	(104) Fontaine Mora Chest
+125	21195	mora	action	-	-	3298.09	296.18	4518.06	-	-	none	-	-	Puzzle
+126	21196	mora	item	-	105	3265.29	333.00	4504.09	-	7.88	ambiguous	-	-	(105) Fontaine Mora Chest
+127	21197	mora	item	-	106	3311.28	297.71	4538.78	-	6.45	ambiguous	-	-	(106) Fontaine Mora Chest
+128	21198	mora	item	-	107	3315.96	364.35	4557.19	-	6.98	ambiguous	-	-	(107) Fontaine Mora Chest
+129	21199	mora	item	-	108	3414.06	474.78	4503.33	53430	8.01	sure	-	-	(108) Fontaine Mora Chest
+130	21200	mora	item	-	109	3481.26	421.43	4621.59	53212	8.69	sure	-	-	(109) Fontaine Mora Chest
+131	21201	mora	item	-	110	3527.87	511.63	4556.19	53020	6.85	sure	-	-	(110) Fontaine Mora Chest
+132	21202	mora	action	-	-	3720.13	468.04	4559.00	-	-	none	-	-	Puzzle
+133	21203	mora	item	-	111	3748.97	466.76	4574.92	52167	6.02	sure	-	-	(111) Fontaine Mora Chest
+134	21204	mora	action	-	-	3754.69	483.97	4605.19	-	-	none	-	-	Puzzle
+135	21205	mora	item	-	112	3731.77	478.46	4613.10	52166	8.12	sure	-	-	(112) Fontaine Mora Chest
+136	21206	mora	item	-	113	3735.76	479.40	4688.21	-	10.10	none	-	-	(113) Fontaine Mora Chest
+137	21207	mora	item	-	114	3688.23	480.80	4876.64	52163	7.81	sure	-	-	(114) Fontaine Mora Chest
+138	21208	mora	item	-	115	3751.23	288.14	4913.28	-	6.52	ambiguous	-	-	(115) Fontaine Mora Chest
+139	21209	mora	item	-	116	3935.57	548.39	4985.80	52160	9.42	sure	-	-	(116) Fontaine Mora Chest (Puzzle)
+140	21210	mora	item	-	117	4027.16	579.20	5041.38	52156	6.23	sure	-	-	(117) Fontaine Mora Chest
+141	21211	mora	item	-	118	4002.87	544.72	4963.97	52157	4.15	sure	-	-	(118) Fontaine Mora Chest
+142	21212	mora	item	-	119	4007.46	534.44	4932.15	52158	4.32	sure	-	-	(119) Fontaine Mora Chest (Dig Up)
+143	21213	mora	action	-	-	4007.63	534.54	4922.48	-	-	none	-	-	=)))
+144	21214	mora	item	-	120	4027.75	508.60	4840.80	52159	3.41	sure	-	-	(120) Fontaine Mora Chest
+145	21215	mora	item	-	121	4259.86	440.31	4929.89	54406	4.57	sure	-	-	(121) Fontaine Mora Chest
+146	21216	mora	item	-	122	4326.93	432.78	4896.85	-	11.46	none	-	-	(122) Fontaine Mora Chest
+147	21217	mora	item	-	123	4324.93	537.16	5062.81	55032	4.06	sure	-	-	(123) Fontaine Mora Chest (Rock Pile)
+148	21218	mora	item	-	124	4631.82	536.50	5178.86	55033	3.49	sure	-	-	(124) Fontaine Mora Chest (Puzzle)
+149	21219	mora	item	-	125	4645.45	562.09	5135.06	-	2.20	ambiguous	-	-	(125) Fontaine Mora Chest
+150	21220	mora	item	-	126	4655.41	522.99	5129.28	-	3.11	ambiguous	-	-	(126) Fontaine Mora Chest
+151	21221	mora	item	-	127	4510.92	441.43	4985.58	54980	3.53	sure	-	-	(127) Fontaine Mora Chest (Dig Up)
+152	21222	mora	item	-	128	4487.88	315.80	4900.99	-	2.73	ambiguous	-	-	(128) Fontaine Mora Chest (Solved In Chest File)
+153	21223	mora	item	-	129	4509.76	157.79	4795.07	-	2.61	ambiguous	-	-	(129) Fontaine Mora Chest
+154	21224	mora	item	-	130	4597.24	-46.37	4586.45	-	0.48	ambiguous	-	-	(130) Fontaine Mora Chest
+155	21225	mora	item	-	131	4372.43	125.00	4568.05	-	2.66	ambiguous	-	-	(131) Fontaine Mora Chest
+156	21226	mora	item	-	132	4238.59	139.00	4404.87	-	3.56	ambiguous	-	-	(132) Fontaine Mora Chest
+157	21227	mora	item	-	133	4125.99	387.98	4355.80	55029	5.90	sure	-	-	(133) Fontaine Mora Chest (Puzzle)
+158	21228	mora	action	-	-	4100.19	370.62	4381.28	-	-	none	-	-	Puzzle
+159	21229	mora	action	-	-	4128.40	372.92	4398.11	-	-	none	-	-	Puzzle
+160	21230	mora	item	-	134	4117.88	376.50	4401.64	55028	2.33	sure	-	-	(134) Fontaine Mora Chest
+161	21231	mora	item	-	135	4230.73	140.71	4460.41	-	1.86	ambiguous	-	-	(135) Fontaine Mora Chest
+162	21232	mora	item	-	136	4342.56	464.91	4399.16	55031	3.93	sure	-	-	(136) Fontaine Mora Chest
+163	21233	mora	item	-	137	4570.52	441.12	4436.23	55053	1.27	sure	-	-	(137) Fontaine Mora Chest
+164	21234	mora	item	-	138	4648.59	485.07	4405.80	55054	1.07	sure	-	-	(138) Fontaine Mora Chest
+165	21235	mora	item	-	139	4731.34	532.89	4297.70	55052	7.11	sure	-	-	(139) Fontaine Mora Chest
+166	21236	mora	item	-	140	4750.27	505.64	4248.90	54441	5.42	sure	-	-	(140) Fontaine Mora Chest
+167	21237	mora	item	-	141	4745.53	484.23	4164.88	55055	5.96	sure	-	-	(141) Fontaine Mora Chest
+168	21238	mora	item	-	142	4801.75	520.34	4140.34	-	4.90	ambiguous	-	-	(142) Fontaine Mora Chest
+169	21239	mora	item	-	143	4811.78	527.91	4134.40	-	6.50	ambiguous	-	-	(143) Fontaine Mora Chest
+170	21240	mora	item	-	144	4694.72	437.02	4003.38	-	6.66	ambiguous	-	-	(144) Fontaine Mora Chest
+171	21241	mora	item	-	145	4676.56	688.59	3951.07	55050	7.63	sure	-	-	(145) Fontaine Mora Chest
+172	21242	mora	item	-	146	4687.04	426.01	4023.37	-	9.06	ambiguous	-	-	(146) Fontaine Mora Chest
+173	21243	mora	item	-	147	4680.20	422.56	4012.40	-	5.44	ambiguous	-	-	(147) Fontaine Mora Chest
+174	21244	mora	item	-	148	4515.34	443.96	3962.70	55042	7.57	sure	-	-	(148) Fontaine Mora Chest
+175	21245	mora	item	-	149	4577.03	417.26	4049.99	-	7.58	ambiguous	-	-	(149) Fontaine Mora Chest (Puzzle)
+176	21246	mora	action	-	-	4516.92	410.15	4085.78	-	-	none	-	-	Puzzle
+177	21247	mora	item	-	150	4522.10	389.18	4128.83	-	6.75	ambiguous	-	-	(150) Fontaine Mora Chest
+178	21248	mora	item	-	151	4635.17	459.28	4212.50	55038	6.09	sure	-	-	(151) Fontaine Mora Chest
+179	21249	mora	item	-	152	4563.96	441.15	4266.64	55037	5.03	sure	-	-	(152) Fontaine Mora Chest
+180	21250	mora	action	-	-	4493.85	422.27	4323.51	-	-	none	-	-	Puzzle
+181	21251	mora	item	-	153	4500.18	422.80	4291.62	-	6.53	ambiguous	-	-	(153) Fontaine Mora Chest
+182	21252	mora	item	-	154	4443.37	464.54	4274.43	54401	5.80	sure	-	-	(154) Fontaine Mora Chest
+183	21253	mora	item	-	155	4431.76	470.27	4169.41	54427	5.96	sure	-	-	(155) Fontaine Mora Chest
+184	21254	mora	item	-	156	4298.17	497.73	4126.83	54455	5.80	sure	-	-	(156) Fontaine Mora Chest
+185	21255	mora	item	-	157	4189.78	476.76	4142.72	54454	2.95	sure	-	-	(157) Fontaine Mora Chest
+186	21256	mora	item	-	158	4230.20	528.62	3964.59	-	7.58	ambiguous	-	-	(158) Fontaine Mora Chest
+187	21257	mora	item	-	159	4350.78	533.84	4050.64	54400	6.98	sure	-	-	(159) Fontaine Mora Chest
+188	21258	mora	item	-	160	4412.61	491.25	4003.61	55041	6.52	sure	-	-	(160) Fontaine Mora Chest
+189	21259	mora	item	-	161	4409.27	514.54	3963.50	54425	7.98	sure	-	-	(161) Fontaine Mora Chest
+190	21260	mora	item	-	162	4428.90	540.73	3862.90	55040	7.84	sure	-	-	(162) Fontaine Mora Chest
+191	21261	mora	item	-	163	4421.37	377.08	3823.36	-	7.22	ambiguous	-	-	(163) Fontaine Mora Chest (Rock Pile)
+192	21262	mora	item	-	164	4447.15	540.52	3731.61	-	6.94	ambiguous	-	-	(164) Fontaine Mora Chest
+193	21263	mora	item	-	165	4429.39	538.84	3732.22	-	5.12	ambiguous	-	-	(165) Wooden Mora Chest
+194	21264	mora	item	-	166	4424.52	538.84	3738.47	-	6.52	ambiguous	-	-	(166) Wooden Mora Chest
+195	21265	mora	item	-	167	4393.14	441.59	3707.47	-	7.26	ambiguous	-	-	(167) Fontaine Mora Chest
+196	21266	mora	item	-	168	4406.72	517.99	3716.92	-	6.74	ambiguous	-	-	(168) Fontaine Mora Chest
+197	21267	mora	item	-	169	4379.06	410.59	3753.05	-	6.26	ambiguous	-	-	(169) Fontaine Mora Chest
+198	21268	mora	item	-	170	4318.70	435.05	3719.95	-	5.36	ambiguous	-	-	(170) Fontaine Mora Chest
+199	21269	mora	item	-	171	4267.64	638.67	3728.15	55039	4.32	sure	-	-	(171) Fontaine Mora Chest
+200	21270	mora	item	-	172	4244.16	578.82	3535.25	-	10.10	none	-	-	(172) Fontaine Mora Chest
+201	21271	mora	item	-	173	4413.35	555.09	3631.09	55043	6.75	sure	-	-	(173) Fontaine Mora Chest
+202	21272	mora	item	-	174	4532.29	536.39	3613.15	55044	5.17	sure	-	-	(174) Fontaine Mora Chest (Puzzle)
+203	21273	mora	item	-	175	4716.08	477.00	3791.90	55051	6.07	sure	-	-	(175) Fontaine Mora Chest (Rock Pile)
+204	21274	mora	item	-	176	4818.25	438.84	3824.52	-	9.43	ambiguous	-	-	(176) Wooden Mora Chest
+205	21275	mora	item	-	177	4827.57	438.85	3828.64	-	5.48	ambiguous	-	-	(177) Wooden Mora Chest
+206	21276	mora	item	-	178	4831.19	438.84	3806.43	-	7.45	ambiguous	-	-	(178) Wooden Mora Chest
+207	21277	mora	item	-	179	4859.04	439.71	3743.16	54977	5.85	sure	-	-	(179) Wooden Mora Chest
+208	21278	mora	item	-	180	4867.94	438.86	3762.96	-	8.36	ambiguous	-	-	(180) Wooden Mora Chest
+209	21279	mora	item	-	181	4874.30	438.89	3762.78	-	4.22	ambiguous	-	-	(181) Wooden Mora Chest
+210	21280	mora	item	-	182	4917.82	444.02	3790.27	54976	3.75	sure	-	-	(182) Fontaine Mora Chest
+211	21281	mora	item	-	183	4997.60	496.77	4006.12	-	7.94	ambiguous	-	-	(183) Fontaine Mora Chest
+212	21282	mora	item	-	184	5046.52	525.63	4002.89	54979	6.94	sure	-	-	(184) Fontaine Mora Chest (Rock Pile)
+213	21283	mora	item	-	185	5063.39	533.98	4014.12	-	5.92	ambiguous	-	-	(185) Fontaine Mora Chest
+214	21284	mora	item	-	186	4937.78	602.63	4353.63	54452	5.31	sure	-	-	(186) Fontaine Mora Chest
+215	21285	mora	item	-	187	4931.53	577.27	4403.04	-	4.75	ambiguous	-	-	(187) Fontaine Mora Chest
+216	21286	mora	item	-	188	4922.89	538.05	4396.27	-	4.19	ambiguous	-	-	(188) Fontaine Mora Chest
+217	21287	mora	item	-	189	4898.21	533.41	4410.95	54442	5.49	sure	-	-	(189) Fontaine Mora Chest
+218	21288	mora	item	-	190	4921.33	535.41	4414.71	-	4.51	ambiguous	-	-	(190) Fontaine Mora Chest
+219	21289	mora	item	-	191	5003.15	474.58	4418.67	-	4.13	ambiguous	-	-	(191) Fontaine Mora Chest
+220	21290	mora	item	-	192	5141.71	565.39	4447.44	55057	0.97	sure	-	-	(192) Fontaine Mora Chest
+221	21291	mora	item	-	193	4981.61	486.78	4509.52	-	2.46	ambiguous	-	-	(193) Fontaine Mora Chest
+222	21292	mora	item	-	194	4976.75	338.12	4507.85	-	3.36	ambiguous	-	-	(194) Fontaine Mora Chest
+223	21293	mora	item	-	195	4923.76	381.04	4434.64	-	4.14	ambiguous	-	-	(195) Fontaine Mora Chest
+224	21294	mora	item	-	196	4902.07	289.03	4502.73	-	3.28	ambiguous	-	-	(196) Fontaine Mora Chest
+225	21295	mora	item	-	197	4898.42	441.67	4755.25	54424	3.60	sure	-	-	(197) Fontaine Mora Chest
+226	21296	mora	item	-	198	4923.96	438.85	4853.84	-	3.66	ambiguous	-	-	(198) Wooden Mora Chest
+227	21297	mora	item	-	199	4910.37	438.85	4895.82	-	4.74	ambiguous	-	-	(199) Wooden Mora Chest
+228	21298	mora	item	-	200	4658.06	-44.96	4724.55	-	1.62	ambiguous	-	-	(200) Fontaine Mora Chest
+229	21299	mora	item	-	201	4540.34	352.51	4666.21	-	2.01	ambiguous	-	-	(201) Fontaine Mora Chest
+230	21300	mora	item	-	202	4422.73	342.39	4551.63	-	1.78	ambiguous	-	-	(202) Fontaine Mora Chest
+231	21301	mora	item	-	203	4390.63	347.27	4547.26	-	3.39	ambiguous	-	-	(203) Fontaine Mora Chest
+232	21302	mora	item	-	204	4263.58	443.12	4583.31	54410	3.21	sure	-	-	(204) Fontaine Mora Chest
+233	21303	mora	item	-	205	4218.33	484.39	4568.34	-	3.56	ambiguous	-	-	(205) Fontaine Mora Chest
+234	21304	mora	item	-	206,207	4211.32	441.16	4570.96	-	1.83	ambiguous	-	-	(206,207) Wooden Mora Chest
+235	21305	mora	item	-	208	4126.42	444.33	4500.77	54407	4.82	sure	-	-	(208) Fontaine Mora Chest
+236	21306	mora	item	-	209	4009.95	439.84	4534.38	52168	7.55	sure	-	-	(209) Fontaine Mora Chest (Dig Up)
+237	21307	mora	item	-	210	3996.14	441.37	4430.42	-	21.11	none	-	-	(210) Fontaine Mora Chest
+238	21308	mora	action	-	-	3954.94	429.41	4438.63	-	-	none	-	-	Puzzle
+239	21309	mora	item	-	211	3951.37	427.52	4451.71	-	9.57	ambiguous	-	-	(211) Fontaine Mora Chest
+240	21310	mora	action	-	-	3936.56	406.32	4355.74	-	-	none	-	-	Puzzle
+241	21311	mora	item	-	212	3935.12	412.27	4362.25	-	10.21	none	-	-	(212) Fontaine Mora Chest (Puzzle)
+242	21312	mora	item	-	213	3894.12	389.99	4235.60	-	4.03	ambiguous	-	-	(213) Fontaine Mora Chest (Puzzle)
+243	21313	mora	item	-	214	3864.73	440.48	4102.32	52170	6.13	sure	-	-	(214) Fontaine Mora Chest
+244	21314	mora	item	-	215	3781.47	428.25	4118.32	-	7.00	ambiguous	-	-	(215) Fontaine Mora Chest
+245	21315	mora	item	-	216	3763.92	432.95	4103.16	-	8.15	ambiguous	-	-	(216) Fontaine Mora Chest
+246	21316	mora	item	-	217	3731.85	431.24	4061.64	-	8.36	ambiguous	-	-	(217) Fontaine Mora Chest (Dig Up)
+247	21317	mora	item	-	218	3704.44	432.44	4027.35	-	10.21	none	-	-	(218) Fontaine Mora Chest (Collected In Chest File Already)
+248	21318	mora	item	-	219	3805.05	450.78	3887.83	52154	0.94	sure	-	-	(219) Fontaine Mora Chest
+249	21319	mora	item	-	220	3855.57	504.76	3728.81	57665	4.15	sure	-	-	(220) Fontaine Mora Chest (Dig Up)
+250	21320	mora	action	-	-	3794.72	498.91	3530.91	-	-	none	-	-	Puzzle
+251	21321	mora	item	-	221	3799.79	493.38	3542.18	56224	4.43	sure	-	-	(221) Fontaine Mora Chest
+252	21322	mora	item	-	222	3992.98	552.48	3669.79	56196	5.13	sure	-	-	(222) Fontaine Mora Chest
+253	21323	mora	item	-	223	4013.19	495.16	3432.26	56197	4.42	sure	-	-	(223) Fontaine Mora Chest
+254	21324	mora	item	-	224	3848.33	432.41	3172.69	-	2.28	ambiguous	-	-	(224) Fontaine Mora Chest
+255	21325	mora	action	-	-	3805.36	423.47	3169.01	-	-	none	-	-	Puzzle
+256	21326	mora	item	-	225	3815.96	416.97	3206.60	-	1.81	ambiguous	-	-	(225) Fontaine Mora Chest
+257	21327	mora	item	-	226	3747.47	461.52	3204.46	-	8.38	ambiguous	-	-	(226) Fontaine Mora Chest (After Quest)
+258	21328	mora	item	-	227	3742.28	461.53	3200.02	-	12.85	none	-	-	(227) Fontaine Mora Chest (After Quest)
+259	21329	mora	item	-	228	3778.66	438.91	2825.94	-	6.31	ambiguous	-	-	(228) Wooden Mora Chest
+260	21330	mora	item	-	229	3790.36	438.82	2818.72	-	5.61	ambiguous	-	-	(229) Wooden Mora Chest
+261	21331	mora	item	-	230	3750.78	438.82	2777.76	-	2.45	ambiguous	-	-	(230) Wooden Mora Chest
+262	21332	mora	item	-	231	3739.80	438.95	2715.08	-	2.72	ambiguous	-	-	(231) Wooden Mora Chest
+263	21333	mora	item	-	232	3377.49	438.84	2797.90	-	4.05	ambiguous	-	-	(232) Wooden Mora Chest
+264	21334	mora	item	-	233	3356.15	439.03	2795.11	-	4.46	ambiguous	-	-	(233) Wooden Mora Chest
+265	21335	mora	item	-	234	3311.12	438.84	2865.35	-	4.37	ambiguous	-	-	(234) Wooden Mora Chest
+266	21336	mora	item	-	235	3216.54	362.45	2753.90	56212	3.20	sure	-	-	(235) Fontaine Mora Chest
+267	21337	mora	item	-	236	3119.95	339.37	2794.19	56186	2.85	sure	-	-	(236) Wooden Mora Chest
+268	21338	mora	item	-	237	3183.78	438.84	2934.43	-	3.01	ambiguous	-	-	(237) Wooden Mora Chest
+269	21339	mora	item	-	238	3293.25	438.84	2950.14	-	4.65	ambiguous	-	-	(238) Wooden Mora Chest
+270	21340	mora	item	-	239	3281.24	438.84	3053.48	-	3.29	ambiguous	-	-	(239) Wooden Mora Chest
+271	21341	mora	action	-	-	3412.44	480.37	3057.38	-	-	none	-	-	Puzzle
+272	21342	mora	item	-	240	3410.95	472.57	3064.44	56208	2.58	sure	-	-	(240) Fontaine Mora Chest
+273	21343	mora	action	-	-	3447.25	454.56	3381.97	-	-	none	-	-	Puzzle
+274	21344	mora	item	-	241	3478.86	435.46	3375.01	-	3.29	ambiguous	-	-	(241) Fontaine Mora Chest
+275	21345	mora	item	-	242	3366.60	442.95	3258.15	56209	2.55	sure	-	-	(242) Fontaine Mora Chest
+276	21346	mora	item	-	243	3223.44	438.83	3174.10	-	6.49	ambiguous	-	-	(243) Wooden Mora Chest
+277	21347	mora	item	-	244	3107.84	404.17	3223.27	-	12.67	none	-	-	(244) Fontaine Mora Chest
+278	21348	mora	item	-	245	3102.08	401.93	3293.15	-	0.97	ambiguous	-	-	(245) Fontaine Mora Chest
+279	21349	mora	item	-	246	3059.55	438.84	3338.33	-	4.79	ambiguous	-	-	(246) Wooden Mora Chest
+280	21350	mora	item	-	247	3056.99	438.84	3428.76	-	4.76	ambiguous	-	-	(247) Wooden Mora Chest
+281	21351	mora	item	-	248	3076.56	412.23	3443.55	-	4.91	ambiguous	-	-	(248) Fontaine Mora Chest
+282	21352	mora	item	-	249	3144.67	438.84	3426.21	-	10.64	none	-	-	(249) Wooden Mora Chest
+283	21353	mora	action	-	-	3189.87	447.54	3521.14	-	-	none	-	-	Puzzle
+284	21354	mora	item	-	250	3180.69	439.95	3527.78	-	4.50	ambiguous	-	-	(250) Fontaine Mora Chest
+285	21355	mora	item	-	251	3168.14	438.84	3532.19	-	3.51	ambiguous	-	-	(251) Wooden Mora Chest
+286	21356	mora	item	-	252	3172.72	438.83	3620.57	-	3.17	ambiguous	-	-	(252) Wooden Mora Chest
+287	21357	mora	action	-	-	3122.69	316.95	3680.89	-	-	none	-	-	Puzzle
+288	21358	mora	item	-	253	3130.47	310.82	3681.36	-	4.16	ambiguous	-	-	(253) Fontaine Mora Chest
+289	21359	mora	item	-	254	2975.98	332.22	3705.72	-	4.39	ambiguous	-	-	(254) Fontaine Mora Chest
+290	21360	mora	action	-	-	3027.49	315.47	3645.90	-	-	none	-	-	Puzzle
+291	21361	mora	item	-	255	3013.30	321.94	3678.27	-	2.69	ambiguous	-	-	(255) Fontaine Mora Chest
+292	21362	mora	action	-	-	3041.71	312.93	3654.99	-	-	none	-	-	Puzzle
+293	21363	mora	item	-	256	3040.31	307.12	3664.94	-	3.10	ambiguous	-	-	(256) Fontaine Mora Chest
+294	21364	mora	item	-	257	3026.03	440.33	3629.10	56477	6.42	sure	-	-	(257) Fontaine Mora Chest
+295	21365	mora	item	-	258	3033.41	409.36	3616.59	-	5.87	ambiguous	-	-	(258) Fontaine Mora Chest
+296	21366	mora	item	-	259	3085.23	438.84	3564.64	-	5.38	ambiguous	-	-	(259) Wooden Mora Chest
+297	21367	mora	item	-	260	2998.13	471.36	3536.04	56222	4.35	sure	-	-	(260) Fontaine Mora Chest
+298	21368	mora	action	-	-	2926.16	446.08	3481.04	-	-	none	-	-	Puzzle
+299	21369	mora	item	-	261	2912.73	440.63	3457.88	56223	2.60	sure	-	-	(261) Fontaine Mora Chest
+300	21370	mora	item	-	262	2882.83	399.49	3373.36	-	2.71	ambiguous	-	-	(262) Fontaine Mora Chest
+301	21371	mora	item	-	263	2845.21	502.58	3382.89	58233	4.62	sure	-	-	(263) Fontaine Mora Chest
+302	21372	mora	action	-	-	2766.87	450.96	3366.91	-	-	none	-	-	Puzzle
+303	21373	mora	item	-	264	2772.13	444.59	3362.51	-	9.93	ambiguous	-	-	(264) Fontaine Mora Chest
+304	21374	mora	item	-	265	2770.86	439.34	3356.16	-	4.62	ambiguous	-	-	(265) Wooden Mora Chest
+305	21375	mora	item	-	266	2730.33	438.84	3394.29	-	2.73	ambiguous	-	-	(266) Wooden Mora Chest
+306	21376	mora	item	-	267	2745.21	439.17	3419.85	-	3.03	ambiguous	-	-	(267) Wooden Mora Chest
+307	21377	mora	item	-	268	2737.97	475.06	3436.93	56213	6.42	sure	-	-	(268) Fontaine Mora Chest
+308	21378	mora	action	-	-	2710.07	556.56	3361.52	-	-	none	-	-	Puzzle
+309	21379	mora	item	-	269	2711.85	551.92	3369.37	58231	8.69	sure	-	-	(269) Fontaine Mora Chest
+310	21380	mora	item	-	270	2694.60	438.84	3302.01	-	2.99	ambiguous	-	-	(270) Wooden Mora Chest
+311	21381	mora	item	-	271	2735.07	439.47	3331.47	-	1.56	ambiguous	-	-	(271) Wooden Mora Chest
+312	21382	mora	item	-	272	2745.71	438.84	3317.84	-	5.83	ambiguous	-	-	(272) Wooden Mora Chest
+313	21383	mora	item	-	273	2852.42	474.78	3241.65	56227	6.10	sure	-	-	(273) Fontaine Mora Chest
+314	21384	mora	action	-	-	2899.28	348.46	3296.83	-	-	none	-	-	Puzzle
+315	21385	mora	item	-	274	2908.07	372.15	3288.81	-	6.44	ambiguous	-	-	(274) Fontaine Mora Chest
+316	21386	mora	item	-	275	2898.46	384.41	3299.32	-	5.53	ambiguous	-	-	(275) Fontaine Mora Chest
+317	21387	mora	item	-	276	2901.61	350.28	3339.66	-	5.14	ambiguous	-	-	(276) Fontaine Mora Chest
+318	21388	mora	item	-	277	2909.38	396.79	3343.06	-	8.09	ambiguous	-	-	(277) Fontaine Mora Chest
+319	21389	mora	item	-	278	3015.62	438.93	3244.12	56215	3.96	sure	-	-	(278) Fontaine Mora Chest
+320	21390	mora	item	-	279	2950.69	453.02	3177.17	56214	4.56	sure	-	-	(279) Fontaine Mora Chest (Collected In Chest File Already)
+321	21391	mora	item	-	280	2994.26	438.84	3109.25	-	2.95	ambiguous	-	-	(280) Wooden Mora Chest
+322	21392	mora	item	-	281	2961.68	438.84	2900.41	-	2.31	ambiguous	-	-	(281) Wooden Mora Chest
+323	21393	mora	item	-	282	2916.77	438.86	2942.82	-	2.34	ambiguous	-	-	(282) Wooden Mora Chest
+324	21394	mora	item	-	283	2920.08	438.84	2993.42	-	4.67	ambiguous	-	-	(283) Wooden Mora Chest
+325	21395	mora	item	-	284	2857.36	438.84	3072.82	-	4.97	ambiguous	-	-	(284) Wooden Mora Chest
+326	21396	mora	item	-	285	2747.78	438.82	3061.19	-	2.61	ambiguous	-	-	(285) Wooden Mora Chest
+327	21397	mora	item	-	286	2704.03	438.85	3129.11	-	4.71	ambiguous	-	-	(286) Wooden Mora Chest
+328	21398	mora	item	-	287	2671.01	413.80	3085.13	-	4.34	ambiguous	-	-	(287) Fontaine Mora Chest
+329	21399	mora	item	-	288	2465.19	438.83	3144.78	56180	2.76	sure	-	-	(288) Wooden Mora Chest
+330	21400	mora	item	-	289	2445.26	438.94	3206.32	56181	2.83	sure	-	-	(289) Wooden Mora Chest
+331	21401	mora	item	-	290	2361.48	292.02	3406.74	-	1.60	ambiguous	-	-	(290) Fontaine Mora Chest
+332	21402	mora	item	-	291	2391.44	432.08	3406.89	-	3.24	ambiguous	-	-	(291) Fontaine Mora Chest
+333	21403	mora	item	-	292	2525.27	396.31	3458.30	-	3.68	ambiguous	-	-	(292) Fontaine Mora Chest
+334	21404	mora	item	-	293	2501.36	384.09	3509.89	-	13.59	none	-	-	(293) Fontaine Mora Chest
+335	21405	mora	item	-	294	2434.14	348.72	3582.54	-	3.37	ambiguous	-	-	(294) Fontaine Mora Chest
+336	21406	mora	item	-	295	2388.35	372.99	3595.55	-	3.68	ambiguous	-	-	(295) Fontaine Mora Chest
+337	21407	mora	action	-	-	2434.82	419.92	3734.68	-	-	none	-	-	Puzzle
+338	21408	mora	item	-	296	2416.66	413.56	3735.76	-	5.10	ambiguous	-	-	(296) Fontaine Mora Chest
+339	21409	mora	item	-	297	2451.07	441.91	3831.10	56217	3.40	sure	-	-	(297) Fontaine Mora Chest
+340	21410	mora	item	-	298	2626.37	337.60	3756.28	-	11.74	none	-	-	(298) Fontaine Mora Chest
+341	21411	mora	item	-	299	2628.92	262.19	3589.54	-	3.36	ambiguous	-	-	(299) Fontaine Mora Chest
+342	21412	mora	item	-	300	2639.08	318.93	3609.43	-	4.95	ambiguous	-	-	(300) Fontaine Mora Chest
+343	21413	mora	item	-	301	2710.19	263.38	3617.37	-	7.82	ambiguous	-	-	(301) Fontaine Mora Chest
+344	21414	mora	item	-	302	2683.64	325.74	3625.90	-	5.57	ambiguous	-	-	(302) Fontaine Mora Chest
+345	21415	mora	item	-	303	2838.98	349.76	3611.63	-	5.55	ambiguous	-	-	(303) Fontaine Mora Chest
+346	21416	mora	item	-	304	2886.13	336.88	3628.16	-	7.18	ambiguous	-	-	(304) Fontaine Mora Chest
+347	21417	mora	item	-	305	2843.78	407.53	3811.68	-	3.62	ambiguous	-	-	(305) Fontaine Mora Chest
+348	21418	mora	action	-	-	2938.97	426.06	3803.61	-	-	none	-	-	Puzzle
+349	21419	mora	item	-	306	2934.92	422.19	3816.05	-	6.09	ambiguous	-	-	(306) Fontaine Mora Chest
+350	21420	mora	item	-	307	2961.19	439.00	3828.00	56221	3.68	sure	-	-	(307) Fontaine Mora Chest
+351	21421	mora	item	-	308	3028.41	439.89	3914.00	57663	4.71	sure	-	-	(308) Fontaine Mora Chest
+352	21422	mora	item	-	309	3230.01	429.54	3925.13	-	4.50	ambiguous	-	-	(309) Fontaine Mora Chest
+353	21423	mora	item	-	310	3301.11	414.65	3964.39	-	3.69	ambiguous	-	-	(310) Fontaine Mora Chest
+354	21424	mora	item	-	311	3356.98	399.94	3989.95	-	10.57	none	-	-	(311) Fontaine Mora Chest
+355	21425	mora	action	-	-	3370.91	373.92	4042.04	-	-	none	-	-	Puzzle
+356	21426	mora	item	-	312	3385.11	379.42	4031.13	-	9.56	ambiguous	-	-	(312) Fontaine Mora Chest
+357	21427	mora	item	-	313	3417.84	400.67	3977.70	-	5.48	ambiguous	-	-	(313) Fontaine Mora Chest (Dig Up)
+358	21428	mora	item	-	314	3461.48	416.70	3992.10	-	3.80	ambiguous	-	-	(314) Fontaine Mora Chest
+359	21429	mora	item	-	315	3559.98	392.93	4083.65	-	7.12	ambiguous	-	-	(315) Fontaine Mora Chest
+360	21430	mora	item	-	316	3496.67	438.83	4164.42	-	18.90	none	-	-	(316) Wooden Mora Chest
+361	21431	mora	item	-	317	3510.21	391.75	4209.21	-	7.56	ambiguous	-	-	(317) Fontaine Mora Chest
+362	21432	mora	item	-	318	3450.47	397.20	4135.28	-	3.55	ambiguous	-	-	(318) Fontaine Mora Chest
+363	21433	mora	item	-	319	3377.01	363.80	4175.10	-	7.41	ambiguous	-	-	(319) Fontaine Mora Chest
+364	21434	mora	item	-	320	3396.80	422.02	4103.22	-	3.84	ambiguous	-	-	(320) Fontaine Mora Chest
+365	21435	mora	item	-	321	3321.21	411.04	4059.00	-	4.00	ambiguous	-	-	(321) Fontaine Mora Chest
+366	21436	mora	item	-	322	3182.10	438.84	4148.74	53325	4.20	sure	-	-	(322) Wooden Mora Chest
+367	21437	mora	item	-	323	3020.00	438.84	4142.98	-	1.23	ambiguous	-	-	(323) Wooden Mora Chest
+368	21438	mora	item	-	324	3141.78	240.80	4129.99	-	7.46	ambiguous	-	-	(324) Fontaine Mora Chest
+369	21439	mora	action	-	-	3175.80	182.04	4150.63	-	-	none	-	-	Puzzle
+370	21440	mora	item	-	325	3179.83	225.07	4126.64	-	10.09	none	-	-	(325) Fontaine Mora Chest
+371	21441	mora	item	-	326	3183.43	189.80	4121.14	-	4.33	ambiguous	-	-	(326) Fontaine Mora Chest (Puzzle)
+372	21442	mora	item	-	327	3242.30	330.03	4168.45	-	3.76	ambiguous	-	-	(327) Fontaine Mora Chest
+373	21443	mora	item	-	328	3241.86	402.08	4137.05	-	4.59	ambiguous	-	-	(328) Fontaine Mora Chest
+374	21444	mora	item	-	329	3268.12	408.18	4081.39	-	13.65	none	-	-	(329) Fontaine Mora Chest
+375	21445	mora	item	-	330	3140.14	418.71	4091.74	-	5.53	ambiguous	-	-	(330) Fontaine Mora Chest
+376	21446	mora	action	-	-	3179.35	186.24	4151.98	-	-	none	-	-	Puzzle
+377	21447	mora	item	-	331	3156.07	219.72	4184.97	-	7.65	ambiguous	-	-	(331) Fontaine Mora Chest
+378	21448	mora	item	-	332	3141.09	240.24	4179.36	-	6.03	ambiguous	-	-	(332) Fontaine Mora Chest
+379	21449	mora	item	-	333	3128.42	438.83	4239.81	-	3.75	ambiguous	-	-	(333) Wooden Mora Chest
+380	21450	mora	item	-	334	3147.95	256.06	4254.89	-	9.02	ambiguous	-	-	(334) Fontaine Mora Chest
+381	21451	mora	action	-	-	3148.67	234.70	4295.91	-	-	none	-	-	Puzzle
+382	21452	mora	item	-	335	3139.89	230.88	4274.72	-	7.60	ambiguous	-	-	(335) Fontaine Mora Chest
+383	21453	mora	item	-	336	3165.51	261.09	4326.12	-	6.28	ambiguous	-	-	(336) Fontaine Mora Chest
+384	21454	mora	item	-	337	3233.63	295.11	4371.57	-	8.44	ambiguous	-	-	(337) Fontaine Mora Chest
+385	21455	mora	item	-	338	3159.93	438.85	4367.80	-	5.38	ambiguous	-	-	(338) Wooden Mora Chest
+386	21456	mora	item	-	339	3135.02	360.96	4390.26	-	10.16	none	-	-	(339) Fontaine Mora Chest
+387	21457	mora	item	-	340	3141.87	438.84	4366.78	-	2.37	ambiguous	-	-	(340) Wooden Mora Chest
+388	21458	mora	action	-	-	3056.95	356.09	4328.44	-	-	none	-	-	Puzzle
+389	21459	mora	item	-	341	3071.45	364.23	4289.80	-	4.88	ambiguous	-	-	(341) Fontaine Mora Chest
+390	21460	mora	item	-	342	3052.48	358.69	4301.40	-	5.91	ambiguous	-	-	(342) Fontaine Mora Chest
+391	21461	mora	item	-	343	3025.43	438.85	4374.32	-	3.41	ambiguous	-	-	(343) Wooden Mora Chest
+392	21462	mora	item	-	344	3013.60	412.41	4394.03	-	2.90	ambiguous	-	-	(344) Fontaine Mora Chest
+393	21463	mora	item	-	345	2993.45	415.02	4375.20	-	4.97	ambiguous	-	-	(345) Fontaine Mora Chest
+394	21464	mora	item	-	346	3007.68	407.38	4364.17	-	2.66	ambiguous	-	-	(346) Fontaine Mora Chest
+395	21465	mora	item	-	347	2964.52	438.84	4382.70	-	2.35	ambiguous	-	-	(347) Wooden Mora Chest
+396	21466	mora	item	-	348	2959.75	409.91	4314.13	-	4.54	ambiguous	-	-	(348) Fontaine Mora Chest
+397	21467	mora	item	-	349	2869.62	431.97	4339.54	-	3.94	ambiguous	-	-	(349) Fontaine Mora Chest
+398	21468	mora	item	-	350	2819.57	413.70	4364.89	-	1.74	ambiguous	-	-	(350) Fontaine Mora Chest
+399	21469	mora	item	-	351	2791.60	414.69	4345.56	-	12.58	none	-	-	(351) Fontaine Mora Chest
+400	21470	mora	item	-	352	2783.70	385.16	4232.20	-	4.40	ambiguous	-	-	(352) Fontaine Mora Chest
+401	21471	mora	item	-	353	2660.88	472.49	4183.35	52190	9.61	sure	-	-	(353) Fontaine Mora Chest
+402	21472	mora	item	-	354	2380.87	394.07	4000.11	-	5.56	ambiguous	-	-	(354) Fontaine Mora Chest
+403	21473	mora	item	-	355	2367.32	408.79	3983.52	-	5.23	ambiguous	-	-	(355) Fontaine Mora Chest (Solved In Chest File)
+404	21474	mora	item	-	356	2285.17	371.81	4013.26	-	5.81	ambiguous	-	-	(356) Fontaine Mora Chest
+405	21475	mora	item	-	357	2340.65	369.49	4048.09	-	3.49	ambiguous	-	-	(357) Fontaine Mora Chest
+406	21476	mora	item	-	358	2281.37	435.71	4202.57	-	6.65	ambiguous	-	-	(358) Fontaine Mora Chest
+407	21477	mora	item	-	359	1254.86	121.38	3902.46	-	9.48	ambiguous	-	-	(359) Fontaine Mora Chest
+408	21478	mora	item	-	360	1268.21	96.81	3888.01	-	7.66	ambiguous	-	-	(360) Fontaine Mora Chest
+409	21479	mora	item	-	361	1262.52	128.53	3868.71	-	7.86	ambiguous	-	-	(361) Fontaine Mora Chest
+410	21480	mora	item	-	362	1219.24	52.93	3855.34	-	6.65	ambiguous	-	-	(362) Fontaine Mora Chest
+411	21481	mora	item	-	363	1166.99	61.06	3927.45	-	9.14	ambiguous	-	-	(363) Fontaine Mora Chest
+412	21482	mora	item	-	364	1160.66	63.54	3898.10	-	6.94	ambiguous	-	-	(364) Fontaine Mora Chest

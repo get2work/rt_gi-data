@@ -1,0 +1,8 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Teleport Waypoints Of The Chasm / Full Teleport Waypoints Of The Chasm; from pxtk08/Electro-Cat-App-Data Data/Full Teleport Waypoints Of The Chasm.zip (zip sha256 043bbcf1cc0585d81fcf9a195cab7e2d2ba8f98f45d8eb01cd2869267872d18d); format: README.md
+0	20624	statue	item	other	1	-682.44	238.41	1998.07	-	-	none	-	-	(1) The Chasm - Statue Of The Seven
+1	20625	waypoint	item	other	2	-782.91	162.71	2019.05	-	-	none	-	-	(2) The Chasm - Teleport Waypoint
+2	20626	waypoint	item	other	3	-762.23	143.79	1914.14	-	-	none	-	-	(3) The Chasm - Teleport Waypoint
+3	20627	waypoint	item	other	4	-868.04	127.22	1760.01	-	-	none	-	-	(4) The Chasm - Teleport Waypoint
+4	20628	waypoint	item	other	5	-581.51	140.98	1706.55	-	-	none	-	-	(5) The Chasm - Teleport Waypoint
+5	20629	waypoint	item	other	6	-726.83	209.86	1466.65	-	-	none	-	-	(6) The Chasm - Teleport Waypoint

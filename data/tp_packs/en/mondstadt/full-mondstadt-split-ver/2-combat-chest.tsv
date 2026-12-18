@@ -1,0 +1,137 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Mondstadt Split Ver / 2. Combat Chest; from pxtk08/Electro-Cat-App-Data Data/Full Mondstadt Split Ver.zip (zip sha256 a6ae493f1806669a3ab53caa740022770c56b240c93f75d936e1478aa85da8e8); format: README.md
+0	8317	combat_chest	item	-	265	1417.28	318.00	-1968.42	393	7.46	sure	-	-	(265) Combat Chest
+1	8318	combat_chest	item	-	266	1259.55	258.54	-1682.89	421	13.15	sure	-	-	(266) Chest Spawns After Clearing Enemies
+2	8319	combat_chest	item	-	267	1249.61	254.69	-1473.37	460	2.85	sure	-	-	(267) Combat Chest
+3	8320	combat_chest	item	-	268	1566.67	246.02	-1560.54	653	4.49	sure	-	-	(268) Combat Chest
+4	8321	combat_chest	item	-	269	1513.95	292.13	-1205.21	7555	4.20	sure	-	-	(269) Combat Chest
+5	8322	combat_chest	item	-	270	1530.84	288.06	-1291.15	801	5.33	sure	-	-	(270) Combat Chest
+6	8323	combat_chest	item	-	271	1482.48	262.66	-1355.98	906	8.05	sure	-	-	(271) Combat Chest
+7	8324	combat_chest	item	-	272	1459.21	289.41	-1272.19	7270	9.06	sure	-	-	(272) Combat Chest
+8	8325	combat_chest	item	-	273	1401.75	304.95	-1267.83	17634	10.17	sure	-	-	(273) Combat Chest
+9	8326	combat_chest	item	-	274	1152.47	298.51	-1569.23	7508	5.18	sure	-	-	(274) Combat Chest
+10	8327	combat_chest	item	-	275	1749.28	214.99	-1375.25	845	4.52	sure	-	-	(275) Combat Chest
+11	8328	combat_chest	item	-	276	1750.50	251.99	-1154.95	-	14.05	ambiguous	-	-	(276) Combat Chest
+12	8329	combat_chest	item	-	277	1724.37	236.81	-1158.88	965	4.44	sure	-	-	(277) Combat Chest
+13	8330	combat_chest	item	-	278	1651.11	267.94	-969.48	7432	5.67	sure	-	-	(278) Combat Chest
+14	8331	combat_chest	item	-	279	1787.27	260.80	-1025.83	1733	10.25	sure	-	-	(279) Combat Chest
+15	8332	combat_chest	item	-	280	1749.98	195.55	-1522.30	1110	10.82	sure	-	-	(280) Combat Chest
+16	8333	combat_chest	item	-	281	1873.12	196.38	-1556.81	1209	2.24	sure	-	-	(281) Combat Chest
+17	8334	combat_chest	item	-	282	1999.75	205.23	-1362.83	574	9.53	sure	-	-	(282) Combat Chest
+18	8335	combat_chest	item	-	283	2036.55	210.18	-1011.58	1058	14.98	sure	-	-	(283) Combat Chest
+19	8336	combat_chest	item	-	284	1843.19	194.99	-1378.28	1046	3.56	sure	-	-	(284) Combat Chest
+20	8337	combat_chest	action	-	285	1809.42	207.81	-1283.68	-	-	none	-	-	(285) Stand Here & Kill The Enemies
+21	8338	combat_chest	item	-	285	1803.32	203.16	-1267.48	974	4.85	sure	-	-	(285) Combat Chest
+22	8339	combat_chest	item	-	286	1959.29	196.84	-1169.20	1021	5.85	sure	-	-	(286) Combat Chest
+23	8340	combat_chest	item	-	287	2134.17	222.15	-1186.65	-	-	none	-	-	(287) Combat Chest
+24	8341	combat_chest	item	-	288	2097.56	213.44	-1312.90	-	15.88	none	-	-	(288) Combat Chest
+25	8342	combat_chest	item	-	289	2106.69	229.11	-1443.24	-	38.94	none	-	-	(289) Combat Chest
+26	8343	combat_chest	item	-	290	2089.79	232.82	-1531.44	1130	3.02	sure	-	-	(290) Combat Chest
+27	8344	combat_chest	item	-	291	2239.44	243.81	-1580.39	1030	6.66	sure	-	-	(291) Combat Chest
+28	8345	combat_chest	action	-	292	2190.04	212.41	-1476.77	-	-	none	-	-	(292) Stand Here & Kill The Enemies
+29	8346	combat_chest	item	-	292	2205.65	213.80	-1484.41	991	8.87	sure	-	-	(292) Combat Chest
+30	8347	combat_chest	item	-	293	2490.99	300.29	-1806.88	837	8.89	sure	-	-	(293) Combat Chest
+31	8348	combat_chest	action	-	294	2182.59	259.61	-1732.17	-	-	none	-	-	(294) Stand Here & Kill The Enemies
+32	8349	combat_chest	item	-	294	2191.97	260.58	-1736.76	-	16.83	none	-	-	(294) Combat Chest
+33	8350	combat_chest	item	-	295	2445.88	290.27	-1570.49	-	-	none	-	-	(295) Chest Spawns After Clearing Enemies
+34	8351	combat_chest	item	-	296	2550.67	322.72	-1658.05	541	10.03	sure	-	-	(296) Combat Chest
+35	8352	combat_chest	action	-	297	2460.82	249.18	-1429.74	-	-	none	-	-	(297) Stand Here & Kill The Enemies
+36	8353	combat_chest	item	-	297	2471.66	244.68	-1412.41	-	16.66	none	-	-	(297) Combat Chest
+37	8354	combat_chest	action	-	298	2457.62	264.57	-1510.66	-	-	none	-	-	(298) Stand Here & Kill The Enemies
+38	8355	combat_chest	item	-	298	2465.48	264.89	-1508.32	-	7.93	ambiguous	-	-	(298) Combat Chest
+39	8356	combat_chest	item	-	299	2634.41	254.22	-1688.69	806	13.18	sure	-	-	(299) Combat Chest
+40	8357	combat_chest	item	-	300	2222.50	224.62	-1192.28	3652	11.49	sure	-	-	(300) Combat Chest
+41	8358	combat_chest	item	-	301	2316.37	231.06	-1221.57	741	4.82	sure	-	-	(301) Combat Chest
+42	8359	combat_chest	item	-	302	2467.96	206.30	-1233.55	782	5.47	sure	-	-	(302) Combat Chest
+43	8360	combat_chest	item	-	303	2569.47	211.16	-1247.27	-	15.76	none	-	-	(303) Combat Chest
+44	8361	combat_chest	item	-	304	2545.66	205.47	-1201.67	577	10.07	sure	-	-	(304) Combat Chest
+45	8362	combat_chest	item	-	305	2315.86	216.99	-1097.37	724	9.06	sure	-	-	(305) Combat Chest
+46	8363	combat_chest	item	-	306	2450.78	219.67	-1396.46	889	8.93	sure	-	-	(306) Combat Chest
+47	8364	combat_chest	action	-	307	2426.35	206.83	-1275.56	-	-	none	-	-	(307) Stand Here & Kill The Enemies
+48	8365	combat_chest	item	-	307	2410.13	208.49	-1284.21	-	9.46	ambiguous	-	-	(307) Combat Chest
+49	8366	combat_chest	item	-	308	2817.59	261.70	-1676.71	544	9.99	sure	-	-	(308) Combat Chest
+50	8367	combat_chest	item	-	309	2850.71	254.76	-1734.39	-	14.07	ambiguous	-	-	(309) Combat Chest
+51	8368	combat_chest	action	-	310	2904.74	245.28	-1818.64	-	-	none	-	-	(310) Stand Here & Kill The Enemies
+52	8369	combat_chest	action	-	310	2919.07	243.20	-1811.58	-	-	none	-	-	(310) Stand Here & Kill The Enemies
+53	8370	combat_chest	item	-	310	2918.54	242.93	-1824.76	503	7.65	sure	-	-	(310) Combat Chest
+54	8371	combat_chest	item	-	311	2825.88	271.78	-1441.95	6590	13.75	sure	-	-	(311) Combat Chest
+55	8372	combat_chest	item	-	312	2649.23	268.43	-1566.65	-	10.96	ambiguous	-	-	(312) Combat Chest
+56	8373	combat_chest	item	-	313	2706.21	273.69	-1579.35	-	15.14	none	-	-	(313) Combat Chest
+57	8374	combat_chest	item	-	314	2728.25	286.30	-1573.71	-	9.26	ambiguous	-	-	(314) Combat Chest
+58	8375	combat_chest	item	-	315	2819.70	304.70	-1565.57	-	14.60	ambiguous	-	-	(315) Combat Chest
+59	8376	combat_chest	item	-	316	2740.30	260.96	-1379.06	-	4.12	ambiguous	-	-	(316) Combat Chest
+60	8377	combat_chest	item	-	317	2710.96	285.41	-1398.50	-	11.99	ambiguous	-	-	(317) Combat Chest
+61	8378	combat_chest	item	-	318	2687.23	263.34	-1353.22	-	15.94	none	-	-	(318) Combat Chest
+62	8379	combat_chest	item	-	319	2686.19	245.09	-1301.11	-	9.70	ambiguous	-	-	(319) Combat Chest
+63	8380	combat_chest	item	-	320	2844.01	259.77	-1347.29	677	13.10	sure	-	-	(320) Combat Chest
+64	8381	combat_chest	item	-	321	2876.69	260.51	-1443.13	-	9.70	ambiguous	-	-	(321) Combat Chest
+65	8382	combat_chest	item	-	322	2669.54	239.98	-1219.74	-	6.93	ambiguous	-	-	(322) Combat Chest
+66	8383	combat_chest	item	-	323	2656.14	247.00	-1210.21	-	10.47	ambiguous	-	-	(323) Combat Chest
+67	8384	combat_chest	item	-	324	2708.60	244.59	-1155.51	789	8.81	sure	-	-	(324) Combat Chest
+68	8385	combat_chest	item	-	325	2493.43	205.03	-563.50	545	5.45	sure	-	-	(325) Combat Chest
+69	8386	combat_chest	item	-	326	1703.33	255.97	-739.59	2161	10.56	sure	-	-	(326) Combat Chest
+70	8387	combat_chest	item	-	327	1671.16	259.47	-714.55	2163	2.73	sure	-	-	(327) Combat Chest
+71	8388	combat_chest	item	-	328	1633.60	266.43	-756.88	2170	4.39	sure	-	-	(328) Combat Chest
+72	8389	combat_chest	item	-	329	1639.82	258.17	-598.99	6418	4.80	sure	-	-	(329) Combat Chest
+73	8390	combat_chest	item	-	330	1930.56	251.13	-450.15	4758	4.92	sure	-	-	(330) Combat Chest
+74	8391	combat_chest	item	-	331	1937.77	224.67	-561.00	2159	5.92	sure	-	-	(331) Combat Chest
+75	8392	combat_chest	item	-	332	1906.96	242.44	-640.02	2160	8.82	sure	-	-	(332) Combat Chest
+76	8393	combat_chest	item	-	333	2084.01	235.77	-594.60	2129	10.89	sure	-	-	(333) Combat Chest
+77	8394	combat_chest	item	-	334	2204.48	211.38	-515.52	6410	13.35	sure	-	-	(334) Combat Chest
+78	8395	combat_chest	item	-	335	2125.35	212.12	-558.51	4743	8.26	sure	-	-	(335) Combat Chest
+79	8396	combat_chest	item	-	336	2179.52	235.95	-445.59	-	5.93	ambiguous	-	-	(336) Combat Chest
+80	8397	combat_chest	item	-	337	2054.75	254.13	-446.61	2155	6.85	sure	-	-	(337) Combat Chest
+81	8398	combat_chest	item	-	338	2062.61	265.65	-381.18	6412	6.54	sure	-	-	(338) Combat Chest
+82	8399	combat_chest	item	-	339	2225.21	271.55	-271.94	2142	11.65	sure	-	-	(339) Combat Chest
+83	8400	combat_chest	item	-	340	2237.44	268.64	-298.89	-	9.06	ambiguous	-	-	(340) Combat Chest
+84	8401	combat_chest	item	-	341	2376.69	282.70	-341.55	900	14.25	sure	-	-	(341) Combat Chest
+85	8402	combat_chest	item	-	342	2354.11	284.61	-279.21	557	10.84	sure	-	-	(342) Combat Chest
+86	8403	combat_chest	item	-	343	2346.00	289.91	-232.79	1121	9.22	sure	-	-	(343) Combat Chest
+87	8404	combat_chest	item	-	344	2335.49	297.73	-185.92	-	10.33	ambiguous	-	-	(344) Combat Chest
+88	8405	combat_chest	action	-	345	2336.24	307.65	-120.73	-	-	none	-	-	(345) Kill Eye Of The Storm
+89	8406	combat_chest	item	-	345	2336.13	295.61	-121.22	-	34.69	none	-	-	(345) Combat Chest
+90	8407	combat_chest	item	-	346	2212.44	215.27	-39.89	4888	12.45	sure	-	-	(346) Combat Chest
+91	8408	combat_chest	item	-	347	2144.54	226.29	29.15	-	17.72	none	-	-	(347) Combat Chest
+92	8409	combat_chest	item	-	348	2143.20	209.49	-63.89	-	18.02	none	-	-	(348) Combat Chest
+93	8410	combat_chest	item	-	349	2047.52	208.34	-66.33	-	2.62	ambiguous	-	-	(349) Combat Chest
+94	8411	combat_chest	item	-	350	2281.76	240.17	-475.25	701	13.17	sure	-	-	(350) Combat Chest
+95	8412	combat_chest	item	-	351	2493.11	253.83	-334.47	-	18.09	none	-	-	(351) Combat Chest
+96	8413	combat_chest	item	-	352	2419.93	240.88	-400.38	599	7.09	sure	-	-	(352) Combat Chest
+97	8414	combat_chest	item	-	353	2674.76	285.07	-403.57	1585	10.43	sure	-	-	(353) Combat Chest
+98	8415	combat_chest	item	-	354	2724.92	251.99	-347.36	1084	5.85	sure	-	-	(354) Combat Chest
+99	8416	combat_chest	item	-	355	2697.29	247.27	-428.03	-	17.90	none	-	-	(355) Combat Chest
+100	8417	combat_chest	item	-	356	2644.89	222.93	-481.60	993	4.63	sure	-	-	(356) Combat Chest
+101	8418	combat_chest	item	-	357	2379.65	227.31	53.78	-	16.10	none	-	-	(357) Combat Chest
+102	8419	combat_chest	item	-	358	2475.78	217.96	-60.40	983	6.31	sure	-	-	(358) Combat Chest
+103	8420	combat_chest	item	-	359	2636.11	206.96	-7.22	976	8.94	sure	-	-	(359) Combat Chest
+104	8421	combat_chest	item	-	360	2608.56	206.68	-60.17	1014	11.18	sure	-	-	(360) Combat Chest
+105	8422	combat_chest	action	-	361	2761.67	226.56	-146.94	-	-	none	-	-	(361) Stand Here & Kill The Enemies
+106	8423	combat_chest	item	-	361	2766.37	229.28	-159.21	674	12.05	sure	-	-	(361) Combat Chest
+107	8424	combat_chest	item	-	362	2872.99	218.85	-99.48	654	6.09	sure	-	-	(362) Combat Chest
+108	8425	combat_chest	item	-	363	2889.09	209.45	-56.00	591	3.66	sure	-	-	(363) Combat Chest
+109	8426	combat_chest	item	-	364	2993.43	211.09	59.59	581	7.59	sure	-	-	(364) Combat Chest
+110	8427	combat_chest	action	-	365	2951.91	215.97	282.20	-	-	none	-	-	(365) Stand Here & Kill The Enemies
+111	8428	combat_chest	item	-	365	2941.37	215.97	291.19	987	11.27	sure	-	-	(365) Combat Chest
+112	8429	combat_chest	item	-	366	2730.08	240.40	315.90	-	6.44	ambiguous	-	-	(366) Combat Chest
+113	8430	combat_chest	action	-	367	2749.68	215.71	250.72	-	-	none	-	-	(367) Stand Here & Kill The Enemies
+114	8431	combat_chest	item	-	367	2745.06	219.02	230.13	-	9.23	ambiguous	-	-	(367) Combat Chest
+115	8432	combat_chest	action	-	368	2771.81	210.48	90.96	-	-	none	-	-	(368) Stand Here & Kill The Enemies
+116	8433	combat_chest	item	-	368	2767.58	212.08	106.10	-	9.07	ambiguous	-	-	(368) Combat Chest
+117	8434	combat_chest	item	-	369	2623.16	206.83	357.41	1218	6.42	sure	-	-	(369) Combat Chest
+118	8435	combat_chest	item	-	370	2668.28	212.10	285.95	1019	6.94	sure	-	-	(370) Combat Chest
+119	8436	combat_chest	item	-	371	2716.66	207.12	343.95	1081	12.91	sure	-	-	(371) Combat Chest
+120	8437	combat_chest	item	-	372	2672.03	212.47	380.71	1154	9.37	sure	-	-	(372) Combat Chest
+121	8438	combat_chest	item	-	373	2607.04	179.95	410.73	-	8.34	ambiguous	-	-	(373) Combat Chest
+122	8439	combat_chest	item	-	374	2586.19	211.08	453.95	1202	2.15	sure	-	-	(374) Combat Chest
+123	8440	combat_chest	item	-	375	2498.46	210.20	365.94	1310	12.75	sure	-	-	(375) Combat Chest
+124	8441	combat_chest	item	-	376	2384.11	222.55	383.65	-	12.64	ambiguous	-	-	(376) Combat Chest
+125	8442	combat_chest	item	-	377,378,379	2450.57	263.12	363.74	-	4.06	ambiguous	-	-	(377,378,379) 3 Combat Chests
+126	8443	combat_chest	item	-	380	2445.12	220.01	209.60	1103	12.46	sure	-	-	(380) Combat Chest
+127	8444	combat_chest	item	-	381	2556.49	214.70	152.43	1127	7.29	sure	-	-	(381) Combat Chest
+128	8445	combat_chest	item	-	382	2547.41	205.46	207.55	-	7.34	ambiguous	-	-	(382) Combat Chest
+129	8446	combat_chest	item	-	383	2548.91	207.09	249.65	-	6.81	ambiguous	-	-	(383) Combat Chest
+130	8447	combat_chest	item	-	384	2602.74	229.59	152.72	4885	11.78	sure	-	-	(384) Combat Chest
+131	8448	combat_chest	item	-	385	1505.65	231.27	-356.93	7513	10.90	sure	-	-	(385) Combat Chest
+132	8449	combat_chest	item	-	386	1595.18	248.65	-69.61	2249	12.59	sure	-	-	(386) Combat Chest
+133	8450	combat_chest	action	-	387	2744.55	288.06	-242.12	-	-	none	-	-	(387) Stand Here & Kill The Enemies
+134	8451	combat_chest	item	-	387	2764.52	286.31	-263.40	95951	5.66	sure	-	-	(387) Combat Chest

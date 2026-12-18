@@ -1,0 +1,716 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Mondstadt Unsplit Ver / Full Mondstadt Unsplit Ver; from pxtk08/Electro-Cat-App-Data Data/Full Mondstadt Unsplit Ver.zip (zip sha256 c1608b2877ffc7d00ae6146ecbc8a29e70a86ff9535881104dd3962910617d95); format: README.md
+0	8066	chest	action	-	1	1212.67	274.19	-1696.30	-	12.30	none	-	-	(1) This Chest Is In The Archon Quest
+1	8585	puzzle_chest	action	-	2	1744.87	271.85	-924.49	-	-	none	-	-	(2) This Chest Is In Kaeya's Story Quest
+2	8317	combat_chest	item	-	3	1417.28	318.00	-1968.42	393	7.46	sure	-	-	(3) Combat Chest
+3	8054	chest	item	-	4	1486.20	330.86	-1985.98	383	8.66	sure	-	-	(4) Chest
+4	8586	seelie	item	-	-	1518.93	352.93	-2067.58	375	2.88	sure	-	-	Seelie Location
+5	8587	seelie	item	-	-	1538.11	333.76	-2087.21	-	-	none	-	-	Seelie Court
+6	8588	seelie	item	-	-	1565.89	334.54	-2053.66	366	10.74	sure	-	-	Seelie Location
+7	8589	seelie	item	-	-	1545.51	333.45	-2069.83	-	-	none	-	-	Seelie Court
+8	8590	seelie	item	-	-	1637.92	345.50	-2125.92	363	6.84	sure	-	-	Seelie Location
+9	8591	seelie	item	-	-	1549.94	334.61	-2085.12	-	-	none	-	-	Seelie Court
+10	8055	chest	item	wiii	5	1602.09	355.19	-2099.88	-	30.79	none	-	-	(5) Wiii - Chest
+11	8056	chest	item	-	6	1574.53	337.11	-2119.19	379	4.27	sure	-	-	(6) Chest
+12	8592	puzzle_chest	action	-	7	1659.78	202.68	-2595.85	-	-	none	-	-	(7) Activate The Monument
+13	8593	puzzle_chest	item	-	7	1663.06	202.21	-2597.60	-	-	none	-	-	(7) Puzzle Chest
+14	8594	puzzle_chest	action	-	-	1365.84	235.96	-1545.01	-	-	none	-	-	Talk To NPC
+15	8595	puzzle_chest	action	other	-	1363.98	235.94	-1546.42	-	-	none	-	-	Exploration - Sword Cemetery
+16	8057	chest	item	-	8	1323.16	303.14	-1861.10	405	8.14	sure	-	-	(8) Chest
+17	8058	chest	item	-	9	1409.68	305.06	-1889.17	396	7.15	sure	-	-	(9) Chest
+18	8059	chest	item	-	10	1410.20	300.72	-1844.72	402	5.96	sure	-	-	(10) Chest
+19	8060	chest	item	wiii	11	1441.76	289.96	-1862.85	-	32.99	none	-	-	(11) Wiiii - Chest
+20	8061	chest	item	-	12	1492.77	269.25	-1775.20	426	8.54	sure	-	-	(12) Chest
+21	8062	chest	item	wiii	13	1430.58	264.89	-1693.78	-	-	none	-	-	(13) Wiii - Chest
+22	8063	chest	item	-	14	1355.73	256.25	-1676.20	428	2.32	sure	-	-	(14) Chest
+23	8486	seelie	item	-	15	1383.19	278.95	-1763.84	409	4.02	sure	-	-	(15) Seelie Location
+24	8487	seelie	item	-	15	1325.42	283.05	-1792.26	-	-	none	-	-	(15) Seelie Court
+25	8488	seelie	item	-	15	1322.48	275.35	-1734.72	413	3.67	sure	-	-	(15) Seelie Location
+26	8489	seelie	item	-	15	1325.75	282.30	-1783.64	-	-	none	-	-	(15) Seelie Court
+27	8490	seelie	item	-	15	1326.08	282.37	-1787.99	-	-	none	-	-	(15) Seelie Chest
+28	8064	chest	item	-	16	1298.13	267.48	-1702.06	415	8.47	sure	-	-	(16) Chest
+29	8318	combat_chest	item	-	17	1259.55	258.54	-1682.89	421	13.15	sure	-	-	(17) Chest Spawns After Clearing Enemies
+30	8596	puzzle_chest	action	-	-	1266.11	259.44	-1689.60	-	-	none	-	-	Activate The Monument
+31	8065	chest	item	-	18	1247.26	263.21	-1722.70	423	4.61	sure	-	-	(18) Chest
+32	8066	chest	item	-	19	1212.67	274.19	-1696.30	-	12.30	none	-	-	(19) Chest
+33	8067	chest	item	-	20	1253.18	261.89	-1648.46	424	2.10	sure	-	-	(20) Chest
+34	8068	chest	item	-	21	1262.26	255.15	-1533.83	450	7.54	sure	-	-	(21) Chest
+35	8319	combat_chest	item	-	22	1249.61	254.69	-1473.37	460	2.85	sure	-	-	(22) Combat Chest
+36	8597	puzzle_chest	action	-	-	1254.02	254.35	-1478.35	-	-	none	-	-	Activate The Monument
+37	8069	chest	item	-	23	1294.75	255.51	-1511.80	442	2.97	sure	-	-	(23) Chest
+38	8070	chest	item	-	24	1312.50	271.51	-1499.73	357	1.24	sure	-	-	(24) Chest
+39	8491	seelie	item	-	25	1401.16	242.26	-1481.12	468	3.27	sure	-	-	(25) Seelie Location
+40	8492	seelie	item	-	25	1387.75	233.88	-1511.75	-	-	none	-	-	(25) Seelie Court
+41	8493	seelie	item	-	25	1363.61	241.55	-1520.01	356	5.22	sure	-	-	(25) Seelie Location
+42	8494	seelie	item	-	25	1384.29	233.90	-1515.18	-	-	none	-	-	(25) Seelie Court
+43	8495	seelie	item	-	25	1416.51	240.67	-1539.54	436	9.87	sure	-	-	(25) Seelie Location
+44	8496	seelie	item	-	25	1389.69	233.79	-1516.97	-	-	none	-	-	(25) Seelie Court
+45	8497	seelie	item	-	25	1386.96	233.89	-1515.20	-	-	none	-	-	(25) Seelie Chest
+46	8598	puzzle_chest	action	-	26	1416.49	235.70	-1471.81	-	-	none	-	-	(26) Light The Torches
+47	8599	puzzle_chest	item	-	26	1416.43	237.54	-1455.50	-	-	none	-	-	(26) Puzzle Chest
+48	8071	chest	item	other	27	1456.04	242.27	-1534.07	-	30.66	none	-	-	(27) Rock Pile - Chest
+49	8072	chest	item	-	28	1460.85	257.78	-1446.35	736	2.27	sure	-	-	(28) Chest
+50	8073	chest	item	-	29	1457.51	268.42	-1562.71	470	5.98	sure	-	-	(29) Chest
+51	8600	puzzle_chest	item	other	30	1460.45	268.28	-1628.41	-	9.70	ambiguous	-	-	(30) Hit With Pyro - Chest
+52	8074	chest	item	-	31	1458.99	242.08	-1609.42	-	10.20	none	-	-	(31) Chest
+53	8075	chest	item	-	32	1491.01	244.06	-1579.23	744	7.56	sure	-	-	(32) Chest
+54	8320	combat_chest	item	-	33	1566.67	246.02	-1560.54	653	4.49	sure	-	-	(33) Combat Chest
+55	8076	chest	item	-	34	1586.77	258.83	-1538.60	4727	7.17	sure	-	-	(34) Chest
+56	8601	puzzle_chest	action	-	35,36,37,38	1569.83	252.09	-1633.49	-	-	none	-	-	(35,36,37,38) Turn Off Kill Aura + Start The Challenge
+57	8602	puzzle_chest	item	-	35	1559.47	252.17	-1625.43	-	5.05	ambiguous	-	-	(35) Puzzle Chest
+58	8603	puzzle_chest	item	-	36	1547.24	252.19	-1644.54	-	12.32	ambiguous	-	-	(36) Puzzle Chest
+59	8604	puzzle_chest	item	-	37	1568.40	252.26	-1658.46	-	7.88	ambiguous	-	-	(37) Puzzle Chest
+60	8605	puzzle_chest	item	-	38	1579.95	252.25	-1634.58	-	6.46	ambiguous	-	-	(38) Puzzle Chest
+61	8606	puzzle_chest	action	-	-	1564.58	252.08	-1640.75	-	-	none	-	-	Activate The Monument
+62	8077	chest	item	-	39	1676.58	195.18	-1680.87	763	7.24	sure	-	-	(39) Chest
+63	8607	puzzle_chest	item	-	40	1373.39	236.20	-1569.49	429	3.95	sure	-	-	(40) Puzzle Chest
+64	8608	waypoint	item	-	-	1596.67	288.59	-1134.10	6538	2.89	sure	3	209	Unlock Teleport Waypoint
+65	8078	chest	item	-	41	1577.32	294.20	-1200.58	825	8.56	sure	-	-	(41) Chest
+66	8321	combat_chest	item	-	42	1513.95	292.13	-1205.21	7555	4.20	sure	-	-	(42) Combat Chest
+67	8322	combat_chest	item	-	43	1530.84	288.06	-1291.15	801	5.33	sure	-	-	(43) Combat Chest
+68	8323	combat_chest	item	-	44	1482.48	262.66	-1355.98	906	8.05	sure	-	-	(44) Combat Chest
+69	8079	chest	item	wiii	45	1469.59	285.42	-1381.12	-	35.13	none	-	-	(45) Wiii - Chest
+70	8324	combat_chest	item	-	46	1459.21	289.41	-1272.19	7270	9.06	sure	-	-	(46) Combat Chest
+71	8325	combat_chest	item	-	47	1401.75	304.95	-1267.83	17634	10.17	sure	-	-	(47) Combat Chest
+72	8609	puzzle_chest	item	other	48	1248.23	312.25	-1296.81	-	-	none	-	-	(48) Kill Enemies Then Light 3 Torches - Puzzle Chest
+73	8080	chest	item	-	49	1161.56	306.09	-1395.56	7507	6.93	sure	-	-	(49) Chest
+74	8081	chest	item	other	50	1111.51	313.15	-1420.00	-	-	none	-	-	(50) Rock Pile - Chest
+75	8498	seelie	item	-	51	1147.34	301.48	-1508.55	7575	14.30	sure	-	-	(51) Seelie Location
+76	8499	seelie	item	-	51	1114.92	309.42	-1464.49	-	-	none	-	-	(51) Seelie Court + Chest
+77	8326	combat_chest	item	-	52	1152.47	298.51	-1569.23	7508	5.18	sure	-	-	(52) Combat Chest
+78	8082	chest	item	wiii	53	1618.89	296.19	-1247.35	-	35.10	none	-	-	(53) Wiii - Chest
+79	8083	chest	item	-	54	1615.02	261.13	-1283.48	794	3.22	sure	-	-	(54) Chest
+80	8500	seelie	item	-	55	1636.28	247.62	-1296.21	925	8.72	sure	-	-	(55) Seelie Location
+81	8501	seelie	item	-	55	1663.91	266.28	-1295.54	-	35.92	none	-	-	(55) Seelie Court + Chest
+82	8084	chest	item	-	56	1679.54	244.42	-1328.31	778	2.47	sure	-	-	(56) Chest
+83	8085	chest	item	-	57	1698.66	233.27	-1346.44	-	10.82	none	-	-	(57) Chest
+84	8327	combat_chest	item	-	58	1749.28	214.99	-1375.25	845	4.52	sure	-	-	(58) Combat Chest
+85	8610	puzzle_chest	item	other	59	1711.48	265.81	-1340.46	1015	11.68	sure	-	-	(59) Activate The Monument - Puzzle Chest
+86	8086	chest	item	-	60	1711.77	262.13	-1274.61	1111	8.59	sure	-	-	(60) Chest
+87	8087	chest	item	wiii	61	1727.58	269.07	-1232.13	-	-	none	-	-	(61) Wiii - Chest
+88	8088	chest	item	-	62	1805.26	240.78	-1196.84	1004	2.02	sure	-	-	(62) Chest
+89	8328	combat_chest	item	-	63	1750.50	251.99	-1154.95	-	14.05	ambiguous	-	-	(63) Combat Chest
+90	8089	chest	item	-	64	1679.14	267.83	-1187.28	995	3.24	sure	-	-	(64) Chest
+91	8090	chest	item	wiii	65	1662.04	242.39	-1172.27	-	23.36	none	-	-	(65) Wiii - Chest
+92	8091	chest	item	-	66	1662.61	248.60	-1204.95	958	3.88	sure	-	-	(66) Chest
+93	8092	chest	item	other	67	1658.88	237.99	-1218.52	-	14.92	none	-	-	(67) Rock Pile - Chest
+94	8329	combat_chest	item	-	68	1724.37	236.81	-1158.88	965	4.44	sure	-	-	(68) Combat Chest
+95	8093	chest	item	-	69	1628.87	294.01	-1096.89	7269	3.11	sure	-	-	(69) Chest
+96	8330	combat_chest	item	-	70	1651.11	267.94	-969.48	7432	5.67	sure	-	-	(70) Combat Chest
+97	8094	chest	item	-	71	1717.38	301.38	-927.96	7495	6.97	sure	-	-	(71) Chest
+98	8611	puzzle_chest	item	other	72	1719.91	273.56	-891.20	84727	6.79	sure	-	-	(72) Pick Carrots + Stand Here & Kill The Enemies - Puzzle Chest
+99	8502	seelie	item	-	73	1736.62	265.78	-891.76	6299	8.45	sure	-	-	(73) Seelie Location
+100	8503	seelie	item	-	73	1685.02	263.76	-867.06	-	-	none	-	-	(73) Seelie Court + Chest
+101	8504	seelie	item	-	74	1740.44	267.26	-1090.37	932	7.38	sure	-	-	(74) Seelie Location
+102	8505	seelie	item	-	74	1737.48	272.10	-1052.65	-	-	none	-	-	(74) Seelie Court + Chest
+103	8331	combat_chest	item	-	75	1787.27	260.80	-1025.83	1733	10.25	sure	-	-	(75) Combat Chest
+104	8452	challenge	action	-	76	1873.55	248.79	-993.44	-	-	none	-	-	(76) Challenge
+105	8453	challenge	item	-	76	1874.50	248.76	-990.25	-	-	none	-	-	(76) Challenge Chest
+106	8095	chest	item	other	77	1690.34	219.41	-1483.96	-	-	none	-	-	(77) Rock Pile - Chest
+107	8332	combat_chest	item	-	78	1749.98	195.55	-1522.30	1110	10.82	sure	-	-	(78) Combat Chest
+108	8096	chest	item	-	79	1806.92	194.97	-1508.04	1548	5.12	sure	-	-	(79) Chest
+109	8612	puzzle_chest	action	-	80	1815.15	200.38	-1495.02	-	-	none	-	-	(80) Shoot Slimes
+110	8613	puzzle_chest	item	-	80	1835.24	194.71	-1509.08	-	24.23	none	-	-	(80) Puzzle Chest
+111	8333	combat_chest	item	-	81	1873.12	196.38	-1556.81	1209	2.24	sure	-	-	(81) Combat Chest
+112	8614	puzzle_chest	item	other	82	1937.70	206.97	-1559.19	-	-	none	-	-	(82) Activate The Monument - Puzzle Chest
+113	8097	chest	item	-	83	1968.98	220.71	-1578.86	-	11.05	none	-	-	(83) Chest
+114	8506	seelie	item	-	84	1971.75	220.81	-1561.60	1306	8.42	sure	-	-	(84) Seelie Location
+115	8507	seelie	item	-	84	1983.74	220.68	-1584.20	1295	6.63	sure	-	-	(84) Seelie Court + Chest
+116	8098	chest	item	-	85	2026.30	229.02	-1579.82	1139	6.48	sure	-	-	(85) Chest
+117	8615	puzzle_chest	action	-	86	2024.52	229.02	-1579.38	-	-	none	-	-	(86) Activate The Monument
+118	8616	puzzle_chest	action	-	86	2028.50	221.42	-1572.55	-	-	none	-	-	(86) 1
+119	8617	puzzle_chest	action	-	86	2003.54	221.75	-1542.70	-	-	none	-	-	(86) 2
+120	8618	puzzle_chest	action	-	86	2000.94	222.14	-1574.84	-	-	none	-	-	(86) 3
+121	8619	puzzle_chest	action	-	86	1970.89	228.71	-1571.92	-	-	none	-	-	(86) 4
+122	8620	puzzle_chest	item	-	86	2000.94	221.38	-1567.54	-	26.28	none	-	-	(86) Puzzle Chest
+123	8099	chest	item	-	87	1974.85	237.03	-1533.00	-	11.78	none	-	-	(87) Chest
+124	8100	chest	item	-	88	1964.33	222.10	-1491.59	-	10.39	none	-	-	(88) Chest
+125	8101	chest	item	-	89	1996.22	219.72	-1485.65	1231	8.16	sure	-	-	(89) Chest
+126	8102	chest	item	other	90	2014.22	209.64	-1421.86	-	-	none	-	-	(90) Rock Pile - Chest
+127	8334	combat_chest	item	-	91	1999.75	205.23	-1362.83	574	9.53	sure	-	-	(91) Combat Chest
+128	8508	seelie	item	-	92	2047.31	198.35	-1193.44	-	15.29	none	-	-	(92) Seelie Location
+129	8509	seelie	item	-	92	2017.35	196.51	-1233.23	-	-	none	-	-	(92) Seelie Court + Chest
+130	8621	puzzle_chest	item	other	93	2048.40	202.01	-1125.29	2751	4.15	sure	-	-	(93) Hit With Pyro - Chest
+131	8103	chest	item	-	94	2081.66	212.79	-1079.34	-	13.15	none	-	-	(94) Chest
+132	8335	combat_chest	item	-	95	2036.55	210.18	-1011.58	1058	14.98	sure	-	-	(95) Combat Chest
+133	8510	seelie	item	-	96	1880.66	196.08	-1301.34	1332	8.74	sure	-	-	(96) Seelie Location
+134	8511	seelie	item	-	96	1804.57	196.00	-1339.79	-	-	none	-	-	(96) Seelie Court + Chest
+135	8336	combat_chest	item	-	97	1843.19	194.99	-1378.28	1046	3.56	sure	-	-	(97) Combat Chest
+136	8104	chest	item	other	98	1810.02	195.02	-1407.93	2605	5.78	sure	-	-	(98) Dig Up - Chest
+137	8105	chest	item	-	99	1883.16	200.78	-1252.77	4824	9.75	sure	-	-	(99) Chest
+138	8622	puzzle_chest	action	-	100	1876.71	201.95	-1246.12	-	-	none	-	-	(100) Activate The Monument
+139	8623	puzzle_chest	action	-	100	1857.03	199.53	-1239.93	-	-	none	-	-	(100) Activate The Monument
+140	8624	puzzle_chest	action	-	100	1858.56	196.33	-1260.80	-	-	none	-	-	(100) Activate The Monument
+141	8625	puzzle_chest	item	-	100	1861.25	199.54	-1235.71	-	36.95	none	-	-	(100) Chest
+142	8337	combat_chest	action	-	101	1809.42	207.81	-1283.68	-	-	none	-	-	(101) Stand Here & Kill The Enemies
+143	8338	combat_chest	item	-	101	1803.32	203.16	-1267.48	974	4.85	sure	-	-	(101) Combat Chest
+144	8106	chest	item	-	102	1826.98	198.53	-1164.28	947	7.77	sure	-	-	(102) Chest
+145	8107	chest	item	-	103	1927.62	216.55	-1131.68	1732	6.81	sure	-	-	(103) Chest
+146	8339	combat_chest	item	-	104	1959.29	196.84	-1169.20	1021	5.85	sure	-	-	(104) Combat Chest
+147	8340	combat_chest	item	-	105	2134.17	222.15	-1186.65	-	-	none	-	-	(105) Combat Chest
+148	8626	puzzle_chest	item	other	106	2098.31	207.38	-1221.72	2755	8.22	sure	-	-	(106) Hit Here With Pyro - Chest
+149	8108	chest	item	-	107	2134.77	217.08	-1262.23	564	9.95	sure	-	-	(107) Chest
+150	8627	puzzle_chest	item	other	108	2075.65	210.76	-1272.20	-	-	none	-	-	(108) Shoot Slimes - Puzzle Chest
+151	8341	combat_chest	item	-	109	2097.56	213.44	-1312.90	-	15.88	none	-	-	(109) Combat Chest
+152	8109	chest	item	-	110	2102.63	214.40	-1361.94	-	10.04	none	-	-	(110) Chest
+153	8110	chest	item	-	111	2072.94	225.68	-1415.95	1048	4.58	sure	-	-	(111) Chest
+154	8342	combat_chest	item	-	112	2106.69	229.11	-1443.24	-	38.94	none	-	-	(112) Combat Chest
+155	8343	combat_chest	item	-	113	2089.79	232.82	-1531.44	1130	3.02	sure	-	-	(113) Combat Chest
+156	8111	chest	item	-	114	2070.28	224.78	-1593.43	1159	3.02	sure	-	-	(114) Chest
+157	8112	chest	item	-	115	2123.17	233.18	-1564.71	1185	7.45	sure	-	-	(115) Chest
+158	8113	chest	item	-	116	2148.43	234.76	-1578.02	-	12.22	none	-	-	(116) Chest
+159	8114	chest	item	-	117	2167.03	240.38	-1535.26	-	14.97	none	-	-	(117) Chest
+160	8344	combat_chest	item	-	118	2239.44	243.81	-1580.39	1030	6.66	sure	-	-	(118) Combat Chest
+161	8115	chest	item	-	119	2225.38	218.21	-1523.94	-	10.45	none	-	-	(119) Chest
+162	8345	combat_chest	action	-	120	2190.04	212.41	-1476.77	-	-	none	-	-	(120) Stand Here & Kill The Enemies
+163	8346	combat_chest	item	-	120	2205.65	213.80	-1484.41	991	8.87	sure	-	-	(120) Combat Chest
+164	8116	chest	item	other	121	2215.05	220.76	-1444.63	-	-	none	-	-	(121) Rock Pile - Chest
+165	8117	chest	item	-	122	2239.08	229.96	-1467.12	-	10.82	none	-	-	(122) Chest
+166	8118	chest	item	other	123	2238.34	242.68	-1447.51	-	22.11	none	-	-	(123) Rock Pile - Chest
+167	8628	puzzle_chest	item	other	124	2231.24	234.39	-1372.93	-	-	none	-	-	(124) Break This - Puzzle Chest
+168	8119	chest	item	-	125	2259.56	240.55	-1330.55	575	7.06	sure	-	-	(125) Chest
+169	8512	seelie	item	-	126	2193.29	234.91	-1303.38	6296	5.92	sure	-	-	(126) Seelie Location
+170	8513	seelie	item	-	126	2144.88	235.90	-1302.52	-	-	none	-	-	(126) Seelie Court
+171	8514	seelie	action	-	126	2120.22	231.19	-1379.84	-	-	none	-	-	(126) Stand Here
+172	8515	seelie	item	-	126	2117.06	228.73	-1382.84	-	18.13	none	-	-	(126) Chest
+173	8629	puzzle_chest	item	boom	127	2322.56	275.41	-1638.94	-	32.50	none	-	-	(127) Booooom - Chest
+174	8120	chest	item	-	128	2330.01	277.23	-1667.07	-	10.69	none	-	-	(128) Chest
+175	8121	chest	item	-	129	2371.45	297.83	-1666.53	892	4.53	sure	-	-	(129) Chest
+176	8630	puzzle_chest	action	-	130,131	2346.58	283.91	-1728.12	-	-	none	-	-	(130,131) Kill The Guardian
+177	8631	puzzle_chest	action	-	130,131	2346.94	283.91	-1730.08	-	-	none	-	-	(130,131) If You Just Finished The Archon Quest, Wait Until The Next Day
+178	8632	puzzle_chest	action	-	130,131	2346.96	283.90	-1731.94	-	-	none	-	-	(130,131) Note: There Are 2 Identical Chests Here, 1 From The Archon Quest, 1 From The Map
+179	8633	puzzle_chest	item	-	130,131	2346.96	283.90	-1733.94	-	30.54	none	-	-	(130,131) 2 Chests
+180	8634	puzzle_chest	action	-	132	2403.72	312.41	-1787.52	-	-	none	-	-	(132) Activate The Monument
+181	8635	puzzle_chest	action	-	132	2364.20	301.60	-1790.40	-	-	none	-	-	(132) Activate The Monument
+182	8636	puzzle_chest	action	-	132	2326.82	300.46	-1752.51	-	-	none	-	-	(132) Activate The Monument
+183	8637	puzzle_chest	item	-	132	2324.13	300.49	-1747.38	-	21.06	none	-	-	(132) Puzzle Chest
+184	8347	combat_chest	item	-	133	2490.99	300.29	-1806.88	837	8.89	sure	-	-	(133) Combat Chest
+185	8122	chest	item	-	134	2380.66	283.53	-1795.66	776	5.57	sure	-	-	(134) Chest
+186	8123	chest	item	-	135	2332.60	308.13	-1765.67	47923	5.83	sure	-	-	(135) Chest
+187	8638	puzzle_chest	action	-	136	2311.09	293.34	-1750.11	-	-	none	-	-	(136) Break This
+188	8639	puzzle_chest	action	-	136	2320.41	287.51	-1745.83	-	-	none	-	-	(136) Break This
+189	8640	puzzle_chest	action	-	136	2322.43	293.29	-1769.19	-	-	none	-	-	(136) Break This
+190	8641	puzzle_chest	item	-	136	2320.23	286.97	-1754.73	-	19.63	none	-	-	(136) Puzzle Chest
+191	8124	chest	item	-	137	2291.85	284.79	-1743.77	955	9.17	sure	-	-	(137) Chest
+192	8125	chest	item	-	138	2281.82	274.41	-1690.42	3645	6.11	sure	-	-	(138) Chest
+193	8126	chest	item	other	139	2230.36	274.13	-1765.87	-	32.11	none	-	-	(139) Rock Pile - Chest
+194	8348	combat_chest	action	-	140	2182.59	259.61	-1732.17	-	-	none	-	-	(140) Stand Here & Kill The Enemies
+195	8349	combat_chest	item	-	140	2191.97	260.58	-1736.76	-	16.83	none	-	-	(140) Combat Chest
+196	8516	seelie	item	-	141	2171.32	267.69	-1759.46	1017	4.25	sure	-	-	(141) Seelie Location
+197	8517	seelie	item	-	141	2192.61	272.80	-1677.11	-	-	none	-	-	(141) Seelie Court
+198	8518	seelie	item	-	141	2180.52	267.99	-1684.21	-	32.39	none	-	-	(141) Seelie Chest
+199	8127	chest	item	-	142	2160.24	256.28	-1719.88	1122	8.68	sure	-	-	(142) Chest
+200	8128	chest	item	other	143	2146.75	205.17	-1739.37	-	32.22	none	-	-	(143) Rock Pile - Chest
+201	8129	chest	item	-	144	2372.96	273.28	-1516.54	3648	7.61	sure	-	-	(144) Chest
+202	8350	combat_chest	item	-	145	2445.88	290.27	-1570.49	-	-	none	-	-	(145) Chest Spawns After Clearing Enemies
+203	8519	seelie	item	-	146	2452.87	296.46	-1613.17	868	9.96	sure	-	-	(146) Seelie Location
+204	8520	seelie	item	-	146	2398.48	302.40	-1630.34	-	-	none	-	-	(146) Seelie Court + Chest
+205	8351	combat_chest	item	-	147	2550.67	322.72	-1658.05	541	10.03	sure	-	-	(147) Combat Chest
+206	8454	challenge	action	-	148	2521.32	345.37	-1691.84	-	-	none	-	-	(148) Challenge
+207	8455	challenge	item	-	148	2290.77	247.96	-1467.93	-	-	none	-	-	(148) Challenge Chest
+208	8521	seelie	item	-	149	2306.16	249.38	-1476.36	986	6.14	sure	-	-	(149) Seelie Location
+209	8522	seelie	item	-	149	2410.46	257.55	-1334.64	-	-	none	-	-	(149) Seelie Court + Chest
+210	8456	challenge	action	-	150	2341.53	252.65	-1407.48	-	-	none	-	-	(150) Challenge
+211	8457	challenge	item	-	150	2339.09	252.85	-1407.23	-	-	none	-	-	(150) Challenge Chest
+212	8130	chest	item	-	151	2392.89	250.45	-1279.24	792	4.90	sure	-	-	(151) Chest
+213	8642	puzzle_chest	action	-	152	2338.86	252.92	-1339.12	-	-	none	-	-	(152) Light The Torches
+214	8643	puzzle_chest	item	-	152	2341.17	252.50	-1333.64	-	-	none	-	-	(152) Puzzle Chest
+215	8352	combat_chest	action	-	153	2460.82	249.18	-1429.74	-	-	none	-	-	(153) Stand Here & Kill The Enemies
+216	8353	combat_chest	item	-	153	2471.66	244.68	-1412.41	-	16.66	none	-	-	(153) Combat Chest
+217	8354	combat_chest	action	-	154	2457.62	264.57	-1510.66	-	-	none	-	-	(154) Stand Here & Kill The Enemies
+218	8355	combat_chest	item	-	154	2465.48	264.89	-1508.32	-	7.93	ambiguous	-	-	(154) Combat Chest
+219	8131	chest	item	-	155	2453.56	271.46	-1525.70	3647	7.84	sure	-	-	(155) Chest
+220	8644	puzzle_chest	action	-	156	2517.19	271.01	-1472.91	-	-	none	-	-	(156) Pick Sunsettia
+221	8645	puzzle_chest	item	-	156	2518.59	268.14	-1459.25	-	21.06	none	-	-	(156) Puzzle Chest
+222	8646	puzzle_chest	action	-	157	2515.88	267.21	-1435.91	-	-	none	-	-	(157) Set On Fire
+223	8647	puzzle_chest	item	-	157	2514.94	267.64	-1430.98	-	8.48	ambiguous	-	-	(157) Puzzle Chest
+224	8132	chest	item	-	158	2541.61	249.81	-1551.21	849	6.49	sure	-	-	(158) Chest
+225	8356	combat_chest	item	-	159	2634.41	254.22	-1688.69	806	13.18	sure	-	-	(159) Combat Chest
+226	8133	chest	item	-	160	2692.51	195.80	-1788.71	-	12.85	none	-	-	(160) Chest
+227	8134	chest	item	other	161	2649.18	200.41	-2336.83	-	12.53	none	-	-	(161) Dig Up - Chest
+228	8135	chest	item	other	162	2655.66	200.16	-2320.82	-	19.97	none	-	-	(162) Dig Up - Chest
+229	8136	chest	item	-	163	2679.00	195.90	-2339.37	-	35.91	none	-	-	(163) Chest
+230	8137	chest	item	-	164	2644.97	202.99	-2367.78	-	33.30	none	-	-	(164) Chest
+231	8138	chest	item	-	165	2632.71	193.63	-2376.78	-	39.54	none	-	-	(165) Chest
+232	8648	puzzle_chest	action	-	-	2601.49	196.41	-2354.75	-	-	none	-	-	Rock Pile
+233	8649	puzzle_chest	action	other	-	2601.24	196.55	-2356.21	-	-	none	-	-	Pick Up The Diary - Accept The Quest
+234	8650	puzzle_chest	action	other	-	2627.23	202.52	-2371.70	-	-	none	-	-	Set Time To 2:00 - 5:00
+235	8651	puzzle_chest	action	other	-	2624.26	199.80	-2401.94	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+236	8652	puzzle_chest	action	-	-	2621.09	199.81	-2402.15	-	-	none	-	-	If You Followed All The Steps But Still Don't See The Balloon To Blow Away
+237	8653	puzzle_chest	action	-	-	2618.88	199.80	-2400.99	-	-	none	-	-	Return To The Diary Spot, Pick Up The Diary Once More
+238	8654	puzzle_chest	action	other	-	2611.16	220.70	-2367.69	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+239	8655	puzzle_chest	action	-	-	2558.64	194.71	-2301.36	-	-	none	-	-	Use Kaeya To Freeze The Water To Cross
+240	8656	puzzle_chest	action	other	-	2549.24	195.82	-2297.57	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+241	8657	puzzle_chest	action	other	-	2692.53	195.28	-2304.63	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+242	8658	puzzle_chest	action	other	-	2630.11	200.21	-2357.81	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+243	8659	puzzle_chest	action	other	-	2177.19	259.60	-1739.34	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+244	8660	puzzle_chest	action	other	-	2179.05	260.27	-1744.52	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+245	8661	puzzle_chest	action	other	-	2183.64	260.21	-1742.32	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+246	8662	puzzle_chest	action	other	-	2183.03	259.39	-1734.07	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+247	8663	puzzle_chest	action	other	-	2181.76	259.78	-1737.65	-	-	none	-	-	Use Elemental Sight - Hold E To Blow Away
+248	8664	puzzle_chest	action	-	-	2192.20	259.70	-1728.22	-	-	none	-	-	Talk To NPC
+249	8357	combat_chest	item	-	166	2222.50	224.62	-1192.28	3652	11.49	sure	-	-	(166) Combat Chest
+250	8358	combat_chest	item	-	167	2316.37	231.06	-1221.57	741	4.82	sure	-	-	(167) Combat Chest
+251	8139	chest	item	-	168	2385.61	212.09	-1193.23	-	11.52	none	-	-	(168) Chest
+252	8665	puzzle_chest	item	other	169	2411.05	208.55	-1186.93	-	15.78	none	-	-	(169) Pick Enemies And Fight Carrots - Puzzle Chest
+253	8359	combat_chest	item	-	170	2467.96	206.30	-1233.55	782	5.47	sure	-	-	(170) Combat Chest
+254	8140	chest	item	-	171	2529.66	209.89	-1271.90	-	13.43	none	-	-	(171) Chest
+255	8360	combat_chest	item	-	172	2569.47	211.16	-1247.27	-	15.76	none	-	-	(172) Combat Chest
+256	8361	combat_chest	item	-	173	2545.66	205.47	-1201.67	577	10.07	sure	-	-	(173) Combat Chest
+257	8141	chest	item	-	174	2531.07	206.71	-1159.31	848	9.94	sure	-	-	(174) Chest
+258	8142	chest	item	-	175	2532.76	205.31	-1130.24	803	2.77	sure	-	-	(175) Chest
+259	8143	chest	item	-	176	2494.27	202.72	-1094.96	760	6.84	sure	-	-	(176) Chest
+260	8666	puzzle_chest	action	-	177	2500.58	203.22	-1133.15	-	-	none	-	-	(177) Activate The Monument
+261	8667	puzzle_chest	item	-	177	2502.30	203.19	-1137.03	-	33.98	none	-	-	(177) Puzzle Chest
+262	8668	puzzle_chest	item	other	178	2444.20	207.58	-1148.71	-	-	none	-	-	(178) Shoot Slimes - Puzzle Chest
+263	8669	puzzle_chest	item	other	179	2427.72	210.64	-1109.90	-	-	none	-	-	(179) Pick Carrots And Fight Enemies - Puzzle Chest
+264	8144	chest	item	-	180	2378.68	219.77	-1092.71	3640	9.11	sure	-	-	(180) Chest
+265	8362	combat_chest	item	-	181	2315.86	216.99	-1097.37	724	9.06	sure	-	-	(181) Combat Chest
+266	8145	chest	item	-	182	2321.83	211.36	-1121.44	-	12.47	none	-	-	(182) Chest
+267	8670	puzzle_chest	action	-	183	2293.42	209.83	-1123.56	-	-	none	-	-	(183) This Chest Is In The Archon Quest
+268	8146	chest	item	-	184	2264.08	204.20	-1099.32	716	8.49	sure	-	-	(184) Chest
+269	8671	puzzle_chest	item	other	185	2194.05	209.14	-1049.65	2761	8.07	sure	-	-	(185) Hit Here With Pyro - Chest
+270	8147	chest	item	-	186	2622.20	224.08	-1355.22	-	13.68	none	-	-	(186) Chest
+271	8523	seelie	item	-	187	2605.16	212.78	-1398.78	885	6.10	sure	-	-	(187) Seelie Location
+272	8524	seelie	item	-	187	2600.26	220.53	-1498.21	-	35.06	none	-	-	(187) Seelie Court + Chest
+273	8148	chest	item	-	188	2566.77	214.39	-1404.25	-	11.87	none	-	-	(188) Chest
+274	8149	chest	item	-	189	2565.26	235.52	-1523.33	-	12.02	none	-	-	(189) Chest
+275	8150	chest	item	-	190	2658.58	250.83	-1471.47	824	5.62	sure	-	-	(190) Chest
+276	8151	chest	item	-	191	2509.29	224.55	-1439.54	-	10.04	none	-	-	(191) Chest
+277	8363	combat_chest	item	-	192	2450.78	219.67	-1396.46	889	8.93	sure	-	-	(192) Combat Chest
+278	8364	combat_chest	action	-	193	2426.35	206.83	-1275.56	-	-	none	-	-	(193) Stand Here & Kill The Enemies
+279	8365	combat_chest	item	-	193	2410.13	208.49	-1284.21	-	9.46	ambiguous	-	-	(193) Combat Chest
+280	8152	chest	item	-	194	2412.62	208.52	-1288.95	-	9.16	ambiguous	-	-	(194) Chest
+281	8153	chest	item	-	195	2839.54	257.15	-1665.94	-	12.32	none	-	-	(195) Chest
+282	8366	combat_chest	item	-	196	2817.59	261.70	-1676.71	544	9.99	sure	-	-	(196) Combat Chest
+283	8367	combat_chest	item	-	197	2850.71	254.76	-1734.39	-	14.07	ambiguous	-	-	(197) Combat Chest
+284	8154	chest	item	-	198	2859.68	253.75	-1746.31	-	11.66	none	-	-	(198) Chest
+285	8155	chest	item	-	199	2849.14	254.92	-1796.23	-	12.31	none	-	-	(199) Chest
+286	8525	seelie	item	other	200	2871.37	260.92	-1794.88	729	14.28	sure	-	-	(200) Rock Pile - Seelie Location
+287	8526	seelie	item	-	200	2839.15	265.00	-1889.25	-	23.65	none	-	-	(200) Seelie Court + Chest
+288	8156	chest	item	-	201	2882.69	257.37	-1837.35	-	3.98	ambiguous	-	-	(201) Chest
+289	8157	chest	item	-	202	2881.28	270.62	-1845.66	-	5.99	ambiguous	-	-	(202) Chest
+290	8158	chest	item	-	203	2842.55	262.29	-1873.62	-	12.07	none	-	-	(203) Chest
+291	8672	puzzle_chest	action	-	204	2843.46	264.20	-1870.58	-	-	none	-	-	(204) Shoot Slimes
+292	8673	puzzle_chest	item	-	204	2848.76	259.95	-1863.76	726	9.20	sure	-	-	(204) Puzzle Chest
+293	8368	combat_chest	action	-	205	2904.74	245.28	-1818.64	-	-	none	-	-	(205) Stand Here & Kill The Enemies
+294	8369	combat_chest	action	-	205	2919.07	243.20	-1811.58	-	-	none	-	-	(205) Stand Here & Kill The Enemies
+295	8370	combat_chest	item	-	205	2918.54	242.93	-1824.76	503	7.65	sure	-	-	(205) Combat Chest
+296	8527	seelie	item	-	206	2899.95	235.75	-1734.36	723	8.95	sure	-	-	(206) Seelie Location
+297	8528	seelie	item	-	206	2935.32	224.04	-1739.46	-	20.24	none	-	-	(206) Seelie Court + Chest
+298	8159	chest	item	-	207	2944.32	222.00	-1748.89	-	11.03	none	-	-	(207) Chest
+299	8458	challenge	action	-	208	2888.33	280.29	-1592.06	-	-	none	-	-	(208) Challenge
+300	8459	challenge	item	-	208	2997.50	239.11	-1734.45	-	-	none	-	-	(208) Challenge Chest
+301	8674	puzzle_chest	item	other	209	2856.17	274.87	-1555.26	-	23.09	none	-	-	(209) Break This - Puzzle Chest
+302	8160	chest	item	-	210	2826.12	272.63	-1488.92	748	1.84	sure	-	-	(210) Chest
+303	8371	combat_chest	item	-	211	2825.88	271.78	-1441.95	6590	13.75	sure	-	-	(211) Combat Chest
+304	8460	challenge	action	-	212	2758.59	274.72	-1510.30	-	-	none	-	-	(212) Challenge
+305	8461	challenge	item	-	212	2701.28	279.43	-1493.97	-	-	none	-	-	(212) Challenge Chest
+306	8372	combat_chest	item	-	213	2649.23	268.43	-1566.65	-	10.96	ambiguous	-	-	(213) Combat Chest
+307	8161	chest	item	-	214	2644.63	267.79	-1574.20	-	12.31	none	-	-	(214) Chest
+308	8373	combat_chest	item	-	215	2706.21	273.69	-1579.35	-	15.14	none	-	-	(215) Combat Chest
+309	8374	combat_chest	item	-	216	2728.25	286.30	-1573.71	-	9.26	ambiguous	-	-	(216) Combat Chest
+310	8162	chest	item	-	217	2792.27	296.99	-1564.96	743	8.93	sure	-	-	(217) Chest
+311	8375	combat_chest	item	-	218	2819.70	304.70	-1565.57	-	14.60	ambiguous	-	-	(218) Combat Chest
+312	8462	challenge	action	-	219	2815.57	305.82	-1584.90	-	-	none	-	-	(219) Challenge
+313	8463	challenge	item	-	219	2809.78	318.77	-1593.58	-	30.07	none	-	-	(219) Challenge Chest
+314	8163	chest	item	wiii	220	2879.10	280.45	-1548.12	-	-	none	-	-	(220) Wiii - Chest
+315	8675	puzzle_chest	action	-	221	2886.66	272.20	-1549.28	-	-	none	-	-	(221) Shoot Slimes
+316	8676	puzzle_chest	item	-	221	2915.04	262.06	-1562.08	-	31.74	none	-	-	(221) Puzzle Chest
+317	8164	chest	item	-	222	2913.01	253.69	-1621.83	-	10.33	none	-	-	(222) Chest
+318	8165	chest	item	-	223	2908.68	259.37	-1655.01	-	13.10	none	-	-	(223) Chest
+319	8166	chest	item	-	224	2963.97	242.58	-1629.85	-	13.93	none	-	-	(224) Chest
+320	8167	chest	item	-	225	2927.91	211.15	-1579.20	-	13.32	none	-	-	(225) Chest
+321	8376	combat_chest	item	-	226	2740.30	260.96	-1379.06	-	4.12	ambiguous	-	-	(226) Combat Chest
+322	8168	chest	item	-	227	2730.80	271.88	-1435.90	-	13.08	none	-	-	(227) Chest
+323	8377	combat_chest	item	-	228	2710.96	285.41	-1398.50	-	11.99	ambiguous	-	-	(228) Combat Chest
+324	8169	chest	item	-	229	2689.87	262.26	-1407.55	863	9.54	sure	-	-	(229) Chest
+325	8378	combat_chest	item	-	230	2687.23	263.34	-1353.22	-	15.94	none	-	-	(230) Combat Chest
+326	8170	chest	item	-	231	2683.28	247.94	-1320.61	-	10.74	none	-	-	(231) Chest
+327	8171	chest	item	other	232	2665.16	246.25	-1326.71	-	29.41	none	-	-	(232) Rock Pile - Chest
+328	8379	combat_chest	item	-	233	2686.19	245.09	-1301.11	-	9.70	ambiguous	-	-	(233) Combat Chest
+329	8172	chest	item	-	234	2678.61	245.12	-1294.07	-	13.42	none	-	-	(234) Chest
+330	8529	seelie	item	-	235	2701.24	244.98	-1319.71	838	10.59	sure	-	-	(235) Seelie Location
+331	8530	seelie	item	-	235	2744.20	257.26	-1304.81	-	-	none	-	-	(235) Seelie Court + Chest
+332	8464	challenge	action	-	236	2773.94	257.12	-1332.30	-	-	none	-	-	(236) Challenge
+333	8465	challenge	item	-	236	2772.07	256.39	-1328.23	-	-	none	-	-	(236) Challenge Chest
+334	8380	combat_chest	item	-	237	2844.01	259.77	-1347.29	677	13.10	sure	-	-	(237) Combat Chest
+335	8173	chest	item	-	238	2823.02	257.47	-1404.75	787	5.38	sure	-	-	(238) Chest
+336	8174	chest	item	-	239	2871.11	257.27	-1427.62	-	10.89	none	-	-	(239) Chest
+337	8381	combat_chest	item	-	240	2876.69	260.51	-1443.13	-	9.70	ambiguous	-	-	(240) Combat Chest
+338	8175	chest	item	-	241	2959.61	199.73	-1425.72	2122	5.53	sure	-	-	(241) Chest
+339	8677	puzzle_chest	item	other	242	2708.38	249.08	-1226.40	-	24.61	none	-	-	(242) Pick Carrots - Puzzle Chest
+340	8176	chest	item	-	243	2722.78	255.83	-1214.99	-	7.03	ambiguous	-	-	(243) Chest
+341	8678	puzzle_chest	action	-	244	2725.72	260.20	-1207.74	-	-	none	-	-	(244) Light The Torches
+342	8679	puzzle_chest	item	-	244	2727.01	260.21	-1211.97	-	3.63	ambiguous	-	-	(244) Puzzle Chest
+343	8177	chest	item	-	245	2748.88	268.07	-1175.16	-	5.80	ambiguous	-	-	(245) Chest
+344	8178	chest	item	-	246	2735.47	285.53	-1168.29	-	19.84	none	-	-	(246) Chest
+345	8179	chest	item	-	247	2758.46	274.31	-1155.29	-	9.76	ambiguous	-	-	(247) Chest
+346	8180	chest	item	-	248	2815.82	248.03	-1139.76	-	17.17	none	-	-	(248) Chest
+347	8382	combat_chest	item	-	249	2669.54	239.98	-1219.74	-	6.93	ambiguous	-	-	(249) Combat Chest
+348	8383	combat_chest	item	-	250	2656.14	247.00	-1210.21	-	10.47	ambiguous	-	-	(250) Combat Chest
+349	8384	combat_chest	item	-	251	2708.60	244.59	-1155.51	789	8.81	sure	-	-	(251) Combat Chest
+350	8181	chest	item	-	252	2697.39	233.16	-1111.54	779	7.61	sure	-	-	(252) Chest
+351	8531	seelie	item	-	253	2661.13	233.41	-1082.23	875	6.47	sure	-	-	(253) Seelie Location
+352	8532	seelie	item	-	253	2672.53	234.97	-1109.33	-	25.55	none	-	-	(253) Seelie Court + Chest
+353	8466	challenge	action	-	254	2656.92	239.01	-1123.04	-	-	none	-	-	(254) Challenge
+354	8467	challenge	item	-	254	2666.78	236.84	-1129.06	-	9.16	ambiguous	-	-	(254) Challenge Chest
+355	8182	chest	item	-	255	2670.17	231.57	-1133.23	-	4.45	ambiguous	-	-	(255) Chest
+356	8183	chest	item	-	256	2596.39	225.18	-1164.45	-	10.32	none	-	-	(256) Chest
+357	8184	chest	item	-	257	2260.71	236.00	-722.58	-	10.65	none	-	-	(257) Chest
+358	8185	chest	item	-	258	2230.16	236.12	-752.15	-	11.59	none	-	-	(258) Chest
+359	8186	chest	item	-	259	2165.47	225.60	-824.35	2089	6.99	sure	-	-	(259) Chest
+360	8187	chest	item	-	260	2147.40	233.59	-861.54	2090	6.52	sure	-	-	(260) Chest
+361	8188	chest	item	-	261	2184.61	210.14	-873.22	2079	9.08	sure	-	-	(261) Chest
+362	8189	chest	item	-	262	2199.49	210.10	-916.63	2088	8.13	sure	-	-	(262) Chest
+363	8190	chest	item	-	263	2221.28	227.96	-942.36	2080	5.19	sure	-	-	(263) Chest
+364	8191	chest	item	-	264	2289.71	225.96	-951.45	2086	7.50	sure	-	-	(264) Chest
+365	8192	chest	item	-	265	2319.44	214.10	-922.25	2081	7.60	sure	-	-	(265) Chest
+366	8193	chest	item	-	266	2246.43	264.29	-752.39	-	7.92	ambiguous	-	-	(266) Chest
+367	8194	chest	item	-	267	2237.93	258.27	-774.56	-	9.03	ambiguous	-	-	(267) Chest
+368	8195	chest	item	-	268	2209.12	255.72	-768.21	2078	7.30	sure	-	-	(268) Chest
+369	8196	chest	item	-	269	2264.20	239.92	-833.31	2063	8.08	sure	-	-	(269) Chest
+370	8197	chest	item	-	270	2284.95	236.73	-875.50	2083	8.88	sure	-	-	(270) Chest
+371	8198	chest	item	-	271	2320.10	241.02	-872.12	2065	6.70	sure	-	-	(271) Chest
+372	8199	chest	item	-	272	2347.28	237.88	-855.44	2046	4.16	sure	-	-	(272) Chest
+373	8200	chest	item	-	273	2381.63	241.07	-821.79	2044	7.25	sure	-	-	(273) Chest
+374	8201	chest	item	-	274	2386.08	226.30	-754.66	2043	4.78	sure	-	-	(274) Chest
+375	8680	puzzle_chest	action	-	275	2364.21	252.03	-755.55	-	-	none	-	-	(275) Challenge
+376	8681	puzzle_chest	item	-	275	2294.23	250.00	-717.07	-	25.13	none	-	-	(275) Chest
+377	8202	chest	item	-	276	2372.35	299.31	-650.87	2119	7.77	sure	-	-	(276) Chest
+378	8385	combat_chest	item	-	277	2493.43	205.03	-563.50	545	5.45	sure	-	-	(277) Combat Chest
+379	8533	seelie	item	-	278	1955.56	223.75	-959.41	6303	9.11	sure	-	-	(278) Seelie Location
+380	8534	seelie	item	-	278	1952.35	211.42	-906.78	-	-	none	-	-	(278) Seelie Court
+381	8535	seelie	item	-	279	1907.46	232.05	-871.05	6300	6.70	sure	-	-	(279) Seelie Location
+382	8536	seelie	item	-	279	1955.27	211.30	-896.74	-	-	none	-	-	(279) Seelie Court
+383	8537	seelie	item	-	278,279	1948.49	212.48	-899.38	-	14.50	ambiguous	-	-	(278,279) 2 Chests
+384	8203	chest	item	-	280	1933.63	226.39	-907.78	-	6.41	ambiguous	-	-	(280) Chest
+385	8204	chest	item	-	281	1942.44	246.33	-912.01	-	3.37	ambiguous	-	-	(281) Chest
+386	8205	chest	item	-	282	1885.07	243.79	-867.78	2061	6.93	sure	-	-	(282) Chest
+387	8206	chest	item	-	283	1888.86	237.79	-798.72	4884	6.42	sure	-	-	(283) Chest
+388	8468	challenge	action	-	284	1843.14	242.13	-822.92	-	-	none	-	-	(284) Challenge
+389	8469	challenge	item	-	284	1792.42	236.17	-912.92	-	-	none	-	-	(284) Challenge Chest
+390	8207	chest	item	other	285	1741.45	241.11	-947.51	-	25.15	none	-	-	(285) Rock Pile - Chest
+391	8208	chest	item	-	286	1793.71	242.97	-821.98	2053	7.71	sure	-	-	(286) Chest
+392	8386	combat_chest	item	-	287	1703.33	255.97	-739.59	2161	10.56	sure	-	-	(287) Combat Chest
+393	8682	puzzle_chest	action	-	-	1689.02	257.01	-725.94	-	-	none	-	-	Rock Pile
+394	8387	combat_chest	item	-	288	1671.16	259.47	-714.55	2163	2.73	sure	-	-	(288) Combat Chest
+395	8388	combat_chest	item	-	289	1633.60	266.43	-756.88	2170	4.39	sure	-	-	(289) Combat Chest
+396	8683	puzzle_chest	action	-	290	1602.07	282.78	-731.50	-	-	none	-	-	(290) Activate The Monument
+397	8684	puzzle_chest	action	-	290	1594.15	284.08	-759.95	-	-	none	-	-	(290) Activate The Monument
+398	8685	puzzle_chest	action	-	290	1557.62	269.93	-732.50	-	-	none	-	-	(290) Activate The Monument
+399	8686	puzzle_chest	item	-	290	1584.49	277.23	-747.19	-	-	none	-	-	(290) Chest
+400	8209	chest	item	-	291	1593.80	277.78	-702.30	7496	3.44	sure	-	-	(291) Chest
+401	8389	combat_chest	item	-	292	1639.82	258.17	-598.99	6418	4.80	sure	-	-	(292) Combat Chest
+402	8210	chest	item	-	293	1550.95	203.95	-466.12	2045	4.21	sure	-	-	(293) Chest
+403	8211	chest	item	-	294	1784.14	247.06	-605.01	2074	6.31	sure	-	-	(294) Chest
+404	8212	chest	item	-	295	1748.01	238.73	-627.09	2070	5.59	sure	-	-	(295) Chest
+405	8538	seelie	item	-	296	1734.47	232.38	-534.69	6305	4.82	sure	-	-	(296) Seelie Location
+406	8539	seelie	item	-	296	1692.39	203.81	-471.15	-	-	none	-	-	(296) Seelie Court + Chest
+407	8213	chest	item	-	297	1674.52	221.37	-525.85	2073	6.48	sure	-	-	(297) Chest
+408	8214	chest	item	-	298	1682.94	214.27	-387.62	2058	4.99	sure	-	-	(298) Chest
+409	8215	chest	item	-	299	1738.58	219.70	-394.89	2069	7.68	sure	-	-	(299) Chest
+410	8216	chest	item	-	300	1757.65	216.25	-359.16	2068	0.58	sure	-	-	(300) Chest
+411	8217	chest	item	-	301	1767.39	224.51	-416.81	2072	6.26	sure	-	-	(301) Chest
+412	8218	chest	item	-	302	1812.27	218.10	-441.77	-	11.24	none	-	-	(302) Chest
+413	8219	chest	item	-	303	1850.01	226.87	-391.09	2071	5.97	sure	-	-	(303) Chest
+414	8220	chest	item	-	304	1809.13	204.74	-275.50	2055	4.10	sure	-	-	(304) Chest
+415	8540	seelie	item	-	305	1862.21	203.85	-202.58	10627	6.64	sure	-	-	(305) Seelie Location
+416	8541	seelie	item	-	305	1875.72	204.50	-119.95	-	-	none	-	-	(305) Seelie Court
+417	8542	seelie	item	-	305	1829.03	203.22	-97.57	85335	2.76	sure	-	-	(305) Seelie Location
+418	8543	seelie	item	-	305	1871.55	204.38	-112.93	-	-	none	-	-	(305) Seelie Court
+419	8544	seelie	item	-	305	1892.39	212.55	-117.72	-	34.43	none	-	-	(305) Seelie Location
+420	8545	seelie	item	-	305	1878.07	205.02	-114.42	-	-	none	-	-	(305) Seelie Court
+421	8546	seelie	item	-	305	1874.54	204.71	-115.64	-	-	none	-	-	(305) Seelie Chest
+422	8221	chest	item	-	306	1899.25	206.23	-166.25	-	10.20	none	-	-	(306) Chest
+423	8222	chest	item	-	307	1790.60	255.03	-516.53	2060	6.42	sure	-	-	(307) Chest
+424	8687	puzzle_chest	item	other	308	1886.46	253.88	-533.14	-	-	none	-	-	(308) Shoot Bloatty Floatty - Puzzle Chest
+425	8390	combat_chest	item	-	309	1930.56	251.13	-450.15	4758	4.92	sure	-	-	(309) Combat Chest
+426	8223	chest	item	-	310	1970.17	240.16	-370.64	2056	4.03	sure	-	-	(310) Chest
+427	8470	challenge	action	-	311	1960.02	240.37	-459.09	-	-	none	-	-	(311) Challenge
+428	8471	challenge	item	-	311	1997.84	243.18	-548.19	-	7.88	ambiguous	-	-	(311) Challenge Chest
+429	8391	combat_chest	item	-	312	1937.77	224.67	-561.00	2159	5.92	sure	-	-	(312) Combat Chest
+430	8224	chest	item	-	313	1954.67	217.60	-642.51	2066	5.78	sure	-	-	(313) Chest
+431	8392	combat_chest	item	-	314	1906.96	242.44	-640.02	2160	8.82	sure	-	-	(314) Combat Chest
+432	8688	puzzle_chest	item	other	315	1995.49	268.47	-543.38	-	8.41	ambiguous	-	-	(315) Hit Here With Pyro - Chest
+433	8393	combat_chest	item	-	316	2084.01	235.77	-594.60	2129	10.89	sure	-	-	(316) Combat Chest
+434	8394	combat_chest	item	-	317	2204.48	211.38	-515.52	6410	13.35	sure	-	-	(317) Combat Chest
+435	8225	chest	item	-	318	2234.02	202.96	-476.11	-	7.51	ambiguous	-	-	(318) Chest
+436	8689	puzzle_chest	action	-	319	2223.94	213.63	-473.55	-	-	none	-	-	(319) Light The Torches
+437	8690	puzzle_chest	item	-	319	2223.77	213.96	-466.22	-	14.22	ambiguous	-	-	(319) Chest
+438	8226	chest	item	-	320	2209.30	220.45	-475.89	2067	8.77	sure	-	-	(320) Chest
+439	8227	chest	item	-	321	2159.52	220.79	-470.76	-	10.48	none	-	-	(321) Chest
+440	8228	chest	item	other	322	2149.70	210.94	-470.73	-	12.03	none	-	-	(322) Rock Pile - Chest
+441	8691	puzzle_chest	item	other	323	2145.85	219.53	-494.51	-	21.05	none	-	-	(323) Pick Carrots - Puzzle Chest
+442	8229	chest	item	-	324	2131.03	227.85	-511.03	2085	6.81	sure	-	-	(324) Chest
+443	8230	chest	item	-	325	2102.93	228.42	-493.88	2076	7.10	sure	-	-	(325) Chest
+444	8231	chest	item	-	326	2110.26	228.77	-527.37	2084	8.25	sure	-	-	(326) Chest
+445	8547	seelie	item	-	327	2115.26	219.81	-522.50	6298	9.32	sure	-	-	(327) Seelie Location
+446	8548	seelie	item	-	327	2093.24	224.89	-529.79	-	24.82	none	-	-	(327) Seelie Court + Chest
+447	8395	combat_chest	item	-	328	2125.35	212.12	-558.51	4743	8.26	sure	-	-	(328) Combat Chest
+448	8232	chest	item	-	329	2224.64	255.28	-399.68	-	12.15	none	-	-	(329) Chest
+449	8692	puzzle_chest	item	other	330	2196.89	245.82	-418.59	-	28.86	none	-	-	(330) Break Rocks Then Fight Enemies - Puzzle Chest
+450	8396	combat_chest	item	-	331	2179.52	235.95	-445.59	-	5.93	ambiguous	-	-	(331) Combat Chest
+451	8233	chest	item	-	332	2148.04	232.88	-458.55	2077	6.40	sure	-	-	(332) Chest
+452	8234	chest	item	-	333	2135.42	242.43	-428.39	-	10.01	none	-	-	(333) Chest
+453	8397	combat_chest	item	-	334	2054.75	254.13	-446.61	2155	6.85	sure	-	-	(334) Combat Chest
+454	8398	combat_chest	item	-	335	2062.61	265.65	-381.18	6412	6.54	sure	-	-	(335) Combat Chest
+455	8693	puzzle_chest	action	-	336	2053.79	266.27	-375.34	-	-	none	-	-	(336) Activate The Monument
+456	8694	puzzle_chest	action	-	336	2031.01	262.13	-352.73	-	-	none	-	-	(336) Activate The Monument
+457	8695	puzzle_chest	action	-	336	2032.41	259.62	-384.97	-	-	none	-	-	(336) Activate The Monument
+458	8696	puzzle_chest	action	-	336	2000.15	261.08	-361.37	-	-	none	-	-	(336) Activate The Monument
+459	8697	puzzle_chest	item	-	336	2031.37	261.81	-369.44	-	39.74	none	-	-	(336) Chest
+460	8698	puzzle_chest	action	-	337	2091.45	274.64	-200.59	-	-	none	-	-	(337) Step Here
+461	8699	puzzle_chest	action	-	337	2107.21	275.33	-191.60	-	-	none	-	-	(337) Step Here
+462	8700	puzzle_chest	action	-	337	2105.13	275.62	-208.41	-	-	none	-	-	(337) Step Here
+463	8701	puzzle_chest	item	other	337	2104.84	274.79	-199.00	-	-	none	-	-	(337) Stand Here & Kill The Enemies - Puzzle Chest
+464	8702	puzzle_chest	action	-	-	2264.09	270.46	-263.78	-	-	none	-	-	Break This
+465	8703	seelie	item	-	-	2287.51	270.81	-271.59	-	3.56	ambiguous	-	-	Seelie Location
+466	8704	seelie	item	-	-	2251.93	270.56	-256.88	-	-	none	-	-	Seelie Court
+467	8705	puzzle_chest	action	-	-	2228.49	270.62	-255.89	-	-	none	-	-	Activate The Monument
+468	8706	seelie	item	-	-	2251.91	270.21	-263.26	-	-	none	-	-	Seelie Court
+469	8707	puzzle_chest	action	-	-	2293.54	272.06	-239.01	-	-	none	-	-	Rock Pile
+470	8708	seelie	item	-	-	2262.39	270.16	-254.97	-	-	none	-	-	Seelie Court
+471	8709	puzzle_chest	action	-	-	2258.94	270.30	-258.69	-	-	none	-	-	Activate The Monument
+472	8710	other	item	-	-	2257.10	273.27	-239.34	7092	10.16	sure	-	-	Unlock Domain
+473	8711	puzzle_chest	item	other	338	2279.54	271.83	-239.91	-	-	none	-	-	(338) Pick Carrots - Puzzle Chest
+474	8235	chest	item	-	339	2266.00	279.10	-292.81	919	3.93	sure	-	-	(339) Chest
+475	8399	combat_chest	item	-	340	2225.21	271.55	-271.94	2142	11.65	sure	-	-	(340) Combat Chest
+476	8400	combat_chest	item	-	341	2237.44	268.64	-298.89	-	9.06	ambiguous	-	-	(341) Combat Chest
+477	8472	challenge	action	-	342	2252.77	297.83	-365.05	-	-	none	-	-	(342) Challenge
+478	8473	challenge	item	-	342	2408.29	293.36	-369.00	-	34.70	none	-	-	(342) Challenge Chest
+479	8401	combat_chest	item	-	343	2376.69	282.70	-341.55	900	14.25	sure	-	-	(343) Combat Chest
+480	8712	puzzle_chest	item	other	344	2379.57	295.74	-317.26	-	24.55	none	-	-	(344) Pick Carrots - Puzzle Chest
+481	8402	combat_chest	item	-	345	2354.11	284.61	-279.21	557	10.84	sure	-	-	(345) Combat Chest
+482	8713	puzzle_chest	action	-	346	2334.37	284.10	-259.97	-	-	none	-	-	(346) Shoot Slimes
+483	8714	puzzle_chest	item	-	346	2334.89	284.44	-249.41	-	24.32	none	-	-	(346) Chest
+484	8403	combat_chest	item	-	347	2346.00	289.91	-232.79	1121	9.22	sure	-	-	(347) Combat Chest
+485	8236	chest	item	-	348	2318.11	307.89	-202.51	-	11.46	none	-	-	(348) Chest
+486	8404	combat_chest	item	-	349	2335.49	297.73	-185.92	-	10.33	ambiguous	-	-	(349) Combat Chest
+487	8715	puzzle_chest	item	other	350	2374.61	290.61	-195.29	28644	8.02	sure	-	-	(350) Hit Here With Pyro - Chest
+488	8549	seelie	item	-	351	2373.74	315.59	-176.26	604	12.04	sure	-	-	(351) Seelie Location
+489	8550	seelie	item	-	351	2415.04	299.15	-240.61	-	-	none	-	-	(351) Seelie Court + Chest
+490	8237	chest	item	-	352	2392.66	307.21	-190.41	-	11.95	none	-	-	(352) Chest
+491	8405	combat_chest	action	-	353	2336.24	307.65	-120.73	-	-	none	-	-	(353) Kill Eye Of The Storm
+492	8406	combat_chest	item	-	353	2336.13	295.61	-121.22	-	34.69	none	-	-	(353) Combat Chest
+493	8238	chest	item	-	354	2352.28	248.05	-85.92	-	9.14	ambiguous	-	-	(354) Chest
+494	8239	chest	item	-	355	2336.74	232.66	-78.06	606	9.69	sure	-	-	(355) Chest
+495	8474	challenge	action	-	356	2297.52	230.80	-56.00	-	-	none	-	-	(356) Challenge
+496	8475	challenge	item	-	356	2296.45	230.26	-51.58	-	-	none	-	-	(356) Challenge Chest
+497	8240	chest	item	other	357	2243.56	229.66	-126.71	-	-	none	-	-	(357) Rock Pile - Chest
+498	8407	combat_chest	item	-	358	2212.44	215.27	-39.89	4888	12.45	sure	-	-	(358) Combat Chest
+499	8241	chest	item	-	359	2154.18	210.25	-13.88	-	12.51	none	-	-	(359) Chest
+500	8408	combat_chest	item	-	360	2144.54	226.29	29.15	-	17.72	none	-	-	(360) Combat Chest
+501	8409	combat_chest	item	-	361	2143.20	209.49	-63.89	-	18.02	none	-	-	(361) Combat Chest
+502	8242	chest	item	-	362	2111.92	209.49	-67.15	-	10.43	none	-	-	(362) Chest
+503	8716	puzzle_chest	item	other	363	2115.84	211.37	-34.10	-	34.93	none	-	-	(363) Pick Carrots - Puzzle Chest
+504	8243	chest	item	-	364	2055.59	219.53	-43.78	2054	8.90	sure	-	-	(364) Chest
+505	8410	combat_chest	item	-	365	2047.52	208.34	-66.33	-	2.62	ambiguous	-	-	(365) Combat Chest
+506	8244	chest	item	other	366	1998.84	210.71	-72.68	-	-	none	-	-	(366) Rock Pile - Chest
+507	8717	puzzle_chest	item	other	367	2235.86	254.68	-436.53	-	35.87	none	-	-	(367) Shoot Slimes - Puzzle Chest
+508	8411	combat_chest	item	-	368	2281.76	240.17	-475.25	701	13.17	sure	-	-	(368) Combat Chest
+509	8245	chest	item	-	369	2341.93	253.21	-464.11	100495	6.13	sure	-	-	(369) Chest
+510	8246	chest	item	-	370	2350.88	280.59	-385.89	555	4.67	sure	-	-	(370) Chest
+511	8247	chest	item	-	371	2363.53	274.24	-391.45	-	9.22	ambiguous	-	-	(371) Chest
+512	8551	seelie	item	-	372	2346.75	277.35	-383.60	688	6.51	sure	-	-	(372) Seelie Location
+513	8552	seelie	item	-	372	2404.95	282.94	-378.57	-	-	none	-	-	(372) Seelie Court
+514	8553	seelie	item	-	372	2459.58	299.87	-357.34	531	10.51	sure	-	-	(372) Seelie Location
+515	8554	seelie	item	-	372	2410.13	284.47	-376.66	-	-	none	-	-	(372) Seelie Court
+516	8555	seelie	item	-	372	2407.85	283.60	-378.33	-	31.27	none	-	-	(372) Seelie Chest
+517	8476	challenge	action	-	373	2451.48	305.66	-335.20	-	-	none	-	-	(373) Challenge
+518	8477	challenge	item	-	373	2453.12	305.80	-332.95	-	-	none	-	-	(373) Challenge Chest
+519	8412	combat_chest	item	-	374	2493.11	253.83	-334.47	-	18.09	none	-	-	(374) Combat Chest
+520	8556	seelie	item	-	375	2558.17	270.74	-271.94	657	6.82	sure	-	-	(375) Seelie Location
+521	8557	seelie	item	-	375	2595.98	273.31	-329.10	-	-	none	-	-	(375) Seelie Court + Chest
+522	8718	puzzle_chest	action	-	376	2559.88	257.90	-430.87	-	-	none	-	-	(376) Step Here
+523	8719	puzzle_chest	action	-	376	2557.11	255.59	-412.90	-	-	none	-	-	(376) Step Here
+524	8720	puzzle_chest	action	-	376	2544.76	254.74	-425.14	-	-	none	-	-	(376) Step Here
+525	8721	puzzle_chest	item	-	376	2554.29	256.43	-428.55	-	-	none	-	-	(376) Puzzle Chest
+526	8558	seelie	item	-	377	2524.38	250.68	-408.46	-	5.29	ambiguous	-	-	(377) Seelie Location
+527	8559	seelie	item	-	377	2479.92	244.29	-369.94	-	-	none	-	-	(377) Seelie Court
+528	8560	seelie	item	-	377	2413.79	240.52	-429.49	622	3.34	sure	-	-	(377) Seelie Location
+529	8561	seelie	item	-	377	2476.31	243.85	-372.93	-	-	none	-	-	(377) Seelie Court
+530	8562	seelie	item	-	377	2478.41	244.11	-371.75	-	-	none	-	-	(377) Seelie Chest
+531	8413	combat_chest	item	-	378	2419.93	240.88	-400.38	599	7.09	sure	-	-	(378) Combat Chest
+532	8248	chest	item	-	379	2481.35	220.10	-429.45	632	6.41	sure	-	-	(379) Chest
+533	8722	puzzle_chest	item	other	380	2477.61	211.55	-418.17	-	17.26	none	-	-	(380) Pick Carrots - Puzzle Chest
+534	8563	seelie	item	-	381	2503.59	216.23	-432.73	20311	10.32	sure	-	-	(381) Seelie Location
+535	8564	seelie	item	-	381	2262.06	202.68	-502.76	-	33.57	none	-	-	(381) Seelie Court + Chest
+536	8249	chest	item	-	382	2634.15	274.95	-415.80	-	11.82	none	-	-	(382) Chest
+537	8414	combat_chest	item	-	383	2674.76	285.07	-403.57	1585	10.43	sure	-	-	(383) Combat Chest
+538	8723	puzzle_chest	action	-	384	2713.80	296.32	-408.54	-	-	none	-	-	(384) Light This Torch
+539	8724	puzzle_chest	item	-	384	2711.50	295.32	-405.47	-	19.92	none	-	-	(384) Chest
+540	8565	seelie	item	-	385	2689.88	265.38	-345.97	1023	1.15	sure	-	-	(385) Seelie Location
+541	8566	seelie	item	-	385	2675.03	249.19	-289.25	-	-	none	-	-	(385) Seelie Court + Chest
+542	8415	combat_chest	item	-	386	2724.92	251.99	-347.36	1084	5.85	sure	-	-	(386) Combat Chest
+543	8250	chest	item	other	387	2687.52	251.76	-365.34	-	38.88	none	-	-	(387) Rock Pile - Chest
+544	8725	puzzle_chest	item	other	388	2690.44	251.83	-373.04	-	38.97	none	-	-	(388) Light The Torches - Puzzle Chest
+545	8726	puzzle_chest	action	-	389	2665.27	282.89	-362.73	-	-	none	-	-	(389) Shoot Slimes
+546	8727	puzzle_chest	item	-	389	2664.78	262.99	-363.00	-	-	none	-	-	(389) Puzzle Chest
+547	8416	combat_chest	item	-	390	2697.29	247.27	-428.03	-	17.90	none	-	-	(390) Combat Chest
+548	8567	seelie	item	-	391	2658.43	246.70	-441.96	-	15.64	none	-	-	(391) Seelie Location
+549	8568	seelie	item	-	391	2719.46	245.98	-421.28	1060	6.02	sure	-	-	(391) Seelie Court + Chest
+550	8251	chest	item	-	392	2665.52	216.33	-509.28	-	14.11	none	-	-	(392) Chest
+551	8417	combat_chest	item	-	393	2644.89	222.93	-481.60	993	4.63	sure	-	-	(393) Combat Chest
+552	8418	combat_chest	item	-	394	2379.65	227.31	53.78	-	16.10	none	-	-	(394) Combat Chest
+553	8252	chest	item	-	395	2397.05	211.30	63.33	-	13.13	none	-	-	(395) Chest
+554	8253	chest	item	-	396	2413.51	218.01	48.69	-	11.32	none	-	-	(396) Chest
+555	8254	chest	item	-	397	2412.91	211.28	27.13	-	14.81	none	-	-	(397) Chest
+556	8255	chest	item	-	398	2417.08	228.22	-4.68	-	11.81	none	-	-	(398) Chest
+557	8419	combat_chest	item	-	399	2475.78	217.96	-60.40	983	6.31	sure	-	-	(399) Combat Chest
+558	8478	challenge	action	-	400	2535.82	217.59	-101.58	-	-	none	-	-	(400) Challenge
+559	8479	challenge	item	-	400	2536.96	217.60	-98.22	-	-	none	-	-	(400) Challenge Chest
+560	8256	chest	item	-	401	2518.34	208.73	-22.60	973	3.62	sure	-	-	(401) Chest
+561	8257	chest	item	-	402	2570.47	227.21	15.46	-	15.48	none	-	-	(402) Chest
+562	8258	chest	item	-	403	2605.63	221.14	52.70	-	10.71	none	-	-	(403) Chest
+563	8728	puzzle_chest	item	other	404	2640.80	230.10	24.55	2763	7.90	sure	-	-	(404) Hit Here With Pyro - Chest
+564	8259	chest	item	-	405	2698.85	240.46	27.11	-	14.78	none	-	-	(405) Chest
+565	8569	seelie	item	-	406	2702.26	240.83	19.78	765	6.43	sure	-	-	(406) Seelie Location
+566	8570	seelie	item	-	406	2680.85	238.33	44.90	-	1.02	ambiguous	-	-	(406) Seelie Court + Chest
+567	8260	chest	item	-	407	2678.61	222.16	40.20	-	5.37	ambiguous	-	-	(407) Chest
+568	8420	combat_chest	item	-	408	2636.11	206.96	-7.22	976	8.94	sure	-	-	(408) Combat Chest
+569	8261	chest	item	-	409	2586.13	206.96	-3.80	-	11.29	none	-	-	(409) Chest
+570	8421	combat_chest	item	-	410	2608.56	206.68	-60.17	1014	11.18	sure	-	-	(410) Combat Chest
+571	8571	seelie	item	-	411	2620.43	214.56	-64.27	1572	12.33	sure	-	-	(411) Seelie Location
+572	8572	seelie	item	-	411	2649.37	207.35	-95.47	-	15.23	none	-	-	(411) Seelie Court + Chest
+573	8262	chest	item	-	412	2644.76	217.25	-57.70	-	10.97	none	-	-	(412) Chest
+574	8263	chest	item	-	413	2644.67	222.24	-84.05	-	11.14	none	-	-	(413) Chest
+575	8422	combat_chest	action	-	414	2761.67	226.56	-146.94	-	-	none	-	-	(414) Stand Here & Kill The Enemies
+576	8423	combat_chest	item	-	414	2766.37	229.28	-159.21	674	12.05	sure	-	-	(414) Combat Chest
+577	8264	chest	item	-	415	2793.23	248.22	-180.25	666	5.90	sure	-	-	(415) Chest
+578	8424	combat_chest	item	-	416	2872.99	218.85	-99.48	654	6.09	sure	-	-	(416) Combat Chest
+579	8425	combat_chest	item	-	417	2889.09	209.45	-56.00	591	3.66	sure	-	-	(417) Combat Chest
+580	8265	chest	item	-	418	2913.23	207.80	28.67	644	5.46	sure	-	-	(418) Chest
+581	8426	combat_chest	item	-	419	2993.43	211.09	59.59	581	7.59	sure	-	-	(419) Combat Chest
+582	8266	chest	item	-	420	2957.40	207.09	107.75	699	9.77	sure	-	-	(420) Chest
+583	8480	challenge	action	-	421	2878.14	225.43	86.27	-	-	none	-	-	(421) Challenge
+584	8481	challenge	item	-	421	2873.40	225.36	87.50	-	-	none	-	-	(421) Challenge Chest
+585	8729	puzzle_chest	item	other	422	2933.78	213.65	176.60	-	-	none	-	-	(422) Pick Carrots - Puzzle Chest
+586	8267	chest	item	other	423	3032.71	212.21	163.04	-	31.16	none	-	-	(423) Rock Pile - Chest
+587	8268	chest	item	-	424	3051.54	239.72	179.10	4823	9.38	sure	-	-	(424) Chest
+588	8427	combat_chest	action	-	425	2951.91	215.97	282.20	-	-	none	-	-	(425) Stand Here & Kill The Enemies
+589	8428	combat_chest	item	-	425	2941.37	215.97	291.19	987	11.27	sure	-	-	(425) Combat Chest
+590	8269	chest	item	other	426	2897.77	214.09	322.53	-	-	none	-	-	(426) Rock Pile - Chest
+591	8573	seelie	item	-	427	2831.22	222.02	290.01	970	7.74	sure	-	-	(427) Seelie Location
+592	8574	seelie	item	-	427	2829.93	207.83	325.33	-	-	none	-	-	(427) Seelie Court + Chest
+593	8482	challenge	action	-	428	2814.19	207.52	368.09	-	-	none	-	-	(428) Challenge
+594	8483	challenge	item	-	428	2813.87	207.39	372.93	-	-	none	-	-	(428) Challenge Chest
+595	8484	challenge	action	-	429	2762.50	239.09	399.63	-	-	none	-	-	(429) Challenge
+596	8485	challenge	item	-	429	2694.18	238.47	233.88	-	-	none	-	-	(429) Challenge Chest
+597	8429	combat_chest	item	-	430	2730.08	240.40	315.90	-	6.44	ambiguous	-	-	(430) Combat Chest
+598	8430	combat_chest	action	-	431	2749.68	215.71	250.72	-	-	none	-	-	(431) Stand Here & Kill The Enemies
+599	8431	combat_chest	item	-	431	2745.06	219.02	230.13	-	9.23	ambiguous	-	-	(431) Combat Chest
+600	8270	chest	item	-	432	2722.33	222.55	209.78	926	9.99	sure	-	-	(432) Chest
+601	8271	chest	item	-	433	2737.56	248.04	182.73	-	7.72	ambiguous	-	-	(433) Chest
+602	8272	chest	item	-	434	2725.10	248.16	185.34	-	5.65	ambiguous	-	-	(434) Chest
+603	8273	chest	item	-	435	2746.88	258.64	119.09	-	11.85	none	-	-	(435) Chest
+604	8274	chest	item	-	436	2735.66	219.05	95.19	802	7.11	sure	-	-	(436) Chest
+605	8575	seelie	item	-	437	2748.19	208.70	46.59	714	11.73	sure	-	-	(437) Seelie Location
+606	8576	seelie	item	-	437	2790.10	206.84	39.69	-	-	none	-	-	(437) Seelie Court + Chest
+607	8432	combat_chest	action	-	438	2771.81	210.48	90.96	-	-	none	-	-	(438) Stand Here & Kill The Enemies
+608	8433	combat_chest	item	-	438	2767.58	212.08	106.10	-	9.07	ambiguous	-	-	(438) Combat Chest
+609	8730	puzzle_chest	item	other	439	2797.83	208.92	157.97	-	-	none	-	-	(439) Pick Carrots - Puzzle Chest
+610	8577	seelie	item	-	440	2855.40	219.67	155.58	6297	7.42	sure	-	-	(440) Seelie Location
+611	8578	seelie	item	-	440	2849.76	209.29	206.81	-	-	none	-	-	(440) Seelie Court + Chest
+612	8434	combat_chest	item	-	441	2623.16	206.83	357.41	1218	6.42	sure	-	-	(441) Combat Chest
+613	8579	seelie	item	-	442	2624.83	206.83	346.96	-	15.47	none	-	-	(442) Seelie Location
+614	8580	seelie	item	-	442	2676.74	206.90	319.83	-	36.18	none	-	-	(442) Seelie Court + Chest
+615	8435	combat_chest	item	-	443	2668.28	212.10	285.95	1019	6.94	sure	-	-	(443) Combat Chest
+616	8436	combat_chest	item	-	444	2716.66	207.12	343.95	1081	12.91	sure	-	-	(444) Combat Chest
+617	8275	chest	item	other	445	2753.41	210.57	354.34	-	26.09	none	-	-	(445) Rock Pile - Chest
+618	8437	combat_chest	item	-	446	2672.03	212.47	380.71	1154	9.37	sure	-	-	(446) Combat Chest
+619	8438	combat_chest	item	-	447	2607.04	179.95	410.73	-	8.34	ambiguous	-	-	(447) Combat Chest
+620	8439	combat_chest	item	-	448	2586.19	211.08	453.95	1202	2.15	sure	-	-	(448) Combat Chest
+621	8276	chest	item	-	449	2630.54	211.34	462.64	1272	7.31	sure	-	-	(449) Chest
+622	8277	chest	item	-	450	2645.99	215.88	445.28	-	10.41	none	-	-	(450) Chest
+623	8278	chest	item	-	451	2652.68	220.40	428.77	-	13.58	none	-	-	(451) Chest
+624	8279	chest	item	-	452	2701.80	253.21	473.23	1237	6.79	sure	-	-	(452) Chest
+625	8581	seelie	item	-	453	2548.33	218.92	370.37	1598	8.13	sure	-	-	(453) Seelie Location
+626	8582	seelie	item	-	453	2520.18	210.89	330.26	-	36.09	none	-	-	(453) Seelie Court + Chest
+627	8280	chest	item	other	454	2537.67	200.67	340.67	-	36.17	none	-	-	(454) Rock Pile - Chest
+628	8731	puzzle_chest	item	other	455	2565.74	201.27	367.26	-	-	none	-	-	(455) Pick Carrots - Puzzle Chest
+629	8281	chest	item	-	456	2580.93	198.46	400.37	-	12.45	none	-	-	(456) Chest
+630	8440	combat_chest	item	-	457	2498.46	210.20	365.94	1310	12.75	sure	-	-	(457) Combat Chest
+631	8282	chest	item	-	458	2521.20	209.05	404.88	4751	6.55	sure	-	-	(458) Chest
+632	8283	chest	item	other	459	2455.12	221.87	381.47	-	7.18	ambiguous	-	-	(459) Rock Pile - Chest
+633	8441	combat_chest	item	-	460	2384.11	222.55	383.65	-	12.64	ambiguous	-	-	(460) Combat Chest
+634	8284	chest	item	-	461,462	2394.98	222.55	390.06	-	2.18	ambiguous	-	-	(461,462) 2 Chests
+635	8285	chest	item	-	463	2473.22	245.74	466.74	1592	3.19	sure	-	-	(463) Chest
+636	8442	combat_chest	item	-	464,465,466	2450.57	263.12	363.74	-	4.06	ambiguous	-	-	(464,465,466) 3 Combat Chests
+637	8286	chest	item	-	467	2457.47	242.28	264.76	-	11.52	none	-	-	(467) Chest
+638	8443	combat_chest	item	-	468	2445.12	220.01	209.60	1103	12.46	sure	-	-	(468) Combat Chest
+639	8287	chest	item	-	469	2446.69	225.77	147.34	1533	9.36	sure	-	-	(469) Chest
+640	8288	chest	item	-	470	2456.19	208.85	135.99	-	10.99	none	-	-	(470) Chest
+641	8289	chest	item	-	471	2482.39	205.89	131.86	-	12.54	none	-	-	(471) Chest
+642	8290	chest	item	-	472	2468.21	209.56	69.11	1031	6.25	sure	-	-	(472) Chest
+643	8291	chest	item	-	473	2608.26	214.56	227.14	-	10.77	none	-	-	(473) Chest
+644	8292	chest	item	-	474	2520.11	229.82	190.52	4759	9.41	sure	-	-	(474) Chest
+645	8444	combat_chest	item	-	475	2556.49	214.70	152.43	1127	7.29	sure	-	-	(475) Combat Chest
+646	8445	combat_chest	item	-	476	2547.41	205.46	207.55	-	7.34	ambiguous	-	-	(476) Combat Chest
+647	8446	combat_chest	item	-	477	2548.91	207.09	249.65	-	6.81	ambiguous	-	-	(477) Combat Chest
+648	8583	seelie	item	-	478	2509.14	205.52	235.37	1062	7.37	sure	-	-	(478) Seelie Location
+649	8584	seelie	item	-	478	2473.07	209.53	313.63	-	-	none	-	-	(478) Seelie Court + Chest
+650	8293	chest	item	-	479	2523.76	208.49	273.66	1296	5.59	sure	-	-	(479) Chest
+651	8294	chest	item	-	480	2666.34	300.64	131.46	-	4.77	ambiguous	-	-	(480) Chest
+652	8295	chest	item	-	481	2648.91	264.59	148.72	-	14.97	none	-	-	(481) Chest
+653	8296	chest	item	-	482	2652.25	325.02	132.61	-	10.12	none	-	-	(482) Chest
+654	8297	chest	item	-	483	2684.19	258.36	99.33	-	14.39	none	-	-	(483) Chest
+655	8298	chest	item	-	484	2628.91	251.88	93.16	1026	9.68	sure	-	-	(484) Chest
+656	8299	chest	item	-	485	2691.54	239.11	96.47	-	8.79	ambiguous	-	-	(485) Chest
+657	8300	chest	item	-	486	2700.28	226.55	85.65	-	10.18	none	-	-	(486) Chest
+658	8301	chest	item	-	487	2702.12	233.89	174.10	943	8.21	sure	-	-	(487) Chest
+659	8302	chest	item	-	488	2624.34	232.09	196.06	996	9.78	sure	-	-	(488) Chest
+660	8447	combat_chest	item	-	489	2602.74	229.59	152.72	4885	11.78	sure	-	-	(489) Combat Chest
+661	8732	other	item	-	490	2871.34	287.65	-1192.32	330	13.71	sure	-	-	(490) Shrine Of Depths
+662	8733	other	item	-	491	2591.54	262.31	-1676.33	331	11.95	sure	-	-	(491) Shrine Of Depths
+663	8734	other	item	-	492	1593.27	280.22	-1509.82	324	1.63	sure	-	-	(492) Shrine Of Depths
+664	8735	other	item	-	493	1375.09	313.60	-1288.33	323	13.68	sure	-	-	(493) Shrine Of Depths
+665	8736	other	item	-	494	1707.77	267.50	-1201.20	325	11.93	sure	-	-	(494) Shrine Of Depths
+666	8737	other	item	-	495	1982.82	226.18	-991.05	326	4.46	sure	-	-	(495) Shrine Of Depths
+667	8738	other	item	-	496	1989.49	237.63	-626.57	327	6.87	sure	-	-	(496) Shrine Of Depths
+668	8739	other	item	-	497	1582.59	235.14	-197.40	332	14.75	sure	-	-	(497) Shrine Of Depths
+669	8740	other	item	-	498	2151.30	280.05	-280.50	328	9.12	sure	-	-	(498) Shrine Of Depths
+670	8741	other	item	-	499	2749.88	251.45	-532.78	-	17.06	none	-	-	(499) Shrine Of Depths
+671	8448	combat_chest	item	-	500	1505.65	231.27	-356.93	7513	10.90	sure	-	-	(500) Combat Chest
+672	8303	chest	item	-	501	1588.10	234.49	-176.44	1589	7.86	sure	-	-	(501) Chest
+673	8449	combat_chest	item	-	502	1595.18	248.65	-69.61	2249	12.59	sure	-	-	(502) Combat Chest
+674	8742	puzzle_chest	action	-	503	1515.17	237.92	43.26	-	-	none	-	-	(503) Activate The Monument
+675	8743	puzzle_chest	action	-	503	1532.28	233.47	45.90	-	-	none	-	-	(503) Activate The Monument
+676	8744	puzzle_chest	item	-	503	1516.76	237.82	45.83	-	35.58	none	-	-	(503) Puzzle Chest
+677	8304	chest	item	other	504	1705.07	230.83	6.32	-	7.46	ambiguous	-	-	(504) Dig Up - Chest
+678	8305	chest	item	other	505	1559.11	214.14	173.60	2614	7.57	sure	-	-	(505) Dig Up - Chest
+679	8306	chest	item	other	506	1118.76	200.03	237.83	2630	7.50	sure	-	-	(506) Dig Up - Chest
+680	8307	chest	item	other	507	1207.00	200.35	501.24	2632	8.51	sure	-	-	(507) Dig Up - Chest
+681	8745	puzzle_chest	action	-	508	619.43	258.71	-372.44	-	-	none	-	-	(508) Activate The Monument
+682	8746	puzzle_chest	action	-	508	617.79	257.38	-380.48	-	-	none	-	-	(508) Activate The Monument
+683	8747	puzzle_chest	action	-	508	627.21	259.91	-373.95	-	-	none	-	-	(508) Activate The Monument
+684	8748	puzzle_chest	item	-	508	621.47	258.54	-376.47	-	-	none	-	-	(508) Puzzle Chest
+685	8308	chest	item	other	509	173.06	200.20	-704.03	2656	7.49	sure	-	-	(509) Dig Up - Chest
+686	8309	chest	item	other	510	147.14	200.38	-683.16	-	12.96	none	-	-	(510) Dig Up - Chest
+687	8310	chest	item	other	511	-20.29	265.65	-60.68	-	10.15	none	-	-	(511) Dig Up - Chest
+688	8749	puzzle_chest	action	-	512	282.22	216.50	604.54	-	-	none	-	-	(512) Activate The Monument
+689	8750	puzzle_chest	action	-	512	291.02	214.66	609.66	-	-	none	-	-	(512) Activate The Monument
+690	8751	puzzle_chest	action	-	512	294.58	214.89	599.39	-	-	none	-	-	(512) Activate The Monument
+691	8752	puzzle_chest	item	-	512	290.06	215.39	603.71	-	23.91	none	-	-	(512) Puzzle Chest
+692	8753	puzzle_chest	item	other	513	1123.95	207.90	956.66	-	23.23	none	-	-	(513) Activate The Monument - Puzzle Chest
+693	8311	chest	item	other	514	1172.82	260.70	1275.86	-	11.09	none	-	-	(514) Dig Up - Chest
+694	8312	chest	item	other	515	1173.55	266.63	1363.06	-	11.87	none	-	-	(515) Dig Up - Chest
+695	8313	chest	item	other	516	1275.08	268.36	1353.95	2636	6.40	sure	-	-	(516) Dig Up - Chest
+696	8314	chest	item	other	517	1223.13	262.81	1322.21	2635	5.81	sure	-	-	(517) Dig Up - Chest
+697	8315	chest	item	other	518	1251.34	266.87	1275.69	2629	7.49	sure	-	-	(518) Dig Up - Chest
+698	8754	puzzle_chest	item	other	519	698.58	409.54	1893.06	-	-	none	-	-	(519) Activate The Monument - Puzzle Chest
+699	8755	puzzle_chest	item	other	520	849.44	245.01	1657.38	-	-	none	-	-	(520) Activate The Monument - Puzzle Chest
+700	8756	puzzle_chest	action	-	521	772.01	227.12	1329.80	-	-	none	-	-	(521) Activate The Monument
+701	8757	puzzle_chest	action	-	521	776.44	227.66	1319.04	-	-	none	-	-	(521) Activate The Monument
+702	8758	puzzle_chest	action	-	521	767.91	226.07	1306.50	-	-	none	-	-	(521) Activate The Monument
+703	8759	puzzle_chest	item	-	521	771.70	228.12	1305.12	-	39.14	none	-	-	(521) Puzzle Chest
+704	8760	puzzle_chest	action	-	522	725.04	192.90	1077.71	-	-	none	-	-	(522) Activate The Monument
+705	8761	puzzle_chest	action	-	522	721.17	197.58	1058.17	-	-	none	-	-	(522) 1
+706	8762	puzzle_chest	action	-	522	713.37	195.26	1067.77	-	-	none	-	-	(522) 2
+707	8763	puzzle_chest	action	-	522	722.77	193.38	1077.47	-	-	none	-	-	(522) 3
+708	8764	puzzle_chest	item	-	522	721.60	194.71	1068.79	1927	11.49	sure	-	-	(522) Puzzle Chest
+709	8765	puzzle_chest	action	-	523	683.71	206.55	890.23	-	-	none	-	-	(523) Activate The Monument
+710	8766	puzzle_chest	item	-	523	673.22	206.49	892.61	-	-	none	-	-	(523) Chest
+711	8450	combat_chest	action	-	524	2744.55	288.06	-242.12	-	-	none	-	-	(524) Stand Here & Kill The Enemies
+712	8451	combat_chest	item	-	524	2764.52	286.31	-263.40	95951	5.66	sure	-	-	(524) Combat Chest
+713	8316	chest	item	-	525	1741.32	256.96	-825.43	2050	6.13	sure	-	-	(525) Chest

@@ -1,0 +1,29 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Cecilia (en) / Cecilia (en); from pxtk08/Electro-Cat-App-Data Data/Cecilia (en).zip (zip sha256 a4271dae5165b76ac08881a8297ac0b37843401bd38253aae97fed5d087a1923); format: README.md
+0	24419	specialty	item	-	1	2431.26	303.04	-1833.49	-	-	none	-	-	(1) Cecilia
+1	24420	specialty	item	-	2,3	2425.40	303.16	-1834.56	-	-	none	-	-	(2,3) Cecilia
+2	24421	specialty	item	-	4	2418.17	302.74	-1831.53	-	-	none	-	-	(4) Cecilia
+3	24422	specialty	item	-	5	2427.01	302.15	-1827.37	-	-	none	-	-	(5) Cecilia
+4	24423	specialty	item	-	6	2421.63	321.47	-1747.22	-	-	none	-	-	(6) Cecilia
+5	24424	specialty	item	-	7,8	2426.76	318.93	-1727.62	-	-	none	-	-	(7,8) Cecilia
+6	24425	specialty	item	-	9	2456.00	324.35	-1700.82	-	-	none	-	-	(9) Cecilia
+7	24426	specialty	item	-	10	2458.12	324.70	-1702.10	-	-	none	-	-	(10) Cecilia
+8	24427	specialty	item	-	11	2475.75	328.04	-1720.48	-	-	none	-	-	(11) Cecilia
+9	24428	specialty	item	-	12	2481.86	329.96	-1718.49	-	-	none	-	-	(12) Cecilia
+10	24429	specialty	item	-	13,14	2510.55	341.41	-1723.62	-	-	none	-	-	(13,14) Cecilia
+11	24430	specialty	item	-	15	2514.38	342.40	-1725.21	-	-	none	-	-	(15) Cecilia
+12	24431	specialty	item	-	16	2513.27	341.81	-1722.66	-	-	none	-	-	(16) Cecilia
+13	24432	specialty	item	-	17	2507.34	337.75	-1696.44	-	-	none	-	-	(17) Cecilia
+14	24433	specialty	item	-	18,19	2489.81	324.75	-1646.86	-	-	none	-	-	(18,19) Cecilia
+15	24434	specialty	item	-	20	2487.09	324.51	-1637.76	-	-	none	-	-	(20) Cecilia
+16	24435	specialty	item	-	21,22,23	2529.34	340.12	-1663.46	-	-	none	-	-	(21,22,23) Cecilia
+17	24436	specialty	item	-	24	2555.39	349.78	-1693.21	-	-	none	-	-	(24) Cecilia
+18	24437	specialty	item	-	25,26	2554.12	349.75	-1695.70	-	-	none	-	-	(25,26) Cecilia
+19	24438	specialty	item	-	27	2581.58	359.42	-1698.17	-	-	none	-	-	(27) Cecilia
+20	24439	specialty	item	-	28	2582.49	358.85	-1693.03	-	-	none	-	-	(28) Cecilia
+21	24440	specialty	item	-	29,30	2587.20	360.76	-1695.21	-	-	none	-	-	(29,30) Cecilia
+22	24441	specialty	item	-	31,32	2602.32	368.98	-1716.61	-	-	none	-	-	(31,32) Cecilia
+23	24442	specialty	item	-	33	2605.99	370.26	-1717.92	-	-	none	-	-	(33) Cecilia
+24	24443	specialty	item	-	34	2601.82	369.79	-1722.53	-	-	none	-	-	(34) Cecilia
+25	24444	specialty	item	-	35	2602.87	372.38	-1744.84	-	-	none	-	-	(35) Cecilia
+26	24445	specialty	item	-	36,37	2612.02	373.48	-1744.73	-	-	none	-	-	(36,37) Cecilia

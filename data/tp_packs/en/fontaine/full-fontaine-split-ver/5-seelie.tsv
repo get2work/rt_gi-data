@@ -1,0 +1,164 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Fontaine Split Ver / 5. Seelie; from pxtk08/Electro-Cat-App-Data Data/Full Fontaine Split Ver.zip (zip sha256 6248f70bb71091811639765be9272b3ad0078becf906c502cc41f75e17a68342); format: README.md
+0	1290	seelie	item	-	414	2188.00	466.87	4574.14	-	9.38	ambiguous	-	-	(414) Seelie Location
+1	1892	seelie	item	-	414	2186.71	457.95	4565.06	-	-	none	-	-	(414) Seelie Court
+2	1893	seelie	item	-	414	2182.67	457.86	4566.41	-	17.00	none	-	-	(414) Seelie Chest
+3	1894	seelie	action	-	415,416,417	2470.55	468.46	4271.83	-	-	none	-	-	(415,416,417) Stand Here & Kill The Enemies
+4	1895	seelie	item	other	415,416,417	2462.96	470.49	4260.24	-	10.15	ambiguous	-	-	(415,416,417) Interact - Seelie Location
+5	1896	seelie	item	other	415,416,417	2469.56	468.42	4268.48	-	10.86	ambiguous	-	-	(415,416,417) Interact - Seelie Location
+6	1897	seelie	item	other	415,416,417	2472.18	468.43	4272.34	-	10.19	ambiguous	-	-	(415,416,417) Interact - Seelie Location
+7	1898	seelie	item	-	415,416,417	2224.89	450.39	4222.12	-	-	none	-	-	(415,416,417) Seelie Court x3
+8	1899	seelie	item	-	415,416,417	2227.74	449.07	4226.32	-	17.62	none	-	-	(415,416,417) Seelie Chest x3
+9	1900	seelie	item	-	418	2897.76	440.45	4158.53	50952	8.05	sure	-	-	(418) Seelie Location
+10	1901	seelie	item	-	418	2780.95	452.52	4204.60	-	22.86	none	-	-	(418) Seelie Court + Chest
+11	1902	seelie	item	-	419	2350.75	500.51	4755.97	50955	13.25	sure	-	-	(419) Seelie Location
+12	1903	seelie	item	-	419	2347.99	512.07	4779.33	-	-	none	-	-	(419) Seelie Court + Chest
+13	1904	seelie	item	-	420	2377.86	494.83	4979.19	50967	9.59	sure	-	-	(420) Seelie Location
+14	1905	seelie	item	-	420	2372.88	499.68	4933.19	-	-	none	-	-	(420) Seelie Court
+15	1906	seelie	action	-	420	2398.72	505.19	4890.03	-	-	none	-	-	(420) Pick Up
+16	1907	seelie	action	-	420	2395.39	498.45	4896.61	-	-	none	-	-	(420) Hit Here
+17	1908	seelie	action	-	420	2389.44	504.09	4884.30	-	-	none	-	-	(420) Pick Up
+18	1909	seelie	action	-	420	2399.34	498.19	4895.29	-	-	none	-	-	(420) Hit Here
+19	1910	seelie	item	-	420	2407.25	500.20	4884.90	50968	7.07	sure	-	-	(420) Seelie Location
+20	1911	seelie	item	-	420	2375.91	499.57	4926.66	-	-	none	-	-	(420) Seelie Court
+21	1912	seelie	action	-	420	2349.44	518.90	4901.43	-	-	none	-	-	(420) Pick Up
+22	1913	seelie	action	-	420	2341.27	521.07	4903.73	-	-	none	-	-	(420) Pick Up
+23	1914	seelie	action	-	420	2331.71	521.93	4890.50	-	-	none	-	-	(420) Pick Up
+24	1915	seelie	action	-	420	2335.92	517.09	4896.68	-	-	none	-	-	(420) Stand Here
+25	1916	seelie	item	-	420	2335.94	505.54	4897.32	50969	6.78	sure	-	-	(420) Seelie Location
+26	1917	seelie	item	-	420	2368.62	499.87	4927.20	-	-	none	-	-	(420) Seelie Court
+27	1918	seelie	item	-	420	2372.99	499.56	4928.50	50237	13.31	sure	-	-	(420) Seelie Chest
+28	1919	seelie	action	-	421	2378.79	585.27	4924.22	-	-	none	-	-	(421) Stand Here
+29	1920	seelie	item	-	421	2393.14	595.04	4920.57	-	9.65	ambiguous	-	-	(421) Seelie Chest
+30	1921	seelie	item	-	422	2940.12	481.95	4779.89	50987	4.04	sure	-	-	(422) Seelie Location
+31	1922	seelie	item	-	422	2921.68	539.12	4915.33	-	-	none	-	-	(422) Seelie Court + Chest
+32	1923	seelie	item	-	423	2774.99	486.54	5179.38	50994	10.63	sure	-	-	(423) Seelie Location
+33	1924	seelie	item	-	423	2791.29	448.60	5251.17	-	-	none	-	-	(423) Seelie Court + Chest
+34	1925	seelie	item	-	424	2603.71	444.46	5261.51	50997	11.91	sure	-	-	(424) Seelie Location
+35	1926	seelie	item	-	424	2622.29	440.40	5356.55	-	-	none	-	-	(424) Seelie Court + Chest
+36	1927	seelie	item	-	425	2973.98	406.28	4617.13	-	9.41	ambiguous	-	-	(425) Seelie Location
+37	1928	seelie	item	-	425	2953.23	450.83	4665.24	-	-	none	-	-	(425) Seelie Court + Chest
+38	1929	seelie	item	-	426	3054.43	408.38	4426.05	-	3.89	ambiguous	-	-	(426) Seelie Location
+39	1930	seelie	item	-	426	2996.07	442.90	4368.35	-	-	none	-	-	(426) Seelie Court + Chest
+40	1931	seelie	item	-	427	3276.62	419.36	4202.29	-	7.51	ambiguous	-	-	(427) Seelie Location
+41	1932	seelie	item	-	427	3213.99	398.27	4161.56	-	-	none	-	-	(427) Seelie Court
+42	1933	seelie	action	-	427	3229.19	403.48	4127.08	-	-	none	-	-	(427) Get Special Skill
+43	1934	seelie	item	other	427	3248.56	407.15	4131.03	-	4.14	ambiguous	-	-	(427) Hit Here - Seelie Location
+44	1935	seelie	item	-	427	3207.78	397.51	4150.13	-	-	none	-	-	(427) Seelie Court
+45	1936	seelie	action	-	427	3102.13	397.78	4132.08	-	-	none	-	-	(427) Pick Up
+46	1937	seelie	item	other	427	3148.92	408.00	4112.08	-	6.68	ambiguous	-	-	(427) Hit Here - Seelie Location
+47	1938	seelie	item	-	427	3199.58	397.93	4156.29	-	-	none	-	-	(427) Seelie Court
+48	1939	seelie	action	-	427	3206.34	402.72	4158.66	-	-	none	-	-	(427) Interact
+49	1940	seelie	item	-	427	3187.37	419.05	4146.91	-	8.30	ambiguous	-	-	(427) Seelie Chest
+50	1941	seelie	item	-	428	3292.52	392.83	3997.96	-	8.81	ambiguous	-	-	(428) Seelie Location
+51	1942	seelie	item	-	428	3299.88	404.07	3922.02	-	-	none	-	-	(428) Seelie Court + Chest
+52	1943	seelie	action	-	429	3499.82	399.20	4130.84	-	-	none	-	-	(429) Get Special Skill
+53	1944	seelie	action	-	429	3386.86	372.92	4188.88	-	-	none	-	-	(429) Cut Seaweed
+54	1945	seelie	item	-	429	3378.35	377.50	4188.99	-	14.76	ambiguous	-	-	(429) Seelie Location
+55	1946	seelie	action	-	429	3330.04	369.18	4165.94	-	-	none	-	-	(429) Get Special Skill
+56	1947	seelie	action	-	429	3325.09	373.24	4165.00	-	-	none	-	-	(429) Break This
+57	1948	seelie	item	-	429	3251.01	335.03	4185.40	-	-	none	-	-	(429) Seelie Court
+58	1949	seelie	item	-	429	3256.88	336.11	4178.72	-	10.02	ambiguous	-	-	(429) Seelie Chest
+59	1950	seelie	item	other	430	3793.84	430.83	4084.98	-	10.39	ambiguous	-	-	(430) Hit Here - Seelie Location
+60	1951	seelie	item	-	430	3797.55	441.86	4092.59	-	-	none	-	-	(430) Seelie Court
+61	1952	seelie	item	-	430	3759.82	440.09	4099.63	51033	10.40	sure	-	-	(430) Seelie Location
+62	1953	seelie	item	-	430	3787.65	440.10	4090.13	-	-	none	-	-	(430) Seelie Court
+63	1954	seelie	item	other	430	3845.89	443.22	4130.84	-	17.00	none	-	-	(430) Break This - Seelie Location
+64	1955	seelie	item	-	430	3800.21	444.66	4081.93	-	-	none	-	-	(430) Seelie Court
+65	1956	seelie	item	-	430	3793.59	439.66	4088.66	50288	8.18	sure	-	-	(430) Seelie Chest
+66	1957	seelie	item	-	431	4009.22	374.43	4354.06	-	14.22	ambiguous	-	-	(431) Seelie Location
+67	1958	seelie	item	-	431	3963.54	370.61	4343.24	-	-	none	-	-	(431) Seelie Court
+68	1959	seelie	action	-	431	3986.44	382.56	4330.39	-	-	none	-	-	(431) Get Special Skill
+69	1741	seelie	item	-	431	3983.44	385.60	4305.00	-	14.06	ambiguous	-	-	(431) Seelie Location
+70	1960	seelie	item	-	431	3958.69	371.00	4331.96	-	-	none	-	-	(431) Seelie Court
+71	1961	seelie	action	-	431	3903.99	390.98	4289.60	-	-	none	-	-	(431) Cut Seaweed
+72	1962	seelie	action	-	431	3915.82	380.18	4302.47	-	-	none	-	-	(431) Cut Seaweed
+73	1963	seelie	item	-	431	3944.14	370.90	4337.60	-	21.65	none	-	-	(431) Seelie Court + Chest
+74	1964	seelie	item	-	432	3949.49	367.57	4352.57	-	8.22	ambiguous	-	-	(432) Seelie Chest
+75	1965	seelie	item	-	433	3627.43	459.82	5016.79	50963	3.37	sure	-	-	(433) Seelie Location
+76	1966	seelie	item	-	433	3643.94	439.66	5011.04	-	-	none	-	-	(433) Seelie Court
+77	1967	seelie	action	-	433	3677.59	441.32	4972.13	-	-	none	-	-	(433) Rock Pile
+78	1968	seelie	item	-	433	3680.24	442.67	4969.16	50964	8.12	sure	-	-	(433) Seelie Location
+79	1969	seelie	item	-	433	3645.74	440.00	4992.74	-	-	none	-	-	(433) Seelie Court
+80	1970	seelie	item	other	433	3611.14	439.61	4972.18	50962	8.23	sure	-	-	(433) Dig Up - Seelie Location
+81	1971	seelie	item	-	433	3635.81	440.00	4995.97	-	-	none	-	-	(433) Seelie Court
+82	1972	seelie	item	-	433	3643.08	440.28	5002.54	50318	5.78	sure	-	-	(433) Seelie Chest
+83	1973	seelie	item	-	434	3286.54	221.62	4114.23	-	2.83	ambiguous	-	-	(434) Seelie Location
+84	1974	seelie	item	-	434	3325.42	245.62	4184.21	-	39.43	none	-	-	(434) Seelie Court + Chest
+85	1975	seelie	item	-	435	2629.39	332.72	4811.23	-	8.62	ambiguous	-	-	(435) Seelie Location
+86	1976	seelie	item	-	435	2516.35	248.32	4793.90	-	-	none	-	-	(435) Seelie Court + Chest
+87	1977	seelie	item	other	436	2623.66	213.75	4995.41	-	9.84	ambiguous	-	-	(436) Interact - Seelie Location
+88	1978	seelie	item	-	436	2663.55	213.90	4998.88	-	13.31	ambiguous	-	-	(436) Seelie Court + Chest
+89	1979	seelie	item	-	437	2455.63	238.65	4741.30	-	14.66	ambiguous	-	-	(437) Seelie Location
+90	1980	seelie	item	-	437	2442.88	238.49	4714.50	-	-	none	-	-	(437) Seelie Court
+91	1981	seelie	item	-	437	2437.42	238.70	4710.05	-	-	none	-	-	(437) Seelie Chest
+92	1982	seelie	item	other	438	2192.80	141.48	4686.33	-	12.55	ambiguous	-	-	(438) Investigate - Seelie Location
+93	1983	seelie	item	-	438	2214.78	167.51	4800.08	-	33.42	none	-	-	(438) Seelie Court + Chest
+94	1984	seelie	item	other	439	4155.69	632.12	3882.82	54041	6.48	sure	-	-	(439) Break This - Seelie Location
+95	1985	seelie	item	other	439	4250.32	623.20	3889.66	54042	8.45	sure	-	-	(439) Hit Here With Hydro - Seelie Location
+96	1986	seelie	item	-	439	4206.46	621.15	3918.57	54033	6.86	sure	-	-	(439) Seelie Chest
+97	1987	seelie	action	boom	440	4304.51	421.74	3714.41	-	-	none	-	-	(440) Boom
+98	1988	seelie	action	-	440	4304.91	424.79	3728.59	-	-	none	-	-	(440) Interact
+99	1989	seelie	action	other	440	4316.06	443.74	3779.16	-	-	none	-	-	(440) 1 - 4
+100	1990	seelie	action	-	440	4304.46	434.11	3737.88	-	-	none	-	-	(440) 2
+101	1991	seelie	action	-	440	4320.86	421.88	3752.60	-	-	none	-	-	(440) 3
+102	907	seelie	action	-	440	4304.30	436.93	3775.53	-	-	none	-	-	(440) 5
+103	905	seelie	action	-	440	4309.22	436.86	3757.38	-	-	none	-	-	(440) Interact
+104	1992	seelie	item	other	440	4301.48	437.04	3777.12	-	9.11	ambiguous	-	-	(440) Interact - Seelie Location
+105	1993	seelie	item	-	440	4296.69	421.79	3730.81	-	37.67	none	-	-	(440) Seelie Court + Chest
+106	1994	seelie	action	-	441	4686.90	678.07	3976.62	-	-	none	-	-	(441) Get Special Skill
+107	1995	seelie	action	-	441	4688.77	671.74	3999.28	-	-	none	-	-	(441) Break This
+108	1996	seelie	action	-	441	4691.04	676.52	3979.03	-	-	none	-	-	(441) Break This
+109	1997	seelie	action	-	441	4706.27	673.22	3980.08	-	-	none	-	-	(441) Pick Up
+110	1998	seelie	action	-	441	4696.40	676.94	3981.19	-	-	none	-	-	(441) Hit Here
+111	1999	seelie	action	-	441	4679.50	676.74	3973.53	-	-	none	-	-	(441) 1
+112	2000	seelie	action	-	441	4687.13	678.18	3991.29	-	-	none	-	-	(441) 2
+113	2001	seelie	action	-	441	4701.60	676.91	3982.18	-	-	none	-	-	(441) 3
+114	2002	seelie	action	-	441	4697.14	676.79	3981.69	-	-	none	-	-	(441) 4
+115	2003	seelie	action	-	441	4688.17	673.07	3977.35	-	-	none	-	-	(441) 5
+116	2004	seelie	action	-	441	4696.31	678.51	3998.16	-	-	none	-	-	(441) 6
+117	2005	seelie	action	-	441	4714.18	677.15	3978.73	-	-	none	-	-	(441) 7
+118	2006	seelie	action	-	441	4698.32	676.84	3986.93	-	-	none	-	-	(441) Interact
+119	2007	seelie	item	-	441	4686.59	646.75	3983.99	54086	8.77	sure	-	-	(441) Seelie Location
+120	2008	seelie	item	-	441	4694.67	676.71	3968.22	-	3.70	ambiguous	-	-	(441) Seelie Court + Chest
+121	2009	seelie	item	-	442	4716.10	642.79	3850.98	54090	7.76	sure	-	-	(442) Seelie Location
+122	2010	seelie	item	-	442	4728.08	664.63	3917.42	-	-	none	-	-	(442) Seelie Court
+123	2011	seelie	action	-	442	4713.14	669.16	3903.90	-	-	none	-	-	(442) Get Special Skill
+124	2012	seelie	item	other	442	4702.82	671.00	3901.40	54087	1.20	sure	-	-	(442) Break This - Seelie Location
+125	2013	seelie	item	-	442	4730.57	664.86	3917.08	-	-	none	-	-	(442) Seelie Court
+126	2014	seelie	item	-	442	4749.11	672.04	3891.06	-	11.18	ambiguous	-	-	(442) Seelie Location
+127	2015	seelie	item	-	442	4724.63	664.62	3912.34	-	-	none	-	-	(442) Seelie Court
+128	2016	seelie	action	-	442	4719.95	663.04	3879.52	-	-	none	-	-	(442) Pick Up
+129	2017	seelie	action	other	442	4737.25	666.85	3883.49	-	-	none	-	-	(442) Hit Here - Interact
+130	2018	seelie	item	-	442	4733.65	667.00	3875.67	-	10.24	ambiguous	-	-	(442) Seelie Location
+131	2019	seelie	item	-	442	4725.19	664.60	3914.79	-	-	none	-	-	(442) Seelie Court
+132	2020	seelie	item	-	442	4722.85	664.89	3920.65	-	7.03	ambiguous	-	-	(442) Seelie Chest
+133	2021	seelie	item	-	443	4927.95	446.24	4573.40	54081	5.02	sure	-	-	(443) Seelie Location
+134	2022	seelie	item	-	443	5028.94	485.53	4577.24	-	-	none	-	-	(443) Seelie Court + Chest
+135	2023	seelie	item	-	444	5008.09	558.99	4079.83	54083	7.15	sure	-	-	(444) Seelie Location
+136	2024	seelie	item	-	444	4980.56	622.55	4162.44	-	-	none	-	-	(444) Seelie Court + Chest
+137	2025	seelie	item	-	445	4817.40	538.34	4158.42	54084	6.75	sure	-	-	(445) Seelie Location
+138	2026	seelie	item	-	445	4804.92	559.07	4109.17	-	9.88	ambiguous	-	-	(445) Seelie Court + Chest
+139	2027	seelie	item	other	446	3879.73	498.06	3468.68	55932	6.41	sure	-	-	(446) Interact - Seelie Location
+140	2028	seelie	item	-	446	3915.97	504.28	3401.62	-	-	none	-	-	(446) Seelie Court + Chest
+141	2029	seelie	item	other	447	4206.86	564.78	3334.53	55929	13.50	sure	-	-	(447) Investigate The Eel - Seelie Location
+142	2030	seelie	item	-	447	4185.92	563.05	3315.04	-	-	none	-	-	(447) Seelie Court
+143	2031	seelie	item	-	447	4198.63	557.57	3322.16	-	-	none	-	-	(447) Seelie Chest
+144	2032	seelie	item	other	448	3732.25	463.57	3155.25	-	30.66	none	-	-	(448) Investigate The Eel x2 - Seelie Location
+145	2033	seelie	item	-	448	3789.51	462.48	3158.02	-	-	none	-	-	(448) Seelie Court + Chest
+146	2034	seelie	item	-	449	3346.79	366.37	3020.45	-	5.79	ambiguous	-	-	(449) Seelie Location
+147	2035	seelie	item	-	449	3333.33	363.56	2981.31	-	-	none	-	-	(449) Seelie Court
+148	2036	seelie	item	-	449	3362.48	383.25	2997.80	-	4.15	ambiguous	-	-	(449) Seelie Location
+149	2037	seelie	item	-	449	3331.60	364.28	2966.08	-	-	none	-	-	(449) Seelie Court
+150	2038	seelie	action	-	449	3324.99	376.73	2995.16	-	-	none	-	-	(449) Activate The Monument
+151	2039	seelie	action	-	449	3339.62	374.47	2998.64	-	-	none	-	-	(449) 1
+152	2040	seelie	action	-	449	3348.25	374.49	2999.62	-	-	none	-	-	(449) 2
+153	2041	seelie	item	-	449	3325.43	376.68	2999.85	-	6.82	ambiguous	-	-	(449) Seelie Location
+154	2042	seelie	item	-	449	3325.49	362.99	2979.27	-	-	none	-	-	(449) Seelie Court
+155	2043	seelie	item	-	449	3327.66	357.89	2973.24	-	11.82	ambiguous	-	-	(449) Seelie Chest
+156	2044	seelie	item	-	450	2644.72	300.30	3726.60	-	5.56	ambiguous	-	-	(450) Seelie Location
+157	2045	seelie	item	-	450	2614.93	342.28	3710.64	-	22.25	none	-	-	(450) Seelie Court + Chest
+158	2046	seelie	item	-	451	2424.06	487.97	3897.80	55931	9.12	sure	-	-	(451) Seelie Location
+159	2047	seelie	item	-	451	2482.59	451.77	3807.67	-	-	none	-	-	(451) Seelie Court + Chest
+160	2048	seelie	item	-	452	2909.92	453.80	3430.35	55933	7.19	sure	-	-	(452) Seelie Location
+161	2049	seelie	item	-	452	2888.57	481.85	3329.22	-	5.48	ambiguous	-	-	(452) Seelie Court + Chest

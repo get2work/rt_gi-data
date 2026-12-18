@@ -1,0 +1,105 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Liyue Split Ver / 3. Challenge; from pxtk08/Electro-Cat-App-Data Data/Full Liyue Split Ver.zip (zip sha256 cbfe6e79abe49c6a74cff3f1870e5030325990865fe4e85a79e2cd8968d0a900); format: README.md
+0	6961	challenge	action	-	708	1690.62	212.79	154.01	-	-	none	-	-	(708) Challenge
+1	6962	challenge	item	-	708	1689.85	212.98	158.20	-	20.61	none	-	-	(708) Challenge Chest
+2	6963	challenge	action	-	709	1316.34	199.24	179.11	-	-	none	-	-	(709) Challenge
+3	6964	challenge	item	-	709	1319.36	200.79	169.54	-	-	none	-	-	(709) Challenge Chest
+4	6965	challenge	action	-	710	1287.29	200.24	-220.98	-	-	none	-	-	(710) Challenge
+5	6966	challenge	item	-	710	1272.37	200.07	-223.55	-	30.37	none	-	-	(710) Challenge Chest
+6	6967	challenge	action	-	711	1223.39	199.52	43.49	-	-	none	-	-	(711) Challenge
+7	6968	challenge	item	-	711	1231.71	200.03	41.90	-	19.46	none	-	-	(711) Challenge Chest
+8	6969	challenge	action	-	712	718.46	274.16	-127.55	-	-	none	-	-	(712) Challenge
+9	6970	challenge	item	-	712	723.49	276.67	-129.73	-	39.47	none	-	-	(712) Challenge Chest
+10	6971	challenge	action	-	713	626.70	199.62	156.29	-	-	none	-	-	(713) Challenge
+11	6972	challenge	item	-	713	625.80	200.15	162.86	-	36.72	none	-	-	(713) Challenge Chest
+12	6973	challenge	action	-	714	711.34	247.75	-407.18	-	-	none	-	-	(714) Challenge
+13	6974	challenge	item	-	714	710.81	247.74	-404.72	-	27.93	none	-	-	(714) Challenge Chest
+14	6975	challenge	action	-	715	545.85	239.68	-99.46	-	-	none	-	-	(715) Challenge
+15	6976	challenge	item	-	715	559.04	272.26	-109.58	-	9.52	ambiguous	-	-	(715) Challenge Chest
+16	6977	challenge	action	-	716	443.53	200.32	-456.50	-	-	none	-	-	(716) Challenge
+17	6978	challenge	item	-	716	444.30	200.23	-453.03	-	-	none	-	-	(716) Challenge Chest
+18	6979	challenge	action	-	717	475.14	204.64	-423.46	-	-	none	-	-	(717) Challenge
+19	6980	challenge	action	boom	717	464.27	219.42	-420.04	-	-	none	-	-	(717) Boooom
+20	6981	challenge	action	boom	717	469.48	211.13	-426.93	-	-	none	-	-	(717) Boooom
+21	6982	challenge	action	boom	717	466.55	208.99	-433.20	-	-	none	-	-	(717) Boooom
+22	6983	challenge	item	-	717	473.40	204.25	-423.08	-	-	none	-	-	(717) Challenge Chest
+23	6984	challenge	action	-	718	-281.69	211.49	-963.75	-	-	none	-	-	(718) Challenge
+24	6985	challenge	item	-	718	-278.33	211.46	-966.20	-	37.83	none	-	-	(718) Challenge Chest
+25	6986	challenge	action	-	719	-657.19	259.35	617.05	-	-	none	-	-	(719) Challenge
+26	6987	challenge	item	-	719	-651.44	259.17	617.10	-	-	none	-	-	(719) Challenge Chest
+27	6988	challenge	action	-	720	-519.17	354.58	615.56	-	-	none	-	-	(720) Challenge
+28	6989	challenge	item	-	720	-513.36	354.32	620.26	-	35.23	none	-	-	(720) Challenge Chest
+29	6990	challenge	action	-	721	-226.57	408.64	494.55	-	-	none	-	-	(721) Challenge
+30	6991	challenge	item	-	721	-220.23	407.97	483.11	-	-	none	-	-	(721) Challenge Chest
+31	6992	challenge	action	-	722	86.88	236.24	815.42	-	-	none	-	-	(722) Challenge
+32	6993	challenge	action	boom	722	84.16	235.47	812.43	-	-	none	-	-	(722) Boooom
+33	6994	challenge	action	boom	722	74.58	235.12	835.85	-	-	none	-	-	(722) Boooom
+34	6995	challenge	action	boom	722	102.08	235.82	823.32	-	-	none	-	-	(722) Boooom
+35	6996	challenge	item	-	722	83.83	236.26	818.51	-	-	none	-	-	(722) Challenge Chest
+36	6997	challenge	action	-	723	1462.12	228.01	415.40	-	-	none	-	-	(723) Challenge
+37	6998	challenge	item	-	723	1460.18	227.47	412.30	-	-	none	-	-	(723) Challenge Chest
+38	6999	challenge	action	-	724	1885.24	215.73	650.29	-	-	none	-	-	(724) Challenge
+39	7000	challenge	item	-	724	1884.55	215.73	653.27	-	-	none	-	-	(724) Challenge Chest
+40	7001	challenge	action	-	725	1737.75	210.82	591.50	-	-	none	-	-	(725) Challenge
+41	7002	challenge	action	boom	725	1744.63	211.20	586.01	-	-	none	-	-	(725) Booooom
+42	7003	challenge	action	boom	725	1763.55	227.50	579.40	-	-	none	-	-	(725) Booooom
+43	7004	challenge	action	boom	725	1760.89	240.63	596.40	-	-	none	-	-	(725) Booooom
+44	7005	challenge	action	boom	725	1773.63	260.87	589.48	-	-	none	-	-	(725) Booooom
+45	7006	challenge	action	boom	725	1764.70	271.68	570.68	-	-	none	-	-	(725) Booooom
+46	7007	challenge	item	-	725	1755.31	255.97	556.93	-	31.55	none	-	-	(725) Challenge Chest
+47	7008	challenge	action	-	726	1503.16	207.07	1064.12	-	-	none	-	-	(726) Challenge
+48	7009	challenge	item	-	726	1503.68	206.96	1067.28	-	-	none	-	-	(726) Challenge Chest
+49	7010	challenge	action	-	727	778.76	207.04	1174.09	-	-	none	-	-	(727) Challenge
+50	7011	challenge	item	-	727	778.40	207.14	1176.56	-	-	none	-	-	(727) Challenge Chest
+51	7012	challenge	action	-	728	733.80	318.91	1574.07	-	-	none	-	-	(728) Challenge
+52	7013	challenge	item	-	728	736.13	319.17	1573.76	-	-	none	-	-	(728) Challenge Chest
+53	7014	challenge	action	-	729	880.31	323.39	1515.47	-	-	none	-	-	(729) Challenge
+54	7015	challenge	item	-	729	937.86	329.33	1652.15	-	-	none	-	-	(729) Challenge Chest
+55	7016	challenge	action	-	730	883.56	366.12	1379.66	-	-	none	-	-	(730) Challenge
+56	7017	challenge	item	-	730	888.69	366.39	1379.14	-	30.68	none	-	-	(730) Challenge Chest
+57	7018	challenge	action	-	731	994.00	329.34	1508.96	-	-	none	-	-	(731) Challenge
+58	7019	challenge	item	-	731	850.31	352.46	1761.75	-	-	none	-	-	(731) Challenge Chest
+59	7020	challenge	action	-	732	1226.87	362.67	1552.60	-	-	none	-	-	(732) Challenge
+60	7021	challenge	item	-	732	1225.09	362.48	1550.64	-	-	none	-	-	(732) Challenge Chest
+61	7022	challenge	action	-	733	1333.68	269.89	1539.69	-	-	none	-	-	(733) Challenge
+62	7023	challenge	item	-	733	1295.61	281.00	1450.55	-	-	none	-	-	(733) Challenge Chest
+63	7024	challenge	action	-	734	1057.63	230.92	1644.70	-	-	none	-	-	(734) Challenge
+64	7025	challenge	item	-	734	1058.55	230.80	1646.57	-	36.05	none	-	-	(734) Challenge Chest
+65	7026	challenge	action	-	735	890.50	271.53	1570.87	-	-	none	-	-	(735) Challenge
+66	7027	challenge	item	-	735	887.40	271.65	1569.71	-	-	none	-	-	(735) Challenge Chest
+67	7028	challenge	action	-	736	674.53	231.40	1622.40	-	-	none	-	-	(736) Challenge
+68	7029	challenge	item	-	736	673.30	231.29	1619.04	-	-	none	-	-	(736) Challenge Chest
+69	7030	challenge	action	-	737	842.78	373.23	1866.95	-	-	none	-	-	(737) Challenge
+70	7031	challenge	item	-	737	847.16	372.47	1866.26	-	-	none	-	-	(737) Challenge Chest
+71	7032	challenge	action	-	738	667.14	364.03	1937.06	-	-	none	-	-	(738) Challenge
+72	7033	challenge	item	-	738	666.34	363.66	1942.19	-	-	none	-	-	(738) Challenge Chest
+73	7034	challenge	action	-	739	358.97	251.87	1654.54	-	-	none	-	-	(739) Challenge
+74	7035	challenge	item	-	739	371.05	271.99	1768.85	-	33.42	none	-	-	(739) Challenge Chest
+75	7036	challenge	action	-	740	300.73	200.04	1529.64	-	-	none	-	-	(740) Challenge
+76	7037	challenge	item	-	740	309.10	201.15	1552.14	-	9.24	ambiguous	-	-	(740) Challenge Chest
+77	7038	challenge	action	-	741	577.13	231.87	814.91	-	-	none	-	-	(741) Challenge
+78	7039	challenge	item	-	741	574.22	231.16	813.18	-	23.40	none	-	-	(741) Challenge Chest
+79	7040	challenge	action	-	742	354.46	197.54	869.13	-	-	none	-	-	(742) Challenge
+80	7041	challenge	item	-	742	355.27	197.13	876.42	-	33.10	none	-	-	(742) Challenge Chest
+81	7042	challenge	action	-	743	51.59	215.65	1182.88	-	-	none	-	-	(743) Challenge
+82	7043	challenge	item	-	743	51.86	215.09	1187.93	-	-	none	-	-	(743) Challenge Chest
+83	7044	challenge	action	-	744	94.50	191.32	1402.09	-	-	none	-	-	(744) Challenge
+84	7045	challenge	item	-	744	102.11	191.32	1401.94	-	19.14	none	-	-	(744) Challenge Chest
+85	7046	challenge	action	-	745	95.65	198.75	1401.59	-	-	none	-	-	(745) Challenge
+86	7047	challenge	item	-	745	103.20	198.75	1402.57	-	18.00	none	-	-	(745) Challenge Chest
+87	7048	challenge	action	-	746	109.77	206.23	1400.92	-	-	none	-	-	(746) Challenge
+88	7049	challenge	item	-	746	102.67	206.23	1401.09	-	18.70	none	-	-	(746) Challenge Chest
+89	7050	challenge	action	-	747	-37.36	271.16	1151.09	-	-	none	-	-	(747) Challenge
+90	7051	challenge	item	-	747	-31.96	270.80	1155.38	-	-	none	-	-	(747) Challenge Chest
+91	7052	challenge	action	-	748	-174.86	234.60	1233.65	-	-	none	-	-	(748) Challenge
+92	7053	challenge	item	-	748	-170.67	234.59	1231.95	-	26.28	none	-	-	(748) Challenge Chest
+93	7054	challenge	action	-	749	-172.70	163.08	995.19	-	-	none	-	-	(749) Challenge
+94	7055	challenge	item	-	749	-172.37	163.01	999.90	-	17.47	none	-	-	(749) Challenge Chest
+95	7056	challenge	action	-	750	-875.43	209.97	998.41	-	-	none	-	-	(750) Challenge
+96	7057	challenge	item	-	750	-874.82	209.90	1000.91	-	27.44	none	-	-	(750) Challenge Chest
+97	7058	challenge	action	-	751	-860.94	194.95	1289.63	-	-	none	-	-	(751) Challenge
+98	7059	challenge	item	-	751	-864.49	194.95	1289.28	-	5.24	ambiguous	-	-	(751) Challenge Chest
+99	7060	challenge	action	-	752	154.77	290.33	1539.22	-	-	none	-	-	(752) Challenge
+100	7061	challenge	item	-	752	155.95	289.76	1543.31	-	-	none	-	-	(752) Challenge Chest
+101	7062	challenge	action	-	753	217.87	334.79	1848.03	-	-	none	-	-	(753) Challenge
+102	7063	challenge	item	-	753	214.88	334.56	1847.31	-	-	none	-	-	(753) Challenge Chest

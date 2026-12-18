@@ -1,0 +1,36 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Dracolite (en) / Dracolite (en); from pxtk08/Electro-Cat-App-Data Data/Dracolite (en).zip (zip sha256 ced35a29d7e58000b067e7c33c79b7991ebcab81da2b2adbd3a21b9cb8cf8b20); format: README.md
+0	24898	specialty	item	-	1	-2465.44	267.00	10840.28	-	-	none	-	-	(1) Dracolite
+1	24899	specialty	item	-	2,3,4	-2473.22	266.33	10838.06	-	-	none	-	-	(2,3,4) Dracolite
+2	24900	specialty	item	-	5	-2517.67	298.43	10857.36	-	-	none	-	-	(5) Dracolite
+3	24901	specialty	item	-	6,7,8	-2521.33	300.34	10859.64	-	-	none	-	-	(6,7,8) Dracolite
+4	24902	specialty	item	-	9	-2523.97	301.79	10862.44	-	-	none	-	-	(9) Dracolite
+5	24903	specialty	item	-	10,11	-2530.51	292.22	10828.43	-	-	none	-	-	(10,11) Dracolite
+6	24904	specialty	item	-	12,13	-2529.18	291.27	10826.90	-	-	none	-	-	(12,13) Dracolite
+7	24905	specialty	item	-	14	-2678.13	281.40	10546.97	-	-	none	-	-	(14) Dracolite
+8	24906	specialty	item	-	15	-2683.13	286.05	10536.51	-	-	none	-	-	(15) Dracolite
+9	24907	specialty	item	-	16	-2695.90	292.14	10529.74	-	-	none	-	-	(16) Dracolite
+10	24908	specialty	item	-	17	-2739.98	303.23	10517.45	-	-	none	-	-	(17) Dracolite
+11	24909	specialty	item	-	18,19	-2743.56	303.01	10519.16	-	-	none	-	-	(18,19) Dracolite
+12	24910	specialty	item	-	20	-2746.54	302.85	10524.78	-	-	none	-	-	(20) Dracolite
+13	24911	specialty	item	-	21,22	-3312.46	218.27	10349.73	-	-	none	-	-	(21,22) Dracolite
+14	24912	specialty	item	-	23	-3322.86	218.47	10345.81	-	-	none	-	-	(23) Dracolite
+15	24913	specialty	item	-	24,25	-3325.23	252.78	10249.60	-	-	none	-	-	(24,25) Dracolite
+16	24914	specialty	item	-	26,27	-3322.97	254.00	10247.21	-	-	none	-	-	(26,27) Dracolite
+17	24915	specialty	item	-	28,29,30	-3165.62	201.42	10021.64	-	-	none	-	-	(28,29,30) Dracolite
+18	24916	specialty	item	-	31	-3156.67	200.41	10010.34	-	-	none	-	-	(31) Dracolite
+19	24917	specialty	item	-	32	-3177.11	200.08	9997.32	-	-	none	-	-	(32) Dracolite
+20	24918	specialty	item	-	33,34	-3171.16	200.40	9993.98	-	-	none	-	-	(33,34) Dracolite
+21	24919	specialty	item	-	35,36	-3162.92	200.27	9969.26	-	-	none	-	-	(35,36) Dracolite
+22	24920	specialty	item	-	37	-3147.46	201.06	9981.36	-	-	none	-	-	(37) Dracolite
+23	24921	specialty	item	-	38,39	-2846.52	319.33	10144.53	-	-	none	-	-	(38,39) Dracolite
+24	24922	specialty	item	-	40,41	-2844.19	317.59	10141.83	-	-	none	-	-	(40,41) Dracolite
+25	24923	specialty	item	-	42,43,44	-2828.05	315.49	10146.52	-	-	none	-	-	(42,43,44) Dracolite
+26	24924	specialty	item	-	45,46,47	-2823.16	315.07	10144.05	-	-	none	-	-	(45,46,47) Dracolite
+27	24925	specialty	item	-	48	-2813.71	313.92	10135.62	-	-	none	-	-	(48) Dracolite
+28	24926	specialty	item	-	49,50,51	-2559.72	227.98	9881.60	-	-	none	-	-	(49,50,51) Dracolite
+29	24927	specialty	item	-	52,53,54,55	-2581.61	227.57	9825.32	-	-	none	-	-	(52,53,54,55) Dracolite
+30	24928	specialty	item	-	56,57	-2495.62	221.45	9750.97	-	-	none	-	-	(56,57) Dracolite
+31	24929	specialty	item	-	58	-2494.74	220.14	9756.76	-	-	none	-	-	(58) Dracolite
+32	24930	specialty	item	-	59	-2433.85	202.62	9815.23	-	-	none	-	-	(59) Dracolite
+33	24931	specialty	item	-	60,61,62	-2427.87	201.90	9818.01	-	-	none	-	-	(60,61,62) Dracolite

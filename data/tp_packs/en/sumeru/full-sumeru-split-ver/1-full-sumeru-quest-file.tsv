@@ -1,0 +1,1946 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Sumeru Split Ver / 1. Full Sumeru Quest File; from pxtk08/Electro-Cat-App-Data Data/Full Sumeru Split Ver.zip (zip sha256 ae555096e297811cc2621b7ab224e2dfe910e70b5f4c05ca765e0be203335c02); format: README.md
+0	14556	other	action	-	1	472.30	312.59	5605.69	-	-	none	-	-	1. Welcome Everyone To The Sumeru Teleport File
+1	14557	other	action	-	2	472.45	312.61	5608.11	-	-	none	-	-	2. As Usual, But This Might Be The Longest File Yet
+2	14558	other	action	-	3	472.51	312.58	5610.49	-	-	none	-	-	3. As Well As The Most Time-Consuming One I Have Ever Done
+3	14559	other	action	-	4	472.46	312.46	5612.67	-	-	none	-	-	4. Btw, This Is Also My Favorite Place
+4	14560	other	action	-	5	472.38	312.23	5614.99	-	-	none	-	-	5. So Don't Ask Why The File Starts Here
+5	14561	other	action	-	6	-844.81	196.44	2658.88	-	-	none	-	-	6. Talk To NPC
+6	14562	other	action	-	7	-914.55	204.55	2617.62	-	-	none	-	-	7. Teleport Here To Trigger Quest
+7	14563	other	action	-	8	-920.45	204.92	2622.55	-	-	none	-	-	8. Dendrogranum
+8	14564	other	action	-	9	-930.81	204.47	2621.14	-	-	none	-	-	9. Hit Here
+9	14565	other	action	-	10	-943.64	206.09	2629.36	-	-	none	-	-	10. Hit Here
+10	14566	other	action	-	11	-940.39	207.35	2639.66	-	-	none	-	-	11. Hit Here
+11	14567	other	action	other	12	-946.07	207.49	2636.86	-	-	none	-	-	12. Stand Here & Kill The Enemies - Interact
+12	14568	other	action	-	13	-1054.90	201.33	2639.27	-	-	none	-	-	13. Teleport Here To Trigger Quest
+13	14569	other	action	-	14	-1062.69	201.32	2642.58	-	-	none	-	-	14. Follow NPC
+14	14570	other	action	-	15	-1107.19	203.40	2659.64	-	-	none	-	-	15. Talk To NPC
+15	14571	other	action	-	16	-1152.66	229.68	2719.31	-	-	none	-	-	16. Teleport Here To Trigger Quest
+16	14572	other	action	-	17	-1157.00	229.69	2717.40	-	-	none	-	-	17. Talk To NPC
+17	14573	other	action	-	18	-1154.10	229.67	2726.00	-	-	none	-	-	18. Talk To NPC
+18	14574	other	action	-	19	-1147.98	228.58	2729.81	-	-	none	-	-	19. Talk To NPC
+19	14575	other	action	-	20	-1096.82	218.61	2731.72	-	-	none	-	-	20. Teleport Here To Trigger Quest
+20	14576	other	action	-	21	-1043.70	218.46	2768.84	-	-	none	-	-	21. Teleport Here To Trigger Quest
+21	14577	other	action	-	22	-1031.95	213.45	2853.74	-	-	none	-	-	22. Teleport Here To Trigger Quest
+22	14578	other	action	-	23	-1040.08	208.40	2879.48	-	-	none	-	-	23. Dendrogranum
+23	14579	other	action	-	24	-1047.47	208.90	2874.78	-	-	none	-	-	24. Hit Here
+24	14580	other	action	-	25	-1043.39	207.23	2885.31	-	-	none	-	-	25. Hit Here
+25	14581	other	action	-	26	-1048.66	205.90	2893.14	-	-	none	-	-	26. Hit Here
+26	14582	other	action	other	27	-1056.49	205.47	2892.96	-	-	none	-	-	27. Stand Here & Kill The Enemies - Interact
+27	14583	other	action	-	28	-1183.64	176.92	2967.89	-	-	none	-	-	28. Teleport Here To Trigger Quest
+28	14584	other	action	-	29	-1203.27	176.63	2975.92	-	-	none	-	-	29. Dendrogranum
+29	14585	other	action	-	30	-1194.95	177.65	2980.18	-	-	none	-	-	30. Hit Here
+30	14586	other	action	-	31	-1215.62	177.42	2987.51	-	-	none	-	-	31. Hit Here
+31	14587	other	action	-	32	-1203.29	176.79	2953.14	-	-	none	-	-	32. Hit Here
+32	14588	other	action	other	33	-1215.72	177.06	2970.83	-	-	none	-	-	33. Stand Here & Kill The Enemies - Interact
+33	14589	other	action	-	34	-1256.05	176.18	3003.78	-	-	none	-	-	34. Teleport Here To Trigger Quest
+34	14590	other	action	-	35	-1266.92	175.89	3020.81	-	-	none	-	-	35. Stand Here & Kill The Enemies
+35	14591	other	action	-	36	-1271.13	175.78	3027.66	-	-	none	-	-	36. Stand Here & Kill The Enemies
+36	14592	other	action	-	37	-1275.62	175.63	3035.93	-	-	none	-	-	37. Stand Here & Kill The Enemies
+37	14593	other	action	-	38	-1324.41	178.52	3158.96	-	-	none	-	-	38. Teleport Here To Trigger Quest
+38	14594	other	action	-	39	-1348.73	177.20	3121.84	-	-	none	-	-	39. Investigate
+39	14595	other	action	-	40	-1337.18	177.53	3100.70	-	-	none	-	-	40. Investigate
+40	14596	other	action	-	41	-1317.64	178.03	3108.36	-	-	none	-	-	41. Investigate
+41	14597	other	action	-	42	-1319.78	178.72	3162.70	-	-	none	-	-	42. Talk To NPC
+42	14598	other	action	-	43	-1323.95	178.67	3162.62	-	-	none	-	-	43. Hit Here With Pyro
+43	14599	other	action	-	44	-1249.65	176.25	2983.53	-	-	none	-	-	44. Teleport Here To Trigger Quest
+44	14600	other	action	-	45	-1274.68	181.50	2955.29	-	-	none	-	-	45. Teleport Here To Trigger Quest
+45	14601	other	action	-	46	-1303.04	194.37	2917.19	-	-	none	-	-	46. Teleport Here To Trigger Quest
+46	14602	other	action	-	47	-1334.28	195.32	2936.86	-	-	none	-	-	47. Teleport Here To Trigger Quest
+47	14603	other	action	-	48	-1356.07	194.32	2950.51	-	-	none	-	-	48. Teleport Here To Trigger Quest
+48	14604	other	action	-	49	-1373.09	194.73	2934.17	-	-	none	-	-	49. Teleport Here To Trigger Quest
+49	14605	other	action	-	50	-1374.04	188.43	2917.59	-	-	none	-	-	50. Teleport Here To Trigger Quest
+50	14606	other	action	-	51	-1368.22	151.76	2864.73	-	-	none	-	-	51. Teleport Here To Trigger Quest
+51	14607	other	action	-	52	-1371.59	151.71	2870.86	-	-	none	-	-	52. Dendrogranum
+52	14608	other	action	-	53	-1374.90	151.95	2867.85	-	-	none	-	-	53. Hit Here
+53	14609	other	action	-	54	-1362.72	151.89	2857.86	-	-	none	-	-	54. Hit Here
+54	14610	other	action	-	55	-1364.94	151.73	2847.27	-	-	none	-	-	55. Hit Here
+55	14611	other	action	other	56	-1356.10	151.67	2844.07	-	-	none	-	-	56. Stand Here & Kill The Enemies - Interact
+56	14612	other	action	-	57	-1374.41	190.50	2921.93	-	-	none	-	-	57. Teleport Here To Trigger Quest
+57	14570	other	action	-	58	-1107.19	203.40	2659.64	-	-	none	-	-	58. Talk To NPC
+58	14613	other	action	-	59	-1372.92	186.55	2911.61	-	-	none	-	-	59. Teleport Here To Trigger Quest
+59	14614	other	action	-	60	-1422.16	205.55	2666.46	-	-	none	-	-	60. Talk To NPC
+60	14615	other	action	-	61	-1147.97	200.09	2664.68	-	-	none	-	-	61. Talk To NPC
+61	14616	other	action	-	62	-1112.93	198.84	2675.55	-	-	none	-	-	62. Teleport Here To Trigger Quest
+62	14617	other	action	-	63	-1045.45	198.86	2648.45	-	-	none	-	-	63. Teleport Here To Trigger Quest
+63	14618	other	action	-	64	-622.78	198.85	2813.09	-	-	none	-	-	64. Teleport Here To Trigger Quest
+64	14619	other	action	-	65	-416.35	204.34	3136.56	-	-	none	-	-	65. Teleport Here To Trigger Quest
+65	14620	other	action	-	66	-182.07	243.72	3172.50	-	-	none	-	-	66. Teleport Here To Trigger Quest
+66	14621	other	action	-	67	-205.40	229.91	3487.10	-	-	none	-	-	67. Teleport Here To Trigger Quest
+67	14622	other	action	-	68	-203.68	225.97	3517.45	-	-	none	-	-	68. Teleport Here To Trigger Quest
+68	14623	other	action	other	69	-204.69	226.15	3519.22	-	-	none	-	-	69. Play The Lyre Here - Pass Through
+69	14624	other	action	-	70	-206.27	226.22	3518.39	-	-	none	-	-	70. Interact
+70	14625	chest	item	-	71	-206.57	226.32	3520.54	-	34.38	none	-	-	71. Chest
+71	14626	other	action	-	72	-181.30	234.41	3475.48	-	-	none	-	-	72. Play The Lyre Here
+72	14627	other	action	-	73	-222.69	226.72	3539.72	-	-	none	-	-	73. Rock Pile
+73	14628	other	action	-	74	-202.18	225.43	3513.92	-	-	none	-	-	74. Stand Here & Kill The Enemies
+74	14629	other	action	-	75	-196.73	240.06	3611.77	-	-	none	-	-	75. Stand Here & Kill The Enemies
+75	14630	other	action	-	76	-189.36	238.98	3610.04	-	-	none	-	-	76. Stand Here & Kill The Enemies
+76	14631	other	action	-	77	-268.27	269.18	3499.92	-	-	none	-	-	77. Teleport Here To Trigger Quest
+77	14632	other	action	-	78	-304.35	226.21	3498.59	-	-	none	-	-	78. Stand Here & Kill The Enemies
+78	14626	other	action	-	79	-181.30	234.41	3475.48	-	-	none	-	-	79. Play The Lyre Here
+79	14633	other	action	-	80	-47.49	251.80	3439.13	-	-	none	-	-	80. Talk To NPC
+80	14634	other	action	-	81	-57.85	251.80	3439.58	-	-	none	-	-	81. Trees And Dreams Quest
+81	14635	other	action	-	82	-41.94	259.24	3389.60	-	-	none	-	-	82. Teleport Here To Trigger Quest
+82	14636	other	action	-	83	-60.35	222.31	3285.42	-	-	none	-	-	83. Teleport Here To Trigger Quest
+83	14637	other	action	-	84	-1329.12	174.53	2448.43	-	-	none	-	-	84. Talk To NPC
+84	14638	other	action	-	85	-1371.59	170.60	2446.76	-	-	none	-	-	85. Investigate
+85	14639	other	action	-	86	-1487.15	186.79	2462.84	-	-	none	-	-	86. Investigate
+86	14640	other	action	-	87	-1491.57	205.24	2275.09	-	-	none	-	-	87. Teleport Here To Trigger Quest
+87	14641	other	action	-	88	-1495.26	195.95	2255.91	-	-	none	-	-	88. Teleport Here To Trigger Quest
+88	14642	other	action	-	89	-1536.01	156.62	2236.94	-	-	none	-	-	89. Teleport Here To Trigger Quest
+89	14643	other	action	-	90	-1723.26	192.47	2106.21	-	-	none	-	-	90. Investigate
+90	14644	other	action	-	91	-1716.59	207.89	2282.31	-	-	none	-	-	91. Teleport Here To Trigger Quest
+91	14645	other	action	-	92	-1580.49	271.95	2321.81	-	-	none	-	-	92. Talk To NPC
+92	14646	other	action	-	93	-1598.72	272.68	2288.20	-	-	none	-	-	93. Talk To NPC
+93	14647	waypoint	item	-	94	-1601.96	272.57	2284.58	-	2.14	ambiguous	3	517	94. Teleport Waypoint
+94	14645	other	action	-	95	-1580.49	271.95	2321.81	-	-	none	-	-	95. Talk To NPC
+95	14648	other	action	-	96	-1949.26	202.43	2658.90	-	-	none	-	-	96. Teleport Here To Trigger Quest
+96	14649	other	action	-	97	-1952.84	203.72	2655.92	-	-	none	-	-	97. Set Price To Around 440,000
+97	14650	other	action	-	98	-1185.37	216.29	2605.35	-	-	none	-	-	98. Talk To NPC
+98	14651	other	action	other	99	-1190.68	216.23	2596.75	-	-	none	-	-	99. Play The Lyre Here - Hit Here
+99	14652	other	action	-	100	-1201.63	203.83	2542.08	-	-	none	-	-	100. Teleport Here To Trigger Quest
+100	14653	other	action	-	101	-1203.88	181.67	2474.22	-	-	none	-	-	101. Teleport Here To Trigger Quest
+101	14654	other	action	-	102	-1188.37	172.99	2441.85	-	-	none	-	-	102. Investigate
+102	14655	other	action	-	103	-1130.14	168.45	2449.73	-	-	none	-	-	103. Investigate
+103	14656	other	action	-	104	-1101.57	205.61	2685.07	-	-	none	-	-	104. Talk To NPC
+104	14657	other	action	-	105	-1176.50	187.11	2267.21	-	-	none	-	-	105. Teleport Here To Trigger Quest
+105	14658	other	action	-	106	-1144.55	164.03	2127.59	-	-	none	-	-	106. Teleport Here To Trigger Quest
+106	14659	seelie	item	-	107	-1143.19	164.08	2184.82	-	1.26	ambiguous	-	-	107. Seelie Location
+107	14660	seelie	item	-	108	-1108.54	199.07	2111.78	-	-	none	-	-	108. Seelie Court
+108	14661	seelie	item	-	109	-1108.37	184.26	2078.81	-	23.62	none	-	-	109. Seelie Location
+109	14662	seelie	item	-	110	-1101.09	199.08	2112.51	-	-	none	-	-	110. Seelie Court
+110	14663	chest	item	-	111	-1105.05	199.13	2109.45	-	-	none	-	-	111. Chest
+111	14664	other	action	-	112	-1104.99	199.05	2113.81	-	-	none	-	-	112. Start
+112	14665	other	action	-	113	-1082.77	157.53	2191.41	-	-	none	-	-	113. Teleport Here To Trigger Quest
+113	14666	other	action	other	114	-1078.86	158.83	2189.70	-	-	none	-	-	114. Play The Lyre Here - Hit Here
+114	14667	other	action	-	115	-826.73	202.36	2293.38	-	-	none	-	-	115. Dendro Elemental Resonance
+115	14668	other	action	-	116	-1050.83	174.45	2175.59	-	-	none	-	-	116. Dendrogranum
+116	14669	other	action	-	117	-1057.01	172.52	2190.42	-	-	none	-	-	117. Hit Here
+117	14670	other	action	-	118	-1066.50	169.04	2160.62	-	-	none	-	-	118. Hit Here
+118	14671	other	action	-	119	-1040.34	185.45	2162.67	-	-	none	-	-	119. Hit Here
+119	14672	other	action	-	120	-1063.30	171.93	2156.25	-	-	none	-	-	120. Activate The Monument
+120	14673	other	action	-	121	-1042.15	184.48	2164.57	-	-	none	-	-	121. Activate The Monument
+121	14674	other	action	-	122	-1058.95	172.22	2192.71	-	-	none	-	-	122. Activate The Monument
+122	14675	chest	item	-	123	-1055.21	172.79	2188.96	-	6.90	ambiguous	-	-	123. Chest
+123	14676	other	action	-	124	-1083.55	178.49	2196.36	-	-	none	-	-	124. Start
+124	14677	other	action	-	125	-1139.43	151.65	2196.86	-	-	none	-	-	125. Teleport Here To Trigger Quest
+125	14678	other	action	-	126	-1139.31	151.91	2195.29	-	-	none	-	-	126. Investigate
+126	14679	other	action	-	127	-1639.72	242.42	2305.34	-	-	none	-	-	127. Teleport Here To Trigger Quest
+127	14680	other	action	-	128	-1637.36	126.41	2086.37	-	-	none	-	-	128. Teleport Here To Trigger Quest
+128	14681	other	action	-	129	-1619.99	125.50	2086.44	-	-	none	-	-	129. Dendrogranum
+129	14682	other	action	-	130	-1637.93	128.34	2068.44	-	-	none	-	-	130. Hit Here
+130	14683	other	action	-	131	-1636.21	108.30	2076.03	-	-	none	-	-	131. Teleport Here To Trigger Quest
+131	14684	other	action	-	132	-1654.08	98.18	2086.57	-	-	none	-	-	132. Dendrogranum
+132	14685	other	action	-	133	-1642.60	97.92	2093.22	-	-	none	-	-	133. Hit Here
+133	14686	other	action	-	134	-1658.06	96.55	2118.87	-	-	none	-	-	134. Hit Here
+134	14687	other	action	-	135	-1680.00	97.99	2115.69	-	-	none	-	-	135. Hit Here
+135	14688	other	action	other	136	-1670.51	96.33	2106.52	-	-	none	-	-	136. Stand Here & Kill The Enemies - Interact
+136	14689	chest	item	-	137	-1674.41	96.87	2117.49	-	-	none	-	-	137. Chest
+137	14690	other	action	-	138	-1677.34	97.32	2121.26	-	-	none	-	-	138. Investigate
+138	14691	other	action	-	139	-1191.11	215.66	2594.49	-	-	none	-	-	139. Teleport Here To Trigger Quest
+139	14652	other	action	-	140	-1201.63	203.83	2542.08	-	-	none	-	-	140. Teleport Here To Trigger Quest
+140	14692	other	action	-	141	-1189.70	172.76	2444.63	-	-	none	-	-	141. Talk To NPC
+141	14693	other	action	-	142	-1201.18	182.03	2471.26	-	-	none	-	-	142. Talk To NPC
+142	14694	other	action	-	143	-1577.43	270.76	2321.66	-	-	none	-	-	143. Interact
+143	14695	other	action	-	144	-1544.01	229.88	2330.18	-	-	none	-	-	144. Pick Up
+144	14696	other	action	-	145	-1544.29	230.24	2335.35	-	-	none	-	-	145. Pick Up
+145	14697	other	action	-	146	-1538.68	228.44	2339.53	-	-	none	-	-	146. Pick Up
+146	14698	other	action	-	147	-1539.80	229.00	2342.47	-	-	none	-	-	147. Interact
+147	14699	other	action	-	148	-1545.83	230.53	2328.94	-	-	none	-	-	148. Interact
+148	14700	other	action	-	149	-1561.08	236.32	2333.72	-	-	none	-	-	149. Interact
+149	14701	other	action	-	150	-1540.96	228.97	2333.95	-	-	none	-	-	150. Talk To NPC
+150	14702	other	action	-	151	-1533.82	243.56	2306.94	-	-	none	-	-	151. Pick Up
+151	14703	other	action	-	152	-1531.32	242.54	2303.93	-	-	none	-	-	152. Interact
+152	14704	other	action	-	153	-1557.53	255.49	2370.14	-	-	none	-	-	153. Pick Up
+153	14705	other	action	-	154	-1555.17	254.93	2374.68	-	-	none	-	-	154. Interact
+154	14706	other	action	-	155	-1532.20	242.12	2336.46	-	-	none	-	-	155. Stand Here & Kill The Enemies
+155	14701	other	action	-	156	-1540.96	228.97	2333.95	-	-	none	-	-	156. Talk To NPC
+156	14707	other	action	-	157	-1532.83	269.46	2375.71	-	-	none	-	-	157. Pick Up
+157	14708	other	action	-	158	-1529.40	264.60	2304.94	-	-	none	-	-	158. Interact
+158	14709	other	action	-	159	-1539.03	269.78	2337.83	-	-	none	-	-	159. Teleport Here To Trigger Quest
+159	14710	other	action	other	160	-1535.63	268.60	2338.74	-	-	none	-	-	160. Start - Spam
+160	14711	other	action	-	161	-1538.55	269.68	2339.28	-	-	none	-	-	161. Talk To NPC
+161	14712	other	action	-	162	-1560.06	260.78	2389.08	-	-	none	-	-	162. Teleport Here To Trigger Quest
+162	14713	other	action	-	163	-1489.30	185.36	2463.42	-	-	none	-	-	163. Teleport Here To Trigger Quest
+163	14714	other	action	-	164	-1470.98	153.30	2484.61	-	-	none	-	-	164. Teleport Here To Trigger Quest
+164	14715	waypoint	item	-	165	-1487.49	152.31	2510.17	-	2.16	ambiguous	3	518	165. Teleport Waypoint
+165	14716	other	action	-	166	-1469.09	157.43	2609.37	-	-	none	-	-	166. Teleport Here To Trigger Quest
+166	14717	other	action	-	167	-1474.17	160.31	2636.02	-	-	none	-	-	167. Teleport Here To Trigger Quest
+167	14718	other	action	-	168	-1487.89	159.22	2647.68	-	-	none	-	-	168. Teleport Here To Trigger Quest
+168	14719	other	action	-	169	-1519.48	146.13	2675.82	-	-	none	-	-	169. Teleport Here To Trigger Quest
+169	14720	other	action	-	170	-1553.74	138.00	2673.69	-	-	none	-	-	170. Teleport Here To Trigger Quest
+170	14721	other	action	-	171	-1581.59	127.82	2692.04	-	-	none	-	-	171. Stand Here & Kill The Enemies
+171	14722	other	action	-	172	-1611.08	142.49	2643.50	-	-	none	-	-	172. Stand Here & Kill The Enemies
+172	14723	other	action	-	173	-1712.61	153.10	2742.77	-	-	none	-	-	173. Stand Here & Kill The Enemies
+173	14724	other	action	-	174	-1654.57	154.51	2705.77	-	-	none	-	-	174. Teleport Here To Trigger Quest
+174	14725	other	action	-	175	-1649.62	101.02	2693.48	-	-	none	-	-	175. Stand Here & Kill The Enemies
+175	14726	other	action	-	176	-1653.14	154.51	2704.55	-	-	none	-	-	176. Interact
+176	14727	other	action	-	177	-1651.65	181.16	2778.00	-	-	none	-	-	177. Teleport Here To Trigger Quest
+177	14728	other	action	-	178	-1695.70	239.09	2705.25	-	-	none	-	-	178. Teleport Here To Trigger Quest
+178	14729	statue	item	-	179	-107.36	249.43	3431.41	28701	8.53	sure	3	464	179. Statue Of The Seven
+179	14730	other	action	-	180	-152.37	237.48	3461.71	-	-	none	-	-	180. Talk To NPC
+180	14731	other	action	-	181	-488.94	181.84	3325.88	-	-	none	-	-	181. Hit Here With Dendro
+181	14732	other	action	-	182	-555.51	164.59	3376.02	-	-	none	-	-	182. Teleport Here To Trigger Quest
+182	14733	other	action	-	183	-601.95	164.87	3349.96	-	-	none	-	-	183. Teleport Here To Trigger Quest
+183	14734	other	action	-	184	-663.62	130.44	3381.13	-	-	none	-	-	184. Teleport Here To Trigger Quest
+184	14735	other	action	-	185	-671.13	129.93	3378.24	-	-	none	-	-	185. Dendrogranum
+185	14736	other	action	-	186	-661.10	132.81	3366.29	-	-	none	-	-	186. Hit Here
+186	14737	other	action	-	187	-688.90	130.69	3386.51	-	-	none	-	-	187. Hit Here
+187	14738	other	action	-	188	-706.98	135.97	3391.37	-	-	none	-	-	188. Hit Here
+188	14739	other	action	other	189	-680.51	130.17	3392.50	-	-	none	-	-	189. Stand Here & Kill The Enemies - Interact
+189	14740	other	action	-	190	-664.87	130.30	3380.58	-	-	none	-	-	190. Interact
+190	14741	other	action	-	191	-487.45	181.56	3322.48	-	-	none	-	-	191. Teleport Here To Trigger Quest
+191	14742	other	action	-	192	-1320.08	172.54	3433.90	-	-	none	-	-	192. Investigate
+192	14743	other	action	-	193	-1284.59	125.37	3427.46	-	-	none	-	-	193. Investigate
+193	14744	other	action	-	194	-1319.95	172.73	3435.76	-	-	none	-	-	194. Talk To NPC
+194	14745	other	action	-	195	-789.55	209.86	2241.81	-	-	none	-	-	195. Talk To NPC
+195	14746	other	action	-	196	-809.82	173.66	2471.75	-	-	none	-	-	196. Talk To NPC
+196	14745	other	action	-	197	-789.55	209.86	2241.81	-	-	none	-	-	197. Talk To NPC
+197	14747	other	action	-	198	-1088.89	220.12	2292.33	-	-	none	-	-	198. Teleport Here To Trigger Quest
+198	14748	other	action	other	199	-1052.36	216.06	2246.09	-	-	none	-	-	199. Hit Here With Dendro - Talk To NPC
+199	14749	other	action	-	200	-1088.42	220.48	2288.67	-	-	none	-	-	200. Teleport Here To Trigger Quest
+200	14730	other	action	-	201	-152.37	237.48	3461.71	-	-	none	-	-	201. Talk To NPC
+201	14750	other	action	-	202	-192.22	227.20	3514.83	-	-	none	-	-	202. Talk To NPC
+202	14751	other	action	-	203	-1387.49	264.80	3565.27	-	-	none	-	-	203. Talk To NPC
+203	14752	other	action	other	204	-1369.47	264.64	3569.30	-	-	none	-	-	204. Stand Here, Look At The Flowers - Play The Lyre Here
+204	14753	other	action	other	205	-1291.02	210.11	3520.85	-	-	none	-	-	205. Play The Lyre Here - Dendrogranum
+205	14754	other	action	-	206	-1295.46	207.97	3534.86	-	-	none	-	-	206. Hit Here
+206	14755	other	action	-	207	-1296.75	207.10	3537.74	-	-	none	-	-	207. Teleport Here To Trigger Quest
+207	14756	other	action	-	208	-1305.08	196.40	3570.79	-	-	none	-	-	208. Teleport Here To Trigger Quest
+208	14757	other	action	-	209	-1287.61	190.71	3601.13	-	-	none	-	-	209. Teleport Here To Trigger Quest
+209	14758	other	action	-	210	-1274.50	111.91	3610.97	-	-	none	-	-	210. Teleport Here To Trigger Quest
+210	14759	other	action	-	211	-1204.40	111.04	3698.86	-	-	none	-	-	211. Teleport Here To Trigger Quest
+211	14760	other	action	-	212	-1188.22	82.31	3696.69	-	-	none	-	-	212. Teleport Here To Trigger Quest
+212	14761	other	action	-	213	-1181.51	80.89	3780.57	-	-	none	-	-	213. Teleport Here To Trigger Quest
+213	14762	other	action	-	214	-1146.70	80.85	3805.46	-	-	none	-	-	214. Teleport Here To Trigger Quest
+214	14763	other	action	-	215	-1107.71	82.91	3856.49	-	-	none	-	-	215. Dendrogranum
+215	14764	other	action	-	216	-1108.82	89.47	3870.57	-	-	none	-	-	216. Hit Here
+216	14765	other	action	-	217	-1067.54	85.15	3856.62	-	-	none	-	-	217. Hit Here
+217	14766	other	action	-	218	-1134.28	83.43	3839.02	-	-	none	-	-	218. Hit Here
+218	14767	other	action	other	219	-1112.63	82.53	3854.64	-	-	none	-	-	219. Stand Here & Kill The Enemies - Interact
+219	14768	chest	item	-	220	-1116.12	82.26	3852.62	-	-	none	-	-	220. Chest
+220	14769	other	action	-	221	-1092.76	86.92	3846.30	-	-	none	-	-	221. Investigate
+221	14770	other	action	-	222	383.80	75.80	713.25	-	-	none	-	-	222. Stand Here & Kill The Enemies
+222	14771	other	action	-	223	384.73	75.77	710.86	-	-	none	-	-	223. Interact
+223	14772	other	action	-	224	367.70	77.21	685.04	-	-	none	-	-	224. Dendrogranum
+224	14773	other	action	-	225	355.57	78.12	680.09	-	-	none	-	-	225. Hit Here
+225	14774	other	action	-	226	348.59	81.58	689.55	-	-	none	-	-	226. Hit Here
+226	14775	other	action	other	227	331.91	77.23	686.81	-	-	none	-	-	227. Look Up - Hit Here
+227	14776	other	action	other	228	332.96	77.79	683.70	-	-	none	-	-	228. Play The Lyre Here - Hit The One In The Middle
+228	14777	other	action	-	229	322.43	77.68	685.00	-	-	none	-	-	229. You Must Take The Elevator
+229	14778	other	action	-	230	253.08	96.98	694.09	-	-	none	-	-	230. Stand Here & Kill The Enemies
+230	14779	other	action	-	231	240.04	96.72	695.45	-	-	none	-	-	231. Leave Domain
+231	14780	other	action	-	232	-1094.14	86.66	3846.49	-	-	none	-	-	232. Interact
+232	14781	other	action	-	233	-339.56	259.29	2223.14	-	-	none	-	-	233. Talk To NPC
+233	14782	other	action	other	234	-359.58	260.53	2233.21	-	-	none	-	-	234. Stand Here, Look At The Flowers - Play The Lyre Here
+234	14783	other	action	-	235	-113.10	307.72	2162.24	-	-	none	-	-	235. Stand Here & Kill The Enemies
+235	14784	other	action	-	236	-117.01	307.92	2137.03	-	-	none	-	-	236. Play The Lyre Here
+236	14785	other	action	other	237	-119.67	174.18	2134.72	-	-	none	-	-	237. Hit Here With Dendro - Dendrogranum
+237	14786	other	action	-	238	-95.95	241.97	2146.77	-	-	none	-	-	238. Hit Here
+238	14787	other	action	-	239	-81.26	229.56	2088.57	-	-	none	-	-	239. Hit Here
+239	14788	other	action	-	240	-83.36	242.48	2066.43	-	-	none	-	-	240. Hit Here
+240	14789	chest	action	other	241	-89.61	229.77	2109.26	-	-	none	-	-	241. Stand Here & Kill The Enemies - Interact
+241	14789	chest	item	-	242	-89.61	229.77	2109.26	-	-	none	-	-	242. Chest
+242	14790	other	action	-	243	-82.00	241.27	2076.46	-	-	none	-	-	243. Investigate
+243	14791	other	action	-	244	459.59	68.56	496.77	-	-	none	-	-	244. Stand Here & Kill The Enemies
+244	14792	other	action	-	245	461.48	68.56	498.04	-	-	none	-	-	245. Interact
+245	14793	other	action	-	246	457.47	97.16	559.71	-	-	none	-	-	246. Dendrogranum
+246	14794	other	action	-	247	457.92	96.38	543.06	-	-	none	-	-	247. Hit Here x3
+247	14795	other	action	-	248	459.97	95.90	535.74	-	-	none	-	-	248. Interact
+248	14796	other	action	-	249	494.07	118.41	497.91	-	-	none	-	-	249. Interact
+249	14797	other	action	-	250	467.81	143.03	476.95	-	-	none	-	-	250. Interact
+250	14798	other	action	-	251	485.00	145.17	420.27	-	-	none	-	-	251. Stand Here & Kill The Enemies
+251	14799	combat_chest	item	-	252	538.18	94.89	546.36	-	-	none	-	-	252. Combat Chest
+252	14800	combat_chest	item	-	253	516.25	89.61	587.71	-	-	none	-	-	253. Combat Chest
+253	14801	other	action	-	254	489.05	144.64	409.68	-	-	none	-	-	254. Leave Domain
+254	14802	other	action	-	255	-81.22	240.55	2077.35	-	-	none	-	-	255. Interact
+255	14803	other	action	-	256	-1319.13	307.20	2139.40	-	-	none	-	-	256. Talk To NPC
+256	14804	other	action	other	257	-1325.99	308.27	2121.41	-	-	none	-	-	257. Stand Here, Look At The Flowers - Play The Lyre Here
+257	14805	other	action	-	258	-1371.65	305.09	1968.95	-	-	none	-	-	258. Play The Lyre Here
+258	14806	other	action	-	259	-1365.84	272.25	1926.93	-	-	none	-	-	259. Dendrogranum
+259	14807	other	action	-	260	-1344.12	272.97	1942.58	-	-	none	-	-	260. Hit Here
+260	14808	other	action	-	261	-1314.51	237.32	1888.29	-	-	none	-	-	261. Hit Here
+261	14809	other	action	-	262	-1306.25	237.08	1877.19	-	-	none	-	-	262. Play The Lyre Here
+262	14810	other	action	-	263	-1286.86	237.29	1878.10	-	-	none	-	-	263. Dendrogranum
+263	14811	other	action	other	264	-1301.41	237.05	1874.92	-	-	none	-	-	264. Hit Here - Stand Here & Kill The Enemies
+264	14812	other	action	-	265	-1303.58	252.16	1866.88	-	-	none	-	-	265. Interact
+265	14813	chest	item	-	266	-1302.03	254.36	1862.67	-	-	none	-	-	266. Chest
+266	14814	other	action	-	267	-1295.99	255.61	1862.53	-	-	none	-	-	267. Investigate
+267	14815	other	action	-	268	771.95	74.34	383.04	-	-	none	-	-	268. Play The Lyre Here
+268	14816	other	action	-	269	754.91	56.89	376.88	-	-	none	-	-	269. Stand Here & Kill The Enemies
+269	14817	other	action	-	270	757.01	56.88	377.63	-	-	none	-	-	270. Interact
+270	14818	combat_chest	item	-	271	736.42	71.64	339.69	-	23.29	none	-	-	271. Combat Chest
+271	14819	other	action	-	272	701.48	74.57	354.09	-	-	none	-	-	272. Interact
+272	14820	other	action	-	273	760.03	91.82	356.25	-	-	none	-	-	273. Dendrogranum
+273	14821	other	action	-	274	755.50	90.44	364.82	-	-	none	-	-	274. Hit Here
+274	14822	other	action	-	275	745.53	95.34	374.65	-	-	none	-	-	275. Hit Here x2
+275	14820	other	action	-	276	760.03	91.82	356.25	-	-	none	-	-	276. Dendrogranum
+276	14822	other	action	-	277	745.53	95.34	374.65	-	-	none	-	-	277. Hit Here x2
+277	14823	other	action	-	278	749.04	90.70	366.16	-	-	none	-	-	278. Interact
+278	14824	other	action	-	279	769.63	73.93	398.17	-	-	none	-	-	279. Interact
+279	14825	other	action	-	280	855.34	76.89	438.03	-	-	none	-	-	280. Stand Here & Kill The Enemies
+280	14826	other	action	-	281	868.43	76.29	442.86	-	-	none	-	-	281. Leave Domain
+281	14827	other	action	-	282	-1296.84	255.84	1861.55	-	-	none	-	-	282. Interact
+282	14828	other	action	-	283	-1237.10	186.77	3463.19	-	-	none	-	-	283. Stand Here & Kill The Enemies
+283	14829	other	action	-	284	-1473.67	253.10	3443.29	-	-	none	-	-	284. Teleport Here To Trigger Quest
+284	14830	other	action	-	285	-1575.38	220.19	3293.97	-	-	none	-	-	285. Stand Here & Kill The Enemies
+285	14831	other	action	-	286	-1725.06	229.44	3390.46	-	-	none	-	-	286. Stand Here & Kill The Enemies
+286	14832	other	action	-	287	-1607.63	147.37	3410.55	-	-	none	-	-	287. Teleport Here To Trigger Quest
+287	14833	other	action	-	288	-1533.96	190.60	3251.78	-	-	none	-	-	288. Teleport Here To Trigger Quest
+288	14834	other	action	-	289	-1526.23	192.02	3253.35	-	-	none	-	-	289. Rotate 2 Times
+289	14835	other	action	-	290	-1532.45	192.73	3241.07	-	-	none	-	-	290. Rotate 1 Time
+290	14836	other	action	-	291	-1540.44	189.09	3259.66	-	-	none	-	-	291. Rotate 2 Times
+291	14833	other	action	-	292	-1533.96	190.60	3251.78	-	-	none	-	-	292. Teleport Here To Trigger Quest
+292	14837	other	action	-	293	-1190.78	202.72	3535.72	-	-	none	-	-	293. Talk To NPC
+293	14838	other	action	-	294	-1185.91	196.42	3591.10	-	-	none	-	-	294. Teleport Here To Trigger Quest
+294	14839	other	action	-	295	-1163.99	182.84	3670.67	-	-	none	-	-	295. Teleport Here To Trigger Quest
+295	14840	other	action	-	296	-1095.25	171.21	3733.32	-	-	none	-	-	296. Teleport Here To Trigger Quest
+296	14841	other	action	-	297	-1086.24	184.39	3664.74	-	-	none	-	-	297. Teleport Here To Trigger Quest
+297	14842	other	action	-	298	-1098.30	204.89	3641.14	-	-	none	-	-	298. Teleport Here To Trigger Quest
+298	14843	other	action	-	299	-1099.53	205.73	3643.24	-	-	none	-	-	299. Interact
+299	14844	other	action	-	300	-1118.88	168.67	3655.70	-	-	none	-	-	300. Teleport Here To Trigger Quest
+300	14845	seelie	action	-	301	-1141.86	197.94	3653.65	-	-	none	-	-	301. Rotate 1 Time
+301	14846	other	action	-	302	-1103.60	206.49	3639.77	-	-	none	-	-	302. Rotate 2 Times
+302	14847	other	action	-	303	-1112.67	181.81	3671.42	-	-	none	-	-	303. Rotate 1 Time
+303	14848	other	action	-	304	-1116.33	168.22	3651.68	-	-	none	-	-	304. Talk To NPC
+304	14849	other	action	-	305	-1671.38	307.43	3661.65	-	-	none	-	-	305. Teleport Here To Trigger Quest
+305	14850	other	action	-	306	-1710.44	304.15	3668.85	-	-	none	-	-	306. Stand Here & Kill The Enemies
+306	14851	other	action	-	307	-1804.62	313.58	3677.28	-	-	none	-	-	307. Stand Here & Kill The Enemies
+307	14852	other	action	-	308	-1759.24	313.86	3748.20	-	-	none	-	-	308. Stand Here & Kill The Enemies
+308	14853	other	action	-	309	-1758.53	304.54	3719.26	-	-	none	-	-	309. Start
+309	14854	other	action	wiii	310	-1775.01	289.99	3702.74	-	-	none	-	-	310. Wiiii
+310	14855	other	action	-	311	-1780.83	200.70	3651.83	-	-	none	-	-	311. Teleport Here To Trigger Quest
+311	14856	other	action	-	312	-1779.72	165.44	3611.37	-	-	none	-	-	312. Teleport Here To Trigger Quest
+312	14857	other	action	-	313	-1792.81	168.50	3625.54	-	-	none	-	-	313. Rotate 2 Times
+313	14858	other	action	-	314	-1760.20	166.95	3611.33	-	-	none	-	-	314. Rotate 1 Time
+314	14859	other	action	-	315	-1786.79	165.97	3592.34	-	-	none	-	-	315. Rotate 2 Times
+315	14860	other	action	-	316	-1786.03	165.87	3603.06	-	-	none	-	-	316. Stand Here & Kill The Enemies
+316	14861	other	action	-	317	-1766.26	165.57	3615.58	-	-	none	-	-	317. Stand Here & Kill The Enemies
+317	14862	other	action	-	318	-1779.45	165.51	3609.99	-	-	none	-	-	318. Talk To NPC
+318	14863	other	action	-	319	-1759.32	148.28	3391.38	-	-	none	-	-	319. Teleport Here To Trigger Quest
+319	14864	other	action	-	320	-1760.83	115.83	3383.92	-	-	none	-	-	320. Teleport Here To Trigger Quest
+320	14865	other	action	-	321	-1767.39	109.50	3372.10	-	-	none	-	-	321. Teleport Here To Trigger Quest
+321	14866	other	action	-	322	-1780.09	107.66	3371.52	-	-	none	-	-	322. Teleport Here To Trigger Quest
+322	14867	other	action	-	323	-1786.00	106.01	3377.05	-	-	none	-	-	323. Teleport Here To Trigger Quest
+323	14868	other	action	-	324	-1786.18	104.89	3381.84	-	-	none	-	-	324. Play The Lyre Here
+324	14869	other	action	-	325	-1800.81	126.08	3485.48	-	-	none	-	-	325. Teleport Here To Trigger Quest
+325	14870	other	action	-	326	-1802.32	145.92	3505.00	-	-	none	-	-	326. Teleport Here To Trigger Quest
+326	14871	other	action	-	327	-1796.09	144.64	3506.02	-	-	none	-	-	327. Teleport Here To Trigger Quest
+327	14872	other	action	-	328	-1814.11	143.65	3545.56	-	-	none	-	-	328. Play The Lyre Here
+328	14873	other	action	-	329	-1771.78	131.85	3487.44	-	-	none	-	-	329. Rotate 2 Times
+329	14874	other	action	-	330	-1848.71	93.73	3447.18	-	-	none	-	-	330. Rotate 1 Time
+330	14875	other	action	-	331	-1811.00	144.41	3547.96	-	-	none	-	-	331. Rotate 1 Time
+331	14872	other	action	-	332	-1814.11	143.65	3545.56	-	-	none	-	-	332. Play The Lyre Here
+332	14876	other	action	-	333	-1796.41	144.14	3507.70	-	-	none	-	-	333. Talk To NPC
+333	14877	other	action	-	334	-1608.10	147.30	3412.02	-	-	none	-	-	334. Talk To NPC
+334	14878	other	action	-	335	-1709.26	107.69	3283.66	-	-	none	-	-	335. Teleport Here To Trigger Quest
+335	14879	other	action	wiii	336	-1738.58	128.50	3255.74	-	-	none	-	-	336. Wiiii
+336	14880	other	action	-	337	-1756.49	8.13	3306.77	-	-	none	-	-	337. Teleport Here To Trigger Quest
+337	14881	other	action	-	338	-1785.93	-6.02	3322.40	-	-	none	-	-	338. Teleport Here To Trigger Quest
+338	14882	waypoint	item	-	339	-1802.26	2.01	3311.75	-	5.44	ambiguous	3	492	339. Teleport Waypoint
+339	14883	other	action	-	340	-1849.36	-4.43	3300.46	-	-	none	-	-	340. Teleport Here To Trigger Quest
+340	14884	other	action	-	341	-1845.38	-4.57	3301.46	-	-	none	-	-	341. Interact
+341	14885	other	action	-	342	-1814.88	-7.88	3247.11	-	-	none	-	-	342. Teleport Here To Trigger Quest
+342	14886	other	action	-	343	-1812.26	-8.49	3219.27	-	-	none	-	-	343. Teleport Here To Trigger Quest
+343	14887	other	action	-	344	-1818.94	-5.86	3203.94	-	-	none	-	-	344. Teleport Here To Trigger Quest
+344	14888	other	action	-	345	-1836.89	3.27	3193.73	-	-	none	-	-	345. Teleport Here To Trigger Quest
+345	14889	other	action	-	346	-1873.02	8.88	3187.95	-	-	none	-	-	346. Teleport Here To Trigger Quest
+346	14890	other	action	-	347	-1912.37	12.06	3191.23	-	-	none	-	-	347. Teleport Here To Trigger Quest
+347	14891	other	action	-	348	-1928.60	14.08	3227.51	-	-	none	-	-	348. Teleport Here To Trigger Quest
+348	14892	other	action	-	349	-1918.60	15.65	3254.51	-	-	none	-	-	349. Teleport Here To Trigger Quest
+349	14893	other	action	-	350	-1889.03	3.93	3288.48	-	-	none	-	-	350. Teleport Here To Trigger Quest
+350	14894	other	action	-	351	-1845.30	-4.56	3298.74	-	-	none	-	-	351. Teleport Here To Trigger Quest
+351	14895	other	action	-	352	-1845.18	-4.52	3296.13	-	-	none	-	-	352. Play The Lyre Here
+352	14896	other	action	-	353	-232.11	233.60	3607.70	-	-	none	-	-	353. Teleport Here To Trigger Quest
+353	14897	other	action	-	354	-217.74	210.31	3659.23	-	-	none	-	-	354. Talk To NPC
+354	14898	other	action	-	355	-792.75	160.87	2285.74	-	-	none	-	-	355. Talk To NPC
+355	14899	other	action	other	356	-772.84	162.57	2284.69	-	-	none	-	-	356. Use Kusava - Hit Here With Dendro
+356	14900	other	action	-	357	-738.74	148.58	2281.43	-	-	none	-	-	357. Teleport Here To Trigger Quest
+357	14901	other	action	-	358	-706.71	127.80	2274.30	-	-	none	-	-	358. Teleport Here To Trigger Quest
+358	14902	other	action	other	359	-568.43	131.39	2274.51	-	-	none	-	-	359. Use Kusava - Hit Here With Dendro
+359	14903	other	action	other	360	-643.41	148.79	2299.29	-	-	none	-	-	360. Use Kusava - Hit Here With Dendro
+360	14904	specialty	action	-	361	-562.76	102.52	2274.11	-	-	none	-	-	361. Pick Up
+361	14905	other	action	-	362	-648.65	174.64	2343.75	-	-	none	-	-	362. Teleport Here To Trigger Quest
+362	14906	other	action	other	363	-640.90	196.49	2411.89	-	-	none	-	-	363. Use Kusava - Hit Here With Dendro
+363	14907	other	action	-	364	-504.06	179.52	2390.56	-	-	none	-	-	364. Teleport Here To Trigger Quest
+364	14908	other	action	-	365	-513.73	187.56	2360.52	-	-	none	-	-	365. Teleport Here To Trigger Quest
+365	14909	other	action	-	366	-516.75	185.83	2345.78	-	-	none	-	-	366. Teleport Here To Trigger Quest
+366	14910	other	action	-	367	-484.77	176.08	2343.76	-	-	none	-	-	367. Teleport Here To Trigger Quest
+367	14911	other	action	-	368	-472.09	174.09	2316.85	-	-	none	-	-	368. Teleport Here To Trigger Quest
+368	14912	other	action	-	369	-456.72	170.57	2305.67	-	-	none	-	-	369. Teleport Here To Trigger Quest
+369	14913	other	action	-	370	-432.15	161.31	2300.90	-	-	none	-	-	370. Teleport Here To Trigger Quest
+370	14914	other	action	other	371	-382.72	135.68	2233.22	-	-	none	-	-	371. Use Kusava - Hit Here With Dendro
+371	14915	other	action	-	372	-347.81	120.46	2254.63	-	-	none	-	-	372. Teleport Here To Trigger Quest
+372	14916	other	action	other	373	-288.16	118.53	2202.27	-	-	none	-	-	373. Use Kusava - Hit Here With Dendro
+373	14917	other	action	-	374	-282.09	105.11	2206.78	-	-	none	-	-	374. Dendrogranum
+374	14918	other	action	-	375	-261.00	102.88	2217.48	-	-	none	-	-	375. Hit Here
+375	14919	other	action	other	376	-242.76	102.44	2222.73	-	-	none	-	-	376. Use Kusava - Interact
+376	14920	other	action	other	377	-265.30	102.81	2214.54	-	-	none	-	-	377. Use Kusava - Interact
+377	14921	other	action	other	378	-266.70	103.55	2218.92	-	-	none	-	-	378. Use Kusava - Interact
+378	14922	other	action	-	379	-345.60	120.58	2254.65	-	-	none	-	-	379. Teleport Here To Trigger Quest
+379	14923	other	action	-	380	-241.77	180.82	2268.49	-	-	none	-	-	380. Teleport Here To Trigger Quest
+380	14924	other	action	-	381	-168.58	230.04	2293.97	-	-	none	-	-	381. Teleport Here To Trigger Quest
+381	14925	other	action	-	382	-180.28	204.66	2846.03	-	-	none	-	-	382. Teleport Here To Trigger Quest
+382	14926	other	action	-	383	-132.59	202.90	2872.61	-	-	none	-	-	383. Use Kusava
+383	14927	other	action	-	384	-107.69	198.32	2874.26	-	-	none	-	-	384. Teleport Here To Trigger Quest
+384	14928	other	action	-	385	-80.71	184.76	2814.89	-	-	none	-	-	385. Teleport Here To Trigger Quest
+385	14929	other	action	-	386	-59.37	185.93	2822.44	-	-	none	-	-	386. Stand Here & Kill The Enemies
+386	14930	other	action	-	387	-57.18	188.87	2824.04	-	-	none	-	-	387. Teleport Here To Trigger Quest
+387	14931	other	action	-	388	-25.29	196.88	2891.78	-	-	none	-	-	388. Use Kusava
+388	14932	other	action	-	389	-27.03	200.15	2896.50	-	-	none	-	-	389. Investigate
+389	14933	other	action	-	390	-11.15	197.34	2849.49	-	-	none	-	-	390. Use Kusava
+390	14934	other	action	-	391	-8.73	201.23	2848.32	-	-	none	-	-	391. Investigate
+391	14935	other	action	-	392	-64.68	212.16	2880.63	-	-	none	-	-	392. Use Kusava
+392	14936	other	action	-	393	-66.26	214.54	2877.39	-	-	none	-	-	393. Investigate
+393	14937	other	action	-	394	-63.18	211.88	2883.30	-	-	none	-	-	394. Teleport Here To Trigger Quest
+394	14938	other	action	-	395	-100.66	215.05	2928.63	-	-	none	-	-	395. Teleport Here To Trigger Quest
+395	14939	other	action	-	396	-8.93	248.38	2916.95	-	-	none	-	-	396. Teleport Here To Trigger Quest
+396	14940	other	action	-	397	69.58	247.83	2987.61	-	-	none	-	-	397. Teleport Here To Trigger Quest
+397	14941	other	action	-	398	88.71	133.79	2994.96	-	-	none	-	-	398. Teleport Here To Trigger Quest
+398	14942	other	action	-	399	120.46	129.79	3043.27	-	-	none	-	-	399. Teleport Here To Trigger Quest
+399	14943	other	action	-	400	130.46	117.39	3005.34	-	-	none	-	-	400. Teleport Here To Trigger Quest
+400	14944	seelie	item	-	401	162.79	98.69	2973.65	-	3.91	ambiguous	-	-	401. Seelie Location
+401	14945	other	action	-	402	222.67	88.92	2931.27	-	-	none	-	-	402. Use Kusava
+402	14946	other	action	-	403	220.07	89.43	2930.27	-	-	none	-	-	403. Interact
+403	14947	other	action	other	404	197.67	98.26	2968.22	-	-	none	-	-	404. Use Kusava - Activate The Monument
+404	14948	seelie	item	-	405	175.87	104.26	2936.83	-	-	none	-	-	405. Seelie Court
+405	14949	seelie	item	-	406	140.81	98.69	2954.87	-	5.56	ambiguous	-	-	406. Seelie Location
+406	14950	other	action	-	407	94.35	92.97	2974.14	-	-	none	-	-	407. Use Kusava
+407	14951	other	action	-	408	95.78	92.94	2975.43	-	-	none	-	-	408. Interact
+408	14952	other	action	other	409	109.33	94.27	2968.75	-	-	none	-	-	409. Use Kusava - Hit Here With Electro
+409	14953	other	action	-	410	109.29	96.07	2965.31	-	-	none	-	-	410. Start
+410	14954	chest	item	-	411	115.62	94.91	2972.09	-	28.26	none	-	-	411. Chest
+411	14955	other	action	other	412	121.76	96.30	2973.80	-	-	none	-	-	412. Use Kusava - Activate The Monument
+412	14956	seelie	item	-	413	162.34	104.55	2930.95	-	-	none	-	-	413. Seelie Court
+413	14957	seelie	item	-	414	195.69	105.81	2875.52	-	3.48	ambiguous	-	-	414. Seelie Location
+414	14958	other	action	other	415	209.42	107.10	2820.34	-	-	none	-	-	415. Use Kusava - Activate The Monument
+415	14959	other	action	-	416	129.69	103.09	2843.71	-	-	none	-	-	416. Use Kusava
+416	14960	other	action	-	417	127.53	103.11	2843.55	-	-	none	-	-	417. Touch
+417	14961	other	action	other	418	153.39	106.86	2885.48	-	-	none	-	-	418. Use Kusava - Activate The Monument
+418	14962	seelie	item	-	419	166.53	106.98	2888.29	-	-	none	-	-	419. Seelie Court + Chest
+419	14963	other	action	-	420	152.10	115.71	2953.18	-	-	none	-	-	420. Teleport Here To Trigger Quest
+420	14964	other	action	-	421	348.10	182.69	2259.85	-	-	none	-	-	421. Talk To NPC
+421	14965	other	action	-	422	284.66	274.26	2290.02	-	-	none	-	-	422. Teleport Here To Trigger Quest
+422	14966	other	action	-	423	426.48	253.31	2208.11	-	-	none	-	-	423. Dendrogranum
+423	14967	other	action	-	424	426.75	248.12	2225.84	-	-	none	-	-	424. Hit Here
+424	14968	other	action	-	425	434.76	247.93	2257.76	-	-	none	-	-	425. Hit Here
+425	14969	other	action	-	426	464.19	247.34	2235.26	-	-	none	-	-	426. Hit Here
+426	14970	other	action	-	427	444.31	245.21	2237.33	-	-	none	-	-	427. Use Kusava
+427	14971	other	action	-	428	444.31	247.00	2237.34	-	-	none	-	-	428. Interact
+428	14972	other	action	-	429	131.49	282.79	2256.59	-	-	none	-	-	429. Use Kusava
+429	14973	other	action	-	430	131.49	284.58	2256.59	-	-	none	-	-	430. Interact
+430	14974	other	action	-	431	199.90	326.96	2387.39	-	-	none	-	-	431. Use Kusava
+431	14975	other	action	-	432	199.90	328.75	2387.39	-	-	none	-	-	432. Interact
+432	14965	other	action	-	433	284.66	274.26	2290.02	-	-	none	-	-	433. Teleport Here To Trigger Quest
+433	14976	other	action	-	434	348.99	182.68	2261.10	-	-	none	-	-	434. Talk To NPC
+434	14976	other	action	-	435	348.99	182.68	2261.10	-	-	none	-	-	435. Talk To NPC
+435	14977	other	action	-	436	370.63	189.83	2258.63	-	-	none	-	-	436. Teleport Here To Trigger Quest
+436	14978	other	action	-	437	380.48	205.54	2318.65	-	-	none	-	-	437. Teleport Here To Trigger Quest
+437	14979	other	action	-	438	467.36	154.55	2333.79	-	-	none	-	-	438. Teleport Here To Trigger Quest
+438	14980	other	action	other	439	469.35	132.12	2465.98	-	-	none	-	-	439. Use Kusava - Green
+439	14981	other	action	-	440	470.81	131.60	2464.21	-	-	none	-	-	440. Interact
+440	14982	other	action	other	441	440.85	138.13	2479.14	-	-	none	-	-	441. Use Kusava - Orange
+441	14983	other	action	-	442	439.03	138.62	2483.47	-	-	none	-	-	442. Interact
+442	14984	other	action	-	443	466.93	136.89	2480.97	-	-	none	-	-	443. Dendrogranum
+443	14985	other	action	-	444	464.47	136.98	2484.03	-	-	none	-	-	444. Hit Here
+444	14986	other	action	other	445	514.16	128.61	2395.82	-	-	none	-	-	445. Use Kusava - Green
+445	14987	other	action	-	446	515.17	129.52	2392.84	-	-	none	-	-	446. Interact
+446	14988	other	action	other	447	517.86	134.83	2374.88	-	-	none	-	-	447. Use Kusava - Yellow
+447	14989	other	action	-	448	516.33	134.98	2373.34	-	-	none	-	-	448. Interact
+448	14990	other	action	-	449	525.73	134.29	2384.22	-	-	none	-	-	449. Dendrogranum
+449	14991	other	action	-	450	528.78	136.35	2380.14	-	-	none	-	-	450. Hit Here
+450	14992	other	action	other	451	575.61	134.52	2588.27	-	-	none	-	-	451. Use Kusava - Orange
+451	14993	other	action	-	452	575.95	134.97	2591.94	-	-	none	-	-	452. Interact
+452	14994	other	action	other	453	572.08	134.99	2570.68	-	-	none	-	-	453. Use Kusava - Yellow
+453	14995	other	action	-	454	570.03	134.56	2570.93	-	-	none	-	-	454. Interact
+454	14996	other	action	-	455	578.27	136.77	2573.57	-	-	none	-	-	455. Dendrogranum
+455	14997	other	action	-	456	581.27	137.98	2563.00	-	-	none	-	-	456. Hit Here
+456	14998	other	action	-	457	523.31	97.67	2504.57	-	-	none	-	-	457. Stand Here & Kill The Enemies
+457	14999	other	action	-	458	532.71	97.93	2497.52	-	-	none	-	-	458. Interact
+458	15000	chest	item	-	459	520.68	97.66	2492.35	-	-	none	-	-	459. Chest
+459	15001	other	action	-	460	492.01	133.40	2425.10	-	-	none	-	-	460. Teleport Here To Trigger Quest
+460	15002	seelie	item	-	461	490.93	131.27	2430.20	-	-	none	-	-	461. Seelie Court + Chest (Auto)
+461	15003	other	action	-	462	-1423.57	205.59	2666.17	-	-	none	-	-	462. Talk To NPC
+462	15004	other	action	-	463	-201.69	227.68	3495.37	-	-	none	-	-	463. Talk To NPC
+463	15005	other	action	-	464	-172.47	237.97	3495.44	-	-	none	-	-	464. Talk To NPC
+464	15006	other	action	-	465	-155.82	236.68	3468.58	-	-	none	-	-	465. Talk To NPC
+465	15007	other	action	-	466	-152.69	237.38	3466.66	-	-	none	-	-	466. Talk To NPC
+466	15008	other	action	-	467	-151.78	237.47	3464.48	-	-	none	-	-	467. Interact
+467	15009	other	action	-	468	-148.83	237.68	3463.86	-	-	none	-	-	468. Talk To NPC
+468	15010	other	action	-	469	-151.13	237.51	3460.49	-	-	none	-	-	469. Talk To NPC
+469	15011	other	action	-	470	-250.54	235.27	3394.36	-	-	none	-	-	470. Investigate
+470	15010	other	action	-	471	-151.13	237.51	3460.49	-	-	none	-	-	471. Talk To NPC
+471	15012	other	action	-	472	-156.42	237.32	3462.77	-	-	none	-	-	472. Talk To NPC
+472	15013	other	action	-	473	-153.57	237.31	3464.56	-	-	none	-	-	473. Cook Radish Veggie Soup
+473	15014	other	action	-	474	-153.93	237.55	3460.54	-	-	none	-	-	474. Talk To NPC
+474	15015	other	action	-	475	-178.28	236.99	3521.14	-	-	none	-	-	475. 1st: Apple | 2nd: Viparyas | 3rd: Starshroom
+475	15016	other	action	-	476	-177.78	236.92	3519.48	-	-	none	-	-	476. Talk To NPC
+476	15017	other	action	-	477	-202.63	225.93	3539.12	-	-	none	-	-	477. Talk To NPC
+477	15018	other	action	-	478	-219.15	227.14	3532.87	-	-	none	-	-	478. Talk To NPC
+478	15019	other	action	-	479	-244.34	246.89	3431.16	-	-	none	-	-	479. Talk To NPC
+479	15020	other	action	-	480	-255.53	249.79	3396.89	-	-	none	-	-	480. Talk To NPC
+480	15021	other	action	-	481	-229.42	247.35	3344.34	-	-	none	-	-	481. Hit Here
+481	15022	other	action	-	482	-184.08	238.32	3592.98	-	-	none	-	-	482. Talk To NPC
+482	15022	other	action	-	483	-184.08	238.32	3592.98	-	-	none	-	-	483. Talk To NPC
+483	15023	other	action	-	484	-224.65	259.87	3514.74	-	-	none	-	-	484. Talk To NPC
+484	15024	other	action	-	485	-202.16	225.90	3523.40	-	-	none	-	-	485. Talk To NPC
+485	15025	other	action	-	486	-204.27	226.17	3520.66	-	-	none	-	-	486. Play The Lyre Here
+486	15026	other	action	-	487	-268.19	266.76	3483.69	-	-	none	-	-	487. Talk To NPC
+487	15027	other	action	-	488	-52.56	251.80	3437.35	-	-	none	-	-	488. Talk To NPC
+488	15028	other	action	-	489	-180.53	233.67	3477.32	-	-	none	-	-	489. Teleport Here To Trigger Quest
+489	15029	other	action	-	490	-586.40	165.06	3351.51	-	-	none	-	-	490. Stand Here & Kill The Enemies
+490	15030	other	action	-	491	-585.99	165.10	3358.54	-	-	none	-	-	491. Start
+491	15031	other	action	-	492	-798.86	145.68	3378.85	-	-	none	-	-	492. Activate The Monument
+492	15032	other	action	-	493	-762.45	135.55	3368.24	-	-	none	-	-	493. Activate The Monument
+493	15033	other	action	other	494	-746.42	129.38	3427.86	-	-	none	-	-	494. Hit Here With Dendro - Dendrogranum
+494	15034	other	action	other	495	-743.59	132.21	3449.35	-	-	none	-	-	495. Hit Here - Activate The Monument
+495	15035	other	action	other	496	-736.73	142.22	3414.23	-	-	none	-	-	496. Hit Here - Activate The Monument
+496	15036	other	action	-	497	-751.70	137.59	3406.70	-	-	none	-	-	497. Start
+497	15037	chest	item	-	498	-765.15	103.75	3402.51	-	3.23	ambiguous	-	-	498. Chest
+498	15038	other	action	-	499	-769.99	103.65	3390.91	-	-	none	-	-	499. Stand Here & Kill The Enemies
+499	15039	other	action	other	500	-794.17	104.13	3408.78	-	-	none	-	-	500. Stand Here & Kill The Enemies - Start
+500	15040	other	action	-	501	-612.98	120.91	3526.48	-	-	none	-	-	501. Teleport Here To Trigger Quest
+501	15041	other	action	-	502	-619.88	123.17	3535.75	-	-	none	-	-	502. Teleport Here To Trigger Quest
+502	15042	other	action	-	503	-619.91	119.62	3583.71	-	-	none	-	-	503. Teleport Here To Trigger Quest
+503	15043	other	action	-	504	475.86	75.70	517.34	-	-	none	-	-	504. Dendrogranum
+504	15044	other	action	-	505	500.02	75.71	526.70	-	-	none	-	-	505. Hit Here
+505	15045	other	action	-	506	513.47	75.62	501.38	-	-	none	-	-	506. Hit Here
+506	15046	other	action	-	507	506.15	75.58	489.07	-	-	none	-	-	507. Hit Here
+507	15047	other	action	-	508	493.16	74.97	506.61	-	-	none	-	-	508. Interact
+508	15048	other	action	-	509	513.20	75.43	505.14	-	-	none	-	-	509. Teleport Here To Trigger Quest
+509	15049	other	action	-	510	-614.90	129.23	3632.77	-	-	none	-	-	510. Teleport Here To Trigger Quest
+510	15050	waypoint	item	-	511	-617.66	145.67	3675.87	28708	1.99	sure	3	480	511. Teleport Waypoint
+511	15051	other	action	-	512	-610.85	143.86	3690.66	-	-	none	-	-	512. Wait For NPC Here To Trigger Quest
+512	15052	other	action	-	513	-578.96	127.45	3723.39	-	-	none	-	-	513. Interact
+513	15053	other	action	-	514	-728.46	115.80	3837.67	-	-	none	-	-	514. Interact
+514	15054	other	action	-	515	-566.17	139.21	3951.59	-	-	none	-	-	515. Interact
+515	15055	other	action	wiii	516	-602.93	141.29	3947.35	-	-	none	-	-	516. Wiii
+516	15056	waypoint	item	-	517	-568.00	38.71	3842.18	-	1.45	ambiguous	3	481	517. Teleport Waypoint
+517	15057	other	action	-	518	-592.06	33.84	3809.03	-	-	none	-	-	518. Wait For NPC For About 30s
+518	15058	other	action	-	519	-599.64	40.94	3764.88	-	-	none	-	-	519. Hit Here With Pyro
+519	15059	other	action	-	520	-574.93	37.84	3791.35	-	-	none	-	-	520. Hit Here With Pyro
+520	15060	other	action	-	521	-559.96	39.21	3818.38	-	-	none	-	-	521. Hit Here With Pyro
+521	15061	other	action	-	522	-589.46	36.86	3833.93	-	-	none	-	-	522. Hit Here With Pyro
+522	15062	other	action	-	523	-566.35	32.20	3777.62	-	-	none	-	-	523. Play The Lyre Here
+523	15063	other	action	-	524	-554.81	32.44	3750.88	-	-	none	-	-	524. Hit Here With Pyro
+524	15064	other	action	-	525	-594.66	35.60	3697.92	-	-	none	-	-	525. Hit Here With Pyro
+525	15065	other	action	other	526	-594.63	31.00	3709.21	-	-	none	-	-	526. Play The Lyre Here - Dendrogranum
+526	15066	other	action	-	527	-611.49	36.58	3713.67	-	-	none	-	-	527. Hit Here
+527	15067	other	action	-	528	-595.92	31.03	3710.75	-	-	none	-	-	528. Dendrogranum
+528	15068	other	action	-	529	-598.50	37.16	3695.98	-	-	none	-	-	529. Hit Here
+529	15067	other	action	-	530	-595.92	31.03	3710.75	-	-	none	-	-	530. Dendrogranum
+530	15069	other	action	-	531	-596.11	34.98	3716.31	-	-	none	-	-	531. Hit Here
+531	15067	other	action	-	532	-595.92	31.03	3710.75	-	-	none	-	-	532. Dendrogranum
+532	15070	other	action	-	533	-617.19	31.92	3722.71	-	-	none	-	-	533. Hit Here
+533	15071	chest	item	-	534	-627.90	31.44	3728.35	-	15.02	none	-	-	534. Chest
+534	15072	other	action	-	535	-643.55	31.77	3759.53	-	-	none	-	-	535. Hit Here With Pyro
+535	15073	other	action	-	536	-594.30	33.67	3798.17	-	-	none	-	-	536. Teleport Here To Trigger Quest
+536	15074	other	action	-	537	-601.58	-42.09	3809.27	-	-	none	-	-	537. Stand Here & Kill The Enemies
+537	15075	other	action	-	538	-612.13	-134.68	3818.21	-	-	none	-	-	538. Talk To NPC
+538	15076	other	action	-	539	-611.06	-134.32	3821.12	-	-	none	-	-	539. Investigate
+539	15077	other	action	-	540	-606.13	-134.65	3801.61	-	-	none	-	-	540. Investigate
+540	15078	other	action	-	541	-617.60	-134.75	3790.10	-	-	none	-	-	541. Investigate
+541	15079	other	action	-	542	-630.01	-132.63	3795.30	-	-	none	-	-	542. Investigate
+542	15080	other	action	-	543	-646.12	-122.85	3782.62	-	-	none	-	-	543. Investigate
+543	15081	other	action	-	544	-603.56	-133.54	3829.17	-	-	none	-	-	544. Investigate
+544	15082	other	action	-	545	-607.23	-134.02	3830.29	-	-	none	-	-	545. Investigate
+545	15083	other	action	-	546	-613.92	-133.95	3830.97	-	-	none	-	-	546. Investigate
+546	15084	other	action	-	547	-619.74	-133.59	3829.74	-	-	none	-	-	547. Investigate
+547	15085	other	action	-	548	-624.18	-133.19	3828.06	-	-	none	-	-	548. Investigate
+548	15086	other	action	-	549	-613.57	-134.06	3824.72	-	-	none	-	-	549. Talk To NPC
+549	15087	other	action	-	550	-651.39	-123.01	3781.66	-	-	none	-	-	550. Teleport Here To Trigger Quest
+550	15088	other	action	-	551	-731.66	-136.91	3813.96	-	-	none	-	-	551. Teleport Here To Trigger Quest
+551	15089	other	action	-	552	-680.49	-150.35	4024.76	-	-	none	-	-	552. Teleport Here To Trigger Quest
+552	15090	other	action	-	553	-764.90	-150.49	3967.67	-	-	none	-	-	553. Dendrogranum
+553	15091	other	action	-	554	-777.53	-150.23	3970.69	-	-	none	-	-	554. Hit Here
+554	15090	other	action	-	555	-764.90	-150.49	3967.67	-	-	none	-	-	555. Dendrogranum
+555	15092	other	action	-	556	-781.94	-149.55	3986.02	-	-	none	-	-	556. Hit Here
+556	15093	other	action	other	557	-787.72	-149.21	3978.43	-	-	none	-	-	557. Stand Here & Kill The Enemies - Interact
+557	15094	other	action	-	558	-679.44	-150.42	4032.54	-	-	none	-	-	558. Stand Here & Kill The Enemies
+558	15095	other	action	-	559	-748.06	-149.73	4070.30	-	-	none	-	-	559. Dendrogranum
+559	15096	other	action	-	560	-754.14	-146.82	4074.33	-	-	none	-	-	560. Hit Here
+560	15095	other	action	-	561	-748.06	-149.73	4070.30	-	-	none	-	-	561. Dendrogranum
+561	15097	other	action	-	562	-733.45	-150.90	4075.29	-	-	none	-	-	562. Hit Here
+562	15098	other	action	other	563	-741.14	-149.12	4081.78	-	-	none	-	-	563. Stand Here & Kill The Enemies - Interact
+563	15094	other	action	-	564	-679.44	-150.42	4032.54	-	-	none	-	-	564. Stand Here & Kill The Enemies
+564	15099	other	action	-	565	-600.18	-150.77	4046.59	-	-	none	-	-	565. Dendrogranum
+565	15100	other	action	-	566	-613.78	-150.10	4065.97	-	-	none	-	-	566. Hit Here
+566	15099	other	action	-	567	-600.18	-150.77	4046.59	-	-	none	-	-	567. Dendrogranum
+567	15101	other	action	-	568	-601.67	-150.81	4040.81	-	-	none	-	-	568. Hit Here
+568	15099	other	action	-	569	-600.18	-150.77	4046.59	-	-	none	-	-	569. Dendrogranum
+569	15102	other	action	-	570	-589.97	-148.34	4050.40	-	-	none	-	-	570. Hit Here
+570	15103	other	action	other	571	-595.22	-148.51	4059.63	-	-	none	-	-	571. Stand Here & Kill The Enemies - Interact
+571	15094	other	action	-	572	-679.44	-150.42	4032.54	-	-	none	-	-	572. Stand Here & Kill The Enemies
+572	15094	other	action	-	573	-679.44	-150.42	4032.54	-	-	none	-	-	573. Stand Here & Kill The Enemies
+573	15104	other	action	-	574	-678.26	-150.51	4019.79	-	-	none	-	-	574. Talk To NPC
+574	15105	other	action	-	575	-681.08	-150.31	4032.37	-	-	none	-	-	575. Play The Lyre Here
+575	15106	other	action	-	576	-679.10	-150.31	4030.62	-	-	none	-	-	576. Talk To NPC
+576	15107	statue	item	-	577	-724.46	118.75	4041.77	32451	2.34	sure	3	472	577. Statue Of The Seven
+577	15108	other	action	-	578	-1423.97	205.76	2665.08	-	-	none	-	-	578. Talk To NPC
+578	15109	other	action	-	579	-1377.03	277.45	2917.09	-	-	none	-	-	579. Teleport Here To Trigger Quest
+579	15110	other	action	-	580	-1223.42	177.15	2949.36	-	-	none	-	-	580. Dendrogranum
+580	15111	other	action	-	581	-1218.50	176.98	2950.62	-	-	none	-	-	581. Hit Here
+581	15112	other	action	-	582	-1199.23	178.14	2958.70	-	-	none	-	-	582. Hit Here
+582	15113	other	action	-	583	-1196.90	177.85	2980.40	-	-	none	-	-	583. Hit Here
+583	15114	other	action	other	584	-1215.40	177.21	2973.21	-	-	none	-	-	584. Stand Here & Kill The Enemies - Interact
+584	15115	other	action	-	585	-1271.62	180.88	2958.80	-	-	none	-	-	585. Stand Here & Kill The Enemies
+585	15116	other	action	-	586	-1387.07	172.12	2846.72	-	-	none	-	-	586. Teleport Here To Trigger Quest
+586	15117	other	action	-	587	-1386.51	170.78	2835.28	-	-	none	-	-	587. Interact
+587	15118	other	action	-	588	-1334.13	184.38	2879.56	-	-	none	-	-	588. Interact
+588	15119	other	action	-	589	-1347.71	185.10	2904.24	-	-	none	-	-	589. Interact
+589	15120	other	action	-	590	-1361.30	191.45	2916.09	-	-	none	-	-	590. Interact
+590	15121	other	action	-	591	-1348.38	176.88	2873.70	-	-	none	-	-	591. Talk To NPC
+591	15122	other	action	-	592	-1360.06	183.38	2905.51	-	-	none	-	-	592. Dendrogranum
+592	15123	other	action	-	593	-1340.59	185.27	2882.28	-	-	none	-	-	593. Hit Here
+593	15124	other	action	-	594	-1354.04	182.55	2900.64	-	-	none	-	-	594. Hit Here
+594	15125	other	action	-	595	-1365.58	190.41	2914.98	-	-	none	-	-	595. Hit Here
+595	15126	chest	item	-	596	-1347.15	177.37	2876.48	-	12.04	none	-	-	596. Chest
+596	15127	other	action	-	597	-1343.75	181.64	2882.61	-	-	none	-	-	597. Play The Lyre Here
+597	15128	other	action	-	598	-1325.29	99.02	2838.43	-	-	none	-	-	598. Investigate
+598	15129	other	action	-	599	-1577.52	269.88	2341.00	-	-	none	-	-	599. Talk To NPC
+599	15130	other	action	-	600	-1664.74	219.30	2769.68	-	-	none	-	-	600. Teleport Here To Trigger Quest
+600	15131	other	action	-	601	-1654.96	174.31	2746.63	-	-	none	-	-	601. Teleport Here To Trigger Quest
+601	15132	other	action	-	602	-1649.96	174.64	2752.99	-	-	none	-	-	602. Stand Here & Kill The Enemies
+602	15133	other	action	-	603	-1652.31	154.58	2709.43	-	-	none	-	-	603. Talk To NPC
+603	15134	other	action	-	604	-1107.65	203.41	2658.02	-	-	none	-	-	604. Talk To NPC
+604	15135	other	action	-	605	-1189.27	314.76	2789.86	-	-	none	-	-	605. Teleport Here To Trigger Quest
+605	15136	other	action	-	606	-179.66	234.58	3475.04	-	-	none	-	-	606. Play Lyre Here To Switch To Dream Realm
+606	15137	other	action	-	607	-235.95	238.30	3470.85	-	-	none	-	-	607. Teleport Here To Trigger Quest
+607	14626	other	action	-	608	-181.30	234.41	3475.48	-	-	none	-	-	608. Play The Lyre Here
+608	15138	chest	action	-	609	-108.37	249.11	3433.98	-	13.04	none	-	-	609. Dig Up
+609	15137	other	action	-	610	-235.95	238.30	3470.85	-	-	none	-	-	610. Teleport Here To Trigger Quest
+610	15139	other	action	-	611	-237.23	238.84	3469.14	-	-	none	-	-	611. Interact
+611	15140	chest	action	-	612	-1732.89	125.36	3315.93	29139	1.29	sure	-	-	612. Dig Up
+612	15141	chest	action	-	613	-1827.52	-3.18	3296.97	-	8.44	ambiguous	-	-	613. Dig Up
+613	15142	chest	action	-	614	117.33	250.83	2505.20	29145	2.41	sure	-	-	614. Dig Up
+614	15143	chest	action	-	615	-559.30	102.76	2272.34	-	5.86	ambiguous	-	-	615. Dig Up
+615	15144	chest	action	-	616	350.26	182.75	2262.17	-	10.41	none	-	-	616. Dig Up
+616	15145	chest	action	-	617	-1183.31	182.85	2483.49	-	3.45	ambiguous	-	-	617. Dig Up
+617	15146	chest	action	other	618	-1472.17	156.64	2606.29	-	8.35	ambiguous	-	-	618. Dig Up - Painting No. 8
+618	15147	other	action	-	619	-766.75	205.10	1474.72	-	-	none	-	-	619. Talk To NPC
+619	15148	other	action	-	620	-665.92	166.24	1563.56	-	-	none	-	-	620. Talk To NPC
+620	15149	other	action	-	621	-733.68	161.11	1562.49	-	-	none	-	-	621. Teleport Here To Trigger Quest
+621	15150	other	action	-	622	-742.87	157.55	1579.68	-	-	none	-	-	622. Stand Here & Kill The Enemies
+622	15148	other	action	-	623	-665.92	166.24	1563.56	-	-	none	-	-	623. Talk To NPC
+623	15151	other	action	-	624	-739.16	160.95	1550.42	-	-	none	-	-	624. Pick Up
+624	15148	other	action	-	625	-665.92	166.24	1563.56	-	-	none	-	-	625. Talk To NPC
+625	15152	other	action	-	626	-662.21	167.78	1573.51	-	-	none	-	-	626. Break This
+626	15153	other	action	-	627	-656.30	174.12	1577.42	-	-	none	-	-	627. Hit Here
+627	15154	other	action	-	628	-679.98	167.80	1559.43	-	-	none	-	-	628. Break This
+628	15155	other	action	-	629	-684.94	172.76	1563.57	-	-	none	-	-	629. Hit Here
+629	15148	other	action	-	630	-665.92	166.24	1563.56	-	-	none	-	-	630. Talk To NPC
+630	15156	other	action	-	631	-555.57	135.50	1812.05	-	-	none	-	-	631. Break This
+631	15157	other	action	-	632	-546.86	137.18	1819.51	-	-	none	-	-	632. Hit Here
+632	15158	other	action	-	633	-519.35	136.29	1807.55	-	-	none	-	-	633. Break This
+633	15159	other	action	-	634	-524.55	136.18	1813.89	-	-	none	-	-	634. Hit Here
+634	15160	other	action	-	635	-501.85	133.82	1827.09	-	-	none	-	-	635. Break This
+635	15161	other	action	-	636	-505.76	126.34	1830.69	-	-	none	-	-	636. Hit Here
+636	15162	other	action	-	637	-802.38	127.88	1947.39	-	-	none	-	-	637. Break This
+637	15163	other	action	-	638	-807.59	126.68	1947.26	-	-	none	-	-	638. Hit Here
+638	15164	other	action	-	639	-843.58	122.09	1934.86	-	-	none	-	-	639. Break This
+639	15165	other	action	-	640	-842.77	122.15	1940.59	-	-	none	-	-	640. Hit Here
+640	15166	other	action	-	641	-817.30	118.68	1955.88	-	-	none	-	-	641. Break This
+641	15167	other	action	-	642	-816.15	117.48	1949.85	-	-	none	-	-	642. Hit Here
+642	15168	other	action	-	643	-834.44	111.71	1925.15	-	-	none	-	-	643. Break This
+643	15169	other	action	-	644	-831.15	111.75	1928.69	-	-	none	-	-	644. Hit Here
+644	15170	other	action	-	645	-832.52	153.99	1649.16	-	-	none	-	-	645. Break This
+645	15171	other	action	-	646	-817.96	152.10	1668.36	-	-	none	-	-	646. Hit Here
+646	15172	other	action	-	647	-857.95	155.70	1687.00	-	-	none	-	-	647. Break This
+647	15173	other	action	-	648	-855.84	144.15	1698.39	-	-	none	-	-	648. Hit Here
+648	15174	other	action	-	649	-837.55	127.15	1666.94	-	-	none	-	-	649. Break This
+649	15175	other	action	-	650	-816.87	126.39	1661.75	-	-	none	-	-	650. Hit Here
+650	15176	other	action	-	651	-729.54	160.42	1562.04	-	-	none	-	-	651. Talk To NPC
+651	15177	other	action	-	652	-622.72	162.85	1990.85	-	-	none	-	-	652. Teleport Here To Trigger Quest
+652	15178	other	action	-	653	-578.53	124.70	1957.00	-	-	none	-	-	653. Teleport Here To Trigger Quest
+653	15179	other	action	-	654	-619.81	125.67	1955.94	-	-	none	-	-	654. Break This
+654	15180	other	action	-	655	-636.41	123.45	1962.08	-	-	none	-	-	655. Hit Here
+655	15181	other	action	-	656	-649.19	107.66	1944.53	-	-	none	-	-	656. Break This
+656	15182	other	action	-	657	-663.31	106.87	1953.82	-	-	none	-	-	657. Hit Here
+657	15183	other	action	wiii	658	-712.48	71.33	1855.63	-	-	none	-	-	658. Wiiii
+658	15184	other	action	-	659	947.86	1081.98	850.25	-	-	none	-	-	659. Teleport Here To Trigger Quest
+659	15185	other	action	-	660	983.33	1022.98	939.40	-	-	none	-	-	660. Interact
+660	15186	other	action	-	661	925.29	1092.81	944.00	-	-	none	-	-	661. Interact
+661	15187	other	action	-	662	916.40	1022.97	876.42	-	-	none	-	-	662. Interact
+662	15188	other	action	-	663	1026.94	1086.52	895.68	-	-	none	-	-	663. Talk To NPC
+663	15189	other	action	-	664	987.60	1019.42	837.65	-	-	none	-	-	664. Teleport Here To Trigger Quest
+664	15190	other	action	-	665	1080.91	961.13	673.86	-	-	none	-	-	665. Teleport Here To Trigger Quest
+665	15191	other	action	-	666	1028.68	833.65	449.73	-	-	none	-	-	666. Talk To NPC
+666	15192	other	action	-	667	919.20	995.34	659.52	-	-	none	-	-	667. Teleport Here To Trigger Quest
+667	15193	other	action	-	668	863.31	992.97	723.78	-	-	none	-	-	668. Interact
+668	15194	other	action	-	669	836.60	988.32	728.96	-	-	none	-	-	669. Stand Here & Kill The Enemies
+669	15195	other	action	-	670	793.45	968.49	775.30	-	-	none	-	-	670. Teleport Here To Trigger Quest
+670	15196	other	action	-	671	1004.00	747.51	267.24	-	-	none	-	-	671. Stand Here & Kill The Enemies
+671	15197	other	action	-	672	1006.12	747.20	270.22	-	-	none	-	-	672. Open Door
+672	15198	other	action	-	673	761.20	707.46	214.70	-	-	none	-	-	673. Stand Here & Kill The Enemies
+673	15199	other	action	-	674	757.91	707.68	217.92	-	-	none	-	-	674. Investigate
+674	15200	other	action	-	675	784.64	714.89	330.74	-	-	none	-	-	675. Teleport Here To Trigger Quest
+675	15201	other	action	-	676	1082.84	961.37	673.87	-	-	none	-	-	676. Teleport Here To Trigger Quest
+676	15202	other	action	boom	677	696.62	762.95	158.50	-	-	none	-	-	677. Booom
+677	15203	other	action	-	678	706.79	789.94	98.51	-	-	none	-	-	678. Interact
+678	15204	other	action	-	679	705.15	774.41	128.84	-	-	none	-	-	679. Interact
+679	15205	other	action	-	680	743.80	780.65	113.14	-	-	none	-	-	680. Interact
+680	15206	other	action	-	681	734.05	774.87	114.49	-	-	none	-	-	681. Activate The Monument
+681	15207	other	action	-	682	702.06	776.06	101.93	-	-	none	-	-	682. Activate The Monument
+682	15208	other	action	-	683	713.53	774.53	123.01	-	-	none	-	-	683. Activate The Monument
+683	15209	chest	item	-	684	711.19	773.85	113.82	-	-	none	-	-	684. Chest
+684	15210	other	action	-	685	707.86	773.51	114.54	-	-	none	-	-	685. Head Back To Sumeru
+685	15211	other	action	-	686	-287.48	203.49	3298.10	-	-	none	-	-	686. Teleport Here To Trigger Quest
+686	15212	other	action	-	687	-287.04	202.43	3295.69	-	-	none	-	-	687. In Case You Teleport Here And Don't Receive The Quest
+687	15213	other	action	-	688	-289.46	202.01	3294.70	-	-	none	-	-	688. Run Around Here, If You Still Don't Get It
+688	15214	other	action	-	689	-290.48	203.01	3297.16	-	-	none	-	-	689. Tele Next
+689	15215	other	action	-	690	-236.65	240.46	3459.93	-	-	none	-	-	690. Head Back Here And Interact With The Mailbox
+690	15216	other	action	-	691	-235.74	239.76	3462.14	-	-	none	-	-	691. After Interacting, You Will Receive The Quest
+691	15217	other	action	-	692	-234.36	239.01	3464.45	-	-	none	-	-	692. If You Still Don't Get The Quest, Wait Until Next Day
+692	15218	other	action	-	693	-233.14	238.35	3466.71	-	-	none	-	-	693. Then Come Back Here And Interact With The Mailbox
+693	15219	other	action	-	694	-183.09	234.57	3474.69	-	-	none	-	-	694. Play Lyre Here To Switch To Dream Realm
+694	15220	other	action	-	695	-290.72	204.47	3311.45	-	-	none	-	-	695. You Must Switch To Dream Realm
+695	15221	other	action	-	696	-290.30	204.65	3309.43	-	-	none	-	-	696. Pillar Over There Only Open When Switch To Dream Realm
+696	15222	other	action	-	697	-289.72	204.84	3307.34	-	-	none	-	-	697. But It Won't Open Right Away, Keep Teleporting
+697	15223	other	action	-	698	-284.00	204.40	3301.60	-	-	none	-	-	698. Dendrogranum
+698	15224	other	action	-	699	-295.89	201.75	3284.21	-	-	none	-	-	699. Hit Here
+699	15225	other	action	-	700	-292.27	222.43	3310.72	-	-	none	-	-	700. Dendrogranum
+700	15226	other	action	-	701	-294.02	221.72	3304.46	-	-	none	-	-	701. Hit Here
+701	15227	other	action	-	702	-290.08	204.01	3300.97	-	-	none	-	-	702. Activate The Monument
+702	15223	other	action	-	703	-284.00	204.40	3301.60	-	-	none	-	-	703. Dendrogranum
+703	15228	other	action	-	704	-265.25	192.22	3311.30	-	-	none	-	-	704. Hit Here
+704	15229	other	action	-	705	-265.88	191.92	3307.76	-	-	none	-	-	705. Stand Here & Kill The Enemies
+705	15230	other	action	other	706	-290.57	191.99	3303.13	-	-	none	-	-	706. Stand Here & Kill The Enemies - Interact
+706	15231	chest	item	-	707	-303.39	192.08	3301.46	-	31.16	none	-	-	707. Chest
+707	15232	other	action	-	708	-280.12	196.60	3277.88	-	-	none	-	-	708. Play The Lyre Here
+708	15233	other	action	other	709	-718.61	121.56	4020.91	-	-	none	-	-	709. Mark - Tele Next
+709	15234	other	action	-	710	-696.25	125.31	3985.47	-	-	none	-	-	710. Investigate
+710	15235	chest	action	manual	711	-249.90	286.34	3683.80	-	-	none	-	-	711. Skill Issue
+711	15236	chest	action	manual	712	-298.43	292.17	3313.58	-	-	none	-	-	712. Skill Issue
+712	15237	chest	action	manual	713	-910.15	196.43	3622.37	-	-	none	-	-	713. Skill Issue
+713	15238	chest	action	manual	714	-1376.30	326.21	3659.48	-	38.29	none	-	-	714. Skill Issue
+714	15239	chest	action	manual	715	-1233.86	225.46	3798.42	-	39.11	none	-	-	715. Skill Issue
+715	15240	chest	action	manual	716	-1707.56	321.16	2370.49	-	-	none	-	-	716. Skill Issue
+716	15241	chest	action	manual	717	-1472.75	354.19	2103.54	-	-	none	-	-	717. Skill Issue
+717	15242	chest	action	manual	718	-1651.91	219.88	2913.84	-	-	none	-	-	718. Skill Issue
+718	15243	chest	action	manual	719	-659.83	217.17	2410.75	-	-	none	-	-	719. Skill Issue
+719	15244	chest	action	manual	720	-984.85	225.95	2506.62	-	-	none	-	-	720. Skill Issue
+720	15245	chest	action	manual	721	-735.05	221.15	3033.49	-	-	none	-	-	721. Skill Issue
+721	15246	chest	action	manual	722	-1149.42	265.71	3330.26	-	-	none	-	-	722. Skill Issue
+722	15247	other	action	-	723	-223.26	210.27	3663.22	-	-	none	-	-	723. Interact
+723	15248	other	action	-	724	-222.45	210.19	3665.66	-	-	none	-	-	724. Interact
+724	15249	other	action	-	725	-219.29	210.18	3664.05	-	-	none	-	-	725. Interact
+725	15250	other	action	-	726	-220.84	209.93	3661.74	-	-	none	-	-	726. Interact
+726	15251	other	action	-	727	-221.04	210.16	3659.61	-	-	none	-	-	727. Interact
+727	15252	other	action	-	728	-219.40	210.45	3656.87	-	-	none	-	-	728. Interact
+728	15253	other	action	-	729	-214.72	210.16	3663.80	-	-	none	-	-	729. Interact
+729	15254	other	action	-	730	-214.94	209.98	3658.70	-	-	none	-	-	730. Interact
+730	15255	other	action	-	731	-213.06	210.01	3660.38	-	-	none	-	-	731. Interact
+731	15256	other	action	-	732	-213.81	209.93	3656.82	-	-	none	-	-	732. Interact
+732	15257	other	action	-	733	-212.19	210.18	3655.02	-	-	none	-	-	733. Interact
+733	15258	other	action	-	734	-211.08	210.04	3657.38	-	-	none	-	-	734. Interact
+734	15259	other	action	-	735	-216.03	210.15	3652.29	-	-	none	-	-	735. Wait For Server Reset Then Come Back To Talk To NPC
+735	15260	other	action	-	736	-390.33	123.20	3920.38	-	-	none	-	-	736. Dendrogranum
+736	15261	other	action	-	737	-377.10	123.48	3946.67	-	-	none	-	-	737. Hit Here
+737	15262	other	action	-	738	-390.09	125.04	3928.32	-	-	none	-	-	738. Hit Here
+738	15263	other	action	-	739	-368.77	126.92	3935.61	-	-	none	-	-	739. Hit Here
+739	15264	other	action	other	740	-383.48	126.44	3950.30	-	-	none	-	-	740. Stand Here & Kill The Enemies - Interact
+740	15265	chest	item	-	741	-376.97	122.40	3936.33	-	17.22	none	-	-	741. Chest
+741	15266	other	action	-	742	-403.60	121.91	3922.29	-	-	none	-	-	742. Play The Lyre Here
+742	15267	other	action	-	743	-428.49	122.11	3925.59	-	-	none	-	-	743. Talk To NPC
+743	15268	other	action	-	744	-219.12	220.52	3632.74	-	-	none	-	-	744. Next Day: Come Back Here, Pick Up All Flowers Then Talk
+744	15269	other	action	-	745	-179.25	235.14	3473.76	-	-	none	-	-	745. After Picking Up All Flowers, Switch Back To Reality
+745	15270	other	action	-	746	-218.64	218.79	3635.30	-	-	none	-	-	746. Come Back Here To Pick Up Flowers One More Time
+746	15271	other	action	-	747	-428.30	122.10	3926.81	-	-	none	-	-	747. Talk To NPC
+747	15272	other	action	-	748	-218.48	217.59	3637.05	-	-	none	-	-	748. Talk To NPC
+748	15273	other	action	-	749	-217.58	210.46	3661.20	-	-	none	-	-	749. Talk To NPC
+749	15219	other	action	-	750	-183.09	234.57	3474.69	-	-	none	-	-	750. Play Lyre Here To Switch To Dream Realm
+750	15274	other	action	-	751	-211.34	210.09	3662.95	-	-	none	-	-	751. Talk To NPC To Get Tick No. 3
+751	15275	other	action	-	752	89.91	270.83	2991.88	-	-	none	-	-	752. Talk To NPC
+752	15276	other	action	-	753	88.76	270.58	2993.24	-	-	none	-	-	753. Play The Lyre Here
+753	15277	other	action	-	754	126.83	246.55	2977.60	-	-	none	-	-	754. Follow NPC
+754	15278	other	action	-	755	182.57	280.95	2846.30	-	-	none	-	-	755. Investigate
+755	15279	other	action	-	756	177.43	281.31	2847.49	-	-	none	-	-	756. Investigate
+756	15280	other	action	-	757	179.71	280.39	2847.04	-	-	none	-	-	757. Talk To NPC
+757	15281	other	action	-	758	179.92	286.17	2849.78	-	-	none	-	-	758. Interact
+758	15280	other	action	-	759	179.71	280.39	2847.04	-	-	none	-	-	759. Talk To NPC
+759	15282	other	action	-	760	355.20	209.77	2331.35	-	-	none	-	-	760. Talk To NPC
+760	15283	other	action	-	761	383.67	205.86	2322.69	-	-	none	-	-	761. Teleport Here To Trigger Quest
+761	15284	other	action	-	762	418.14	160.35	2332.44	-	-	none	-	-	762. Teleport Here To Trigger Quest
+762	15285	other	action	-	763	466.48	154.56	2334.39	-	-	none	-	-	763. Talk To NPC
+763	15286	other	action	-	764	454.74	152.15	2500.64	-	-	none	-	-	764. Teleport Here To Trigger Quest
+764	15287	other	action	-	765	534.49	138.64	2383.87	-	-	none	-	-	765. Teleport Here To Trigger Quest
+765	15288	other	action	-	766	582.90	137.02	2567.00	-	-	none	-	-	766. Teleport Here To Trigger Quest
+766	15282	other	action	-	767	355.20	209.77	2331.35	-	-	none	-	-	767. Talk To NPC
+767	15289	other	action	-	768	-22.10	247.71	2910.54	-	-	none	-	-	768. Stand Here & Kill The Enemies
+768	15290	other	action	-	769	-104.57	214.41	2929.96	-	-	none	-	-	769. Stand Here & Kill The Enemies
+769	15291	other	action	-	770	-96.11	217.16	2925.25	-	-	none	-	-	770. Stand Here & Kill The Enemies
+770	15292	other	action	-	771	-15.36	196.97	2879.21	-	-	none	-	-	771. Stand Here & Kill The Enemies
+771	15293	other	action	-	772	-15.33	197.01	2852.68	-	-	none	-	-	772. Stand Here & Kill The Enemies
+772	15294	other	action	-	773	-38.38	191.56	2830.90	-	-	none	-	-	773. Stand Here & Kill The Enemies
+773	15295	other	action	-	774	-62.76	185.99	2809.96	-	-	none	-	-	774. Stand Here & Kill The Enemies
+774	15296	other	action	-	775	-34.93	190.99	2822.52	-	-	none	-	-	775. Stand Here & Kill The Enemies
+775	15297	other	action	-	776	-62.19	186.61	2806.85	-	-	none	-	-	776. Interact
+776	15298	other	action	-	777	-18.33	196.32	2876.99	-	-	none	-	-	777. Talk To NPC
+777	15299	other	action	-	778	341.94	182.85	2272.73	-	-	none	-	-	778. Talk To NPC
+778	15300	other	action	-	779	350.94	182.78	2258.40	-	-	none	-	-	779. Talk To NPC
+779	15301	other	action	other	780	289.41	238.40	2305.40	-	-	none	-	-	780. Adjust Time Forward By 3 Days - Talk To NPC
+780	15302	other	action	-	781	-165.21	234.06	3896.11	-	-	none	-	-	781. Pick Up
+781	15303	other	action	-	782	-158.75	234.99	3887.20	-	-	none	-	-	782. Pick Up
+782	15304	other	action	other	783	-154.99	235.94	3880.86	-	-	none	-	-	783. Hit Here With Pyro - Pick Up
+783	15305	other	action	other	784	-152.34	236.06	3874.24	-	-	none	-	-	784. Hit Here With Pyro - Pick Up
+784	15306	other	action	other	785	-148.31	237.08	3873.88	-	-	none	-	-	785. Hit Here With Electro - Pick Up
+785	15307	other	action	other	786	-146.65	236.83	3866.27	-	-	none	-	-	786. Hit Here With Electro - Pick Up
+786	15308	other	action	-	787	-713.14	208.00	3587.13	-	-	none	-	-	787. Pick Up
+787	15136	other	action	-	788	-179.66	234.58	3475.04	-	-	none	-	-	788. Play Lyre Here To Switch To Dream Realm
+788	15309	specialty	action	-	789	-201.99	240.67	3610.66	-	-	none	-	-	789. Pick Up
+789	15310	specialty	action	-	790	-197.21	246.49	3643.96	-	-	none	-	-	790. Pick Up
+790	15311	specialty	action	-	791	-149.53	253.13	3525.57	-	-	none	-	-	791. Pick Up
+791	15312	specialty	action	-	792	-187.64	226.50	3529.04	-	-	none	-	-	792. Pick Up
+792	15313	specialty	action	-	793	-187.71	227.97	3506.53	-	-	none	-	-	793. Pick Up
+793	15314	specialty	action	-	794	-155.30	236.65	3470.67	-	-	none	-	-	794. Pick Up
+794	15315	specialty	action	-	795	-219.43	233.50	3481.55	-	-	none	-	-	795. Pick Up
+795	15316	specialty	action	-	796	-245.05	239.67	3472.51	-	-	none	-	-	796. Pick Up
+796	15317	specialty	action	-	797	-236.59	247.16	3441.60	-	-	none	-	-	797. Pick Up
+797	15318	specialty	action	-	798	-253.75	249.47	3396.26	-	-	none	-	-	798. Pick Up
+798	15319	specialty	action	-	799	-261.33	237.21	3383.33	-	-	none	-	-	799. Pick Up
+799	15320	specialty	action	-	800	-253.53	235.47	3387.26	-	-	none	-	-	800. Pick Up
+800	15321	specialty	action	-	801	-245.30	242.06	3386.49	-	-	none	-	-	801. Pick Up
+801	15322	specialty	action	-	802	-243.24	246.15	3353.56	-	-	none	-	-	802. Pick Up
+802	15323	other	action	-	803	377.95	252.05	2311.46	-	-	none	-	-	803. Aranara 1
+803	15324	other	action	-	804	372.52	251.76	2300.92	-	-	none	-	-	804. Interact
+804	15325	chest	item	-	805	378.00	252.47	2314.89	-	-	none	-	-	805. Chest
+805	15326	other	action	-	806	-1464.95	267.00	2870.46	-	-	none	-	-	806. Aranara 2
+806	15327	other	action	-	807	-1463.74	266.74	2873.71	-	-	none	-	-	807. Stand Here
+807	15328	other	action	-	808	-1459.65	266.76	2872.22	-	-	none	-	-	808. Stand Here
+808	15329	other	action	-	809	-1455.28	266.53	2878.91	-	-	none	-	-	809. Stand Here
+809	15330	other	action	-	810	-1462.53	265.95	2882.81	-	-	none	-	-	810. Stand Here
+810	15331	other	action	-	811	-1466.06	266.33	2878.06	-	-	none	-	-	811. Stand Here
+811	15332	other	action	-	812	-1454.79	266.61	2871.21	-	-	none	-	-	812. Stand Here
+812	15333	chest	item	-	813	-1458.30	266.59	2876.51	-	32.40	none	-	-	813. Chest
+813	15334	other	action	-	814	-1504.04	200.73	2730.52	-	-	none	-	-	814. Aranara 3
+814	15335	other	action	-	815	-1494.51	201.57	2739.16	-	-	none	-	-	815. Hit Here
+815	15336	other	action	-	816	-1493.18	200.42	2731.50	-	-	none	-	-	816. Hit Here
+816	15337	other	action	-	817	-1489.28	200.40	2728.53	-	-	none	-	-	817. Hit Here
+817	15338	chest	item	-	818	-1495.65	200.43	2731.88	-	-	none	-	-	818. Chest
+818	15339	other	action	-	819	-1658.96	332.02	2349.42	-	-	none	-	-	819. Aranara 4
+819	15340	other	action	-	820	-1661.08	334.37	2340.94	-	-	none	-	-	820. Interact
+820	15341	chest	item	-	821	-1662.24	332.24	2347.56	-	-	none	-	-	821. Chest
+821	15342	other	action	-	822	-247.58	302.65	2111.76	-	-	none	-	-	822. Turn Off Auto Dialogs
+822	15343	other	action	other	823	-247.79	301.74	2118.71	-	-	none	-	-	823. Aranara 6 - Answer Is 2
+823	15344	chest	item	-	824	-247.22	302.32	2114.86	-	-	none	-	-	824. Chest
+824	15345	other	action	-	825	-300.41	250.66	3892.28	-	-	none	-	-	825. Aranara 7
+825	15346	other	action	-	826	-294.19	251.12	3886.27	-	-	none	-	-	826. Hit This
+826	15347	other	action	-	827	-299.75	251.74	3880.28	-	-	none	-	-	827. Hit This
+827	15348	other	action	-	828	-302.42	251.25	3884.62	-	-	none	-	-	828. Hit This
+828	15349	other	action	-	829	-300.11	251.35	3886.31	-	-	none	-	-	829. Hit This
+829	15350	other	action	-	830	-297.65	251.42	3882.34	-	-	none	-	-	830. Hit This
+830	15351	other	action	-	831	-295.26	251.38	3881.21	-	-	none	-	-	831. Hit This
+831	15352	chest	item	-	832	-295.90	251.01	3889.58	-	38.69	none	-	-	832. Chest
+832	15353	other	action	-	833	-539.45	226.29	3173.29	-	-	none	-	-	833. Turn Off Auto Dialogs
+833	15354	other	action	other	834	-535.17	226.56	3170.42	-	-	none	-	-	834. Aranara 8 - Answer Is 3
+834	15355	chest	item	-	835	-536.05	226.23	3172.86	-	-	none	-	-	835. Chest
+835	15356	other	action	-	836	-768.47	223.22	3012.59	-	-	none	-	-	836. Aranara 9
+836	15357	other	action	-	837	-764.96	223.43	2999.77	-	-	none	-	-	837. Hit This
+837	15358	other	action	-	838	-773.25	225.03	2994.11	-	-	none	-	-	838. Hit This
+838	15359	other	action	-	839	-774.29	223.14	3007.12	-	-	none	-	-	839. Hit This
+839	15360	chest	item	-	840	-767.52	222.41	3007.44	-	-	none	-	-	840. Chest
+840	15361	other	action	-	841	-1155.23	235.88	3492.19	-	-	none	-	-	841. Turn Off Auto Dialogs
+841	15362	other	action	other	842	-1151.15	235.12	3494.87	-	-	none	-	-	842. Aranara 10 - Answer Is 3
+842	15363	chest	item	-	843	-1150.24	232.44	3499.40	-	-	none	-	-	843. Chest
+843	15364	other	action	-	844	-1339.03	198.10	3207.58	-	-	none	-	-	844. Aranara 11
+844	15365	other	action	-	845	-1340.80	198.75	3199.94	-	-	none	-	-	845. Interact
+845	15366	chest	item	-	846	-1338.56	197.80	3203.77	-	28.02	none	-	-	846. Chest
+846	15367	other	action	-	847	-1913.65	366.22	3504.93	-	-	none	-	-	847. Aranara 12
+847	15368	other	action	-	848	-1909.71	363.80	3494.21	-	-	none	-	-	848. Hit This
+848	15369	other	action	-	849	-1915.29	364.79	3494.10	-	-	none	-	-	849. Hit This
+849	15370	other	action	-	850	-1904.34	364.53	3503.89	-	-	none	-	-	850. Hit This
+850	15371	other	action	-	851	-1904.07	363.54	3496.29	-	-	none	-	-	851. Hit This
+851	15372	other	action	-	852	-1910.21	366.29	3504.91	-	-	none	-	-	852. Hit This
+852	15373	other	action	-	853	-1913.70	366.22	3500.82	-	-	none	-	-	853. Hit This
+853	15374	chest	item	-	854	-1912.33	366.23	3502.68	-	-	none	-	-	854. Chest
+854	15375	other	action	-	855	-1857.38	255.81	2911.13	-	-	none	-	-	855. Aranara 13
+855	15376	other	action	-	856	-1864.32	253.54	2914.25	-	-	none	-	-	856. Hit This
+856	15377	other	action	-	857	-1875.15	251.65	2915.83	-	-	none	-	-	857. Hit This
+857	15378	other	action	-	858	-1869.16	252.42	2924.96	-	-	none	-	-	858. Hit This
+858	15379	chest	item	-	859	-1863.37	253.32	2917.94	-	-	none	-	-	859. Chest
+859	15380	other	action	other	860	44.39	458.56	2058.55	-	-	none	-	-	860. Aranara 14 - Play The Lyre Here
+860	15381	other	action	other	861	-723.44	249.90	3198.91	-	-	none	-	-	861. Aranara 15 - Play The Lyre Here
+861	15382	other	action	other	862	-758.59	205.47	2878.52	-	-	none	-	-	862. Aranara 16 - Play The Lyre Here
+862	15383	other	action	other	863	-1016.88	243.59	2516.29	-	-	none	-	-	863. Aranara 17 - Play The Lyre Here
+863	15384	other	action	other	864	-1195.70	138.43	2288.89	-	-	none	-	-	864. Aranara 18 - Play The Lyre Here
+864	15385	other	action	other	865	-1477.91	354.09	2113.20	-	-	none	-	-	865. Aranara 19 - Play The Lyre Here
+865	15386	other	action	other	866	-1724.49	325.35	2340.17	-	-	none	-	-	866. Aranara 20 - Play The Lyre Here
+866	15387	other	action	other	867	-1803.74	157.22	3386.82	-	-	none	-	-	867. Aranara 21 - Play The Lyre Here
+867	15388	other	action	other	868	-1338.00	191.46	3330.27	-	-	none	-	-	868. Aranara 22 - Play The Lyre Here
+868	15389	other	action	other	869	-881.71	304.49	3135.59	-	-	none	-	-	869. Aranara 23 - Play The Lyre Here
+869	15390	other	action	other	870	-1039.40	276.32	2995.27	-	-	none	-	-	870. Aranara 24 - Play The Lyre Here
+870	15391	other	action	other	871	-1168.19	267.85	3335.83	-	-	none	-	-	871. Aranara 25 - Play The Lyre Here
+871	15392	other	action	other	872	-982.72	240.94	3454.85	-	-	none	-	-	872. Aranara 26 - Play The Lyre Here
+872	15393	other	action	other	873	-798.36	12.27	3190.20	-	-	none	-	-	873. Aranara 27 - Play The Lyre Here
+873	15394	other	action	other	874	-562.39	132.64	2271.12	-	-	none	-	-	874. Aranara 28 - Hit With Dendro Here
+874	15395	other	action	other	875	-582.97	106.32	2343.71	-	-	none	-	-	875. Aranara 29 - Hit With Dendro Here
+875	15396	other	action	other	876	164.08	426.73	2135.76	-	-	none	-	-	876. Aranara 30 - Hit With Dendro Here
+876	15397	other	action	other	877	-85.58	160.95	2555.72	-	-	none	-	-	877. Aranara 31 - Hit With Dendro Here
+877	15398	other	action	other	878	-275.81	192.62	2519.35	-	-	none	-	-	878. Aranara 32 - Hit With Dendro Here
+878	15399	other	action	other	879	-468.66	201.31	3160.39	-	-	none	-	-	879. Aranara 33 - Hit With Dendro Here
+879	15400	other	action	other	880	-353.73	216.59	3367.88	-	-	none	-	-	880. Aranara 34 - Hit With Dendro Here
+880	15401	other	action	other	881	-432.00	126.51	3944.90	-	-	none	-	-	881. Aranara 35 - Hit With Dendro Here
+881	15402	other	action	other	882	-1927.38	338.82	2605.29	-	-	none	-	-	882. Aranara 36 - Hit With Dendro Here
+882	15403	other	action	other	883	-1520.98	241.74	2839.74	-	-	none	-	-	883. Aranara 37 - Hit With Dendro Here
+883	15404	other	action	other	884	-1036.35	171.00	3751.76	-	-	none	-	-	884. Aranara 38 - Hit With Dendro Here
+884	15405	other	action	other	885	-1501.62	246.15	3682.98	-	-	none	-	-	885. Aranara 39 - Hit With Dendro Here
+885	15406	other	action	other	886	-1798.12	379.30	3737.61	-	-	none	-	-	886. Aranara 40 - Hit With Dendro Here
+886	15407	other	action	other	887	-1092.00	264.26	3316.62	-	-	none	-	-	887. Aranara 41 - Hit With Dendro Here
+887	15408	other	action	-	888	-201.94	336.10	2078.37	-	-	none	-	-	888. Aranara 42
+888	15409	other	action	-	889	343.14	364.19	2535.82	-	-	none	-	-	889. Aranara 43
+889	15410	other	action	-	890	-29.30	279.04	2767.91	-	-	none	-	-	890. Aranara 44
+890	15411	other	action	-	891	-384.48	200.96	2981.60	-	-	none	-	-	891. Aranara 45
+891	15412	other	action	-	892	-623.44	146.98	3503.99	-	-	none	-	-	892. Aranara 46
+892	15413	other	action	-	893	-1089.66	274.85	2154.64	-	-	none	-	-	893. Aranara 47
+893	15414	other	action	-	894	-1132.07	258.91	2232.73	-	-	none	-	-	894. Aranara 48
+894	15415	other	action	-	895	-1787.20	301.43	2352.52	-	-	none	-	-	895. Aranara 49
+895	15416	other	action	-	896	-1836.90	135.33	3055.50	-	-	none	-	-	896. Aranara 50
+896	15417	other	action	-	897	-1950.88	206.51	2947.57	-	-	none	-	-	897. Aranara 51
+897	15418	other	action	-	898	-1696.53	181.09	3100.99	-	-	none	-	-	898. Aranara 52
+898	15419	other	action	-	899	-1185.53	235.66	3695.07	-	-	none	-	-	899. Aranara 53
+899	15420	other	action	-	900	-1007.55	336.85	3128.23	-	-	none	-	-	900. Aranara 54
+900	15421	other	action	-	901	-900.24	266.79	3425.85	-	-	none	-	-	901. Aranara 55
+901	15422	other	action	-	902	-580.26	108.31	2221.46	-	-	none	-	-	902. Aranara 56
+902	15423	other	action	-	903	-325.45	218.49	3127.77	-	-	none	-	-	903. Aranara 57
+903	15424	other	action	-	904	-728.30	222.58	3001.13	-	-	none	-	-	904. Aranara 58
+904	15425	other	action	-	905	-620.49	159.28	2721.72	-	-	none	-	-	905. Aranara 59
+905	15426	other	action	-	906	-983.30	201.20	2708.36	-	-	none	-	-	906. Aranara 60
+906	15427	other	action	-	907	-1995.78	239.75	2721.92	-	-	none	-	-	907. Aranara 61
+907	15428	other	action	-	908	-1713.90	224.96	3145.59	-	-	none	-	-	908. Aranara 62
+908	15429	other	action	-	909	-1576.78	199.79	2530.51	-	-	none	-	-	909. Aranara 63
+909	15430	other	action	-	910	-1278.49	275.25	2605.85	-	-	none	-	-	910. Aranara 64
+910	15431	other	action	-	911	-1899.19	363.69	3493.58	-	-	none	-	-	911. Aranara 65
+911	15432	other	action	-	912	-1471.06	204.36	3482.01	-	-	none	-	-	912. Aranara 66
+912	15433	other	action	-	913	-1379.71	201.29	3297.58	-	-	none	-	-	913. Aranara 67
+913	15434	other	action	-	914	-973.05	397.96	3183.01	-	-	none	-	-	914. Aranara 68
+914	15435	other	action	-	915	-907.98	197.84	3605.94	-	-	none	-	-	915. Aranara 69
+915	15436	other	action	other	916	307.27	420.78	2461.16	-	-	none	-	-	916. Hit Here With Electro - Interact
+916	15437	other	action	-	917	311.27	420.78	2464.51	-	-	none	-	-	917. Aranara 70
+917	15438	other	action	-	918	310.64	420.85	2458.43	-	-	none	-	-	918. Aranara 70
+918	15439	other	action	other	919	-996.52	261.24	2333.59	-	-	none	-	-	919. Hit Here With Electro - Interact
+919	15440	other	action	-	920	-962.08	226.71	2378.76	-	-	none	-	-	920. Aranara 71
+920	15441	other	action	-	921	-1001.22	261.23	2334.05	-	-	none	-	-	921. Aranara 71
+921	15442	other	action	-	922	-1150.04	262.04	2505.75	-	-	none	-	-	922. Dendrogranum
+922	15443	other	action	-	923	-1157.14	260.34	2513.19	-	-	none	-	-	923. Hit Here
+923	15444	other	action	-	924	-1156.87	258.42	2522.15	-	-	none	-	-	924. Hit Here
+924	15445	other	action	-	925	-1131.30	259.96	2510.74	-	-	none	-	-	925. Hit Here
+925	15446	other	action	other	926	-1136.79	262.24	2497.10	-	-	none	-	-	926. Stand Here & Kill The Enemies - Interact
+926	15447	chest	item	-	927	-1142.54	262.56	2500.24	-	-	none	-	-	927. Chest
+927	15448	other	action	other	928	-1197.01	297.63	2531.03	-	-	none	-	-	928. Hit Here With Electro - Interact
+928	15449	other	action	-	929	-1203.29	289.35	2505.56	-	-	none	-	-	929. Aranara 72
+929	15450	other	action	-	930	-1192.98	297.70	2533.88	-	-	none	-	-	930. Aranara 72
+930	15451	other	action	other	931	-1009.19	291.72	3809.05	-	-	none	-	-	931. Hit Here With Electro - Interact
+931	15452	other	action	-	932	-1009.11	291.78	3809.93	-	-	none	-	-	932. Aranara 73
+932	15453	other	action	-	933	-1006.93	291.71	3812.77	-	-	none	-	-	933. Aranara 73
+933	15454	other	action	other	934	-1320.08	299.53	3871.39	-	-	none	-	-	934. Hit Here With Electro - Interact
+934	15455	other	action	-	935	-1369.47	272.54	3880.67	-	-	none	-	-	935. Aranara 74
+935	15456	other	action	-	936	-1315.71	299.54	3868.28	-	-	none	-	-	936. Aranara 74
+936	15457	other	action	other	937	-1283.02	283.06	3562.01	-	-	none	-	-	937. Hit Here With Electro - Interact
+937	15458	other	action	-	938	-1220.92	244.27	3541.12	-	-	none	-	-	938. Aranara 75
+938	15459	other	action	-	939	-1281.63	283.06	3567.10	-	-	none	-	-	939. Aranara 75
+939	15460	other	action	other	940	-1121.58	290.49	3046.34	-	-	none	-	-	940. Hit Here With Electro - Interact
+940	15461	other	action	-	941	-1069.80	267.23	3032.81	-	-	none	-	-	941. Aranara 76
+941	15462	other	action	-	942	-1124.10	290.50	3050.78	-	-	none	-	-	942. Aranara 76
+942	15463	other	action	other	943	-950.77	411.50	3187.14	-	-	none	-	-	943. Hit Here With Electro - Interact
+943	15464	other	action	-	944	-932.19	386.10	3222.74	-	-	none	-	-	944. Aranara 77
+944	15465	other	action	-	945	-956.52	411.48	3182.61	-	-	none	-	-	945. Aranara 77
+945	15466	other	action	-	946	-277.61	193.53	3233.02	-	-	none	-	-	946. Talk To NPC x2
+946	15467	chest	item	-	947	-271.33	196.51	3222.28	-	0.97	ambiguous	-	-	947. Chest
+947	15468	chest	item	-	948	-275.39	193.69	3220.90	-	3.46	ambiguous	-	-	948. Chest
+948	15469	chest	item	-	949	-274.95	197.19	3214.31	-	2.57	ambiguous	-	-	949. Chest
+949	15470	chest	item	-	950	-279.69	195.92	3210.97	-	3.05	ambiguous	-	-	950. Chest
+950	15471	chest	item	-	951	-284.28	194.70	3210.07	-	1.33	ambiguous	-	-	951. Chest
+951	15472	chest	item	-	952	-285.41	194.50	3217.79	-	2.54	ambiguous	-	-	952. Chest
+952	15473	chest	item	-	953	-288.64	193.41	3219.10	-	2.07	ambiguous	-	-	953. Chest
+953	15474	chest	item	-	954	-289.15	193.29	3221.36	-	0.99	ambiguous	-	-	954. Chest
+954	15475	chest	item	-	955	-283.04	192.78	3223.66	-	2.58	ambiguous	-	-	955. Chest
+955	15476	chest	item	-	956	-291.72	193.46	3222.54	-	2.57	ambiguous	-	-	956. Chest
+956	15477	chest	item	-	957	-299.63	197.06	3220.17	-	2.04	ambiguous	-	-	957. Chest
+957	15478	chest	item	-	958	-289.97	193.37	3226.89	-	0.33	ambiguous	-	-	958. Chest
+958	15479	chest	item	-	959	-294.10	194.67	3230.58	-	3.37	ambiguous	-	-	959. Chest
+959	15480	chest	item	-	960	-284.83	193.10	3230.76	-	0.70	ambiguous	-	-	960. Chest
+960	15481	chest	item	-	961	-283.80	193.95	3236.84	-	2.64	ambiguous	-	-	961. Chest
+961	15482	other	action	-	962	-279.21	193.70	3237.66	-	-	none	-	-	962. Once You Reach Here, You Have All 6 Green Checkmarks
+962	15483	other	action	-	963	-2000.94	287.11	4079.73	-	-	none	-	-	963. Talk To NPC
+963	15484	other	action	-	964	-1997.24	284.07	3991.22	-	-	none	-	-	964. Teleport Here To Trigger Quest
+964	15485	other	action	-	965	-2037.66	299.91	3945.41	-	-	none	-	-	965. Teleport Here To Trigger Quest
+965	15486	other	action	-	966	-2166.99	280.53	4104.21	-	-	none	-	-	966. Teleport Here To Trigger Quest
+966	15487	other	action	-	967	-2084.27	169.29	4376.31	-	-	none	-	-	967. Teleport Here To Trigger Quest
+967	15488	other	action	-	968	-2052.59	55.35	4493.23	-	-	none	-	-	968. Teleport Here To Trigger Quest
+968	15489	other	action	-	969	-2063.18	59.39	4504.38	-	-	none	-	-	969. Talk To NPC
+969	15490	other	action	-	970	-2052.16	62.52	4509.19	-	-	none	-	-	970. Talk To NPC
+970	15491	other	action	-	971	-2062.54	49.52	4471.99	-	-	none	-	-	971. Talk To NPC
+971	15492	other	action	-	972	-2080.91	47.70	4437.50	-	-	none	-	-	972. Talk To NPC
+972	15493	other	action	-	973	-2062.73	50.26	4479.75	-	-	none	-	-	973. Teleport Here To Trigger Quest
+973	15494	other	action	-	974	-2058.83	53.38	4489.33	-	-	none	-	-	974. Talk To NPC
+974	15495	waypoint	item	-	975	-2092.89	55.01	4375.60	-	4.41	ambiguous	3	558	975. Unlock Teleport Waypoint
+975	15496	other	action	-	976	-2170.98	60.84	4303.86	-	-	none	-	-	976. Teleport Here To Trigger Quest
+976	15497	other	action	other	977	-2185.46	61.28	4298.44	-	-	none	-	-	977. Hit Here With Anemo - Start
+977	15498	other	action	-	978	-2199.30	60.97	4275.35	-	-	none	-	-	978. Stand Here & Kill The Enemies
+978	15499	other	action	-	979	-2239.10	64.17	4240.75	-	-	none	-	-	979. Start
+979	15500	other	action	-	980	-2249.41	63.96	4225.13	-	-	none	-	-	980. Teleport Here To Trigger Quest
+980	15501	other	action	-	981	-2277.45	67.22	4253.66	-	-	none	-	-	981. Teleport Here To Trigger Quest
+981	15502	other	action	-	982	-2320.70	70.07	4210.59	-	-	none	-	-	982. Teleport Here To Trigger Quest
+982	15503	other	action	-	983	-2382.00	44.41	4246.27	-	-	none	-	-	983. Light The Torches
+983	15504	other	action	-	984	-2368.40	46.36	4249.55	-	-	none	-	-	984. Light The Torches
+984	15505	other	action	-	985	-2363.36	47.68	4228.82	-	-	none	-	-	985. Light The Torches
+985	15506	other	action	other	986	-2382.02	45.14	4236.29	-	-	none	-	-	986. Hit Floating Creature With Electro - Light The Torches
+986	15507	other	action	-	987	-2358.72	47.68	4245.36	-	-	none	-	-	987. Start
+987	15508	other	action	-	988	-2459.14	27.28	4315.03	-	-	none	-	-	988. Run Straight Ahead To Trigger Quest
+988	15509	other	action	-	989	-2461.23	75.15	4356.00	-	-	none	-	-	989. Teleport Here To Trigger Quest
+989	15510	other	action	-	990	-2472.49	74.95	4357.45	-	-	none	-	-	990. Teleport Here To Trigger Quest
+990	15511	other	action	-	991	-2486.90	25.09	4332.60	-	-	none	-	-	991. Talk To NPC
+991	15512	other	action	-	992	-2481.90	25.12	4334.86	-	-	none	-	-	992. Talk To NPC
+992	15513	other	action	-	993	-2474.65	25.07	4353.77	-	-	none	-	-	993. Talk To NPC
+993	15514	other	action	-	994	-2467.07	74.97	4368.72	-	-	none	-	-	994. Interact
+994	15515	other	action	-	995	-2311.40	57.31	4486.33	-	-	none	-	-	995. Pick Up
+995	15516	other	action	-	996	-2310.68	57.41	4477.80	-	-	none	-	-	996. Place Here
+996	15517	other	action	-	997	-2285.84	59.37	4460.93	-	-	none	-	-	997. Pick Up
+997	15518	other	action	other	998	-2277.44	59.35	4469.76	-	-	none	-	-	998. Place Here - Rotate 2 Times
+998	15519	other	action	-	999	-2274.91	59.37	4449.95	-	-	none	-	-	999. Pick Up
+999	15520	other	action	-	1000	-2266.38	59.42	4458.88	-	-	none	-	-	1000. Place Here
+1000	15521	other	action	-	1001	-2268.24	59.45	4464.37	-	-	none	-	-	1001. Interact
+1001	15522	other	action	-	1002	-2262.03	63.44	4488.49	-	-	none	-	-	1002. Stand Here & Kill The Enemies
+1002	15523	other	action	-	1003	-2253.92	63.54	4491.12	-	-	none	-	-	1003. Interact
+1003	15524	other	action	-	1004	-2235.83	63.22	4518.69	-	-	none	-	-	1004. Teleport Here To Trigger Quest
+1004	15525	other	action	-	1005	-2298.39	78.82	4592.34	-	-	none	-	-	1005. Teleport Here To Trigger Quest
+1005	15526	other	action	-	1006	-2340.01	108.73	4684.08	-	-	none	-	-	1006. Teleport Here To Trigger Quest
+1006	15527	other	action	-	1007	-2472.48	114.34	4788.42	-	-	none	-	-	1007. Teleport Here To Trigger Quest
+1007	15528	other	action	-	1008	-2535.53	164.46	4904.03	-	-	none	-	-	1008. Talk To NPC
+1008	15529	other	action	-	1009	-2502.50	114.25	4804.49	-	-	none	-	-	1009. Teleport Here To Trigger Quest
+1009	15530	other	action	-	1010	-2350.83	119.04	5014.40	-	-	none	-	-	1010. Teleport Here To Trigger Quest
+1010	15531	other	action	-	1011	-2324.21	119.04	5096.42	-	-	none	-	-	1011. Interact
+1011	15532	other	action	-	1012	-2328.46	95.11	5091.13	-	-	none	-	-	1012. Pick Up
+1012	15533	other	action	other	1013	-2330.98	95.15	5079.92	-	-	none	-	-	1013. Place Here - Interact
+1013	15534	other	action	-	1014	-2284.34	113.19	5100.98	-	-	none	-	-	1014. Interact
+1014	15535	other	action	-	1015	-2342.01	119.19	5088.68	-	-	none	-	-	1015. End Point Is Here
+1015	15536	other	action	-	1016	-2377.66	119.15	5101.64	-	-	none	-	-	1016. Start
+1016	15537	other	action	-	1017	-2371.64	95.04	5078.97	-	-	none	-	-	1017. Interact
+1017	15538	other	action	-	1018	-2417.20	113.21	5100.30	-	-	none	-	-	1018. Interact
+1018	15539	other	action	-	1019	-2359.97	119.04	5088.77	-	-	none	-	-	1019. End Point Is Here
+1019	15540	waypoint	item	-	1020	-2345.30	98.13	5168.69	-	2.54	ambiguous	3	544	1020. Teleport Waypoint
+1020	15541	other	action	-	1021	-2351.04	98.04	5221.42	-	-	none	-	-	1021. Teleport Here To Trigger Quest
+1021	15542	other	action	-	1022	-2350.90	98.36	5179.08	-	-	none	-	-	1022. Teleport Here To Trigger Quest
+1022	15543	other	action	-	1023	-2418.65	132.12	5269.00	-	-	none	-	-	1023. Pick Up
+1023	15544	other	action	other	1024	-2423.55	126.03	5269.66	-	-	none	-	-	1024. Stand Here - Interact
+1024	15545	other	action	other	1025	-2425.52	98.04	5239.52	-	-	none	-	-	1025. Wait Until The Wind Stops - Interact
+1025	15546	other	action	-	1026	-2388.93	98.20	5256.91	-	-	none	-	-	1026. Interact
+1026	15547	other	action	-	1027	-2363.92	101.19	5246.67	-	-	none	-	-	1027. End Point Is Here
+1027	15548	other	action	-	1028	-2286.06	121.57	5291.77	-	-	none	-	-	1028. Interact
+1028	15549	other	action	-	1029	-2313.33	98.12	5262.00	-	-	none	-	-	1029. Interact
+1029	15550	other	action	-	1030	-2338.08	101.59	5247.20	-	-	none	-	-	1030. End Point Is Here
+1030	15551	other	action	-	1031	-2351.05	104.31	5268.98	-	-	none	-	-	1031. Interact
+1031	15552	other	action	-	1032	-2350.69	68.04	5210.31	-	-	none	-	-	1032. Teleport Here To Trigger Quest
+1032	15553	other	action	-	1033	-2350.99	74.13	5179.02	-	-	none	-	-	1033. Interact
+1033	15554	other	action	-	1034	-2349.82	173.92	5332.22	-	-	none	-	-	1034. Teleport Here To Trigger Quest
+1034	15555	other	action	other	1035	-2349.35	181.22	5422.61	-	-	none	-	-	1035. Stand Here & Kill The Enemies - Re-log If Bugged
+1035	15556	other	action	-	1036	-2349.30	186.41	5519.57	-	-	none	-	-	1036. Teleport Here To Trigger Quest
+1036	15557	other	action	-	1037	-2308.63	203.78	5573.67	-	-	none	-	-	1037. Interact
+1037	15558	other	action	-	1038	-2340.26	186.96	5550.48	-	-	none	-	-	1038. End Point Is Here
+1038	15559	other	action	-	1039	-2389.98	203.70	5573.48	-	-	none	-	-	1039. Interact
+1039	15560	other	action	-	1040	-2358.29	187.33	5550.87	-	-	none	-	-	1040. End Point Is Here
+1040	15561	other	action	-	1041	-2387.62	203.92	5513.69	-	-	none	-	-	1041. Interact
+1041	15562	other	action	-	1042	-2355.63	186.63	5536.56	-	-	none	-	-	1042. End Point Is Here
+1042	15563	other	action	-	1043	-2310.78	203.62	5513.37	-	-	none	-	-	1043. Interact
+1043	15564	other	action	-	1044	-2342.85	186.94	5536.84	-	-	none	-	-	1044. End Point Is Here
+1044	15565	other	action	-	1045	-2349.39	194.72	5561.47	-	-	none	-	-	1045. Interact
+1045	15566	other	action	-	1046	-2349.98	241.00	5556.63	-	-	none	-	-	1046. Teleport Here To Trigger Quest
+1046	15567	other	action	-	1047	-2442.69	-24.61	5660.12	-	-	none	-	-	1047. Interact
+1047	15568	other	action	-	1048	-2431.78	-30.21	5668.83	-	-	none	-	-	1048. Teleport Here To Trigger Quest
+1048	15569	other	action	-	1049	-2379.54	-63.17	5730.68	-	-	none	-	-	1049. Stand Here & Kill The Enemies
+1049	15570	other	action	-	1050	-2328.34	-63.35	5705.55	-	-	none	-	-	1050. Teleport Here To Trigger Quest
+1050	15571	other	action	-	1051	-2205.28	-41.80	5670.71	-	-	none	-	-	1051. Teleport Here To Trigger Quest
+1051	15572	other	action	-	1052	-2139.71	-51.88	5807.20	-	-	none	-	-	1052. Teleport Here To Trigger Quest
+1052	15573	other	action	-	1053	-2046.82	-22.35	5788.55	-	-	none	-	-	1053. Teleport Here To Trigger Quest
+1053	15574	other	action	-	1054	-2051.21	13.82	5708.34	-	-	none	-	-	1054. Teleport Here To Trigger Quest
+1054	15575	other	action	-	1055	-2027.30	7.55	5647.16	-	-	none	-	-	1055. Teleport Here To Trigger Quest
+1055	15576	other	action	-	1056	-2042.25	-6.50	5530.20	-	-	none	-	-	1056. Teleport Here To Trigger Quest
+1056	15577	waypoint	item	-	1057	-2052.53	-4.69	5536.44	-	2.83	ambiguous	3	548	1057. Teleport Waypoint
+1057	15578	other	action	-	1058	-2087.36	-43.11	5561.64	-	-	none	-	-	1058. Teleport Here To Trigger Quest
+1058	15579	other	action	-	1059	-2180.90	-21.70	5571.44	-	-	none	-	-	1059. Interact
+1059	15580	puzzle_chest	action	-	1060	-2195.52	5.35	5599.72	-	-	none	-	-	1060. Pick Up
+1060	15581	other	action	other	1061	-2217.53	-9.49	5568.43	-	-	none	-	-	1061. Place Here - Interact
+1061	15582	other	action	-	1062	-2200.25	-9.21	5550.28	-	-	none	-	-	1062. Light The Torches
+1062	15583	other	action	-	1063	-2200.28	-9.60	5577.45	-	-	none	-	-	1063. Light The Torches
+1063	15581	other	action	other	1064	-2217.53	-9.49	5568.43	-	-	none	-	-	1064. Place Here - Interact
+1064	15584	other	action	-	1065	-2227.72	-9.49	5550.29	-	-	none	-	-	1065. Light The Torches
+1065	15585	other	action	-	1066	-2214.99	-9.41	5588.13	-	-	none	-	-	1066. Light The Torches
+1066	15586	chest	item	-	1067	-2239.24	-12.72	5568.45	-	15.33	none	-	-	1067. Chest
+1067	15587	other	action	-	1068	-2201.25	2.42	5590.82	-	-	none	-	-	1068. Open Door
+1068	15588	other	action	-	1069	-2281.01	2.30	5553.99	-	-	none	-	-	1069. Rotate 2 Times
+1069	15589	other	action	-	1070	-2282.11	2.30	5581.22	-	-	none	-	-	1070. Rotate 1 Time
+1070	15590	other	action	-	1071	-2256.75	2.30	5554.14	-	-	none	-	-	1071. Rotate 1 Time
+1071	15591	other	action	-	1072	-2255.29	2.30	5581.52	-	-	none	-	-	1072. Rotate 2 Times
+1072	15592	other	action	-	1073	-2268.47	2.30	5620.07	-	-	none	-	-	1073. Pick Up
+1073	15593	other	action	other	1074	-2268.67	2.42	5610.98	-	-	none	-	-	1074. Place Here - Interact
+1074	15594	other	action	-	1075	-2199.53	2.25	5568.39	-	-	none	-	-	1075. Interact
+1075	15595	other	action	-	1076	-2186.40	8.32	5541.57	-	-	none	-	-	1076. Interact
+1076	15596	other	action	-	1077	-2150.43	26.32	5575.58	-	-	none	-	-	1077. Interact
+1077	15597	other	action	-	1078	-2203.87	45.02	5577.38	-	-	none	-	-	1078. End Point Is Here
+1078	15598	other	action	-	1079	-2148.99	8.31	5569.69	-	-	none	-	-	1079. Interact
+1079	15599	other	action	-	1080	-2163.54	12.78	5580.15	-	-	none	-	-	1080. Pick Up
+1080	15600	other	action	-	1081	-2157.75	8.46	5548.38	-	-	none	-	-	1081. Place Here
+1081	15601	other	action	-	1082	-2154.04	8.30	5556.51	-	-	none	-	-	1082. Interact
+1082	15602	other	action	-	1083	-2158.21	8.45	5569.18	-	-	none	-	-	1083. Interact
+1083	15603	other	action	-	1084	-2150.79	26.32	5561.48	-	-	none	-	-	1084. Interact
+1084	15604	other	action	-	1085	-2203.83	45.07	5560.22	-	-	none	-	-	1085. End Point Is Here
+1085	15605	other	action	-	1086	-2259.16	47.01	5568.38	-	-	none	-	-	1086. Teleport Here To Trigger Quest
+1086	15606	other	action	-	1087	-2490.00	112.96	4809.05	-	-	none	-	-	1087. Stand Here & Kill The Enemies
+1087	15607	other	action	-	1088	-1749.20	113.89	5047.19	-	-	none	-	-	1088. Teleport Here To Trigger Quest
+1088	15608	other	action	-	1089	-1434.53	90.26	4774.63	-	-	none	-	-	1089. Teleport Here To Trigger Quest
+1089	15609	other	action	-	1090	-1441.85	82.26	4732.81	-	-	none	-	-	1090. Teleport Here To Trigger Quest
+1090	15610	other	action	-	1091	-1508.09	78.56	4749.53	-	-	none	-	-	1091. You Should Turn Off Kill Aura
+1091	15611	other	action	-	1092	-1550.73	80.27	4725.13	-	-	none	-	-	1092. Stand Here & Kill The Enemies
+1092	15612	other	action	-	1093	-1592.21	84.70	4739.15	-	-	none	-	-	1093. Interact
+1093	15613	other	action	-	1094	-1554.04	82.88	4746.76	-	-	none	-	-	1094. Interact
+1094	15614	other	action	-	1095	-1585.32	82.91	4731.56	-	-	none	-	-	1095. Talk To NPC
+1095	15615	other	action	-	1096	-1309.25	72.45	4527.96	-	-	none	-	-	1096. Interact
+1096	15616	other	action	-	1097	-1299.04	46.49	4547.42	-	-	none	-	-	1097. Interact
+1097	15617	other	action	other	1098	-1299.06	26.68	4547.49	-	-	none	-	-	1098. Stand Here & Kill The Enemies - Interact
+1098	15618	other	action	-	1099	-1659.19	99.25	4511.46	-	-	none	-	-	1099. Interact
+1099	15619	other	action	-	1100	-1685.12	25.76	4536.89	-	-	none	-	-	1100. Interact
+1100	15620	other	action	-	1101	-1443.73	35.09	4725.39	-	-	none	-	-	1101. Interact
+1101	15621	other	action	-	1102	-1419.43	13.47	4704.32	-	-	none	-	-	1102. Interact
+1102	15622	other	action	-	1103	-1417.92	13.93	4698.69	-	-	none	-	-	1103. Pick Up
+1103	15623	other	action	-	1104	-1436.82	13.60	4708.39	-	-	none	-	-	1104. Place Here
+1104	15624	other	action	-	1105	-1433.93	14.32	4714.22	-	-	none	-	-	1105. Pick Up
+1105	15625	other	action	other	1106	-1440.02	13.61	4715.08	-	-	none	-	-	1106. Place Here - Interact
+1106	15626	other	action	-	1107	-1453.64	16.32	4740.84	-	-	none	-	-	1107. Pick Up
+1107	15627	other	action	-	1108	-1434.63	13.61	4733.33	-	-	none	-	-	1108. Place Here
+1108	15624	other	action	-	1109	-1433.93	14.32	4714.22	-	-	none	-	-	1109. Pick Up
+1109	15628	other	action	-	1110	-1431.28	13.63	4744.93	-	-	none	-	-	1110. Place Here
+1110	15629	other	action	-	1111	-1433.21	13.62	4731.39	-	-	none	-	-	1111. Interact
+1111	15630	other	action	-	1112	-1430.61	14.24	4755.77	-	-	none	-	-	1112. Stand Here
+1112	15631	other	action	-	1113	-1438.46	13.52	4768.50	-	-	none	-	-	1113. Interact
+1113	15632	other	action	-	1114	-1455.87	1.47	4749.64	-	-	none	-	-	1114. Interact
+1114	15633	chest	item	-	1115	-1461.51	1.54	4737.80	-	10.46	none	-	-	1115. Chest
+1115	15634	other	action	-	1116	-1443.42	1.96	4764.26	-	-	none	-	-	1116. Interact
+1116	15635	other	action	-	1117	-1439.18	1.47	4753.19	-	-	none	-	-	1117. Pick Up
+1117	15636	other	action	-	1118	-1427.90	1.59	4761.38	-	-	none	-	-	1118. Place Here
+1118	15637	chest	item	-	1119	-1428.24	1.57	4754.16	-	4.28	ambiguous	-	-	1119. Chest
+1119	15638	other	action	-	1120	-1415.88	3.42	4761.65	-	-	none	-	-	1120. Pick Up
+1120	15639	other	action	other	1121	-1431.00	1.81	4752.02	-	-	none	-	-	1121. Place Here - Interact
+1121	15640	other	action	-	1122	-1451.84	1.75	4715.18	-	-	none	-	-	1122. Interact
+1122	15641	other	action	-	1123	-1425.43	3.24	4698.44	-	-	none	-	-	1123. Pick Up
+1123	15642	other	action	-	1124	-1437.57	1.63	4714.26	-	-	none	-	-	1124. Place Here
+1124	15643	other	action	-	1125	-1422.25	4.10	4729.85	-	-	none	-	-	1125. Interact
+1125	15644	other	action	-	1126	-1439.28	84.00	4746.75	-	-	none	-	-	1126. Interact
+1126	15645	other	action	-	1127	-1493.31	89.96	4426.27	-	-	none	-	-	1127. Teleport Here To Trigger Quest
+1127	15646	other	action	-	1128	-1453.90	65.86	4418.31	-	-	none	-	-	1128. Teleport Here To Trigger Quest
+1128	15647	other	action	-	1129	-1461.31	53.85	4399.18	-	-	none	-	-	1129. Teleport Here To Trigger Quest
+1129	15648	other	action	-	1130	-1469.03	52.93	4400.47	-	-	none	-	-	1130. Interact
+1130	15649	other	action	-	1131	-1487.95	47.93	4403.50	-	-	none	-	-	1131. Teleport Here To Trigger Quest
+1131	15650	other	action	-	1132	-1493.86	47.93	4423.85	-	-	none	-	-	1132. Interact
+1132	15651	other	action	-	1133	-1495.17	4.93	4415.38	-	-	none	-	-	1133. End Point Is Here
+1133	15652	other	action	-	1134	-1500.01	47.93	4385.76	-	-	none	-	-	1134. Interact
+1134	15653	other	action	-	1135	-1527.89	40.93	4374.61	-	-	none	-	-	1135. Interact
+1135	15654	other	action	-	1136	-1529.36	40.94	4380.36	-	-	none	-	-	1136. End Point Is Here
+1136	15655	other	action	-	1137	-1511.70	47.93	4407.39	-	-	none	-	-	1137. Interact
+1137	15656	other	action	-	1138	-1536.49	38.93	4410.28	-	-	none	-	-	1138. Interact
+1138	15657	other	action	-	1139	-1529.02	52.94	4404.87	-	-	none	-	-	1139. End Point Is Here
+1139	15658	other	action	-	1140	-1502.68	52.93	4367.00	-	-	none	-	-	1140. Interact
+1140	15659	other	action	-	1141	-1524.11	52.93	4409.02	-	-	none	-	-	1141. Interact
+1141	15660	other	action	-	1142	-1491.17	52.93	4441.98	-	-	none	-	-	1142. Interact
+1142	15661	other	action	-	1143	-1490.72	49.19	4403.81	-	-	none	-	-	1143. Interact
+1143	15662	other	action	-	1144	-1457.11	53.85	4398.54	-	-	none	-	-	1144. Teleport Here To Trigger Quest
+1144	15663	other	action	-	1145	-1503.08	96.10	4365.53	-	-	none	-	-	1145. Teleport Here To Trigger Quest
+1145	15664	other	action	-	1146	-1494.05	151.19	4422.54	-	-	none	-	-	1146. Teleport Here To Trigger Quest
+1146	15665	other	action	-	1147	-1496.00	148.85	4409.78	-	-	none	-	-	1147. Stand Here & Kill The Enemies
+1147	15666	puzzle_chest	action	-	1148	-1502.32	154.06	4370.29	-	-	none	-	-	1148. Teleport Here To Trigger Quest
+1148	15667	other	action	-	1149	-1500.64	170.95	4382.25	-	-	none	-	-	1149. Teleport Here To Trigger Quest
+1149	15668	other	action	-	1150	-1495.90	171.25	4412.87	-	-	none	-	-	1150. Teleport Here To Trigger Quest
+1150	15669	other	action	-	1151	-1498.27	170.95	4398.51	-	-	none	-	-	1151. Stand Here & Kill The Enemies
+1151	15670	other	action	-	1152	-1487.95	88.93	4458.75	-	-	none	-	-	1152. Teleport Here To Trigger Quest
+1152	15671	other	action	-	1153	-320.11	133.29	5971.22	-	-	none	-	-	1153. Dig Up
+1153	15672	other	action	-	1154	-476.04	230.16	2765.30	-	-	none	-	-	1154. Talk To NPC
+1154	15673	other	action	-	1155	-219.51	172.94	6080.90	-	-	none	-	-	1155. Teleport Here To Trigger Quest
+1155	15674	other	action	-	1156	-78.84	202.78	6152.94	-	-	none	-	-	1156. Teleport Here To Trigger Quest
+1156	15675	other	action	-	1157	-51.19	217.91	6202.58	-	-	none	-	-	1157. Talk To NPC
+1157	15676	other	action	-	1158	-52.69	212.71	6183.38	-	-	none	-	-	1158. Follow NPC
+1158	15677	other	action	-	1159	57.43	234.51	6156.78	-	-	none	-	-	1159. Teleport Here To Trigger Quest
+1159	15678	other	action	-	1160	94.25	228.04	6153.84	-	-	none	-	-	1160. Teleport Here To Trigger Quest
+1160	15679	other	action	-	1161	128.91	216.17	6145.93	-	-	none	-	-	1161. Teleport Here To Trigger Quest
+1161	15680	other	action	-	1162	155.31	203.55	6140.27	-	-	none	-	-	1162. Teleport Here To Trigger Quest
+1162	15681	other	action	-	1163	163.77	201.42	6127.63	-	-	none	-	-	1163. Stand Here & Kill The Enemies
+1163	15682	other	action	-	1164	184.86	205.83	6122.31	-	-	none	-	-	1164. Follow NPC
+1164	15683	other	action	-	1165	255.56	202.03	6159.24	-	-	none	-	-	1165. Rock Pile
+1165	15684	other	action	-	1166	374.38	278.94	6199.51	-	-	none	-	-	1166. Teleport Here To Trigger Quest
+1166	15685	other	action	-	1167	379.55	281.41	6208.85	-	-	none	-	-	1167. Talk To NPC
+1167	15686	other	action	-	1168	497.28	323.95	6209.43	-	-	none	-	-	1168. Teleport Here To Trigger Quest
+1168	15687	other	action	-	1169	518.81	229.42	6681.96	-	-	none	-	-	1169. Teleport Here To Trigger Quest
+1169	15688	other	action	-	1170	536.88	228.26	6692.95	-	-	none	-	-	1170. Teleport Here To Trigger Quest
+1170	15689	other	action	-	1171	560.74	225.92	6691.69	-	-	none	-	-	1171. Teleport Here To Trigger Quest
+1171	15690	other	action	-	1172	580.53	223.78	6683.13	-	-	none	-	-	1172. Teleport Here To Trigger Quest
+1172	15691	other	action	-	1173	593.48	218.79	6677.96	-	-	none	-	-	1173. Teleport Here To Trigger Quest
+1173	15692	other	action	-	1174	625.82	198.49	6676.29	-	-	none	-	-	1174. Teleport Here To Trigger Quest
+1174	15693	other	action	-	1175	661.29	172.63	6675.74	-	-	none	-	-	1175. Teleport Here To Trigger Quest
+1175	15694	other	action	-	1176	672.33	158.44	6686.25	-	-	none	-	-	1176. Teleport Here To Trigger Quest
+1176	15695	waypoint	item	-	1177	682.15	156.91	6746.25	-	2.35	ambiguous	3	748	1177. Teleport Waypoint
+1177	15696	other	action	-	1178	675.28	183.73	6587.91	-	-	none	-	-	1178. Teleport Here To Trigger Quest
+1178	15697	other	action	-	1179	673.32	201.06	6538.40	-	-	none	-	-	1179. Teleport Here To Trigger Quest
+1179	15698	other	action	-	1180	672.29	211.95	6509.51	-	-	none	-	-	1180. Teleport Here To Trigger Quest
+1180	15699	other	action	-	1181	686.15	251.01	6448.16	-	-	none	-	-	1181. Teleport Here To Trigger Quest
+1181	15700	other	action	-	1182	707.89	277.38	6421.40	-	-	none	-	-	1182. Teleport Here To Trigger Quest
+1182	15701	other	action	-	1183	723.09	296.46	6377.02	-	-	none	-	-	1183. Teleport Here To Trigger Quest
+1183	15702	other	action	-	1184	740.12	304.74	6348.68	-	-	none	-	-	1184. Teleport Here To Trigger Quest
+1184	15703	other	action	-	1185	576.33	340.00	6042.47	-	-	none	-	-	1185. Teleport Here To Trigger Quest
+1185	15704	other	action	-	1186	588.37	308.77	5771.40	-	-	none	-	-	1186. Teleport Here To Trigger Quest
+1186	15705	puzzle_chest	action	-	1187	389.77	313.27	5704.14	-	-	none	-	-	1187. Talk To NPC
+1187	15706	other	action	-	1188	885.88	380.81	6057.15	-	-	none	-	-	1188. Teleport Here To Trigger Quest
+1188	15707	other	action	-	1189	1009.89	416.23	6021.54	-	-	none	-	-	1189. Talk To NPC
+1189	15708	other	action	-	1190	987.76	422.27	6147.51	-	-	none	-	-	1190. Teleport Here To Trigger Quest
+1190	15709	other	action	-	1191	1008.71	427.89	6133.36	-	-	none	-	-	1191. Escort This Creature
+1191	15710	other	action	-	1192	993.64	425.61	6198.49	-	-	none	-	-	1192. Hit Here With Anemo
+1192	15711	other	action	-	1193	992.28	426.69	6204.88	-	-	none	-	-	1193. Hit Here With Anemo
+1193	15712	other	action	other	1194	975.53	429.87	6205.13	-	-	none	-	-	1194. Hit Here With Anemo - Pick Up
+1194	15713	other	action	-	1195	1096.61	436.22	6080.27	-	-	none	-	-	1195. Interact
+1195	15714	other	action	-	1196	1018.31	445.78	6138.95	-	-	none	-	-	1196. Interact
+1196	15715	other	action	-	1197	944.55	405.52	6085.81	-	-	none	-	-	1197. Interact
+1197	15716	other	action	-	1198	1015.36	427.96	5974.25	-	-	none	-	-	1198. Interact
+1198	15717	other	action	-	1199	1033.69	442.77	5929.90	-	-	none	-	-	1199. Interact
+1199	15718	other	action	-	1200	376.08	308.24	6932.46	-	-	none	-	-	1200. Challenge
+1200	15719	other	action	-	1201	361.58	309.52	6933.62	-	-	none	-	-	1201. Stand Here
+1201	15720	other	action	-	1202	323.61	308.92	6951.65	-	-	none	-	-	1202. Stand Here
+1202	15721	other	action	-	1203	299.23	301.87	6929.13	-	-	none	-	-	1203. Stand Here
+1203	15722	other	action	-	1204	279.00	314.09	6982.41	-	-	none	-	-	1204. Stand Here
+1204	15723	other	action	-	1205	346.13	323.11	6974.36	-	-	none	-	-	1205. Stand Here
+1205	15724	other	action	-	1206	387.76	322.76	7001.75	-	-	none	-	-	1206. Stand Here
+1206	15725	other	action	-	1207	418.51	312.56	6971.58	-	-	none	-	-	1207. Stand Here
+1207	15726	other	action	-	1208	396.06	307.32	6938.94	-	-	none	-	-	1208. Pick Up
+1208	15727	other	action	-	1209	455.62	215.00	6085.93	-	-	none	-	-	1209. Challenge
+1209	15728	other	action	-	1210	444.71	216.21	6096.76	-	-	none	-	-	1210. Pick Up
+1210	15729	other	action	-	1211	866.63	215.39	5625.18	-	-	none	-	-	1211. Challenge
+1211	15730	other	action	-	1212	857.74	209.45	5595.58	-	-	none	-	-	1212. Challenge
+1212	15731	other	action	-	1213	878.16	204.54	5597.44	-	-	none	-	-	1213. Challenge
+1213	15732	other	action	-	1214	890.66	196.15	5562.53	-	-	none	-	-	1214. Pick Up
+1214	15733	other	action	-	1215	1016.57	416.93	6019.34	-	-	none	-	-	1215. Teleport Here To Trigger Quest
+1215	15734	other	action	-	1216	1033.08	421.13	6009.98	-	-	none	-	-	1216. Interact
+1216	15735	other	action	-	1217	1017.17	418.64	6034.41	-	-	none	-	-	1217. Interact
+1217	15736	other	action	-	1218	1022.41	420.19	6081.59	-	-	none	-	-	1218. Interact
+1218	15737	other	action	-	1219	1001.76	415.23	6061.32	-	-	none	-	-	1219. Interact
+1219	15738	other	action	-	1220	1004.59	417.14	6042.82	-	-	none	-	-	1220. Interact
+1220	15739	other	action	other	1221	1006.65	417.05	6043.59	-	-	none	-	-	1221. Hit - Hit - Hit - Plunging Attack
+1221	15740	other	action	other	1222	1018.49	418.72	6035.39	-	-	none	-	-	1222. Hit - X - Hit - Plunging Attack
+1222	15741	other	action	other	1223	1033.59	421.27	6011.84	-	-	none	-	-	1223. Hit - X - Hit - Plunging Attack
+1223	15742	other	action	other	1224	1003.67	415.46	6061.00	-	-	none	-	-	1224. Hit - Plunging Attack - X - Plunging Attack
+1224	15743	other	action	other	1225	1023.19	420.30	6080.21	-	-	none	-	-	1225. Hit - Hit - Hit - Plunging Attack
+1225	15744	other	action	-	1226	741.26	209.69	6013.66	-	-	none	-	-	1226. Teleport Here To Trigger Quest
+1226	15745	other	action	other	1227	740.56	209.57	6016.98	-	-	none	-	-	1227. Use Sorush - Video #1 In File
+1227	15746	other	action	-	1228	738.81	206.45	6024.77	-	-	none	-	-	1228. Follow This
+1228	15747	other	action	-	1229	773.50	218.86	6129.18	-	-	none	-	-	1229. Use Sorush
+1229	15748	other	action	-	1230	760.46	199.74	6142.90	-	-	none	-	-	1230. Follow This
+1230	15749	other	action	-	1231	892.97	199.80	6074.28	-	-	none	-	-	1231. Teleport Here To Trigger Quest
+1231	15750	other	action	-	1232	905.01	213.55	6077.43	-	-	none	-	-	1232. Use Sorush
+1232	15751	other	action	-	1233	877.03	199.89	6071.43	-	-	none	-	-	1233. Talk To NPC
+1233	15752	other	action	-	1234	890.52	220.05	6078.51	-	-	none	-	-	1234. Wait For NPC To Come Up Here Then Defeat Enemies
+1234	15753	puzzle_chest	action	-	1235	875.90	250.02	6018.24	-	-	none	-	-	1235. Pick Up
+1235	15754	other	action	-	1236	855.07	254.29	6005.33	-	-	none	-	-	1236. Place Here
+1236	15755	other	action	-	1237	835.92	254.47	5995.43	-	-	none	-	-	1237. Teleport Here To Trigger Quest
+1237	15756	other	action	-	1238	400.23	309.32	5667.50	-	-	none	-	-	1238. Teleport Here To Trigger Quest
+1238	15757	other	action	-	1239	388.61	313.47	5704.16	-	-	none	-	-	1239. Talk To NPC
+1239	15757	other	action	-	1240	388.61	313.47	5704.16	-	-	none	-	-	1240. Talk To NPC
+1240	15758	other	action	-	1241	623.20	311.10	5617.92	-	-	none	-	-	1241. Teleport Here To Trigger Quest
+1241	15759	other	action	-	1242	610.81	315.00	5648.71	-	-	none	-	-	1242. Teleport Here To Trigger Quest
+1242	15760	other	action	-	1243	600.70	312.65	5665.05	-	-	none	-	-	1243. Teleport Here To Trigger Quest
+1243	15761	other	action	-	1244	589.84	311.68	5666.09	-	-	none	-	-	1244. Teleport Here To Trigger Quest
+1244	15762	other	action	-	1245	585.69	311.55	5667.35	-	-	none	-	-	1245. Use Sorush
+1245	15763	other	action	-	1246	379.46	281.46	6210.19	-	-	none	-	-	1246. Talk To NPC
+1246	15764	other	action	-	1247	852.20	222.16	5736.20	-	-	none	-	-	1247. Teleport Here To Trigger Quest
+1247	15765	other	action	other	1248	837.76	194.72	5594.40	-	-	none	-	-	1248. Use Sorush - Hold E
+1248	15766	other	action	-	1249	807.31	194.36	5586.88	-	-	none	-	-	1249. Use Sorush
+1249	15767	other	action	-	1250	506.30	230.44	6677.02	-	-	none	-	-	1250. Teleport Here To Trigger Quest
+1250	15768	other	action	-	1251	731.34	144.84	6682.38	-	-	none	-	-	1251. Use Sorush
+1251	15769	other	action	-	1252	757.22	207.12	6213.22	-	-	none	-	-	1252. Teleport Here To Trigger Quest
+1252	15770	other	action	-	1253	790.80	214.69	6268.86	-	-	none	-	-	1253. Teleport Here To Trigger Quest
+1253	15771	waypoint	item	-	1254	820.39	203.20	6320.37	-	1.48	ambiguous	3	754	1254. Teleport Waypoint
+1254	15772	other	action	-	1255	814.77	204.64	6300.00	-	-	none	-	-	1255. Teleport Here To Trigger Quest
+1255	15773	other	action	-	1256	829.96	195.78	6313.40	-	-	none	-	-	1256. Teleport Here To Trigger Quest
+1256	15774	other	action	-	1257	846.32	184.91	6326.00	-	-	none	-	-	1257. Teleport Here To Trigger Quest
+1257	15775	other	action	-	1258	904.41	147.05	6324.17	-	-	none	-	-	1258. Talk To NPC
+1258	15776	other	action	other	1259	908.13	147.67	6317.45	-	-	none	-	-	1259. Rotate Top 1 Time - Rotate Middle 2 Times
+1259	15777	other	action	-	1260	935.32	140.52	6354.34	-	-	none	-	-	1260. Teleport Here To Trigger Quest
+1260	15778	other	action	-	1261	1111.06	135.69	6357.19	-	-	none	-	-	1261. Escort This Creature
+1261	15779	other	action	-	1262	1051.81	148.67	6391.64	-	-	none	-	-	1262. Interact
+1262	15780	other	action	-	1263	1074.03	143.50	6428.87	-	-	none	-	-	1263. Pick Up
+1263	15781	other	action	-	1264	1057.64	141.91	6419.27	-	-	none	-	-	1264. Escort This Creature
+1264	15782	other	action	other	1265	1031.11	135.46	6417.44	-	-	none	-	-	1265. Rotate Top 2 Times - Rotate Middle 1 Time - Rotate Bottom 2 Times
+1265	15783	other	action	-	1266	1028.21	135.36	6409.62	-	-	none	-	-	1266. Escort This Creature
+1266	15784	other	action	-	1267	963.68	142.28	6391.64	-	-	none	-	-	1267. Interact
+1267	15785	other	action	-	1268	936.66	140.53	6356.14	-	-	none	-	-	1268. Teleport Here To Trigger Quest
+1268	15786	other	action	-	1269	934.03	141.99	6362.48	-	-	none	-	-	1269. Interact
+1269	15787	other	action	-	1270	978.96	135.02	6412.49	-	-	none	-	-	1270. Teleport Here To Trigger Quest
+1270	15788	other	action	-	1271	983.48	135.01	6416.31	-	-	none	-	-	1271. Rotate 1 Time
+1271	15789	other	action	-	1272	919.96	125.32	6501.44	-	-	none	-	-	1272. Pick Up
+1272	15790	other	action	-	1273	865.92	103.68	6563.91	-	-	none	-	-	1273. Pick Up
+1273	15791	other	action	-	1274	889.44	99.81	6478.60	-	-	none	-	-	1274. Place Here
+1274	15792	other	action	-	1275	905.34	99.70	6490.08	-	-	none	-	-	1275. Place Here
+1275	15793	other	action	-	1276	880.76	99.72	6479.56	-	-	none	-	-	1276. Rotate 1 Time
+1276	15794	other	action	-	1277	893.71	99.74	6477.08	-	-	none	-	-	1277. Rotate 3 Times
+1277	15795	chest	item	-	1278	914.21	99.73	6474.34	-	5.24	ambiguous	-	-	1278. Chest
+1278	15796	other	action	-	1279	882.60	99.70	6478.58	-	-	none	-	-	1279. Rotate 2 Times
+1279	15797	other	action	-	1280	878.79	99.70	6488.70	-	-	none	-	-	1280. Rotate 1 Time
+1280	15798	other	action	-	1281	880.16	99.70	6505.89	-	-	none	-	-	1281. Rotate 2 Times
+1281	15799	other	action	-	1282	880.81	99.75	6507.44	-	-	none	-	-	1282. Rotate 3 Times
+1282	15800	other	action	-	1283	875.46	99.71	6515.41	-	-	none	-	-	1283. Rotate 1 Time
+1283	15801	other	action	-	1284	893.82	99.69	6506.90	-	-	none	-	-	1284. Rotate 1 Time
+1284	15802	other	action	-	1285	903.12	99.69	6485.79	-	-	none	-	-	1285. Rotate 2 Times
+1285	15803	other	action	-	1286	909.82	99.69	6493.21	-	-	none	-	-	1286. Rotate 2 Times
+1286	15804	other	action	-	1287	1030.72	111.99	6462.88	-	-	none	-	-	1287. Teleport Here To Trigger Quest
+1287	15805	other	action	-	1288	1101.64	102.31	6496.86	-	-	none	-	-	1288. Teleport Here To Trigger Quest
+1288	15806	other	action	-	1289	1114.95	102.26	6508.95	-	-	none	-	-	1289. Interact
+1289	15807	other	action	-	1290	1101.68	102.26	6498.78	-	-	none	-	-	1290. Investigate
+1290	15808	other	action	-	1291	1104.38	102.27	6502.08	-	-	none	-	-	1291. Stand Here & Kill The Enemies
+1291	15809	other	action	-	1292	1103.33	102.26	6496.53	-	-	none	-	-	1292. Interact
+1292	15810	other	action	-	1293	1171.62	115.50	6530.48	-	-	none	-	-	1293. Interact
+1293	15811	other	action	-	1294	1241.76	100.33	6584.39	-	-	none	-	-	1294. Use Sorush
+1294	15812	other	action	-	1295	1222.56	103.52	6556.75	-	-	none	-	-	1295. Teleport Here To Trigger Quest
+1295	15813	other	action	-	1296	369.53	231.55	6738.11	-	-	none	-	-	1296. Teleport Here To Trigger Quest
+1296	15814	other	action	-	1297	558.98	163.89	6773.55	-	-	none	-	-	1297. Teleport Here To Trigger Quest
+1297	15815	other	action	-	1298	557.15	164.70	6768.78	-	-	none	-	-	1298. Teleport Here To Trigger Quest
+1298	15816	other	action	-	1299	555.89	163.82	6728.72	-	-	none	-	-	1299. Teleport Here To Trigger Quest
+1299	15817	other	action	-	1300	529.57	163.45	6708.66	-	-	none	-	-	1300. Teleport Here To Trigger Quest
+1300	15818	waypoint	item	-	1301	549.48	143.48	6680.09	-	1.60	ambiguous	3	745	1301. Unlock Teleport Waypoint
+1301	15819	other	action	other	1302	575.88	138.18	6657.66	-	-	none	-	-	1302. Use Sorush - Hold E
+1302	15820	other	action	-	1303	547.80	111.80	6559.65	-	-	none	-	-	1303. Teleport Here To Trigger Quest
+1303	15821	other	action	-	1304	492.91	139.60	6566.32	-	-	none	-	-	1304. Teleport Here To Trigger Quest
+1304	15822	other	action	-	1305	467.26	146.52	6555.11	-	-	none	-	-	1305. Teleport Here To Trigger Quest
+1305	15823	other	action	-	1306	482.00	136.23	6522.61	-	-	none	-	-	1306. Teleport Here To Trigger Quest
+1306	15824	other	action	-	1307	472.60	118.15	6483.94	-	-	none	-	-	1307. Teleport Here To Trigger Quest
+1307	15825	other	action	-	1308	468.21	127.31	6376.41	-	-	none	-	-	1308. Teleport Here To Trigger Quest
+1308	15826	waypoint	item	-	1309	480.36	130.07	6359.90	-	3.49	ambiguous	3	747	1309. Teleport Waypoint
+1309	15827	other	action	-	1310	466.56	123.23	6347.94	-	-	none	-	-	1310. Teleport Here To Trigger Quest
+1310	15828	other	action	-	1311	485.28	124.24	6319.82	-	-	none	-	-	1311. Pick Up
+1311	15829	other	action	-	1312	477.50	123.23	6330.08	-	-	none	-	-	1312. Rotate 2 Times
+1312	15830	other	action	-	1313	476.81	123.38	6332.08	-	-	none	-	-	1313. Move
+1313	15831	other	action	-	1314	476.56	123.47	6345.04	-	-	none	-	-	1314. Teleport Here To Trigger Quest
+1314	15832	other	action	-	1315	579.22	120.56	6315.63	-	-	none	-	-	1315. Interact
+1315	15833	other	action	-	1316	593.31	110.10	6328.47	-	-	none	-	-	1316. Interact
+1316	15834	other	action	-	1317	555.36	112.19	6322.83	-	-	none	-	-	1317. Interact
+1317	15835	other	action	-	1318	564.54	109.46	6324.16	-	-	none	-	-	1318. Pick Up
+1318	15836	other	action	-	1319	482.17	123.18	6332.93	-	-	none	-	-	1319. Teleport Here To Trigger Quest
+1319	15837	other	action	-	1320	468.65	123.19	6315.97	-	-	none	-	-	1320. Place Here
+1320	15838	other	action	-	1321	476.93	123.33	6319.92	-	-	none	-	-	1321. Move
+1321	15839	other	action	-	1322	466.92	123.38	6320.33	-	-	none	-	-	1322. Rotate 2 Times
+1322	15840	other	action	-	1323	458.36	123.18	6346.67	-	-	none	-	-	1323. Place Here
+1323	15841	other	action	-	1324	457.30	123.39	6341.60	-	-	none	-	-	1324. Rotate 2 Times
+1324	15842	other	action	-	1325	362.79	128.17	6285.26	-	-	none	-	-	1325. Teleport Here To Trigger Quest
+1325	15843	combat_chest	item	other	1326	379.12	118.31	6283.67	-	5.73	ambiguous	-	-	1326. Stand Here Defeat Monsters To Open Door - Combat Chest
+1326	15844	other	action	-	1327	322.29	145.17	6227.94	-	-	none	-	-	1327. Pick Up
+1327	15845	other	action	-	1328	438.07	147.17	6321.81	-	-	none	-	-	1328. Teleport Here To Trigger Quest
+1328	15846	other	action	-	1329	479.29	123.23	6344.93	-	-	none	-	-	1329. Place Here
+1329	15847	other	action	-	1330	456.38	123.34	6345.57	-	-	none	-	-	1330. Place Here
+1330	15848	other	action	-	1331	456.16	123.34	6342.49	-	-	none	-	-	1331. Move
+1331	15849	other	action	-	1332	455.56	123.30	6332.22	-	-	none	-	-	1332. Rotate 2 Times
+1332	15850	other	action	-	1333	464.81	123.35	6320.38	-	-	none	-	-	1333. Rotate 1 Time
+1333	15851	other	action	-	1334	464.83	123.18	6319.69	-	-	none	-	-	1334. Move
+1334	15852	other	action	-	1335	476.06	123.19	6318.97	-	-	none	-	-	1335. Move
+1335	15853	other	action	-	1336	475.98	123.34	6329.78	-	-	none	-	-	1336. Rotate 3 Times
+1336	15854	other	action	-	1337	442.39	147.16	6344.92	-	-	none	-	-	1337. Rotate Bottom 1 Time
+1337	15855	other	action	other	1338	474.04	147.00	6303.39	-	-	none	-	-	1338. Rotate Top 1 Time - Rotate Middle 1 Time
+1338	15856	other	action	-	1339	491.00	147.03	6344.35	-	-	none	-	-	1339. Rotate Top 1 Time
+1339	15857	other	action	-	1340	465.69	124.46	6330.86	-	-	none	-	-	1340. Stand Here
+1340	15858	other	action	-	1341	466.06	81.38	6330.68	-	-	none	-	-	1341. Stand Here & Kill The Enemies
+1341	15859	other	action	-	1342	466.21	49.33	6330.59	-	-	none	-	-	1342. Stand Here & Kill The Enemies
+1342	15860	other	action	-	1343	466.10	18.09	6330.79	-	-	none	-	-	1343. Stand Here & Kill The Enemies
+1343	15861	other	action	-	1344	472.98	-0.99	6351.54	-	-	none	-	-	1344. Use Sorush
+1344	15862	other	action	-	1345	471.48	-2.99	6345.56	-	-	none	-	-	1345. Talk To NPC
+1345	15863	other	action	-	1346	417.60	309.75	5714.56	-	-	none	-	-	1346. Teleport Here To Trigger Quest
+1346	15864	other	action	-	1347	389.47	313.49	5705.29	-	-	none	-	-	1347. Talk To NPC
+1347	15865	other	action	-	1348	367.75	242.55	6501.85	-	-	none	-	-	1348. Teleport Here To Trigger Quest
+1348	15866	other	action	-	1349	371.76	243.03	6500.65	-	-	none	-	-	1349. Interact
+1349	15867	other	action	-	1350	520.05	256.61	6349.99	-	-	none	-	-	1350. Interact
+1350	15868	other	action	-	1351	552.48	274.86	6548.55	-	-	none	-	-	1351. Teleport Here To Trigger Quest
+1351	15869	other	action	-	1352	567.30	333.14	6541.27	-	-	none	-	-	1352. Hit This
+1352	15870	other	action	-	1353	552.08	274.99	6545.81	-	-	none	-	-	1353. Interact
+1353	15871	other	action	-	1354	456.46	267.78	6311.89	-	-	none	-	-	1354. Teleport Here To Trigger Quest
+1354	15872	other	action	-	1355	469.52	300.94	6312.89	-	-	none	-	-	1355. Hit This
+1355	15873	other	action	-	1356	456.33	267.71	6314.44	-	-	none	-	-	1356. Interact
+1356	15874	other	action	-	1357	591.09	264.35	6449.22	-	-	none	-	-	1357. Interact
+1357	15875	other	action	-	1358	457.56	234.43	6366.97	-	-	none	-	-	1358. Talk To NPC
+1358	15876	other	action	-	1359	456.43	227.76	6379.12	-	-	none	-	-	1359. Follow NPC
+1359	15877	other	action	-	1360	455.35	214.48	6455.22	-	-	none	-	-	1360. Talk To NPC
+1360	15878	other	action	wiii	1361	486.19	233.52	6453.19	-	-	none	-	-	1361. Wiiii
+1361	15879	waypoint	item	-	1362	536.93	220.97	5726.81	-	1.50	ambiguous	3	798	1362. Teleport Waypoint
+1362	15880	other	action	-	1363	610.22	261.37	5758.18	-	-	none	-	-	1363. Escort This Creature
+1363	15881	other	action	-	1364	630.04	252.69	5746.48	-	-	none	-	-	1364. Enter
+1364	15882	other	action	-	1365	8.19	3.36	51.13	-	-	none	-	-	1365. Escort This Creature
+1365	15883	other	action	-	1366	-50.06	13.42	58.29	-	-	none	-	-	1366. Pick Up
+1366	15884	other	action	-	1367	-85.64	19.37	9.67	-	-	none	-	-	1367. Escort This Creature
+1367	15885	other	action	-	1368	-98.02	32.91	-29.68	-	-	none	-	-	1368. Pick Up
+1368	15886	other	action	-	1369	-176.86	67.75	-61.44	-	-	none	-	-	1369. Exit
+1369	15887	other	action	-	1370	611.28	272.18	5673.42	-	-	none	-	-	1370. Escort This Creature
+1370	15888	other	action	-	1371	537.03	270.04	5706.99	-	-	none	-	-	1371. Escort This Creature
+1371	15889	other	action	-	1372	563.84	269.39	5671.38	-	-	none	-	-	1372. Enter
+1372	15890	other	action	-	1373	501.19	120.56	568.49	-	-	none	-	-	1373. Escort This Creature
+1373	15891	other	action	-	1374	515.34	117.43	579.26	-	-	none	-	-	1374. Pick Up
+1374	15892	other	action	-	1375	475.09	154.26	544.04	-	-	none	-	-	1375. Escort This Creature
+1375	15893	other	action	-	1376	489.42	149.96	553.75	-	-	none	-	-	1376. Pick Up
+1376	15894	other	action	-	1377	304.91	227.27	450.18	-	-	none	-	-	1377. Exit
+1377	15895	other	action	-	1378	580.13	298.87	5714.67	-	-	none	-	-	1378. Escort This Creature
+1378	15896	other	action	-	1379	601.17	311.68	5712.18	-	-	none	-	-	1379. Enter
+1379	15897	other	action	-	1380	697.07	20.40	488.47	-	-	none	-	-	1380. Interact
+1380	15898	other	action	-	1381	680.98	20.42	520.41	-	-	none	-	-	1381. Escort This Creature
+1381	15899	other	action	-	1382	643.00	21.62	502.14	-	-	none	-	-	1382. Pick Up
+1382	15900	other	action	-	1383	609.18	20.55	522.20	-	-	none	-	-	1383. Escort This Creature
+1383	15901	other	action	-	1384	612.93	21.21	564.30	-	-	none	-	-	1384. Pick Up
+1384	15902	other	action	-	1385	624.34	20.41	543.05	-	-	none	-	-	1385. Exit
+1385	15903	other	action	-	1386	586.98	212.53	5712.71	-	-	none	-	-	1386. Teleport Here To Trigger Quest
+1386	15904	other	action	-	1387	588.67	212.53	5710.18	-	-	none	-	-	1387. Interact
+1387	15905	other	action	-	1388	-474.55	230.09	2764.70	-	-	none	-	-	1388. Talk To NPC x2
+1388	15906	other	action	-	1389	-1519.94	61.20	4988.09	-	-	none	-	-	1389. Run Around Here To Trigger Quest
+1389	15907	other	action	-	1390	-1541.11	49.41	5015.81	-	-	none	-	-	1390. Talk To NPC
+1390	15908	other	action	-	1391	-1579.93	39.66	5055.81	-	-	none	-	-	1391. Talk To NPC
+1391	15909	other	action	-	1392	-1574.55	14.82	5060.90	-	-	none	-	-	1392. Talk To NPC
+1392	15910	other	action	-	1393	-1555.34	34.13	5096.77	-	-	none	-	-	1393. Teleport Here To Trigger Quest
+1393	15909	other	action	-	1394	-1574.55	14.82	5060.90	-	-	none	-	-	1394. Talk To NPC
+1394	15911	other	action	-	1395	-1552.55	14.13	5042.47	-	-	none	-	-	1395. Teleport Here To Trigger Quest
+1395	15912	other	action	-	1396	-1572.37	13.31	5131.75	-	-	none	-	-	1396. Teleport Here To Trigger Quest
+1396	15909	other	action	-	1397	-1574.55	14.82	5060.90	-	-	none	-	-	1397. Talk To NPC
+1397	15907	other	action	-	1398	-1541.11	49.41	5015.81	-	-	none	-	-	1398. Talk To NPC
+1398	15913	other	action	-	1399	-1538.64	25.14	5154.35	-	-	none	-	-	1399. Teleport Here To Trigger Quest
+1399	15914	other	action	-	1400	-1477.49	7.67	5419.13	-	-	none	-	-	1400. Teleport Here To Trigger Quest
+1400	15915	other	action	-	1401	-1537.36	54.77	5629.16	-	-	none	-	-	1401. Teleport Here To Trigger Quest
+1401	15916	other	action	-	1402	-1538.44	54.77	5622.78	-	-	none	-	-	1402. Talk To NPC
+1402	15917	other	action	-	1403	-1536.36	54.77	5634.90	-	-	none	-	-	1403. Hit 3 Times
+1403	15918	other	action	-	1404	-1539.00	54.77	5625.28	-	-	none	-	-	1404. Interact
+1404	15919	other	action	-	1405	-1651.91	26.30	5660.46	-	-	none	-	-	1405. Teleport Here To Trigger Quest
+1405	15920	other	action	-	1406	-1681.31	19.83	5655.62	-	-	none	-	-	1406. Interact
+1406	15921	other	action	-	1407	-1702.58	19.88	5667.70	-	-	none	-	-	1407. Interact
+1407	15922	other	action	-	1408	-1713.28	19.87	5654.60	-	-	none	-	-	1408. Hit 3 Times
+1408	15923	other	action	-	1409	-1725.70	23.70	5622.22	-	-	none	-	-	1409. Interact
+1409	15924	other	action	-	1410	-1735.63	23.35	5595.94	-	-	none	-	-	1410. Interact
+1410	15925	other	action	-	1411	-1729.13	23.34	5597.67	-	-	none	-	-	1411. Hit 1 Time
+1411	15926	chest	item	-	1412	-1733.35	23.34	5583.31	-	27.69	none	-	-	1412. Chest
+1412	15927	other	action	-	1413	-1739.40	23.34	5569.98	-	-	none	-	-	1413. Start
+1413	15928	waypoint	item	-	1414	-1755.95	35.40	5536.73	-	2.65	ambiguous	3	782	1414. Teleport Waypoint
+1414	15929	other	action	-	1415	-1780.49	37.57	5519.94	-	-	none	-	-	1415. Hit 1 Time
+1415	15930	other	action	-	1416	-1789.89	37.57	5518.32	-	-	none	-	-	1416. Start
+1416	15931	other	action	-	1417	-1797.50	37.57	5558.81	-	-	none	-	-	1417. Hit 2 Times
+1417	15932	other	action	-	1418	-1797.84	37.57	5566.96	-	-	none	-	-	1418. Start
+1418	15933	other	action	-	1419	-1799.20	37.57	5559.36	-	-	none	-	-	1419. Hit 2 Times
+1419	15934	other	action	-	1420	-1803.61	37.59	5542.11	-	-	none	-	-	1420. Interact
+1420	15935	other	action	-	1421	-1804.63	37.58	5522.24	-	-	none	-	-	1421. Start
+1421	15936	other	action	-	1422	-1807.01	34.57	5503.87	-	-	none	-	-	1422. Hit 2 Times
+1422	15937	other	action	-	1423	-1822.01	34.57	5509.81	-	-	none	-	-	1423. Start
+1423	15938	other	action	-	1424	-1849.90	-29.29	5512.93	-	-	none	-	-	1424. Teleport Here To Trigger Quest
+1424	15939	other	action	-	1425	-1732.76	9.85	5556.83	-	-	none	-	-	1425. Teleport Here To Trigger Quest
+1425	15940	other	action	-	1426	-1676.82	12.85	5607.52	-	-	none	-	-	1426. Hit 2 Times
+1426	15941	other	action	-	1427	-1671.19	13.32	5615.33	-	-	none	-	-	1427. Start
+1427	15942	other	action	-	1428	-1672.08	12.85	5628.02	-	-	none	-	-	1428. Teleport Here To Trigger Quest
+1428	15943	other	action	-	1429	-1704.71	19.87	5696.44	-	-	none	-	-	1429. Teleport Here To Trigger Quest
+1429	15944	other	action	-	1430	-1703.06	19.87	5693.50	-	-	none	-	-	1430. Hit 3 Times
+1430	15945	other	action	-	1431	-1689.88	23.31	5729.04	-	-	none	-	-	1431. Interact
+1431	15946	other	action	-	1432	-1682.38	23.31	5771.27	-	-	none	-	-	1432. Move
+1432	15947	other	action	-	1433	-1678.92	23.61	5786.13	-	-	none	-	-	1433. Hit 3 Times
+1433	15948	other	action	-	1434	-1668.33	23.32	5779.57	-	-	none	-	-	1434. Interact
+1434	15949	other	action	-	1435	-1656.42	23.31	5791.16	-	-	none	-	-	1435. Move
+1435	15950	other	action	-	1436	-1647.03	23.32	5787.50	-	-	none	-	-	1436. Hit 2 Times
+1436	15951	other	action	-	1437	-1642.84	23.31	5795.25	-	-	none	-	-	1437. Interact
+1437	15952	other	action	-	1438	-1645.19	23.31	5788.93	-	-	none	-	-	1438. Move
+1438	15953	chest	item	-	1439	-1651.56	23.32	5807.11	-	-	none	-	-	1439. Chest
+1439	15954	other	action	-	1440	-1647.29	23.31	5810.22	-	-	none	-	-	1440. Interact
+1440	15955	other	action	-	1441	-1664.78	25.54	5827.36	-	-	none	-	-	1441. Move
+1441	15956	other	action	-	1442	-1661.36	25.54	5851.57	-	-	none	-	-	1442. Interact
+1442	15957	other	action	-	1443	-1617.33	25.54	5868.78	-	-	none	-	-	1443. Move
+1443	15958	other	action	-	1444	-1621.09	25.55	5859.06	-	-	none	-	-	1444. Hit 1 Time
+1444	15959	other	action	-	1445	-1613.02	25.55	5856.71	-	-	none	-	-	1445. Interact
+1445	15960	other	action	-	1446	-1618.61	25.54	5858.34	-	-	none	-	-	1446. Hit 2 Times
+1446	15961	other	action	-	1447	-1636.38	25.54	5864.69	-	-	none	-	-	1447. Interact
+1447	15962	other	action	-	1448	-1656.51	25.54	5864.70	-	-	none	-	-	1448. Interact
+1448	15963	other	action	-	1449	-1686.99	22.55	5877.44	-	-	none	-	-	1449. Move
+1449	15964	other	action	-	1450	-1696.51	22.55	5880.85	-	-	none	-	-	1450. Hit 1 Time
+1450	15965	other	action	-	1451	-1696.36	22.54	5875.67	-	-	none	-	-	1451. Interact
+1451	15966	other	action	-	1452	-1600.86	2.30	5775.77	-	-	none	-	-	1452. Interact
+1452	15967	other	action	-	1453	-1640.18	26.33	5723.51	-	-	none	-	-	1453. Teleport Here To Trigger Quest
+1453	15968	other	action	-	1454	-1724.42	19.87	5680.57	-	-	none	-	-	1454. Hit 3 Times
+1454	15969	other	action	-	1455	-1761.40	23.39	5688.23	-	-	none	-	-	1455. Interact
+1455	15970	other	action	-	1456	-1783.69	23.32	5673.39	-	-	none	-	-	1456. Move
+1456	15971	other	action	-	1457	-1787.04	23.55	5654.36	-	-	none	-	-	1457. Interact
+1457	15972	other	action	-	1458	-1817.64	23.31	5631.71	-	-	none	-	-	1458. Hit 1 Time
+1458	15973	other	action	-	1459	-1812.24	23.37	5627.84	-	-	none	-	-	1459. Interact
+1459	15974	other	action	-	1460	-1817.00	23.31	5630.03	-	-	none	-	-	1460. Move
+1460	15975	other	action	-	1461	-1819.31	23.30	5621.58	-	-	none	-	-	1461. Hit 2 Times
+1461	15976	other	action	-	1462	-1810.28	23.31	5627.23	-	-	none	-	-	1462. Interact
+1462	15977	other	action	-	1463	-1832.27	23.31	5625.27	-	-	none	-	-	1463. Move
+1463	15978	other	action	-	1464	-1830.15	23.31	5633.44	-	-	none	-	-	1464. Hit 1 Time
+1464	15979	other	action	-	1465	-1840.14	23.31	5636.09	-	-	none	-	-	1465. Move
+1465	15980	other	action	-	1466	-1836.53	23.31	5649.26	-	-	none	-	-	1466. Hit 2 Times
+1466	15981	other	action	-	1467	-1836.19	23.31	5660.31	-	-	none	-	-	1467. Interact
+1467	15982	other	action	-	1468	-1844.78	26.31	5713.58	-	-	none	-	-	1468. Hit 2 Times
+1468	15983	other	action	-	1469	-1856.93	26.75	5715.97	-	-	none	-	-	1469. Interact
+1469	15984	other	action	-	1470	-1842.01	15.41	5712.11	-	-	none	-	-	1470. Interact
+1470	15985	other	action	-	1471	-1818.40	18.31	5722.41	-	-	none	-	-	1471. Hit 2 Times
+1471	15986	other	action	-	1472	-1813.23	18.98	5721.94	-	-	none	-	-	1472. Interact
+1472	15987	other	action	-	1473	-1768.00	23.31	5736.25	-	-	none	-	-	1473. Move
+1473	15988	other	action	-	1474	-1772.90	23.31	5721.88	-	-	none	-	-	1474. Hit 2 Times
+1474	15989	other	action	-	1475	-1770.84	23.35	5712.30	-	-	none	-	-	1475. Interact
+1475	15990	other	action	-	1476	-1690.45	19.88	5671.36	-	-	none	-	-	1476. Hit 1 Time
+1476	15921	other	action	-	1477	-1702.58	19.88	5667.70	-	-	none	-	-	1477. Interact
+1477	15991	other	action	-	1478	-1500.18	44.47	5619.49	-	-	none	-	-	1478. Teleport Here To Trigger Quest
+1478	15992	other	action	-	1479	-1350.84	-31.72	5579.99	-	-	none	-	-	1479. Teleport Here To Trigger Quest
+1479	15993	other	action	-	1480	-1353.64	-31.72	5572.98	-	-	none	-	-	1480. Interact
+1480	15994	other	action	-	1481	-1206.54	-63.85	5605.34	-	-	none	-	-	1481. Teleport Here To Trigger Quest
+1481	15995	other	action	-	1482	-1143.82	-67.53	5662.15	-	-	none	-	-	1482. You Must Run Straight Ahead
+1482	15996	other	action	-	1483	-1160.74	-66.73	5646.43	-	-	none	-	-	1483. Stand Here & Kill The Enemies
+1483	15997	other	action	-	1484	-1105.57	-64.37	5698.27	-	-	none	-	-	1484. Interact
+1484	15998	other	action	-	1485	-1067.29	-62.15	5661.90	-	-	none	-	-	1485. Teleport Here To Trigger Quest
+1485	15999	other	action	-	1486	-1068.74	-43.38	5614.26	-	-	none	-	-	1486. Teleport Here To Trigger Quest
+1486	16000	other	action	-	1487	-1105.63	-42.98	5542.35	-	-	none	-	-	1487. Teleport Here To Trigger Quest
+1487	16001	other	action	-	1488	-1185.08	-38.74	5487.53	-	-	none	-	-	1488. Teleport Here To Trigger Quest
+1488	16002	other	action	-	1489	-1224.56	-25.13	5486.69	-	-	none	-	-	1489. Investigate
+1489	16003	other	action	-	1490	-1252.64	-12.22	5427.67	-	-	none	-	-	1490. Teleport Here To Trigger Quest
+1490	16004	other	action	-	1491	-1267.58	-5.85	5424.96	-	-	none	-	-	1491. Investigate
+1491	16005	other	action	-	1492	-1306.92	1.10	5413.69	-	-	none	-	-	1492. Investigate
+1492	16006	other	action	-	1493	-1381.03	21.95	5291.70	-	-	none	-	-	1493. Teleport Here To Trigger Quest
+1493	16007	other	action	-	1494	-1531.40	37.17	5093.07	-	-	none	-	-	1494. Talk To NPC
+1494	16008	other	action	-	1495	-1563.00	18.09	5170.87	-	-	none	-	-	1495. Talk To NPC
+1495	16008	other	action	-	1496	-1563.00	18.09	5170.87	-	-	none	-	-	1496. Talk To NPC
+1496	16007	other	action	-	1497	-1531.40	37.17	5093.07	-	-	none	-	-	1497. Talk To NPC
+1497	16009	other	action	-	1498	-992.58	18.16	4764.80	-	-	none	-	-	1498. Teleport Here To Trigger Quest
+1498	16010	other	action	-	1499	-993.44	18.58	4761.04	-	-	none	-	-	1499. Stand Here & Kill The Enemies
+1499	16011	other	action	-	1500	-991.54	-26.25	4903.96	-	-	none	-	-	1500. Teleport Here To Trigger Quest
+1500	16012	other	action	-	1501	-992.13	-34.05	4938.98	-	-	none	-	-	1501. Teleport Here To Trigger Quest
+1501	16013	other	action	-	1502	-975.62	-35.92	4973.75	-	-	none	-	-	1502. Teleport Here To Trigger Quest
+1502	16014	other	action	-	1503	-954.20	-44.37	4967.61	-	-	none	-	-	1503. Investigate
+1503	16015	other	action	-	1504	-953.09	-44.35	4968.97	-	-	none	-	-	1504. Interact
+1504	16016	other	action	-	1505	-835.74	-47.86	5085.75	-	-	none	-	-	1505. Interact
+1505	16017	other	action	-	1506	-836.89	-51.63	5077.06	-	-	none	-	-	1506. Teleport Here To Trigger Quest
+1506	16018	other	action	-	1507	-845.57	-64.36	5063.52	-	-	none	-	-	1507. Interact
+1507	16019	other	action	-	1508	-853.82	-62.02	5096.23	-	-	none	-	-	1508. Rotate 1 Time
+1508	16020	chest	item	-	1509	-834.96	-64.38	5057.78	-	-	none	-	-	1509. Chest
+1509	16021	other	action	-	1510	-832.15	-64.34	5054.28	-	-	none	-	-	1510. Interact
+1510	16022	other	action	-	1511	-779.77	-80.49	4995.86	-	-	none	-	-	1511. Interact
+1511	16023	other	action	-	1512	-771.10	-64.44	4913.62	-	-	none	-	-	1512. Teleport Here To Trigger Quest
+1512	16024	other	action	-	1513	-765.93	-57.79	4874.75	-	-	none	-	-	1513. Interact
+1513	16025	other	action	-	1514	-785.30	-58.29	4897.86	-	-	none	-	-	1514. Interact
+1514	16026	other	action	-	1515	-790.22	-58.76	4868.58	-	-	none	-	-	1515. Interact
+1515	16024	other	action	-	1516	-765.93	-57.79	4874.75	-	-	none	-	-	1516. Interact
+1516	16027	other	action	-	1517	-797.30	-58.77	4857.77	-	-	none	-	-	1517. Interact
+1517	16028	other	action	-	1518	-794.89	-58.77	4845.22	-	-	none	-	-	1518. Rotate 1 Time
+1518	16029	other	action	-	1519	-804.31	-58.93	4819.58	-	-	none	-	-	1519. Interact
+1519	16030	other	action	-	1520	-789.79	-84.29	4842.73	-	-	none	-	-	1520. Interact
+1520	16031	other	action	-	1521	-799.65	-84.77	4849.68	-	-	none	-	-	1521. Rotate 1 Time
+1521	16030	other	action	-	1522	-789.79	-84.29	4842.73	-	-	none	-	-	1522. Interact
+1522	16032	other	action	-	1523	-767.10	-84.77	4841.50	-	-	none	-	-	1523. Rotate 1 Time
+1523	16033	other	action	-	1524	-762.58	-84.77	4861.29	-	-	none	-	-	1524. Interact
+1524	16034	chest	item	-	1525	-758.38	-87.80	4880.49	-	6.15	ambiguous	-	-	1525. Chest
+1525	16035	waypoint	item	-	1526	-801.02	-135.10	4933.86	-	2.86	ambiguous	3	666	1526. Teleport Waypoint
+1526	16036	other	action	-	1527	-900.66	-135.85	4900.02	-	-	none	-	-	1527. Interact
+1527	16037	other	action	-	1528	-933.51	-132.05	4913.79	-	-	none	-	-	1528. Teleport Here To Trigger Quest
+1528	16038	other	action	-	1529	-948.87	-144.47	4882.95	-	-	none	-	-	1529. Interact
+1529	16039	other	action	-	1530	-1013.02	-153.50	4985.92	-	-	none	-	-	1530. Teleport Here To Trigger Quest
+1530	16040	other	action	-	1531	-1005.81	-153.42	5000.69	-	-	none	-	-	1531. Interact
+1531	16041	chest	item	-	1532	-999.99	-153.25	4999.31	-	2.35	ambiguous	-	-	1532. Chest
+1532	16042	other	action	-	1533	-933.76	-163.54	5001.07	-	-	none	-	-	1533. Teleport Here To Trigger Quest
+1533	16043	other	action	-	1534	-924.70	-169.36	5021.00	-	-	none	-	-	1534. Interact
+1534	16044	other	action	-	1535	-894.79	-196.04	5084.55	-	-	none	-	-	1535. Interact
+1535	16045	other	action	-	1536	-866.80	-181.15	5148.12	-	-	none	-	-	1536. Teleport Here To Trigger Quest
+1536	16046	other	action	-	1537	-976.62	16.44	4786.91	-	-	none	-	-	1537. Talk To NPC
+1537	16047	other	action	-	1538	-592.26	34.87	4514.15	-	-	none	-	-	1538. Teleport Here To Trigger Quest
+1538	16048	other	action	-	1539	-577.79	52.99	4462.17	-	-	none	-	-	1539. Teleport Here To Trigger Quest
+1539	16049	other	action	-	1540	-477.85	115.83	4405.75	-	-	none	-	-	1540. Teleport Here To Trigger Quest
+1540	16050	other	action	-	1541	-454.81	127.58	4426.22	-	-	none	-	-	1541. Teleport Here To Trigger Quest
+1541	16051	other	action	-	1542	-449.59	127.71	4428.56	-	-	none	-	-	1542. Pick Up
+1542	16052	other	action	-	1543	-450.32	119.72	4447.63	-	-	none	-	-	1543. Pick Up
+1543	16053	other	action	-	1544	-432.74	134.69	4424.34	-	-	none	-	-	1544. Pick Up
+1544	16054	other	action	-	1545	-440.39	126.89	4436.96	-	-	none	-	-	1545. Interact
+1545	16055	other	action	-	1546	-432.12	125.02	4445.19	-	-	none	-	-	1546. Teleport Here To Trigger Quest
+1546	16056	other	action	-	1547	-422.92	125.05	4448.04	-	-	none	-	-	1547. Pick Up
+1547	16057	other	action	-	1548	-398.87	141.58	4433.12	-	-	none	-	-	1548. Pick Up
+1548	16058	other	action	-	1549	-427.59	107.43	4491.86	-	-	none	-	-	1549. Pick Up
+1549	16059	other	action	-	1550	-419.88	102.89	4462.15	-	-	none	-	-	1550. Interact
+1550	16060	other	action	-	1551	-401.08	108.29	4463.25	-	-	none	-	-	1551. Interact
+1551	16061	other	action	-	1552	-401.96	115.52	4445.06	-	-	none	-	-	1552. Interact
+1552	16062	other	action	-	1553	-421.33	142.61	4467.85	-	-	none	-	-	1553. Teleport Here To Trigger Quest
+1553	16063	other	action	-	1554	-423.24	141.21	4469.69	-	-	none	-	-	1554. Interact
+1554	16064	other	action	-	1555	-137.82	183.40	5370.94	-	-	none	-	-	1555. Interact
+1555	16065	other	action	-	1556	-154.61	173.11	5385.33	-	-	none	-	-	1556. Pick Up
+1556	16066	other	action	-	1557	-141.42	178.46	5384.10	-	-	none	-	-	1557. Pick Up
+1557	16067	other	action	-	1558	-154.37	175.36	5398.19	-	-	none	-	-	1558. Interact
+1558	16068	other	action	-	1559	-118.51	194.42	5347.03	-	-	none	-	-	1559. Interact
+1559	16064	other	action	-	1560	-137.82	183.40	5370.94	-	-	none	-	-	1560. Interact
+1560	16069	other	action	-	1561	-103.21	178.64	5347.71	-	-	none	-	-	1561. Teleport Here To Trigger Quest
+1561	16070	other	action	-	1562	-81.63	179.71	5293.07	-	-	none	-	-	1562. Teleport Here To Trigger Quest
+1562	16071	other	action	-	1563	-306.90	45.82	5261.84	-	-	none	-	-	1563. Teleport Here To Trigger Quest
+1563	16072	other	action	-	1564	-399.28	-19.02	5338.22	-	-	none	-	-	1564. Interact
+1564	16073	other	action	-	1565	-456.98	-23.37	5271.12	-	-	none	-	-	1565. Interact
+1565	16074	other	action	-	1566	-476.89	-24.23	5244.31	-	-	none	-	-	1566. Teleport Here To Trigger Quest
+1566	16075	other	action	-	1567	-494.20	-23.11	5246.33	-	-	none	-	-	1567. Interact
+1567	16076	other	action	-	1568	-475.76	-9.54	5217.64	-	-	none	-	-	1568. Hit 2 Times
+1568	16077	other	action	-	1569	-481.42	-9.55	5224.51	-	-	none	-	-	1569. Interact
+1569	16078	other	action	-	1570	-466.73	-9.55	5230.40	-	-	none	-	-	1570. Interact
+1570	16079	other	action	-	1571	-475.76	-9.55	5216.17	-	-	none	-	-	1571. Move
+1571	16080	other	action	-	1572	-469.47	-9.55	5225.08	-	-	none	-	-	1572. Hit 2 Times
+1572	16081	other	action	-	1573	-460.15	-9.57	5220.32	-	-	none	-	-	1573. Interact
+1573	16082	other	action	-	1574	-502.50	-9.43	5221.69	-	-	none	-	-	1574. Interact
+1574	16083	other	action	-	1575	-464.24	-9.42	5217.40	-	-	none	-	-	1575. End Point Is Here
+1575	16084	chest	item	-	1576	-462.42	-9.54	5226.66	-	11.20	none	-	-	1576. Chest
+1576	16085	other	action	-	1577	-455.32	-24.26	5235.22	-	-	none	-	-	1577. Interact
+1577	16086	other	action	-	1578	-483.37	-24.26	5222.01	-	-	none	-	-	1578. Interact
+1578	16087	other	action	-	1579	-506.08	-24.23	5257.41	-	-	none	-	-	1579. Interact
+1579	16088	other	action	-	1580	-457.89	-78.81	5501.18	-	-	none	-	-	1580. Teleport Here To Trigger Quest
+1580	16089	waypoint	item	-	1581	-516.72	-51.49	5485.88	-	3.47	ambiguous	3	667	1581. Teleport Waypoint
+1581	16090	other	action	-	1582	-427.39	-73.52	5515.44	-	-	none	-	-	1582. Move
+1582	16091	other	action	-	1583	-412.59	-73.51	5516.89	-	-	none	-	-	1583. Hit 1 Time
+1583	16092	other	action	-	1584	-411.60	-73.51	5506.49	-	-	none	-	-	1584. Interact
+1584	16093	other	action	-	1585	-385.92	-73.53	5526.46	-	-	none	-	-	1585. Hit 3 Times
+1585	16094	other	action	-	1586	-400.13	-73.53	5526.35	-	-	none	-	-	1586. Hit 2 Times
+1586	16095	other	action	-	1587	-400.74	-73.53	5518.87	-	-	none	-	-	1587. Interact
+1587	16096	other	action	-	1588	-398.11	-86.43	5510.43	-	-	none	-	-	1588. Interact
+1588	16097	other	action	-	1589	-421.22	-73.44	5540.97	-	-	none	-	-	1589. Interact
+1589	16098	other	action	-	1590	-442.78	-77.02	5501.64	-	-	none	-	-	1590. End Point Is Here
+1590	16099	other	action	-	1591	-452.69	-78.89	5502.93	-	-	none	-	-	1591. Interact
+1591	16100	other	action	-	1592	-481.74	-46.40	5538.60	-	-	none	-	-	1592. Teleport Here To Trigger Quest
+1592	16101	other	action	-	1593	-465.92	-40.90	5556.44	-	-	none	-	-	1593. Interact
+1593	16102	other	action	-	1594	-340.57	-32.62	5583.04	-	-	none	-	-	1594. Teleport Here To Trigger Quest
+1594	16103	other	action	-	1595	-294.19	-47.87	5595.09	-	-	none	-	-	1595. Interact
+1595	16104	other	action	-	1596	-289.21	-47.39	5593.89	-	-	none	-	-	1596. Interact
+1596	16105	other	action	-	1597	-279.70	-47.31	5599.08	-	-	none	-	-	1597. Rotate 1 Time
+1597	16106	other	action	-	1598	-284.97	-45.57	5622.49	-	-	none	-	-	1598. Interact
+1598	16107	other	action	-	1599	-278.17	-47.31	5600.04	-	-	none	-	-	1599. Rotate 1 Time
+1599	16108	other	action	-	1600	-280.54	-47.32	5594.37	-	-	none	-	-	1600. Stand Here
+1600	16109	other	action	-	1601	-273.28	-47.32	5578.51	-	-	none	-	-	1601. Interact
+1601	16110	other	action	-	1602	-339.02	-32.32	5592.93	-	-	none	-	-	1602. Interact
+1602	16111	other	action	-	1603	-353.38	-31.72	5572.21	-	-	none	-	-	1603. End Point Is Here
+1603	16112	other	action	-	1604	-383.72	-32.38	5571.17	-	-	none	-	-	1604. Interact
+1604	16113	other	action	-	1605	-348.59	-32.31	5590.32	-	-	none	-	-	1605. Interact
+1605	16114	other	action	-	1606	-325.81	-31.56	5579.45	-	-	none	-	-	1606. End Point Is Here
+1606	16115	other	action	-	1607	-338.28	-32.63	5571.19	-	-	none	-	-	1607. Interact
+1607	16116	chest	item	-	1608	-336.17	-32.63	5562.67	-	-	none	-	-	1608. Chest
+1608	16117	other	action	-	1609	-284.83	-154.59	5473.52	-	-	none	-	-	1609. Teleport Here To Trigger Quest
+1609	16118	other	action	-	1610	-289.67	-162.36	5461.92	-	-	none	-	-	1610. Interact
+1610	16119	other	action	-	1611	-369.09	-245.83	5470.11	-	-	none	-	-	1611. Interact
+1611	16120	other	action	-	1612	-440.31	-230.75	5462.72	-	-	none	-	-	1612. Teleport Here To Trigger Quest
+1612	16121	other	action	-	1613	-279.40	60.19	5244.83	-	-	none	-	-	1613. Teleport Here To Trigger Quest
+1613	16122	other	action	-	1614	-247.37	59.65	5222.27	-	-	none	-	-	1614. Teleport Here To Trigger Quest
+1614	16123	other	action	-	1615	-138.81	182.84	5371.94	-	-	none	-	-	1615. Interact
+1615	16124	other	action	-	1616	-564.28	133.48	5814.31	-	-	none	-	-	1616. Interact
+1616	16124	other	action	-	1617	-564.28	133.48	5814.31	-	-	none	-	-	1617. Interact
+1617	16125	other	action	-	1618	-565.68	109.79	5800.44	-	-	none	-	-	1618. Teleport Here To Trigger Quest
+1618	16126	other	action	-	1619	-614.31	22.07	5792.88	-	-	none	-	-	1619. Teleport Here To Trigger Quest
+1619	16127	other	action	-	1620	-611.10	22.85	5788.09	-	-	none	-	-	1620. Teleport Here To Trigger Quest
+1620	16128	other	action	-	1621	-605.74	24.40	5781.36	-	-	none	-	-	1621. Investigate
+1621	16129	other	action	-	1622	-681.64	16.46	5857.55	-	-	none	-	-	1622. Teleport Here To Trigger Quest
+1622	16130	other	action	-	1623	-839.14	-34.18	5841.01	-	-	none	-	-	1623. Teleport Here To Trigger Quest
+1623	16131	other	action	-	1624	-881.95	-56.56	5809.78	-	-	none	-	-	1624. Teleport Here To Trigger Quest
+1624	16132	other	action	-	1625	-923.01	-100.99	5788.12	-	-	none	-	-	1625. Teleport Here To Trigger Quest
+1625	16133	other	action	-	1626	-962.95	-204.74	5855.09	-	-	none	-	-	1626. Teleport Here To Trigger Quest
+1626	16134	other	action	-	1627	-898.84	-234.19	5909.20	-	-	none	-	-	1627. Teleport Here To Trigger Quest
+1627	16135	other	action	-	1628	-903.51	-234.96	5913.13	-	-	none	-	-	1628. Interact
+1628	16136	waypoint	item	-	1629	-819.85	-254.28	6033.70	-	3.83	ambiguous	3	668	1629. Teleport Waypoint
+1629	16137	other	action	-	1630	-729.53	-227.95	5954.94	-	-	none	-	-	1630. Teleport Here To Trigger Quest
+1630	16138	other	action	-	1631	-717.27	-218.01	5922.51	-	-	none	-	-	1631. Interact
+1631	16139	other	action	-	1632	-718.64	-214.38	5867.30	-	-	none	-	-	1632. Teleport Here To Trigger Quest
+1632	16140	other	action	-	1633	-668.25	-217.27	5854.05	-	-	none	-	-	1633. Teleport Here To Trigger Quest
+1633	16141	other	action	-	1634	-706.23	-214.00	5852.31	-	-	none	-	-	1634. Interact
+1634	16142	other	action	-	1635	-709.33	-229.38	5810.10	-	-	none	-	-	1635. Rotate 1 Time
+1635	16143	other	action	-	1636	-728.86	-229.39	5798.10	-	-	none	-	-	1636. Rotate 2 Times
+1636	16144	chest	item	-	1637	-716.58	-229.38	5810.28	-	-	none	-	-	1637. Chest
+1637	16145	other	action	-	1638	-742.65	-229.39	5805.88	-	-	none	-	-	1638. Interact
+1638	16146	other	action	-	1639	-717.85	-229.30	5797.82	-	-	none	-	-	1639. Interact
+1639	16147	other	action	-	1640	-658.84	-217.50	5799.96	-	-	none	-	-	1640. Interact
+1640	16148	other	action	-	1641	-653.71	-217.40	5815.05	-	-	none	-	-	1641. Interact
+1641	16149	other	action	-	1642	-651.89	-217.24	5835.72	-	-	none	-	-	1642. Interact
+1642	16150	other	action	-	1643	-733.43	-214.14	5868.13	-	-	none	-	-	1643. Interact
+1643	16151	other	action	-	1644	-815.61	-242.43	5854.35	-	-	none	-	-	1644. Interact
+1644	16152	other	action	-	1645	-814.37	-239.87	5801.66	-	-	none	-	-	1645. Teleport Here To Trigger Quest
+1645	16153	other	action	-	1646	-811.93	-238.37	5780.17	-	-	none	-	-	1646. Interact
+1646	16154	other	action	-	1647	-805.13	-265.20	5710.37	-	-	none	-	-	1647. Interact
+1647	16155	other	action	-	1648	-796.89	-250.29	5641.48	-	-	none	-	-	1648. Teleport Here To Trigger Quest
+1648	16156	other	action	-	1649	-765.18	-338.25	5438.96	-	-	none	-	-	1649. Hit This
+1649	16157	other	action	-	1650	-765.00	-338.67	5435.84	-	-	none	-	-	1650. Teleport Here To Trigger Quest
+1650	16158	other	action	-	1651	-765.85	-338.60	5438.58	-	-	none	-	-	1651. Interact
+1651	16159	other	action	-	1652	-659.60	-824.41	5332.14	-	-	none	-	-	1652. Teleport Here To Trigger Quest
+1652	16160	other	action	-	1653	-684.88	-843.63	5329.66	-	-	none	-	-	1653. Teleport Here To Trigger Quest
+1653	16161	other	action	-	1654	-700.43	-846.27	5319.57	-	-	none	-	-	1654. Teleport Here To Trigger Quest
+1654	16162	other	action	-	1655	-803.79	-845.89	5271.07	-	-	none	-	-	1655. Interact
+1655	16163	other	action	-	1656	-913.27	-852.30	5263.80	-	-	none	-	-	1656. Teleport Here To Trigger Quest
+1656	16164	other	action	-	1657	-914.33	-852.18	5265.65	-	-	none	-	-	1657. Stand Here
+1657	16165	other	action	-	1658	-906.24	-852.75	5264.29	-	-	none	-	-	1658. Teleport Here To Trigger Quest
+1658	16166	other	action	-	1659	-915.41	-852.30	5263.41	-	-	none	-	-	1659. Turn Off Auto Dialogs
+1659	16167	other	action	-	1660	-917.69	-852.22	5264.19	-	-	none	-	-	1660. Talk To NPC
+1660	16168	other	action	-	1661	-1530.60	37.19	5092.47	-	-	none	-	-	1661. Talk To NPC
+1661	16169	other	action	-	1662	-1988.91	282.64	3993.40	-	-	none	-	-	1662. Wait For Server Reset, Teleport Here To Receive Quest
+1662	16170	other	action	-	1663	-1987.56	290.55	4101.34	-	-	none	-	-	1663. Teleport Here To Trigger Quest
+1663	16171	other	action	-	1664	-1981.10	290.61	4100.82	-	-	none	-	-	1664. Talk To NPC
+1664	16172	other	action	-	1665	-2857.00	202.11	5784.65	-	-	none	-	-	1665. Interact
+1665	16173	other	action	other	1666	-2840.54	214.09	5813.13	-	-	none	-	-	1666. Wait Until The Wind Stops - Interact
+1666	16174	other	action	-	1667	-2860.26	190.08	5823.44	-	-	none	-	-	1667. Interact
+1667	16175	other	action	-	1668	-2834.60	202.35	5782.26	-	-	none	-	-	1668. End Point Is Here
+1668	16176	other	action	-	1669	-2824.30	202.12	5784.62	-	-	none	-	-	1669. Interact
+1669	16177	waypoint	item	-	1670	-2664.08	6.30	5749.45	-	10.13	ambiguous	3	653	1670. Teleport Waypoint
+1670	16178	waypoint	item	-	1671	-2618.71	45.04	5551.21	-	1.09	ambiguous	3	546	1671. Teleport Waypoint
+1671	16179	other	action	-	1672	-2612.43	43.97	5562.84	-	-	none	-	-	1672. Interact
+1672	16180	other	action	-	1673	-2604.17	44.95	5567.99	-	-	none	-	-	1673. Teleport Here To Trigger Quest
+1673	16181	other	action	-	1674	-2615.32	-62.59	5669.24	-	-	none	-	-	1674. Interact
+1674	16182	other	action	-	1675	-2610.96	-73.14	5734.45	-	-	none	-	-	1675. End Point Is Here
+1675	16183	other	action	-	1676	-2686.43	-72.75	5803.29	-	-	none	-	-	1676. Pick Up
+1676	16184	other	action	other	1677	-2688.93	-73.54	5813.38	-	-	none	-	-	1677. Place Here - Interact
+1677	16185	other	action	-	1678	-2682.86	-70.54	5819.85	-	-	none	-	-	1678. Light The Torches
+1678	16186	other	action	-	1679	-2673.93	-70.13	5799.96	-	-	none	-	-	1679. Light The Torches
+1679	16187	other	action	-	1680	-2655.28	-70.10	5808.84	-	-	none	-	-	1680. Light The Torches
+1680	16188	other	action	-	1681	-2663.91	-70.14	5827.73	-	-	none	-	-	1681. Light The Torches
+1681	16189	other	action	-	1682	-2668.52	-70.71	5813.50	-	-	none	-	-	1682. Interact
+1682	16190	other	action	-	1683	-2620.04	-70.66	5813.06	-	-	none	-	-	1683. Interact
+1683	16191	other	action	-	1684	-2611.01	-73.48	5753.51	-	-	none	-	-	1684. End Point Is Here
+1684	16192	other	action	-	1685	-2638.44	-85.84	5693.20	-	-	none	-	-	1685. Interact
+1685	16193	other	action	-	1686	-2598.53	-85.84	5675.19	-	-	none	-	-	1686. Interact
+1686	16194	other	action	-	1687	-2618.10	-85.83	5702.61	-	-	none	-	-	1687. Interact
+1687	16195	other	action	-	1688	-2618.40	-85.83	5664.74	-	-	none	-	-	1688. Interact
+1688	16196	other	action	-	1689	-2618.29	-88.64	5684.85	-	-	none	-	-	1689. Interact
+1689	16197	other	action	-	1690	-2668.42	-70.67	5743.52	-	-	none	-	-	1690. Interact
+1690	16198	other	action	-	1691	-2646.60	-70.67	5745.51	-	-	none	-	-	1691. Interact
+1691	16199	other	action	-	1692	-2627.04	-73.94	5753.56	-	-	none	-	-	1692. End Point Is Here
+1692	16200	other	action	-	1693	-2422.77	97.96	5261.17	-	-	none	-	-	1693. Interact
+1693	16201	other	action	-	1694	-2439.91	63.33	5286.20	-	-	none	-	-	1694. Rock Pile
+1694	16202	other	action	-	1695	-2468.10	54.99	5309.68	-	-	none	-	-	1695. Pick Up
+1695	16203	other	action	-	1696	-2440.02	62.27	5304.57	-	-	none	-	-	1696. Place Here
+1696	16204	other	action	-	1697	-2434.74	62.04	5297.74	-	-	none	-	-	1697. Rotate 1 Time
+1697	16205	other	action	-	1698	-2427.16	62.36	5296.94	-	-	none	-	-	1698. Interact
+1698	16206	other	action	-	1699	-2471.28	63.55	5287.05	-	-	none	-	-	1699. Interact
+1699	16207	other	action	-	1700	-2532.95	49.86	5308.37	-	-	none	-	-	1700. End Point Is Here
+1700	16208	waypoint	item	-	1701	-2457.49	58.94	5384.60	-	3.47	ambiguous	3	549	1701. Teleport Waypoint
+1701	16209	other	action	-	1702	-2440.36	58.81	5378.08	-	-	none	-	-	1702. Interact
+1702	16210	other	action	-	1703	-2339.73	49.79	5319.31	-	-	none	-	-	1703. Interact
+1703	16211	other	action	-	1704	-2374.66	21.82	5311.59	-	-	none	-	-	1704. Interact
+1704	16212	other	action	-	1705	-2360.01	21.66	5306.31	-	-	none	-	-	1705. Interact
+1705	16213	other	action	-	1706	-2400.26	7.32	5334.74	-	-	none	-	-	1706. Interact
+1706	16214	other	action	-	1707	-2370.25	7.33	5315.48	-	-	none	-	-	1707. Interact
+1707	16215	other	action	-	1708	-2361.89	17.28	5225.66	-	-	none	-	-	1708. End Point Is Here
+1708	16216	other	action	-	1709	-2378.53	17.28	5246.33	-	-	none	-	-	1709. End Point Is Here
+1709	16217	other	action	-	1710	-2352.86	7.21	5314.94	-	-	none	-	-	1710. Interact
+1710	16218	other	action	-	1711	-2339.94	22.02	5332.99	-	-	none	-	-	1711. Interact
+1711	16219	other	action	-	1712	-2340.68	7.36	5318.28	-	-	none	-	-	1712. Interact
+1712	16220	other	action	-	1713	-2361.88	17.28	5246.33	-	-	none	-	-	1713. End Point Is Here
+1713	16221	other	action	-	1714	-2578.60	33.66	5537.37	-	-	none	-	-	1714. Interact
+1714	16222	other	action	-	1715	-2566.03	9.66	5522.12	-	-	none	-	-	1715. Interact
+1715	16223	other	action	other	1716	-2507.70	9.81	5523.52	-	-	none	-	-	1716. Wait Until The Wind Stops - Interact
+1716	16224	other	action	-	1717	-2453.49	-17.49	5464.99	-	-	none	-	-	1717. End Point Is Here
+1717	16225	other	action	-	1718	-2579.43	33.54	5600.20	-	-	none	-	-	1718. Interact
+1718	16226	other	action	-	1719	-2567.54	22.29	5601.86	-	-	none	-	-	1719. Wait Until The Wind Stops
+1719	16227	other	action	-	1720	-2537.91	9.70	5617.89	-	-	none	-	-	1720. Interact
+1720	16228	other	action	-	1721	-2494.41	9.92	5537.71	-	-	none	-	-	1721. Interact
+1721	16229	other	action	-	1722	-2472.55	-17.49	5481.03	-	-	none	-	-	1722. End Point Is Here
+1722	16230	other	action	-	1723	-2578.40	27.67	5567.01	-	-	none	-	-	1723. Interact
+1723	16231	other	action	other	1724	-2567.07	-14.33	5517.08	-	-	none	-	-	1724. Wait Until The Wind Stops - Interact
+1724	16232	other	action	-	1725	-2533.72	-14.34	5522.50	-	-	none	-	-	1725. Interact
+1725	16233	other	action	-	1726	-2472.51	-17.48	5464.98	-	-	none	-	-	1726. End Point Is Here
+1726	16234	other	action	-	1727	-2424.18	21.58	5568.66	-	-	none	-	-	1727. Teleport Here To Trigger Quest
+1727	16235	other	action	-	1728	-2381.63	15.38	5568.57	-	-	none	-	-	1728. Teleport Here To Trigger Quest
+1728	16236	other	action	-	1729	-2398.19	21.66	5540.93	-	-	none	-	-	1729. Interact
+1729	16237	other	action	-	1730	-2398.14	21.66	5596.43	-	-	none	-	-	1730. Interact
+1730	16238	other	action	-	1731	-2318.10	21.66	5596.43	-	-	none	-	-	1731. Interact
+1731	16239	other	action	-	1732	-2318.11	21.66	5540.93	-	-	none	-	-	1732. Interact
+1732	16240	other	action	-	1733	-2372.75	19.16	5568.32	-	-	none	-	-	1733. Enter
+1733	16241	other	action	-	1734	-2289.91	-264.63	5532.97	-	-	none	-	-	1734. Interact
+1734	16242	other	action	-	1735	-2310.89	-268.14	5567.52	-	-	none	-	-	1735. Interact
+1735	16243	other	action	-	1736	-2323.31	-268.18	5556.46	-	-	none	-	-	1736. End Point Is Here
+1736	16244	other	action	-	1737	-2402.77	-264.64	5533.02	-	-	none	-	-	1737. Interact
+1737	16245	other	action	-	1738	-2379.80	-268.14	5567.47	-	-	none	-	-	1738. Interact
+1738	16246	other	action	-	1739	-2367.29	-268.18	5556.46	-	-	none	-	-	1739. End Point Is Here
+1739	16247	other	action	-	1740	-2345.35	-264.33	5483.16	-	-	none	-	-	1740. Interact
+1740	16248	other	action	-	1741	-2379.75	-268.14	5498.56	-	-	none	-	-	1741. Interact
+1741	16249	other	action	-	1742	-2367.30	-268.18	5512.46	-	-	none	-	-	1742. End Point Is Here
+1742	16250	other	action	-	1743	-2345.28	-265.28	5546.55	-	-	none	-	-	1743. Interact
+1743	16251	other	action	-	1744	-2348.74	462.24	5528.67	-	-	none	-	-	1744. Stand Here & Kill The Enemies
+1744	16252	chest	item	-	1745	-2349.42	462.23	5538.06	-	11.75	none	-	-	1745. Chest
+1745	16253	other	action	-	1746	-1980.57	290.61	4102.07	-	-	none	-	-	1746. Talk To NPC
+1746	16254	other	action	-	1747	-2038.62	302.76	4118.95	-	-	none	-	-	1747. Talk To NPC
+1747	16255	other	action	-	1748	-2132.47	146.00	5169.19	-	-	none	-	-	1748. Interact
+1748	16256	chest	item	-	1749	-2123.52	145.30	5173.03	-	37.23	none	-	-	1749. Chest
+1749	16257	other	action	other	1750	-2113.60	145.12	5163.47	-	-	none	-	-	1750. Place Here - Interact
+1750	16258	chest	item	-	1751	-2102.15	144.51	5162.79	-	14.32	none	-	-	1751. Chest
+1751	16259	other	action	-	1752	-2094.43	144.42	5162.62	-	-	none	-	-	1752. Interact
+1752	16260	other	action	-	1753	-2022.34	160.52	5560.78	-	-	none	-	-	1753. Interact
+1753	16261	chest	action	other	1754	-2040.64	160.43	5550.77	-	11.48	none	-	-	1754. Chest - Pick Up
+1754	16262	other	action	-	1755	-2031.34	160.29	5555.25	-	-	none	-	-	1755. Place Here
+1755	16261	chest	action	other	1756	-2040.64	160.43	5550.77	-	11.48	none	-	-	1756. Chest - Pick Up
+1756	16263	other	action	other	1757	-2031.60	160.31	5564.48	-	-	none	-	-	1757. Place Here - Rotate 2 Times
+1757	16264	other	action	-	1758	-2021.16	160.52	5589.63	-	-	none	-	-	1758. Interact
+1758	16265	chest	item	-	1759	-2011.28	160.41	5590.87	-	7.40	ambiguous	-	-	1759. Chest
+1759	16266	other	action	-	1760	-2601.14	179.54	5447.53	-	-	none	-	-	1760. Pick Up
+1760	16267	other	action	-	1761	-2590.64	180.87	5457.64	-	-	none	-	-	1761. Place Here
+1761	16268	chest	item	-	1762	-2602.68	177.91	5434.49	36837	9.23	sure	-	-	1762. Chest
+1762	16269	other	action	-	1763	-2601.29	178.15	5435.51	-	-	none	-	-	1763. Interact
+1763	16270	other	action	-	1764	-2533.23	140.61	5111.65	-	-	none	-	-	1764. Pick Up
+1764	16271	other	action	-	1765	-2514.02	138.60	5117.31	-	-	none	-	-	1765. Place Here
+1765	16272	other	action	-	1766	-2519.59	138.75	5127.26	-	-	none	-	-	1766. Hit Here With Anemo
+1766	16273	other	action	-	1767	-2521.04	138.84	5127.21	-	-	none	-	-	1767. Interact
+1767	16274	chest	item	-	1768	-2503.97	136.84	5116.31	36841	7.53	sure	-	-	1768. Chest
+1768	16275	other	action	-	1769	-2500.45	136.21	5118.90	-	-	none	-	-	1769. Interact
+1769	16254	other	action	-	1770	-2038.62	302.76	4118.95	-	-	none	-	-	1770. Talk To NPC
+1770	16276	other	action	-	1771	-2914.03	289.68	4809.20	-	-	none	-	-	1771. Turn Off Kill Aura
+1771	16277	other	action	-	1772	-2915.06	287.76	4811.99	-	-	none	-	-	1772. In Front Of You Is The Mechanism To Open Gate, Password Needed
+1772	16278	other	action	-	1773	-2915.82	286.11	4814.11	-	-	none	-	-	1773. To Interact With Mechanism
+1773	16279	other	action	-	1774	-2916.67	284.38	4816.24	-	-	none	-	-	1774. Follow The Girl To Get Password
+1774	16280	other	action	-	1775	-2917.43	282.70	4818.22	-	-	none	-	-	1775. The Girl With Yellow Indicator Above Head, Sneak Behind Her
+1775	16281	other	action	-	1776	-2918.19	282.48	4820.32	-	-	none	-	-	1776. Do Not Kill Or Get Spotted By Any Eremites
+1776	16282	other	action	-	1777	-2927.93	266.58	4849.11	-	-	none	-	-	1777. Interact
+1777	16283	chest	item	-	1778	-3182.29	260.94	4763.80	-	8.52	ambiguous	-	-	1778. Chest
+1778	16254	other	action	-	1779	-2038.62	302.76	4118.95	-	-	none	-	-	1779. Talk To NPC
+1779	16284	other	action	-	1780	-1926.29	125.48	5360.81	-	-	none	-	-	1780. Rotate 2 Times
+1780	16285	other	action	-	1781	-1905.86	135.43	5292.50	-	-	none	-	-	1781. Interact
+1781	16286	other	action	-	1782	-1905.91	129.29	5345.52	-	-	none	-	-	1782. Pick Up
+1782	16287	other	action	other	1783	-1894.44	123.52	5360.57	-	-	none	-	-	1783. Place Here - Interact
+1783	16285	other	action	-	1784	-1905.86	135.43	5292.50	-	-	none	-	-	1784. Interact
+1784	16287	other	action	other	1785	-1894.44	123.52	5360.57	-	-	none	-	-	1785. Place Here - Interact
+1785	16288	chest	item	-	1786	-1903.98	123.42	5378.56	-	-	none	-	-	1786. Chest
+1786	16289	other	action	-	1787	-1905.81	123.44	5380.30	-	-	none	-	-	1787. Interact
+1787	16290	chest	item	-	1788	-1905.75	149.14	5310.99	-	9.39	ambiguous	-	-	1788. Chest
+1788	16254	other	action	-	1789	-2038.62	302.76	4118.95	-	-	none	-	-	1789. Talk To NPC
+1789	16254	other	action	-	1790	-2038.62	302.76	4118.95	-	-	none	-	-	1790. Talk To NPC
+1790	16291	other	action	-	1791	-1533.83	25.20	5152.61	-	-	none	-	-	1791. Talk To NPC
+1791	16292	other	action	-	1792	-1543.42	49.44	5012.72	-	-	none	-	-	1792. Teleport Here To Trigger Quest
+1792	16293	other	action	-	1793	-1540.93	49.39	5009.09	-	-	none	-	-	1793. Investigate
+1793	16294	other	action	-	1794	-425.42	216.11	4227.96	-	-	none	-	-	1794. Interact
+1794	16295	other	action	-	1795	-450.47	199.59	4249.25	-	-	none	-	-	1795. Stand Here & Kill The Enemies
+1795	16296	other	action	-	1796	-138.36	255.46	4337.21	-	-	none	-	-	1796. Teleport Here To Trigger Quest
+1796	16297	other	action	-	1797	-120.38	257.21	4332.66	-	-	none	-	-	1797. Stand Here & Kill The Enemies
+1797	16298	other	action	-	1798	-114.33	257.67	4327.21	-	-	none	-	-	1798. Interact
+1798	16299	other	action	-	1799	-105.87	258.25	4310.72	-	-	none	-	-	1799. Investigate
+1799	16300	other	action	-	1800	-115.19	258.27	4316.17	-	-	none	-	-	1800. Investigate
+1800	16301	other	action	-	1801	-105.40	257.52	4328.86	-	-	none	-	-	1801. Investigate
+1801	16302	other	action	-	1802	-1532.98	25.19	5153.49	-	-	none	-	-	1802. Talk To NPC
+1802	16303	other	action	-	1803	-1579.80	39.50	5061.31	-	-	none	-	-	1803. Wait For Server Reset To Receive This Quest
+1803	16304	other	action	-	1804	-1579.97	39.70	5056.97	-	-	none	-	-	1804. Talk To NPC
+1804	16305	other	action	-	1805	-1473.32	-13.07	5304.32	-	-	none	-	-	1805. Teleport Here To Trigger Quest
+1805	16306	other	action	-	1806	-1434.26	-24.47	5341.78	-	-	none	-	-	1806. Teleport Here To Trigger Quest
+1806	16307	other	action	-	1807	-1401.53	-30.73	5379.37	-	-	none	-	-	1807. Stand Here & Kill The Enemies
+1807	16308	other	action	-	1808	-1394.91	-29.10	5382.65	-	-	none	-	-	1808. Talk To NPC
+1808	16304	other	action	-	1809	-1579.97	39.70	5056.97	-	-	none	-	-	1809. Talk To NPC
+1809	16309	other	action	-	1810	-1576.81	39.67	5054.82	-	-	none	-	-	1810. Adjust Clock To 8-12h
+1810	16304	other	action	-	1811	-1579.97	39.70	5056.97	-	-	none	-	-	1811. Talk To NPC
+1811	16310	other	action	-	1812	-1571.26	40.67	5036.00	-	-	none	-	-	1812. Talk To NPC
+1812	16311	other	action	-	1813	-243.15	-38.57	4724.99	-	-	none	-	-	1813. Investigate
+1813	16312	other	action	-	1814	-204.67	-38.73	4742.37	-	-	none	-	-	1814. Investigate
+1814	16313	other	action	-	1815	-188.89	-40.82	4798.21	-	-	none	-	-	1815. Investigate
+1815	16314	other	action	-	1816	-160.42	-1.89	4869.78	-	-	none	-	-	1816. Teleport Here To Trigger Quest
+1816	16315	other	action	-	1817	-185.90	-0.14	4864.63	-	-	none	-	-	1817. Teleport Here To Trigger Quest
+1817	16316	other	action	-	1818	-189.54	3.61	4900.73	-	-	none	-	-	1818. Adjust Clock To Next Morning 1h-3h
+1818	16317	other	action	-	1819	-195.26	-0.29	4869.09	-	-	none	-	-	1819. Stand Here & Kill The Enemies
+1819	16318	other	action	-	1820	-706.53	58.26	4620.50	-	-	none	-	-	1820. Teleport Here To Trigger Quest
+1820	16319	other	action	-	1821	-831.40	-13.45	4696.08	-	-	none	-	-	1821. Teleport Here To Trigger Quest
+1821	16320	other	action	-	1822	-843.60	-13.46	4692.37	-	-	none	-	-	1822. Stand Here & Kill The Enemies
+1822	16321	other	action	-	1823	-1101.74	66.09	4560.18	-	-	none	-	-	1823. Teleport Here To Trigger Quest
+1823	16322	other	action	-	1824	-1087.14	28.30	4458.84	-	-	none	-	-	1824. Stand Here & Kill The Enemies
+1824	16323	other	action	-	1825	-1136.47	29.93	4482.66	-	-	none	-	-	1825. Interact
+1825	16324	chest	item	-	1826	-1132.15	30.25	4476.78	-	10.57	none	-	-	1826. Chest
+1826	16304	other	action	-	1827	-1579.97	39.70	5056.97	-	-	none	-	-	1827. Talk To NPC
+1827	16325	other	action	-	1828	-1575.66	39.67	5053.15	-	-	none	-	-	1828. Adjust Clock To Next Day
+1828	16304	other	action	-	1829	-1579.97	39.70	5056.97	-	-	none	-	-	1829. Talk To NPC
+1829	16326	other	action	-	1830	-1442.53	-28.40	5558.40	-	-	none	-	-	1830. Teleport Here To Trigger Quest
+1830	16327	other	action	-	1831	-1417.87	-28.45	5606.88	-	-	none	-	-	1831. Teleport Here To Trigger Quest
+1831	16328	other	action	-	1832	-1583.92	40.45	5059.00	-	-	none	-	-	1832. Investigate
+1832	16329	chest	item	-	1833	-423.08	-35.40	5560.79	-	8.22	ambiguous	-	-	1833. Chest
+1833	16330	chest	item	-	1834	-1111.52	-67.92	5690.20	-	7.25	ambiguous	-	-	1834. Chest
+1834	16331	chest	item	-	1835	-718.70	-214.34	5858.79	-	7.32	ambiguous	-	-	1835. Chest
+1835	16332	other	action	-	1836	-1439.59	-28.39	5574.14	-	-	none	-	-	1836. Interact
+1836	16333	other	action	-	1837	-1434.08	-28.39	5584.64	-	-	none	-	-	1837. Interact
+1837	16334	other	action	-	1838	-1449.41	-28.39	5623.36	-	-	none	-	-	1838. Interact
+1838	16335	other	action	-	1839	-1433.38	-28.39	5631.30	-	-	none	-	-	1839. Interact
+1839	16336	other	action	-	1840	-1419.58	-28.39	5639.34	-	-	none	-	-	1840. Interact
+1840	16337	other	action	-	1841	-1410.80	-28.45	5626.25	-	-	none	-	-	1841. Teleport Here To Trigger Quest
+1841	16338	other	action	-	1842	-1407.54	-26.68	5624.49	-	-	none	-	-	1842. Interact
+1842	16339	other	action	-	1843	-1117.98	-37.10	5423.89	-	-	none	-	-	1843. Stand Here & Kill The Enemies
+1843	16340	other	action	-	1844	-1125.99	-37.65	5414.93	-	-	none	-	-	1844. Interact
+1844	16303	other	action	-	1845	-1579.80	39.50	5061.31	-	-	none	-	-	1845. Wait For Server Reset To Receive This Quest
+1845	16341	other	action	-	1846	-1550.25	58.65	5633.23	-	-	none	-	-	1846. Chess Piece Activation Device #1
+1846	16342	other	action	other	1847	-1491.47	45.81	5617.79	-	-	none	-	-	1847. Pick Up - Chess Piece Activation Device #1
+1847	16343	other	action	-	1848	-757.77	-338.78	5424.44	-	-	none	-	-	1848. Chess Piece Activation Device #2
+1848	16344	other	action	other	1849	-772.95	-338.76	5451.38	-	-	none	-	-	1849. Pick Up - Chess Piece Activation Device #2
+1849	16345	other	action	-	1850	-2233.82	49.83	5568.51	-	-	none	-	-	1850. Chess Piece Activation Device #3
+1850	16346	other	action	other	1851	-2263.33	47.59	5568.53	-	-	none	-	-	1851. Pick Up - Chess Piece Activation Device #3
+1851	16347	other	action	-	1852	-2350.16	173.91	5342.64	-	-	none	-	-	1852. Chess Piece Activation Device #4
+1852	16348	other	action	other	1853	-2351.11	157.91	5186.02	-	-	none	-	-	1853. Pick Up - Chess Piece Activation Device #4
+1853	16349	other	action	-	1854	-2426.03	110.09	5183.78	-	-	none	-	-	1854. Chess Piece Activation Device #5
+1854	16350	other	action	other	1855	-2425.91	110.42	5253.25	-	-	none	-	-	1855. Pick Up - Chess Piece Activation Device #5
+1855	16351	other	action	-	1856	-1999.53	299.20	4089.29	-	-	none	-	-	1856. Chess Piece Activation Device #6
+1856	16352	other	action	other	1857	-1957.55	276.32	4051.10	-	-	none	-	-	1857. Pick Up - Chess Piece Activation Device #6
+1857	16353	other	action	-	1858	-1479.17	80.58	4515.96	-	-	none	-	-	1858. Chess Piece Activation Device #7
+1858	16354	other	action	other	1859	-1485.24	85.89	4480.18	-	-	none	-	-	1859. Pick Up - Chess Piece Activation Device #7
+1859	16355	other	action	-	1860	-1441.20	-27.25	5575.25	-	-	none	-	-	1860. Interact
+1860	16356	other	action	-	1861	-1429.22	-27.25	5586.31	-	-	none	-	-	1861. Interact
+1861	16357	other	action	-	1862	-1454.16	-27.24	5622.82	-	-	none	-	-	1862. Interact
+1862	16358	other	action	-	1863	-1445.48	-25.93	5635.42	-	-	none	-	-	1863. Interact
+1863	16359	other	action	-	1864	-1426.53	-27.25	5629.57	-	-	none	-	-	1864. Interact
+1864	16360	other	action	-	1865	-1414.59	-26.31	5638.00	-	-	none	-	-	1865. Interact
+1865	16361	other	action	-	1866	-1400.71	-15.67	5605.01	-	-	none	-	-	1866. Interact
+1866	16362	other	action	-	1867	-2901.75	11.51	4334.28	-	-	none	-	-	1867. Talk To NPC
+1867	16363	other	action	-	1868	-2991.61	14.05	4428.51	-	-	none	-	-	1868. Stand Here
+1868	16364	other	action	-	1869	-2925.47	41.65	4528.15	-	-	none	-	-	1869. Teleport Here To Trigger Quest
+1869	16365	other	action	-	1870	-2952.83	60.06	4610.87	-	-	none	-	-	1870. Hit Here
+1870	16366	other	action	-	1871	-2981.11	71.85	4656.03	-	-	none	-	-	1871. Hit Here
+1871	16367	other	action	-	1872	-2989.68	72.32	4656.73	-	-	none	-	-	1872. Teleport Here To Trigger Quest
+1872	16368	other	action	-	1873	-3036.55	151.20	4646.83	-	-	none	-	-	1873. Teleport Here To Trigger Quest
+1873	16369	waypoint	item	-	1874	-2981.29	138.62	4635.58	-	2.30	ambiguous	3	557	1874. Teleport Waypoint
+1874	16370	other	action	-	1875	-3147.67	180.34	4658.74	-	-	none	-	-	1875. Hit Here
+1875	16371	other	action	-	1876	-3161.14	180.24	4661.89	-	-	none	-	-	1876. Teleport Here To Trigger Quest
+1876	16372	other	action	-	1877	-3217.62	184.57	4660.41	-	-	none	-	-	1877. Hit Here
+1877	16373	other	action	-	1878	-3271.10	207.68	4630.96	-	-	none	-	-	1878. Hit Here x3
+1878	16374	other	action	-	1879	-3290.54	208.75	4607.08	-	-	none	-	-	1879. Teleport Here To Trigger Quest
+1879	16375	other	action	-	1880	-3297.46	233.09	4593.60	-	-	none	-	-	1880. Teleport Here To Trigger Quest
+1880	16376	other	action	-	1881	-3278.96	229.64	4607.66	-	-	none	-	-	1881. Hit Here
+1881	16377	other	action	-	1882	-3273.82	228.67	4616.86	-	-	none	-	-	1882. Hit Here x3
+1882	16378	other	action	-	1883	-3316.27	241.05	4566.10	-	-	none	-	-	1883. Hit Here
+1883	16379	other	action	-	1884	-3322.07	244.13	4573.17	-	-	none	-	-	1884. Hit Here x3
+1884	16380	other	action	-	1885	-3301.00	197.74	4611.63	-	-	none	-	-	1885. Hit Here x2
+1885	16381	other	action	-	1886	-3289.55	190.96	4593.48	-	-	none	-	-	1886. Hit Here x2
+1886	16382	other	action	-	1887	-3318.71	202.22	4587.57	-	-	none	-	-	1887. Hit Here x2
+1887	16383	other	action	other	1888	-3289.15	232.14	4588.41	-	-	none	-	-	1888. Interact x2 - Shoot At 5 Glowing Points
+1888	16362	other	action	-	1889	-2901.75	11.51	4334.28	-	-	none	-	-	1889. Talk To NPC
+1889	16384	other	action	-	1890	-246.48	240.92	3466.28	-	-	none	-	-	1890. Come Back Daily To Interact With Mailbox
+1890	16385	other	action	-	1891	-244.09	240.31	3466.50	-	-	none	-	-	1891. You Will Receive 1 New Painting Every Day
+1891	16386	chest	action	other	1892	-1972.18	282.93	3994.88	-	7.41	ambiguous	-	-	1892. Hit Here With Anemo - Dig Up - Picture 11
+1892	16387	chest	action	other	1893	-2493.37	191.12	4519.37	-	21.44	none	-	-	1893. Hit Here With Anemo - Picture 12
+1893	16388	chest	action	other	1894	-2235.83	161.99	4703.16	-	12.23	none	-	-	1894. Hit Here With Anemo - Picture 13
+1894	16389	other	action	-	1895	-1993.67	288.55	4094.85	-	-	none	-	-	1895. Talk To NPC
+1895	16390	other	action	-	1896	-1992.71	288.55	4092.92	-	-	none	-	-	1896. Hit Here With Dendro
+1896	16391	other	action	-	1897	-1986.84	290.58	4097.35	-	-	none	-	-	1897. This Will Be A 7-day Quest
+1897	16392	other	action	other	1898	-1991.22	288.08	4089.28	-	-	none	-	-	1898. Talk To NPC x2 - Day 2
+1898	16393	other	action	other	1899	-1989.50	288.14	4092.03	-	-	none	-	-	1899. Hit Here With Dendro - Day 2
+1899	16394	other	action	other	1900	-1988.04	287.96	4089.96	-	-	none	-	-	1900. Turn Off Auto Dialogs - Talk To NPC - Option 3
+1900	16395	other	action	other	1901	-1818.28	327.43	4111.19	-	-	none	-	-	1901. Talk To NPC - Day 2
+1901	16396	chest	action	other	1902	-1837.41	213.55	4626.65	-	-	none	-	-	1902. Clear The Withering Zone Here For The Chest - Day 2
+1902	16397	other	action	-	1903	-1570.78	13.92	5064.62	-	-	none	-	-	1903. If No Quest Shows Up Here, Wait For Server Reset
+1903	15909	other	action	-	1904	-1574.55	14.82	5060.90	-	-	none	-	-	1904. Talk To NPC
+1904	16398	other	action	-	1905	-1385.20	74.89	4854.44	-	-	none	-	-	1905. Investigate
+1905	16399	other	action	-	1906	-1349.58	78.30	4821.28	-	-	none	-	-	1906. Investigate
+1906	16400	other	action	-	1907	-1262.25	63.06	4806.01	-	-	none	-	-	1907. Stand Here & Kill The Enemies
+1907	16401	other	action	-	1908	-1264.82	63.24	4820.56	-	-	none	-	-	1908. Stand Here & Kill The Enemies
+1908	16402	other	action	-	1909	-1277.41	62.41	4814.93	-	-	none	-	-	1909. Stand Here & Kill The Enemies
+1909	16403	other	action	-	1910	-1259.61	64.32	4823.56	-	-	none	-	-	1910. Investigate
+1910	16404	other	action	-	1911	-1158.50	104.41	4807.24	-	-	none	-	-	1911. Teleport Here To Trigger Quest
+1911	15909	other	action	-	1912	-1574.55	14.82	5060.90	-	-	none	-	-	1912. Talk To NPC
+1912	16007	other	action	-	1913	-1531.40	37.17	5093.07	-	-	none	-	-	1913. Talk To NPC
+1913	16405	other	action	-	1914	-1536.34	37.10	5091.67	-	-	none	-	-	1914. Adjust Clock To Next Morning
+1914	16007	other	action	-	1915	-1531.40	37.17	5093.07	-	-	none	-	-	1915. Talk To NPC
+1915	16406	other	action	-	1916	-1483.57	77.03	4986.90	-	-	none	-	-	1916. Teleport Here To Trigger Quest
+1916	16407	other	action	-	1917	-1380.35	63.43	4991.58	-	-	none	-	-	1917. Teleport Here To Trigger Quest
+1917	16408	other	action	-	1918	-1348.32	55.23	5035.46	-	-	none	-	-	1918. Investigate
+1918	16409	other	action	-	1919	-1372.89	33.28	5216.84	-	-	none	-	-	1919. Teleport Here To Trigger Quest
+1919	16410	other	action	-	1920	-1342.25	43.45	5175.93	-	-	none	-	-	1920. Teleport Here To Trigger Quest
+1920	16411	other	action	-	1921	-1256.73	68.71	5139.24	-	-	none	-	-	1921. Stand Here & Kill The Enemies
+1921	16412	other	action	-	1922	-1271.81	61.70	5135.97	-	-	none	-	-	1922. Stand Here & Kill The Enemies
+1922	16413	other	action	-	1923	-1260.79	68.09	5145.86	-	-	none	-	-	1923. Investigate
+1923	16414	other	action	-	1924	-1251.20	69.22	5136.53	-	-	none	-	-	1924. Investigate
+1924	16415	other	action	-	1925	-1244.89	71.95	5133.87	-	-	none	-	-	1925. Investigate
+1925	16416	other	action	-	1926	-1211.45	31.80	5261.35	-	-	none	-	-	1926. Teleport Here To Trigger Quest
+1926	16417	other	action	-	1927	-1221.13	3.76	5317.71	-	-	none	-	-	1927. Teleport Here To Trigger Quest
+1927	16418	other	action	-	1928	-1237.40	-32.26	5324.94	-	-	none	-	-	1928. Teleport Here To Trigger Quest
+1928	16419	other	action	-	1929	-1238.48	-32.25	5326.94	-	-	none	-	-	1929. Talk To NPC
+1929	16420	other	action	-	1930	-1508.87	63.21	4959.02	-	-	none	-	-	1930. Teleport Here To Trigger Quest
+1930	16421	other	action	-	1931	-1520.03	62.10	4983.65	-	-	none	-	-	1931. Stand Here & Kill The Enemies
+1931	16422	other	action	-	1932	-1533.45	49.36	5015.76	-	-	none	-	-	1932. Stand Here & Kill The Enemies
+1932	16423	other	action	-	1933	-1551.86	49.58	5023.92	-	-	none	-	-	1933. Stand Here & Kill The Enemies
+1933	16424	other	action	-	1934	-1563.93	42.82	5033.90	-	-	none	-	-	1934. Stand Here & Kill The Enemies
+1934	16425	other	action	-	1935	-1543.36	34.44	5062.19	-	-	none	-	-	1935. Stand Here & Kill The Enemies
+1935	16426	other	action	-	1936	-1537.70	37.22	5091.92	-	-	none	-	-	1936. Stand Here & Kill The Enemies
+1936	16427	other	action	-	1937	-1479.65	-37.74	5358.96	-	-	none	-	-	1937. Follow NPC
+1937	16428	other	action	-	1938	-1527.51	37.12	5092.50	-	-	none	-	-	1938. Investigate
+1938	16429	other	action	-	1939	-1559.65	13.95	5082.34	-	-	none	-	-	1939. Interact
+1939	16430	chest	item	-	1940	-1553.90	13.99	5086.45	-	4.52	ambiguous	-	-	1940. 3 Chests
+1940	16431	chest	item	-	1941	-1555.18	14.65	5082.07	-	7.31	ambiguous	-	-	1941. Chest
+1941	16432	chest	item	-	1942	-1423.69	-28.49	5628.81	-	5.77	ambiguous	-	-	1942. Chest
+1942	16433	chest	action	other	1943	-1108.18	-66.27	5689.70	-	4.54	ambiguous	-	-	1943. Dig Up - Picture 14
+1943	16434	chest	action	other	1944	-680.45	-122.84	4461.40	-	8.63	ambiguous	-	-	1944. Dig Up - Picture 15

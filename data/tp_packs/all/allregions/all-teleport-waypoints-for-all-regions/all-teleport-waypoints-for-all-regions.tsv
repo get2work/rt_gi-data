@@ -1,0 +1,662 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# All Teleport Waypoints For All Regions / All Teleport Waypoints For All Regions; from pxtk08/Electro-Cat-App-Data Data/All Teleport Waypoints For All Regions.zip (zip sha256 2198e2d7c18c4cca097b572be1720fa41a6896d128ff5206dbfd5d9d8c8b32d5); format: README.md
+0	24574	waypoint	item	other	1	2722.49	252.47	-1270.85	8	3.62	sure	3	59	(1) Mondstadt - Teleport Waypoint
+1	24575	waypoint	item	other	2	2832.25	265.61	-1627.13	-	16.87	none	3	60	(2) Mondstadt - Teleport Waypoint
+2	24576	other	item	other	3	2491.38	264.52	-1560.19	7201	12.65	sure	-	-	(3) Mondstadt - Domain
+3	24577	waypoint	item	other	4	2297.60	264.99	-1508.82	-	15.09	none	3	11	(4) Mondstadt - Teleport Waypoint
+4	24578	waypoint	item	other	5	1975.57	237.06	-1531.18	15	1.36	sure	3	12	(5) Mondstadt - Teleport Waypoint
+5	24579	statue	item	other	6	1929.66	196.74	-1266.02	13	5.65	sure	3	4	(6) Mondstadt - Statue Of The Seven
+6	24580	waypoint	item	other	7	2197.44	214.99	-1121.50	3	11.61	sure	3	8	(7) Mondstadt - Teleport Waypoint
+7	24581	waypoint	item	other	8	1994.07	212.45	-873.73	16	7.99	sure	3	5	(8) Mondstadt - Teleport Waypoint
+8	24582	statue	item	other	9	1858.06	258.63	-576.22	19	4.69	sure	3	3	(9) Mondstadt - Statue Of The Seven
+9	24583	other	item	other	10	1702.50	256.35	-662.70	7137	8.29	sure	-	-	(10) Mondstadt - Domain
+10	24584	other	item	other	11	1679.75	264.10	-892.10	7149	9.27	sure	-	-	(11) Mondstadt - Domain
+11	24585	waypoint	item	other	12	1790.80	236.40	-912.44	14	2.48	sure	3	15	(12) Mondstadt - Teleport Waypoint
+12	24586	waypoint	item	other	13	1596.87	288.62	-1132.69	6538	4.29	sure	3	209	(13) Mondstadt - Teleport Waypoint
+13	24587	waypoint	item	other	14	1461.53	258.66	-1436.96	18	10.41	sure	3	14	(14) Mondstadt - Teleport Waypoint
+14	24588	other	item	other	15	1328.42	303.75	-1868.85	7210	7.73	sure	-	-	(15) Mondstadt - Domain
+15	24589	waypoint	item	other	16	1439.32	329.70	-2002.95	17	9.19	sure	3	13	(16) Mondstadt - Teleport Waypoint
+16	24590	waypoint	item	other	17	2376.39	227.41	34.66	28	9.58	sure	3	34	(17) Mondstadt - Teleport Waypoint
+17	24591	waypoint	item	other	18	2651.70	300.84	118.67	24	4.37	sure	3	33	(18) Mondstadt - Teleport Waypoint
+18	24592	statue	item	other	19	2644.07	262.71	176.50	25	6.60	sure	3	29	(19) Mondstadt - Statue Of The Seven
+19	24593	waypoint	item	other	20	2580.97	207.39	342.57	26	1.73	sure	3	37	(20) Mondstadt - Teleport Waypoint
+20	24594	waypoint	item	other	21	2920.27	209.48	268.88	27	2.76	sure	3	36	(21) Mondstadt - Teleport Waypoint
+21	24595	waypoint	item	other	22	2786.09	216.67	-89.02	23	2.95	sure	3	35	(22) Mondstadt - Teleport Waypoint
+22	24596	waypoint	item	other	23	2582.97	267.19	-435.48	22	2.00	sure	3	69	(23) Mondstadt - Teleport Waypoint
+23	24597	waypoint	item	other	24	2293.64	255.09	-385.03	21	7.55	sure	3	57	(24) Mondstadt - Teleport Waypoint
+24	24598	waypoint	item	other	25	1863.83	204.16	-203.28	116	5.86	sure	3	61	(25) Mondstadt - Teleport Waypoint
+25	24599	waypoint	item	other	26	2179.40	213.72	-524.29	20	7.85	sure	3	58	(26) Mondstadt - Teleport Waypoint
+26	24600	waypoint	item	other	27	2261.41	273.20	-747.97	55	2.34	sure	3	122	(27) Mondstadt - Teleport Waypoint
+27	24601	waypoint	item	other	28	2277.05	221.07	-876.57	57	6.45	sure	3	10	(28) Mondstadt - Teleport Waypoint
+28	23713	other	item	other	1	1470.32	244.50	-321.17	10009	3.00	sure	-	-	(1) Liyue - Domain
+29	23714	waypoint	item	other	2	1182.26	203.61	-160.24	50	3.33	sure	3	116	(2) Liyue - Teleport Waypoint
+30	23715	waypoint	item	other	3	968.04	260.25	-187.32	34	1.47	sure	3	92	(3) Liyue - Teleport Waypoint
+31	23716	statue	item	other	4	1283.17	204.73	251.65	33	8.75	sure	3	72	(4) Liyue - Statue Of The Seven
+32	23717	waypoint	item	other	5	1446.32	252.29	482.23	32	7.23	sure	3	162	(5) Liyue - Teleport Waypoint
+33	23718	waypoint	item	other	6	1570.36	227.81	203.53	30	5.88	sure	3	76	(6) Liyue - Teleport Waypoint
+34	23719	waypoint	item	other	7	1669.57	201.12	292.05	29	5.23	sure	3	180	(7) Liyue - Teleport Waypoint
+35	23720	waypoint	item	other	8	1768.11	255.83	543.93	31	4.82	sure	3	154	(8) Liyue - Teleport Waypoint
+36	23721	waypoint	item	other	9	1791.07	231.72	799.46	37	11.46	sure	3	100	(9) Liyue - Teleport Waypoint
+37	23722	waypoint	item	other	10	1530.02	210.67	841.33	36	6.85	sure	3	99	(10) Liyue - Teleport Waypoint
+38	23723	waypoint	item	other	11	1562.55	227.95	1274.75	38	8.05	sure	3	153	(11) Liyue - Teleport Waypoint
+39	23724	other	item	other	12	1291.17	282.26	1432.44	7114	9.21	sure	-	-	(12) Liyue - Domain
+40	23725	waypoint	item	other	13	1044.16	392.34	1603.66	118	3.55	sure	3	87	(13) Liyue - Teleport Waypoint
+41	23726	waypoint	item	other	14	1027.57	268.89	1447.00	39	2.16	sure	3	96	(14) Liyue - Teleport Waypoint
+42	23727	waypoint	item	other	15	831.76	475.28	1434.48	40	2.55	sure	3	152	(15) Liyue - Teleport Waypoint
+43	23728	statue	item	other	16	762.85	409.62	1472.26	41	8.37	sure	3	74	(16) Liyue - Statue Of The Seven
+44	23729	waypoint	item	other	17	714.13	427.44	1798.38	45	4.62	sure	3	86	(17) Liyue - Teleport Waypoint
+45	23730	waypoint	item	other	18	390.34	235.04	1664.82	47	5.10	sure	3	95	(18) Liyue - Teleport Waypoint
+46	23731	waypoint	item	other	19	-285.32	294.21	1659.13	26445	0.36	sure	3	446	(19) Liyue - Teleport Waypoint
+47	23732	waypoint	item	other	20	-989.56	256.17	1122.84	48	4.53	sure	3	104	(20) Liyue - Teleport Waypoint
+48	23733	waypoint	item	other	21	-769.89	225.13	713.96	49	0.54	sure	3	103	(21) Liyue - Teleport Waypoint
+49	23734	waypoint	item	other	22	-623.16	366.01	526.03	111	1.23	sure	3	156	(22) Liyue - Teleport Waypoint
+50	23735	waypoint	item	other	23	-665.44	220.85	270.76	104	1.71	sure	3	128	(23) Liyue - Teleport Waypoint
+51	23736	waypoint	item	other	24	-506.45	229.20	372.29	937	6.36	sure	3	127	(24) Liyue - Teleport Waypoint
+52	23737	waypoint	item	other	25	-244.57	265.66	293.45	94	2.74	sure	3	155	(25) Liyue - Teleport Waypoint
+53	23738	waypoint	item	other	26	-115.98	279.01	26.51	96	2.31	sure	3	93	(26) Liyue - Teleport Waypoint
+54	23739	waypoint	item	other	27	136.49	271.49	54.17	100	4.50	sure	3	168	(27) Liyue - Teleport Waypoint
+55	8005	statue	item	other	28	-10.72	271.94	254.13	97	7.19	sure	3	73	(28) Liyue - Statue Of The Seven
+56	23740	waypoint	item	other	29	225.32	232.91	487.11	101	3.61	sure	3	82	(29) Liyue - Teleport Waypoint
+57	23741	waypoint	item	other	30	-280.87	369.73	609.03	92	2.97	sure	3	167	(30) Liyue - Teleport Waypoint
+58	23742	waypoint	item	other	31	-584.06	312.59	828.57	105	4.72	sure	3	166	(31) Liyue - Teleport Waypoint
+59	23743	other	item	other	32	-583.24	213.42	889.04	-	16.05	none	-	-	(32) Liyue - Domain
+60	23744	waypoint	item	other	33	-559.42	226.17	1036.53	106	2.04	sure	3	105	(33) Liyue - Teleport Waypoint
+61	23745	statue	item	other	34	-345.21	286.50	987.97	107	5.55	sure	3	75	(34) Liyue - Statue Of The Seven
+62	23746	waypoint	item	other	35	-64.55	233.93	1264.79	108	2.17	sure	3	84	(35) Liyue - Teleport Waypoint
+63	23747	waypoint	item	other	36	140.30	215.79	1150.95	109	0.62	sure	3	200	(36) Liyue - Teleport Waypoint
+64	23748	waypoint	item	other	37	242.79	237.83	836.22	110	1.83	sure	3	181	(37) Liyue - Teleport Waypoint
+65	23749	waypoint	item	other	38	585.57	214.27	895.00	43	3.20	sure	3	78	(38) Liyue - Teleport Waypoint
+66	23750	waypoint	item	other	39	515.24	361.47	1392.48	46	9.37	sure	3	97	(39) Liyue - Teleport Waypoint
+67	23751	waypoint	item	other	40	622.70	186.87	1184.97	42	3.07	sure	3	85	(40) Liyue - Teleport Waypoint
+68	23752	waypoint	item	other	41	945.56	280.55	1044.47	44	5.78	sure	3	197	(41) Liyue - Teleport Waypoint
+69	23753	waypoint	item	other	42	1188.15	261.11	1114.10	119	12.06	sure	3	77	(42) Liyue - Teleport Waypoint
+70	23754	waypoint	item	other	43	1063.52	205.07	725.76	1748	5.15	sure	3	121	(43) Liyue - Teleport Waypoint
+71	23755	waypoint	item	other	44	878.70	265.21	329.08	51	2.73	sure	3	79	(44) Liyue - Teleport Waypoint
+72	23756	waypoint	item	other	45	542.07	206.72	338.66	343	5.49	sure	3	81	(45) Liyue - Teleport Waypoint
+73	23757	other	item	other	46	384.49	203.74	178.97	7190	7.77	sure	-	-	(46) Liyue - Domain
+74	23758	waypoint	item	other	47	658.24	204.77	-55.08	52	4.09	sure	3	114	(47) Liyue - Teleport Waypoint
+75	23759	statue	item	other	48	627.89	331.41	-257.00	35	3.82	sure	3	182	(48) Liyue - Statue Of The Seven
+76	23760	other	item	other	49	733.95	250.49	-416.01	7173	2.76	sure	-	-	(49) Liyue - Domain
+77	23761	waypoint	item	other	50	440.63	200.46	-477.49	53	2.05	sure	3	165	(50) Liyue - Teleport Waypoint
+78	23762	waypoint	item	other	51	-90.44	203.68	-665.55	54	3.47	sure	3	91	(51) Liyue - Teleport Waypoint
+79	23763	other	item	other	52	-292.01	212.35	-965.08	7215	7.05	sure	-	-	(52) Liyue - Domain
+80	20624	statue	item	other	1	-682.44	238.41	1998.07	-	-	none	-	-	(1) The Chasm - Statue Of The Seven
+81	20625	waypoint	item	other	2	-782.91	162.71	2019.05	-	-	none	-	-	(2) The Chasm - Teleport Waypoint
+82	20626	waypoint	item	other	3	-762.23	143.79	1914.14	-	-	none	-	-	(3) The Chasm - Teleport Waypoint
+83	20627	waypoint	item	other	4	-868.04	127.22	1760.01	-	-	none	-	-	(4) The Chasm - Teleport Waypoint
+84	20628	waypoint	item	other	5	-581.51	140.98	1706.55	-	-	none	-	-	(5) The Chasm - Teleport Waypoint
+85	20629	waypoint	item	other	6	-726.83	209.86	1466.65	-	-	none	-	-	(6) The Chasm - Teleport Waypoint
+86	20736	waypoint	item	other	1	924.67	380.41	-705.73	6608	1.25	sure	3	205	(1) Dragonspine - Teleport Waypoint
+87	20737	waypoint	item	other	2	859.90	326.05	-487.87	6606	0.47	sure	3	214	(2) Dragonspine - Teleport Waypoint
+88	20738	waypoint	item	other	3	1161.11	270.50	-409.40	6599	2.42	sure	3	210	(3) Dragonspine - Teleport Waypoint
+89	20739	waypoint	item	other	4	1236.90	294.13	-555.21	6596	1.68	sure	3	222	(4) Dragonspine - Teleport Waypoint
+90	20740	waypoint	item	other	5	1459.36	268.15	-575.34	6540	1.65	sure	3	211	(5) Dragonspine - Teleport Waypoint
+91	20741	waypoint	item	other	6	1269.83	381.07	-844.71	6594	0.62	sure	3	206	(6) Dragonspine - Teleport Waypoint
+92	20742	waypoint	item	other	7	1335.57	297.47	-1011.53	6601	2.57	sure	3	212	(7) Dragonspine - Teleport Waypoint
+93	20743	statue	item	other	8	1176.28	407.50	-1024.51	6537	5.96	sure	3	204	(8) Dragonspine - Statue Of The Seven
+94	20744	waypoint	item	other	9	1027.13	343.89	-1014.11	6603	0.34	sure	3	213	(9) Dragonspine - Teleport Waypoint
+95	20745	waypoint	item	other	10	857.68	293.54	-1007.58	6600	2.22	sure	3	208	(10) Dragonspine - Teleport Waypoint
+96	20746	waypoint	item	other	11	827.38	199.59	-1335.36	6604	3.02	sure	3	225	(11) Dragonspine - Teleport Waypoint
+97	22685	waypoint	item	other	1	-3561.16	201.47	-766.32	15944	0.53	sure	3	321	(1) Inazuma - Teleport Waypoint
+98	22686	waypoint	item	other	2	-3796.88	164.49	-762.30	15942	3.47	sure	3	322	(2) Inazuma - Teleport Waypoint
+99	22687	statue	item	other	3	-3831.89	242.98	-578.34	15938	3.44	sure	3	318	(3) Inazuma - Statue Of The Seven
+100	22688	waypoint	item	other	4	-4003.46	212.38	-757.01	15940	2.77	sure	3	320	(4) Inazuma - Teleport Waypoint
+101	22689	waypoint	item	other	5	-3948.70	204.73	-1059.01	15947	3.05	sure	3	319	(5) Inazuma - Teleport Waypoint
+102	22690	waypoint	item	other	6	-3771.43	207.43	-1316.32	15951	4.94	sure	3	332	(6) Inazuma - Teleport Waypoint
+103	22691	waypoint	item	other	7	-3570.35	216.26	-1962.63	12696	2.46	sure	3	255	(7) Inazuma - Teleport Waypoint
+104	22692	waypoint	item	other	8	-3486.21	215.07	-2196.61	12704	0.42	sure	3	256	(8) Inazuma - Teleport Waypoint
+105	22693	statue	item	other	9	-3701.80	243.45	-2215.79	12749	2.85	sure	3	236	(9) Inazuma - Statue Of The Seven
+106	22694	waypoint	item	other	10	-4128.51	200.93	-2397.93	12711	2.94	sure	3	253	(10) Inazuma - Teleport Waypoint
+107	22695	waypoint	item	other	11	-3922.46	345.18	-2402.48	12714	4.03	sure	3	257	(11) Inazuma - Teleport Waypoint
+108	22696	other	item	other	12	-3772.47	250.80	-2366.63	12791	7.36	sure	-	-	(12) Inazuma - Domain
+109	22697	waypoint	item	other	13	-3541.53	200.83	-2538.46	12716	3.40	sure	3	252	(13) Inazuma - Teleport Waypoint
+110	22698	waypoint	item	other	14	-3409.38	200.36	-2741.46	12717	6.59	sure	3	258	(14) Inazuma - Teleport Waypoint
+111	22699	waypoint	item	other	15	-3620.39	234.31	-3020.53	12718	5.89	sure	3	254	(15) Inazuma - Teleport Waypoint
+112	22700	waypoint	item	other	16	-3890.40	363.75	-3155.67	12715	2.66	sure	3	250	(16) Inazuma - Teleport Waypoint
+113	22701	waypoint	item	other	17	-3752.08	206.16	-3478.41	12720	3.97	sure	3	307	(17) Inazuma - Teleport Waypoint
+114	22702	waypoint	item	other	18	-3554.99	237.16	-3397.41	13670	4.80	sure	3	249	(18) Inazuma - Teleport Waypoint
+115	22703	waypoint	item	other	19	-3653.10	273.72	-3292.34	12719	2.73	sure	3	251	(19) Inazuma - Teleport Waypoint
+116	22704	statue	item	other	20	-3531.96	236.38	-3239.44	12745	2.15	sure	3	235	(20) Inazuma - Statue Of The Seven
+117	22705	waypoint	item	other	21	-3314.44	232.15	-3437.71	13429	2.07	sure	3	247	(21) Inazuma - Teleport Waypoint
+118	22706	waypoint	item	other	22	-3159.87	209.70	-3233.65	13669	5.27	sure	3	248	(22) Inazuma - Teleport Waypoint
+119	22707	waypoint	item	other	23	-2530.43	202.12	-3635.22	13652	3.30	sure	3	241	(23) Inazuma - Teleport Waypoint
+120	22708	waypoint	item	other	24	-2548.61	213.33	-3808.67	12731	1.79	sure	3	331	(24) Inazuma - Teleport Waypoint
+121	5586	statue	item	other	25	-2425.88	258.34	-3902.64	12740	4.60	sure	3	234	(25) Inazuma - Statue Of The Seven
+122	22709	waypoint	item	other	26	-1768.87	226.36	-4123.29	12746	4.58	sure	3	301	(26) Inazuma - Teleport Waypoint
+123	22710	waypoint	item	other	27	-2147.01	170.60	-4353.58	-	3.38	ambiguous	3	304	(27) Inazuma - Teleport Waypoint
+124	22711	waypoint	item	other	28	-2398.96	286.66	-4221.13	12735	3.11	sure	3	245	(28) Inazuma - Teleport Waypoint
+125	22712	waypoint	item	other	29	-2657.83	206.70	-4041.04	12729	1.48	sure	3	305	(29) Inazuma - Teleport Waypoint
+126	22713	waypoint	item	other	30	-2753.49	205.50	-4123.47	12728	5.85	sure	3	296	(30) Inazuma - Teleport Waypoint
+127	22714	waypoint	item	other	31	-2501.10	443.74	-4379.50	12733	3.00	sure	3	244	(31) Inazuma - Teleport Waypoint
+128	22715	other	item	other	32	-2399.61	256.29	-4406.45	12781	3.54	sure	-	-	(32) Inazuma - Domain
+129	22716	waypoint	item	other	33	-2580.96	273.97	-4583.44	12738	5.97	sure	3	246	(33) Inazuma - Teleport Waypoint
+130	22717	waypoint	item	other	34	-2801.61	223.54	-4429.93	12726	1.87	sure	3	298	(34) Inazuma - Teleport Waypoint
+131	22718	waypoint	item	other	35	-3050.65	247.21	-4399.75	12724	6.71	sure	3	242	(35) Inazuma - Teleport Waypoint
+132	22719	waypoint	item	other	36	-3218.68	265.57	-4495.78	12722	2.51	sure	3	306	(36) Inazuma - Teleport Waypoint
+133	22720	waypoint	item	other	37	-3003.73	207.90	-4220.87	12725	2.14	sure	3	302	(37) Inazuma - Teleport Waypoint
+134	22721	other	item	other	38	-3203.50	204.00	-3934.23	12784	2.05	sure	-	-	(38) Inazuma - Domain
+135	22722	waypoint	item	other	39	-4281.45	201.37	-3679.00	16014	2.17	sure	3	326	(39) Inazuma - Teleport Waypoint
+136	22723	waypoint	item	other	40	-4394.75	248.54	-3891.99	16026	2.57	sure	3	327	(40) Inazuma - Teleport Waypoint
+137	22724	statue	item	other	41	-4434.70	219.19	-4028.25	16022	4.63	sure	3	293	(41) Inazuma - Statue Of The Seven
+138	22725	waypoint	item	other	42	-4386.93	249.40	-4189.77	16027	1.43	sure	3	328	(42) Inazuma - Teleport Waypoint
+139	22726	other	item	other	43	-4298.50	203.58	-4210.82	-	5.83	ambiguous	-	-	(43) Inazuma - Domain
+140	22727	waypoint	item	other	44	-4247.52	203.59	-4189.64	16030	3.27	sure	3	324	(44) Inazuma - Teleport Waypoint
+141	22728	waypoint	item	other	45	-4285.25	218.10	-4445.89	16029	2.65	sure	3	329	(45) Inazuma - Teleport Waypoint
+142	22729	waypoint	item	other	46	-4576.03	200.53	-4477.56	16020	8.49	sure	3	330	(46) Inazuma - Teleport Waypoint
+143	22730	waypoint	item	other	47	-4792.10	512.78	-4253.17	16018	4.72	sure	3	366	(47) Inazuma - Teleport Waypoint
+144	22731	waypoint	item	other	48	-4570.67	418.04	-4167.62	16024	1.26	sure	3	365	(48) Inazuma - Teleport Waypoint
+145	22732	waypoint	item	other	49	-4688.54	215.48	-3699.32	16012	1.27	sure	3	325	(49) Inazuma - Teleport Waypoint
+146	22733	statue	item	other	50	-6132.54	212.91	-3269.97	18584	3.61	sure	3	316	(50) Inazuma - Statue Of The Seven
+147	22734	waypoint	item	other	51	-6272.89	204.84	-3104.53	18586	2.78	sure	3	380	(51) Inazuma - Teleport Waypoint
+148	22735	waypoint	item	other	52	-6044.17	207.06	-2807.46	18587	3.32	sure	3	381	(52) Inazuma - Teleport Waypoint
+149	22736	waypoint	item	other	53	-6002.23	282.62	-2550.03	18591	1.84	sure	3	383	(53) Inazuma - Teleport Waypoint
+150	22737	waypoint	item	other	54	-6213.89	245.48	-2611.10	18593	1.88	sure	3	382	(54) Inazuma - Teleport Waypoint
+151	22738	waypoint	item	other	55	-6287.33	240.20	-2840.10	18589	0.56	sure	3	432	(55) Inazuma - Teleport Waypoint
+152	22739	waypoint	item	other	56	-6501.11	250.17	-2610.43	18599	1.83	sure	3	384	(56) Inazuma - Teleport Waypoint
+153	22740	waypoint	item	other	57	-6692.33	227.02	-2599.77	18601	3.16	sure	3	435	(57) Inazuma - Teleport Waypoint
+154	28648	waypoint	item	other	1	-1686.01	455.27	2238.94	28722	1.97	sure	3	519	(1) Sumeru - Teleport Waypoint
+155	28649	waypoint	item	other	2	-1900.46	245.15	2581.30	28721	0.74	sure	3	501	(2) Sumeru - Teleport Waypoint
+156	28650	waypoint	item	other	3	-1941.98	204.93	2685.07	28720	2.78	sure	3	500	(3) Sumeru - Teleport Waypoint
+157	28651	waypoint	item	other	4	-1790.67	301.72	2799.33	28719	5.11	sure	3	499	(4) Sumeru - Teleport Waypoint
+158	28652	waypoint	item	other	5	-1732.74	272.37	3134.38	28718	1.74	sure	3	655	(5) Sumeru - Teleport Waypoint
+159	28653	other	item	other	6	-1747.31	226.86	3471.69	28757	0.90	sure	-	-	(6) Sumeru - Domain
+160	28654	waypoint	item	other	7	-1571.93	187.79	3473.27	28714	2.95	sure	3	496	(7) Sumeru - Teleport Waypoint
+161	28655	waypoint	item	other	8	-1461.57	251.57	3432.04	28713	0.92	sure	3	495	(8) Sumeru - Teleport Waypoint
+162	28656	waypoint	item	other	9	-1421.31	347.62	3648.13	28712	1.20	sure	3	493	(9) Sumeru - Teleport Waypoint
+163	28657	waypoint	item	other	10	-1658.00	261.42	3861.83	28715	2.18	sure	3	599	(10) Sumeru - Teleport Waypoint
+164	28658	statue	item	other	11	-1993.75	286.44	3986.71	36674	1.45	sure	3	534	(11) Sumeru - Statue Of The Seven
+165	28659	waypoint	item	other	12	-2024.92	300.12	4093.35	36678	4.84	sure	3	626	(12) Sumeru - Teleport Waypoint
+166	28660	waypoint	item	other	13	-2169.46	285.89	4076.40	36677	0.93	sure	3	537	(13) Sumeru - Teleport Waypoint
+167	28661	waypoint	item	other	14	-2471.61	337.84	4040.49	36681	1.93	sure	3	538	(14) Sumeru - Teleport Waypoint
+168	28662	waypoint	item	other	15	-2716.04	276.87	4211.08	36685	3.10	sure	3	691	(15) Sumeru - Teleport Waypoint
+169	28663	waypoint	item	other	16	-2724.76	68.74	4385.99	36686	2.15	sure	3	555	(16) Sumeru - Teleport Waypoint
+170	28664	statue	item	other	17	-2915.43	261.52	4477.89	36676	4.61	sure	3	536	(17) Sumeru - Statue Of The Seven
+171	28665	waypoint	item	other	18	-2735.36	296.27	4813.93	36689	5.52	sure	3	553	(18) Sumeru - Teleport Waypoint
+172	28666	waypoint	item	other	19	-2578.20	206.14	4795.81	36690	2.25	sure	3	702	(19) Sumeru - Teleport Waypoint
+173	28667	waypoint	item	other	20	-2351.26	108.55	4691.46	36698	1.38	sure	3	539	(20) Sumeru - Teleport Waypoint
+174	28668	waypoint	item	other	21	-2462.37	247.24	4451.95	36682	1.14	sure	3	540	(21) Sumeru - Teleport Waypoint
+175	28669	waypoint	item	other	22	-1869.37	384.91	4401.48	36684	1.86	sure	3	543	(22) Sumeru - Teleport Waypoint
+176	28670	waypoint	item	other	23	-1666.60	297.36	4283.23	36680	2.20	sure	3	703	(23) Sumeru - Teleport Waypoint
+177	28671	other	item	other	24	-1407.53	28.19	4291.84	41694	3.49	sure	-	-	(24) Sumeru - Domain
+178	28672	waypoint	item	other	25	-1076.19	76.16	4580.22	41821	3.29	sure	3	634	(25) Sumeru - Teleport Waypoint
+179	28673	waypoint	item	other	26	-987.26	111.23	4767.70	41820	2.97	sure	3	635	(26) Sumeru - Teleport Waypoint
+180	28674	waypoint	item	other	27	-692.58	212.07	4955.85	41838	3.21	sure	3	644	(27) Sumeru - Teleport Waypoint
+181	28675	waypoint	item	other	28	-498.31	267.60	5177.17	41835	2.71	sure	3	636	(28) Sumeru - Teleport Waypoint
+182	28676	waypoint	item	other	29	-204.93	85.16	5304.15	41834	2.41	sure	3	642	(29) Sumeru - Teleport Waypoint
+183	28677	waypoint	item	other	30	-408.44	204.73	5572.75	41832	2.99	sure	3	643	(30) Sumeru - Teleport Waypoint
+184	28678	waypoint	item	other	31	-706.13	93.45	5684.97	41830	5.43	sure	3	641	(31) Sumeru - Teleport Waypoint
+185	28679	waypoint	item	other	32	-317.49	138.07	5986.68	46515	3.15	sure	3	887	(32) Sumeru - Teleport Waypoint
+186	28680	other	item	other	33	-74.22	235.45	6054.39	46533	3.21	sure	-	-	(33) Sumeru - Domain
+187	28681	waypoint	item	other	34	-1.25	227.95	6166.74	46516	1.46	sure	3	767	(34) Sumeru - Teleport Waypoint
+188	28682	statue	item	other	35	481.15	325.60	6184.94	46513	0.63	sure	3	744	(35) Sumeru - Statue Of The Seven
+189	28683	statue	item	other	36	616.50	323.56	5945.37	46514	0.76	sure	3	811	(36) Sumeru - Statue Of The Seven
+190	28684	waypoint	item	other	37	743.24	212.80	5991.44	46525	0.21	sure	3	753	(37) Sumeru - Teleport Waypoint
+191	28685	waypoint	item	other	38	845.28	381.02	6058.04	46524	0.53	sure	3	752	(38) Sumeru - Teleport Waypoint
+192	28686	other	item	other	39	927.87	432.35	6144.00	46531	3.03	sure	-	-	(39) Sumeru - Domain
+193	28687	waypoint	item	other	40	743.56	305.89	6339.56	46522	0.59	sure	3	749	(40) Sumeru - Teleport Waypoint
+194	28688	waypoint	item	other	41	722.49	335.89	6612.79	46521	5.39	sure	3	750	(41) Sumeru - Teleport Waypoint
+195	28689	waypoint	item	other	42	379.81	318.13	6817.58	46518	0.77	sure	3	797	(42) Sumeru - Teleport Waypoint
+196	28690	waypoint	item	other	43	343.16	235.06	6605.12	46517	0.20	sure	3	746	(43) Sumeru - Teleport Waypoint
+197	28691	waypoint	item	other	44	426.67	316.36	5893.37	-	0.47	ambiguous	3	855	(44) Sumeru - Teleport Waypoint
+198	28692	waypoint	item	other	45	440.86	309.63	5696.32	46527	0.74	sure	3	751	(45) Sumeru - Teleport Waypoint
+199	28693	waypoint	item	other	46	797.79	325.67	5795.09	46526	2.06	sure	3	764	(46) Sumeru - Teleport Waypoint
+200	28694	waypoint	item	other	47	1213.39	446.61	5989.19	-	8.05	ambiguous	3	1021	(47) Sumeru - Teleport Waypoint
+201	28695	waypoint	item	other	48	1441.49	464.37	5492.19	50032	3.30	sure	3	912	(48) Sumeru - Teleport Waypoint
+202	28696	waypoint	item	other	49	-257.10	-23.29	4690.50	-	2.94	ambiguous	3	640	(49) Sumeru - Teleport Waypoint
+203	28697	waypoint	item	other	50	-654.20	104.90	4589.56	41839	0.92	sure	3	637	(50) Sumeru - Teleport Waypoint
+204	28698	waypoint	item	other	51	-514.29	179.36	4267.47	41840	5.74	sure	3	638	(51) Sumeru - Teleport Waypoint
+205	28699	waypoint	item	other	52	-240.94	363.49	4046.04	28706	2.61	sure	3	652	(52) Sumeru - Teleport Waypoint
+206	28700	waypoint	item	other	53	-161.08	96.43	3932.42	-	1.09	ambiguous	3	486	(53) Sumeru - Teleport Waypoint
+207	28701	waypoint	item	other	54	-505.10	260.62	3706.51	28707	0.46	sure	3	488	(54) Sumeru - Teleport Waypoint
+208	28702	waypoint	item	other	55	-610.33	120.77	3482.40	28743	9.47	sure	3	490	(55) Sumeru - Teleport Waypoint
+209	28703	waypoint	item	other	56	-791.36	239.97	3588.15	28711	1.75	sure	3	603	(56) Sumeru - Teleport Waypoint
+210	28704	statue	item	other	57	-599.92	242.86	3250.16	28702	3.49	sure	3	625	(57) Sumeru - Statue Of The Seven
+211	28705	waypoint	item	other	58	-717.47	269.58	3074.23	28730	1.31	sure	3	604	(58) Sumeru - Teleport Waypoint
+212	28706	waypoint	item	other	59	-912.80	389.84	3200.04	28729	2.93	sure	3	487	(59) Sumeru - Teleport Waypoint
+213	28707	waypoint	item	other	60	-1081.39	288.18	3127.14	28728	1.92	sure	3	612	(60) Sumeru - Teleport Waypoint
+214	28708	statue	item	other	61	-1169.56	285.55	3404.00	28703	0.71	sure	3	465	(61) Sumeru - Statue Of The Seven
+215	28709	other	item	other	62	-1453.55	235.34	2969.11	28755	0.36	sure	-	-	(62) Sumeru - Domain
+216	28710	waypoint	item	other	63	-1221.79	318.90	2795.21	28726	1.77	sure	3	497	(63) Sumeru - Teleport Waypoint
+217	28711	waypoint	item	other	64	-1018.60	202.44	2626.46	28727	1.70	sure	3	498	(64) Sumeru - Teleport Waypoint
+218	28712	waypoint	item	other	65	-765.47	227.24	2698.72	28731	1.30	sure	3	589	(65) Sumeru - Teleport Waypoint
+219	28713	waypoint	item	other	66	-557.35	217.88	2647.28	28735	0.89	sure	3	615	(66) Sumeru - Teleport Waypoint
+220	28714	waypoint	item	other	67	-417.75	273.16	2689.95	28737	2.90	sure	3	575	(67) Sumeru - Teleport Waypoint
+221	28715	waypoint	item	other	68	-479.78	223.40	2790.12	28736	4.43	sure	3	598	(68) Sumeru - Teleport Waypoint
+222	28716	waypoint	item	other	69	-373.86	343.75	2876.18	28739	2.83	sure	3	482	(69) Sumeru - Teleport Waypoint
+223	28717	waypoint	item	other	70	-284.57	242.50	2871.44	28738	1.87	sure	3	616	(70) Sumeru - Teleport Waypoint
+224	28718	other	item	other	71	-93.96	201.53	3015.41	28753	3.72	sure	-	-	(71) Sumeru - Domain
+225	28719	waypoint	item	other	72	17.14	309.12	2804.16	28745	4.13	sure	3	483	(72) Sumeru - Teleport Waypoint
+226	28720	waypoint	item	other	73	-138.16	243.81	2547.07	28746	6.07	sure	3	605	(73) Sumeru - Teleport Waypoint
+227	28721	waypoint	item	other	74	7.15	226.07	2479.31	28747	3.34	sure	3	484	(74) Sumeru - Teleport Waypoint
+228	28722	statue	item	other	75	-10.70	262.82	2345.77	28700	3.10	sure	3	462	(75) Sumeru - Statue Of The Seven
+229	28723	waypoint	item	other	76	149.67	330.48	2403.36	28748	1.71	sure	3	485	(76) Sumeru - Teleport Waypoint
+230	28724	waypoint	item	other	77	350.25	318.11	2414.78	28749	4.08	sure	3	606	(77) Sumeru - Teleport Waypoint
+231	28725	waypoint	item	other	78	113.44	288.01	2071.54	-	2.84	ambiguous	3	587	(78) Sumeru - Teleport Waypoint
+232	28726	waypoint	item	other	79	-434.25	286.44	2216.65	28733	4.26	sure	3	588	(79) Sumeru - Teleport Waypoint
+233	28727	other	item	other	80	-564.19	283.37	2212.31	28752	4.83	sure	-	-	(80) Sumeru - Domain
+234	28728	waypoint	item	other	81	-624.66	206.57	2458.39	28734	7.05	sure	3	586	(81) Sumeru - Teleport Waypoint
+235	28729	statue	item	other	82	-827.18	202.37	2293.66	28704	3.62	sure	3	471	(82) Sumeru - Statue Of The Seven
+236	28730	waypoint	item	other	83	-1209.75	184.94	2275.29	28725	1.83	sure	3	502	(83) Sumeru - Teleport Waypoint
+237	28731	statue	item	other	84	-1418.00	278.07	2567.25	28699	2.64	sure	3	463	(84) Sumeru - Statue Of The Seven
+238	28732	waypoint	item	other	85	-1996.06	474.35	3553.46	28716	4.43	sure	3	494	(85) Sumeru - Teleport Waypoint
+239	28733	waypoint	item	other	86	-994.32	372.07	4005.70	28710	0.93	sure	3	491	(86) Sumeru - Teleport Waypoint
+240	28734	waypoint	item	other	87	-1440.25	90.46	4776.80	36679	2.26	sure	3	542	(87) Sumeru - Teleport Waypoint
+241	28735	statue	item	other	88	-1586.34	97.34	5072.93	41819	3.67	sure	3	629	(88) Sumeru - Statue Of The Seven
+242	28736	waypoint	item	other	89	-1795.42	128.55	5043.82	36691	2.87	sure	3	541	(89) Sumeru - Teleport Waypoint
+243	28737	statue	item	other	90	-2155.58	169.79	4993.48	36675	2.65	sure	3	535	(90) Sumeru - Statue Of The Seven
+244	28738	other	item	other	91	-2249.40	10.96	5276.33	-	4.64	ambiguous	-	-	(91) Sumeru - Domain
+245	28739	waypoint	item	other	92	-2777.18	160.06	5142.53	36699	0.53	sure	3	545	(92) Sumeru - Teleport Waypoint
+246	28740	waypoint	item	other	93	-3185.33	325.51	4798.27	36688	2.19	sure	3	706	(93) Sumeru - Teleport Waypoint
+247	28741	waypoint	item	other	94	-2852.77	200.37	5713.45	36693	3.55	sure	3	550	(94) Sumeru - Teleport Waypoint
+248	28742	waypoint	item	other	95	-2127.49	171.82	5978.83	36692	2.89	sure	3	551	(95) Sumeru - Teleport Waypoint
+249	28743	waypoint	item	other	96	-1807.38	18.42	5730.72	-	1.02	ambiguous	3	784	(96) Sumeru - Teleport Waypoint
+250	28744	waypoint	item	other	97	-1806.96	157.68	5633.33	-	-	none	-	-	(97) Sumeru - Teleport Waypoint
+251	28745	waypoint	item	other	98	-1642.50	23.47	5818.60	-	2.15	ambiguous	3	783	(98) Sumeru - Teleport Waypoint
+252	28746	waypoint	item	other	99	-1302.43	15.34	5762.03	41826	1.29	sure	3	633	(99) Sumeru - Teleport Waypoint
+253	28747	waypoint	item	other	100	-1242.07	51.32	5485.68	41827	5.35	sure	3	632	(100) Sumeru - Teleport Waypoint
+254	28748	waypoint	item	other	101	-1461.90	7.93	5411.31	41822	0.85	sure	3	631	(101) Sumeru - Teleport Waypoint
+255	28749	waypoint	item	other	102	-1339.03	55.61	5200.79	41828	0.94	sure	3	639	(102) Sumeru - Teleport Waypoint
+256	28750	waypoint	item	other	103	-755.12	-338.76	5418.07	-	5.27	ambiguous	3	645	(103) Sumeru - Teleport Waypoint
+257	28751	waypoint	item	other	104	-329.98	205.12	3293.24	-	1.24	ambiguous	3	623	(104) Sumeru - Teleport Waypoint
+258	28752	waypoint	item	other	105	-355.19	218.51	3102.61	28740	2.75	sure	3	602	(105) Sumeru - Teleport Waypoint
+259	28753	waypoint	item	other	106	405.84	287.51	3282.62	69098	4.28	sure	3	1240	(106) Sumeru - Teleport Waypoint
+260	21483	other	item	other	1	1287.95	287.79	4203.42	68346	3.13	sure	-	-	(1) Fontaine - Domain
+261	21484	waypoint	item	other	2	1170.14	300.03	4324.97	68341	3.39	sure	3	1126	(2) Fontaine - Teleport Waypoint
+262	21485	statue	item	other	3	1258.30	285.98	4451.79	68339	4.66	sure	3	1121	(3) Fontaine - Statue Of The Seven
+263	21486	waypoint	item	other	4	2290.47	493.79	3452.31	55771	1.52	sure	3	1028	(4) Fontaine - Teleport Waypoint
+264	21487	waypoint	item	other	5	2333.89	467.84	3810.81	55762	6.38	sure	3	1030	(5) Fontaine - Teleport Waypoint
+265	21488	other	item	other	6	1852.21	441.41	4726.09	50034	3.59	sure	-	-	(6) Fontaine - Domain
+266	21489	waypoint	item	other	7	2445.59	341.70	3648.41	-	4.11	ambiguous	3	1031	(7) Fontaine - Teleport Waypoint
+267	21490	waypoint	item	other	8	2426.36	430.32	3918.68	-	6.20	ambiguous	3	1122	(8) Fontaine - Teleport Waypoint
+268	21491	statue	item	other	9	1665.13	483.15	5002.22	50033	5.24	sure	3	770	(9) Fontaine - Statue Of The Seven
+269	21492	waypoint	item	other	10	2235.18	368.16	4417.17	-	4.54	ambiguous	3	929	(10) Fontaine - Teleport Waypoint
+270	21493	other	item	other	11	2469.64	503.75	3944.49	63738	4.80	sure	-	-	(11) Fontaine - Domain
+271	21494	waypoint	item	other	12	2279.31	443.82	4401.18	50046	2.85	sure	3	985	(12) Fontaine - Teleport Waypoint
+272	21495	waypoint	item	other	13	2182.78	480.89	4631.31	50035	1.58	sure	3	1045	(13) Fontaine - Teleport Waypoint
+273	21496	waypoint	item	other	14	2641.95	419.12	3087.00	-	2.72	ambiguous	3	1072	(14) Fontaine - Teleport Waypoint
+274	21497	waypoint	item	other	15	2570.61	467.96	3918.35	55763	1.16	sure	3	1095	(15) Fontaine - Teleport Waypoint
+275	21498	waypoint	item	other	16	2700.07	558.57	3375.28	55770	4.05	sure	3	1029	(16) Fontaine - Teleport Waypoint
+276	21499	waypoint	item	other	17	2703.96	441.42	3548.57	55769	5.38	sure	3	1070	(17) Fontaine - Teleport Waypoint
+277	21500	waypoint	item	other	18	2752.42	441.16	3352.91	-	6.95	ambiguous	3	1105	(18) Fontaine - Teleport Waypoint
+278	21501	waypoint	item	other	19	2602.34	508.33	4146.70	50045	6.31	sure	3	868	(19) Fontaine - Teleport Waypoint
+279	21502	waypoint	item	other	20	2251.37	539.63	4870.22	50036	1.42	sure	3	882	(20) Fontaine - Teleport Waypoint
+280	21503	waypoint	item	other	21	2426.13	476.23	4688.38	50037	0.85	sure	3	881	(21) Fontaine - Teleport Waypoint
+281	21504	waypoint	item	other	22	2567.85	411.08	4525.84	-	4.05	ambiguous	3	885	(22) Fontaine - Teleport Waypoint
+282	21505	waypoint	item	other	23	2704.10	406.36	4259.14	-	3.03	ambiguous	3	904	(23) Fontaine - Teleport Waypoint
+283	21506	waypoint	item	other	24	2909.78	335.05	3650.85	-	2.46	ambiguous	3	926	(24) Fontaine - Teleport Waypoint
+284	21507	waypoint	item	other	25	2959.37	448.46	3254.07	55772	0.84	sure	3	1071	(25) Fontaine - Teleport Waypoint
+285	21508	waypoint	item	other	26	2877.59	501.67	3956.55	55773	2.33	sure	3	1084	(26) Fontaine - Teleport Waypoint
+286	21509	waypoint	item	other	27	2425.92	243.65	4898.98	-	0.92	ambiguous	3	877	(27) Fontaine - Teleport Waypoint
+287	21510	waypoint	item	other	28	2509.47	250.03	4795.13	-	2.78	ambiguous	3	876	(28) Fontaine - Teleport Waypoint
+288	21511	statue	item	other	29	3023.37	460.38	3554.97	55760	3.04	sure	3	923	(29) Fontaine - Statue Of The Seven
+289	21512	statue	item	other	30	2633.95	461.67	4748.15	50038	5.21	sure	3	771	(30) Fontaine - Statue Of The Seven
+290	21513	waypoint	item	other	31	2801.05	370.51	4487.10	-	4.13	ambiguous	3	883	(31) Fontaine - Teleport Waypoint
+291	21514	other	item	other	32	2988.08	389.55	4188.39	-	7.28	ambiguous	-	-	(32) Fontaine - Domain
+292	21515	waypoint	item	other	33	2547.37	467.14	5111.65	50040	1.68	sure	3	880	(33) Fontaine - Teleport Waypoint
+293	21516	waypoint	item	other	34	3198.35	441.89	2886.44	55783	2.17	sure	3	1032	(34) Fontaine - Teleport Waypoint
+294	21517	waypoint	item	other	35	3257.07	466.60	3593.68	55775	3.85	sure	3	1010	(35) Fontaine - Teleport Waypoint
+295	21518	waypoint	item	other	36	3121.65	228.02	4234.85	-	7.29	ambiguous	3	921	(36) Fontaine - Teleport Waypoint
+296	21519	waypoint	item	other	37	3291.66	444.34	3374.63	55774	2.16	sure	3	1081	(37) Fontaine - Teleport Waypoint
+297	21520	waypoint	item	other	38	3092.05	373.41	4396.86	-	3.04	ambiguous	3	842	(38) Fontaine - Teleport Waypoint
+298	21521	waypoint	item	other	39	3235.31	414.89	3965.72	-	3.63	ambiguous	3	872	(39) Fontaine - Teleport Waypoint
+299	21522	waypoint	item	other	40	2766.16	652.61	4958.61	50039	2.27	sure	3	990	(40) Fontaine - Teleport Waypoint
+300	21523	waypoint	item	other	41	2957.01	456.03	4698.54	50041	3.63	sure	3	878	(41) Fontaine - Teleport Waypoint
+301	21524	waypoint	item	other	42	3280.54	251.62	4175.23	-	8.63	ambiguous	3	871	(42) Fontaine - Teleport Waypoint
+302	21525	waypoint	item	other	43	3438.54	485.33	3196.04	55782	2.26	sure	3	1015	(43) Fontaine - Teleport Waypoint
+303	21526	waypoint	item	other	44	3434.90	401.21	4012.88	-	2.62	ambiguous	3	884	(44) Fontaine - Teleport Waypoint
+304	21527	waypoint	item	other	45	3145.85	421.99	4775.41	-	3.73	ambiguous	3	864	(45) Fontaine - Teleport Waypoint
+305	21528	waypoint	item	other	46	3511.82	440.97	2870.66	55781	2.40	sure	3	1014	(46) Fontaine - Teleport Waypoint
+306	21529	waypoint	item	other	47	3526.92	470.37	3597.24	50048	4.77	sure	3	875	(47) Fontaine - Teleport Waypoint
+307	21530	waypoint	item	other	48	3543.81	539.34	3471.94	55776	1.86	sure	3	1087	(48) Fontaine - Teleport Waypoint
+308	21531	waypoint	item	other	49	3284.37	417.14	4581.61	-	4.72	ambiguous	3	870	(49) Fontaine - Teleport Waypoint
+309	21532	waypoint	item	other	50	2994.39	528.95	5115.02	50042	0.88	sure	3	879	(50) Fontaine - Teleport Waypoint
+310	21533	waypoint	item	other	51	3440.76	449.88	4456.72	50051	1.44	sure	3	915	(51) Fontaine - Teleport Waypoint
+311	21534	waypoint	item	other	52	3670.84	473.99	3256.15	55779	1.15	sure	3	1012	(52) Fontaine - Teleport Waypoint
+312	21535	waypoint	item	other	53	3457.14	292.05	4515.43	-	7.28	ambiguous	3	909	(53) Fontaine - Teleport Waypoint
+313	21536	waypoint	item	other	54	3353.30	389.66	4802.12	-	8.47	ambiguous	3	867	(54) Fontaine - Teleport Waypoint
+314	21537	waypoint	item	other	55	3726.97	519.47	3033.38	55780	4.49	sure	3	1016	(55) Fontaine - Teleport Waypoint
+315	21538	waypoint	item	other	56	3467.36	455.48	4649.83	50052	3.62	sure	3	906	(56) Fontaine - Teleport Waypoint
+316	21539	waypoint	item	other	57	3601.91	421.54	4328.02	-	3.52	ambiguous	3	841	(57) Fontaine - Teleport Waypoint
+317	21540	waypoint	item	other	58	3480.90	453.08	4746.53	50053	1.35	sure	3	910	(58) Fontaine - Teleport Waypoint
+318	21541	waypoint	item	other	59	3788.96	491.85	3785.98	50047	2.45	sure	3	874	(59) Fontaine - Teleport Waypoint
+319	21542	statue	item	other	60	3807.42	514.13	3642.72	55761	5.86	sure	3	922	(60) Fontaine - Statue Of The Seven
+320	21543	waypoint	item	other	61	3630.40	446.76	4514.18	50050	1.54	sure	3	905	(61) Fontaine - Teleport Waypoint
+321	3525	statue	item	other	62	3598.15	507.14	4632.00	50054	4.33	sure	3	772	(62) Fontaine - Statue Of The Seven
+322	21544	waypoint	item	other	63	3899.70	514.58	3339.73	55778	2.60	sure	3	1013	(63) Fontaine - Teleport Waypoint
+323	21545	waypoint	item	other	64	3802.76	407.80	4191.45	-	5.06	ambiguous	3	862	(64) Fontaine - Teleport Waypoint
+324	21546	waypoint	item	other	65	3367.93	307.48	5200.77	-	5.52	ambiguous	3	1104	(65) Fontaine - Teleport Waypoint
+325	21547	waypoint	item	other	66	3564.62	295.43	4939.90	-	2.96	ambiguous	3	858	(66) Fontaine - Teleport Waypoint
+326	21548	waypoint	item	other	67	3630.09	475.40	4826.38	50077	2.56	sure	3	856	(67) Fontaine - Teleport Waypoint
+327	21549	waypoint	item	other	68	4056.65	551.75	3625.62	55777	1.43	sure	3	1062	(68) Fontaine - Teleport Waypoint
+328	21550	waypoint	item	other	69	3672.92	353.36	5035.94	-	6.26	ambiguous	3	911	(69) Fontaine - Teleport Waypoint
+329	21551	waypoint	item	other	70	3965.65	382.49	4322.05	-	1.54	ambiguous	3	861	(70) Fontaine - Teleport Waypoint
+330	21552	other	item	other	71	3956.05	490.57	4702.88	50057	1.42	sure	-	-	(71) Fontaine - Domain
+331	21553	waypoint	item	other	72	3914.15	504.71	4860.27	50058	1.28	sure	3	857	(72) Fontaine - Teleport Waypoint
+332	21554	waypoint	item	other	73	4022.43	454.22	4601.49	50056	3.67	sure	3	999	(73) Fontaine - Teleport Waypoint
+333	21555	waypoint	item	other	74	4233.70	613.06	3928.68	53854	0.45	sure	3	819	(74) Fontaine - Teleport Waypoint
+334	21556	statue	item	other	75	4230.11	490.50	4541.71	53867	2.27	sure	3	814	(75) Fontaine - Statue Of The Seven
+335	21557	waypoint	item	other	76	4444.34	540.99	3624.97	53855	1.96	sure	3	820	(76) Fontaine - Teleport Waypoint
+336	21558	waypoint	item	other	77	4424.14	491.27	4150.36	53853	0.27	sure	3	817	(77) Fontaine - Teleport Waypoint
+337	21559	statue	item	other	78	4497.21	541.77	3869.31	53868	0.86	sure	3	815	(78) Fontaine - Statue Of The Seven
+338	21560	waypoint	item	other	79	4541.89	414.39	4130.52	-	1.16	ambiguous	3	971	(79) Fontaine - Teleport Waypoint
+339	21561	waypoint	item	other	80	4646.02	466.05	3847.98	53856	1.05	sure	3	823	(80) Fontaine - Teleport Waypoint
+340	21562	waypoint	item	other	81	4495.76	339.12	4757.79	-	7.76	ambiguous	3	1065	(81) Fontaine - Teleport Waypoint
+341	21563	waypoint	item	other	82	4715.53	689.36	3966.57	53858	0.48	sure	3	821	(82) Fontaine - Teleport Waypoint
+342	21564	waypoint	item	other	83	4794.06	441.87	3624.39	53857	2.56	sure	3	822	(83) Fontaine - Teleport Waypoint
+343	21565	waypoint	item	other	84	4465.68	454.18	4986.66	53852	4.44	sure	3	818	(84) Fontaine - Teleport Waypoint
+344	21566	waypoint	item	other	85	4687.12	190.78	4554.87	-	0.34	ambiguous	3	833	(85) Fontaine - Teleport Waypoint
+345	21567	waypoint	item	other	86	4709.36	464.96	4505.67	53870	3.62	sure	3	828	(86) Fontaine - Teleport Waypoint
+346	21568	waypoint	item	other	87	4761.13	529.58	4309.99	53861	4.21	sure	3	825	(87) Fontaine - Teleport Waypoint
+347	21569	waypoint	item	other	88	4880.51	526.47	4003.61	53860	2.54	sure	3	873	(88) Fontaine - Teleport Waypoint
+348	21570	waypoint	item	other	89	4715.37	346.83	4784.27	-	1.02	ambiguous	3	830	(89) Fontaine - Teleport Waypoint
+349	21571	waypoint	item	other	90	4954.18	453.88	3813.80	53859	2.35	sure	3	824	(90) Fontaine - Teleport Waypoint
+350	21572	waypoint	item	other	91	4808.69	205.74	4845.54	-	1.46	ambiguous	3	829	(91) Fontaine - Teleport Waypoint
+351	21573	waypoint	item	other	92	4953.23	444.86	4627.03	53863	3.74	sure	3	827	(92) Fontaine - Teleport Waypoint
+352	21574	waypoint	item	other	93	5097.84	553.03	4429.35	53862	0.49	sure	3	826	(93) Fontaine - Teleport Waypoint
+353	25562	statue	item	other	1	-2656.54	230.29	8579.10	72758	5.56	sure	3	1168	(1) Natlan - Statue Of The Seven
+354	25563	waypoint	item	other	2	-2669.67	87.69	8346.93	-	6.79	ambiguous	3	1408	(2) Natlan - Teleport Waypoint
+355	25564	waypoint	item	other	3	-2521.25	241.35	8292.34	72420	1.55	sure	3	1407	(3) Natlan - Teleport Waypoint
+356	25565	waypoint	item	other	4	-2346.24	288.73	8376.02	-	2.41	ambiguous	3	1179	(4) Natlan - Teleport Waypoint
+357	25566	waypoint	item	other	5	-2192.39	357.25	8366.59	72426	5.47	sure	3	1219	(5) Natlan - Teleport Waypoint
+358	25567	waypoint	item	other	6	-2284.51	354.58	8193.95	72424	3.14	sure	3	1341	(6) Natlan - Teleport Waypoint
+359	25568	waypoint	item	other	7	-2369.62	225.26	8064.53	72417	2.28	sure	3	1271	(7) Natlan - Teleport Waypoint
+360	25569	waypoint	item	other	8	-2752.04	201.20	7876.32	72456	1.90	sure	3	1324	(8) Natlan - Teleport Waypoint
+361	25570	waypoint	item	other	9	-2930.72	253.49	8285.93	72418	7.31	sure	3	1418	(9) Natlan - Teleport Waypoint
+362	25571	waypoint	item	other	10	-2846.51	423.14	8351.00	-	1.20	ambiguous	3	1238	(10) Natlan - Teleport Waypoint
+363	25572	waypoint	item	other	11	-3029.81	380.22	8546.48	-	2.63	ambiguous	3	1297	(11) Natlan - Teleport Waypoint
+364	25573	waypoint	item	other	12	-3012.73	207.81	8744.13	72419	2.31	sure	3	1272	(12) Natlan - Teleport Waypoint
+365	25574	waypoint	item	other	13	-2740.17	44.01	8660.71	-	1.71	ambiguous	3	1228	(13) Natlan - Teleport Waypoint
+366	25575	waypoint	item	other	14	-2681.74	218.39	8913.55	72421	4.12	sure	3	1254	(14) Natlan - Teleport Waypoint
+367	25576	other	item	other	15	-2421.48	213.12	9041.29	73160	4.35	sure	-	-	(15) Natlan - Domain
+368	25577	waypoint	item	other	16	-2301.10	244.37	8945.76	72422	4.13	sure	3	1178	(16) Natlan - Teleport Waypoint
+369	25578	waypoint	item	other	17	-2442.14	254.14	8640.97	72423	2.97	sure	3	1270	(17) Natlan - Teleport Waypoint
+370	25579	waypoint	item	other	18	-2219.83	256.12	8508.93	72427	5.13	sure	3	1253	(18) Natlan - Teleport Waypoint
+371	25580	statue	item	other	19	-2223.44	201.71	8667.52	72759	4.83	sure	3	1169	(19) Natlan - Statue Of The Seven
+372	25581	waypoint	item	other	20	-2061.47	151.86	8669.19	72428	0.88	sure	3	1184	(20) Natlan - Teleport Waypoint
+373	25582	waypoint	item	other	21	-1856.55	132.74	8734.27	72453	1.64	sure	3	1246	(21) Natlan - Teleport Waypoint
+374	25583	statue	item	other	22	-1933.43	97.12	8598.17	72760	4.08	sure	3	1167	(22) Natlan - Statue Of The Seven
+375	25584	waypoint	item	other	23	-1815.34	-62.52	8428.53	-	2.05	ambiguous	3	1220	(23) Natlan - Teleport Waypoint
+376	25585	waypoint	item	other	24	-1735.89	51.57	8242.93	72437	0.79	sure	3	1177	(24) Natlan - Teleport Waypoint
+377	25586	waypoint	item	other	25	-1803.52	-39.45	8112.95	-	1.82	ambiguous	3	1304	(25) Natlan - Teleport Waypoint
+378	25587	other	item	other	26	-1871.38	131.88	8175.03	73161	1.69	sure	-	-	(26) Natlan - Domain
+379	25588	waypoint	item	other	27	-2120.81	257.54	8060.94	72440	2.40	sure	3	1336	(27) Natlan - Teleport Waypoint
+380	25589	waypoint	item	other	28	-2227.46	226.47	7976.40	72416	8.35	sure	3	1227	(28) Natlan - Teleport Waypoint
+381	25590	waypoint	item	other	29	-2253.51	252.31	7738.60	72415	0.23	sure	3	1183	(29) Natlan - Teleport Waypoint
+382	25591	waypoint	item	other	30	-2106.97	111.52	7657.33	-	3.33	ambiguous	3	1327	(30) Natlan - Teleport Waypoint
+383	25592	waypoint	item	other	31	-2046.99	267.52	7847.63	72414	4.11	sure	3	1181	(31) Natlan - Teleport Waypoint
+384	25593	other	item	other	32	-1867.73	217.78	7793.69	73159	8.32	sure	-	-	(32) Natlan - Domain
+385	25594	waypoint	item	other	33	-1748.77	191.49	7856.11	72438	2.10	sure	3	1182	(33) Natlan - Teleport Waypoint
+386	25595	waypoint	item	other	34	-1644.71	269.35	7629.47	72413	1.71	sure	3	1419	(34) Natlan - Teleport Waypoint
+387	25596	waypoint	item	other	35	-1441.13	174.23	7229.10	72412	4.27	sure	3	1170	(35) Natlan - Teleport Waypoint
+388	25597	waypoint	item	other	36	-1357.90	141.16	7528.02	-	2.73	ambiguous	3	1252	(36) Natlan - Teleport Waypoint
+389	25598	statue	item	other	37	-1394.74	200.30	7745.07	72761	7.29	sure	3	1166	(37) Natlan - Statue Of The Seven
+390	25599	waypoint	item	other	38	-1565.14	103.67	7974.33	72439	1.98	sure	3	1172	(38) Natlan - Teleport Waypoint
+391	25600	waypoint	item	other	39	-1513.46	-75.53	8024.58	-	1.20	ambiguous	3	1237	(39) Natlan - Teleport Waypoint
+392	25601	waypoint	item	other	40	-1331.21	61.10	7994.35	-	2.49	ambiguous	3	1239	(40) Natlan - Teleport Waypoint
+393	25602	waypoint	item	other	41	-1424.97	66.55	8269.53	-	3.56	ambiguous	3	1173	(41) Natlan - Teleport Waypoint
+394	25603	waypoint	item	other	42	-1485.56	127.43	8444.53	72434	1.89	sure	3	1176	(42) Natlan - Teleport Waypoint
+395	25604	waypoint	item	other	43	-1216.94	175.48	8396.76	72436	6.10	sure	3	1273	(43) Natlan - Teleport Waypoint
+396	25605	waypoint	item	other	44	-1265.99	255.50	8672.76	72433	1.74	sure	3	1175	(44) Natlan - Teleport Waypoint
+397	25606	waypoint	item	other	45	-1409.42	32.05	8709.89	-	3.81	ambiguous	3	1306	(45) Natlan - Teleport Waypoint
+398	25607	waypoint	item	other	46	-1579.91	145.48	8708.75	72435	1.62	sure	3	1174	(46) Natlan - Teleport Waypoint
+399	25608	waypoint	item	other	47	-1631.91	130.73	8907.53	72431	6.09	sure	3	1274	(47) Natlan - Teleport Waypoint
+400	25609	waypoint	item	other	48	-1460.62	127.26	9045.01	-	5.57	ambiguous	3	1185	(48) Natlan - Teleport Waypoint
+401	25610	waypoint	item	other	49	-1381.11	244.29	9051.92	72432	3.88	sure	3	1368	(49) Natlan - Teleport Waypoint
+402	25611	waypoint	item	other	50	-1420.89	215.89	9306.80	79387	2.43	sure	3	1329	(50) Natlan - Teleport Waypoint
+403	25612	waypoint	item	other	51	-1287.75	301.02	9589.25	79058	4.08	sure	3	1284	(51) Natlan - Teleport Waypoint
+404	25613	statue	item	other	52	-1288.81	223.17	9847.06	79542	8.65	sure	3	1429	(52) Natlan - Statue Of The Seven
+405	25614	waypoint	item	other	53	-638.66	290.34	10033.26	79539	0.87	sure	3	1334	(53) Natlan - Teleport Waypoint
+406	25615	waypoint	item	other	54	-399.75	203.43	10162.92	79540	0.94	sure	3	1320	(54) Natlan - Teleport Waypoint
+407	25616	waypoint	item	other	55	-338.68	279.55	10010.21	79514	0.91	sure	3	1303	(55) Natlan - Teleport Waypoint
+408	25617	waypoint	item	other	56	-394.36	269.71	9869.07	80025	1.38	sure	3	1245	(56) Natlan - Teleport Waypoint
+409	25618	waypoint	item	other	57	-214.06	472.44	9954.81	79546	1.90	sure	3	1417	(57) Natlan - Teleport Waypoint
+410	25619	waypoint	item	other	58	-208.54	644.47	10077.97	80035	3.35	sure	3	1479	(58) Natlan - Teleport Waypoint
+411	25620	waypoint	item	other	59	-134.11	467.07	10119.76	79523	0.69	sure	3	1305	(59) Natlan - Teleport Waypoint
+412	25621	waypoint	item	other	60	-202.92	209.21	10276.45	79541	2.44	sure	3	1477	(60) Natlan - Teleport Waypoint
+413	25622	waypoint	item	other	61	21.15	214.82	10073.65	79549	2.67	sure	3	1349	(61) Natlan - Teleport Waypoint
+414	25623	waypoint	item	other	62	167.51	243.76	9674.37	79550	0.92	sure	3	1332	(62) Natlan - Teleport Waypoint
+415	25624	waypoint	item	other	63	258.44	682.42	9967.69	79295	0.71	sure	3	1421	(63) Natlan - Teleport Waypoint
+416	25625	waypoint	item	other	64	57.01	795.67	9702.96	80846	2.96	sure	3	1422	(64) Natlan - Teleport Waypoint
+417	25626	waypoint	item	other	65	-31.19	678.85	9183.20	80030	2.04	sure	3	1490	(65) Natlan - Teleport Waypoint
+418	25627	waypoint	item	other	66	-576.31	261.40	9191.38	79512	1.08	sure	3	1333	(66) Natlan - Teleport Waypoint
+419	25628	waypoint	item	other	67	-354.11	266.96	9428.33	79538	3.29	sure	3	1449	(67) Natlan - Teleport Waypoint
+420	25629	waypoint	item	other	68	-383.93	-10.42	9683.15	-	1.35	ambiguous	3	1269	(68) Natlan - Teleport Waypoint
+421	25630	statue	item	other	69	-616.11	288.07	9755.53	79319	0.80	sure	3	1233	(69) Natlan - Statue Of The Seven
+422	25631	waypoint	item	other	70	-846.51	246.70	9716.55	79060	2.69	sure	3	1244	(70) Natlan - Teleport Waypoint
+423	25632	waypoint	item	other	71	-1112.83	314.47	9542.71	79059	6.05	sure	3	1243	(71) Natlan - Teleport Waypoint
+424	25633	waypoint	item	other	72	-1331.79	50.86	9350.39	-	2.25	ambiguous	3	1299	(72) Natlan - Teleport Waypoint
+425	25634	waypoint	item	other	73	-1493.05	22.24	9386.71	-	2.73	ambiguous	3	1350	(73) Natlan - Teleport Waypoint
+426	25635	waypoint	item	other	74	-1733.40	114.21	9230.66	79050	0.39	sure	3	1298	(74) Natlan - Teleport Waypoint
+427	25636	waypoint	item	other	75	-1848.08	67.64	9050.99	-	2.33	ambiguous	3	1249	(75) Natlan - Teleport Waypoint
+428	25637	waypoint	item	other	76	-1878.81	60.48	8973.50	72430	1.68	sure	3	1250	(76) Natlan - Teleport Waypoint
+429	25638	waypoint	item	other	77	-1970.29	64.65	9089.57	72429	1.47	sure	3	1251	(77) Natlan - Teleport Waypoint
+430	25639	waypoint	item	other	78	-1805.02	118.27	9393.04	79051	4.09	sure	3	1427	(78) Natlan - Teleport Waypoint
+431	25640	statue	item	other	79	-1777.45	161.94	9520.92	79545	2.79	sure	3	1232	(79) Natlan - Statue Of The Seven
+432	25641	waypoint	item	other	80	-1667.75	240.91	9470.13	79057	1.66	sure	3	1319	(80) Natlan - Teleport Waypoint
+433	25642	waypoint	item	other	81	-1624.00	173.76	9691.03	-	4.03	ambiguous	3	1301	(81) Natlan - Teleport Waypoint
+434	25643	waypoint	item	other	82	-1551.96	254.50	9711.51	79056	3.69	sure	3	1300	(82) Natlan - Teleport Waypoint
+435	25644	waypoint	item	other	83	-1605.09	236.77	9970.92	79055	2.79	sure	3	1302	(83) Natlan - Teleport Waypoint
+436	25645	waypoint	item	other	84	-1768.51	173.01	9781.83	79053	2.75	sure	3	1318	(84) Natlan - Teleport Waypoint
+437	25646	waypoint	item	other	85	-1857.21	152.05	9643.33	79052	1.99	sure	3	1432	(85) Natlan - Teleport Waypoint
+438	25647	waypoint	item	other	86	-1851.98	45.83	9606.02	-	2.93	ambiguous	3	1480	(86) Natlan - Teleport Waypoint
+439	25648	waypoint	item	other	87	-2204.74	215.38	9515.66	82572	1.18	sure	3	1392	(87) Natlan - Teleport Waypoint
+440	25649	waypoint	item	other	88	-2209.42	62.53	9884.05	-	1.55	ambiguous	3	1405	(88) Natlan - Teleport Waypoint
+441	25650	waypoint	item	other	89	-2357.33	203.06	9833.86	82558	2.32	sure	3	1396	(89) Natlan - Teleport Waypoint
+442	25651	waypoint	item	other	90	-2415.48	235.99	9709.07	82559	3.99	sure	3	1395	(90) Natlan - Teleport Waypoint
+443	25652	waypoint	item	other	91	-2811.67	114.01	9648.73	-	3.27	ambiguous	3	1535	(91) Natlan - Teleport Waypoint
+444	25653	waypoint	item	other	92	-2847.08	216.15	9807.33	82561	3.26	sure	3	1439	(92) Natlan - Teleport Waypoint
+445	25654	waypoint	item	other	93	-2667.32	225.40	9808.46	82560	2.13	sure	3	1394	(93) Natlan - Teleport Waypoint
+446	25655	statue	item	other	94	-2611.77	275.72	10026.32	82557	4.01	sure	3	1359	(94) Natlan - Statue Of The Seven
+447	25656	waypoint	item	other	95	-2527.08	270.10	10260.96	82570	2.27	sure	3	1428	(95) Natlan - Teleport Waypoint
+448	25657	waypoint	item	other	96	-2668.66	277.67	10595.94	82566	3.42	sure	3	1372	(96) Natlan - Teleport Waypoint
+449	25658	waypoint	item	other	97	-2367.53	219.08	10929.62	82571	1.32	sure	3	1440	(97) Natlan - Teleport Waypoint
+450	25659	waypoint	item	other	98	-3061.64	252.05	10789.70	82565	0.87	sure	3	1438	(98) Natlan - Teleport Waypoint
+451	25660	waypoint	item	other	99	-3127.14	595.80	10574.51	-	3.38	ambiguous	3	1373	(99) Natlan - Teleport Waypoint
+452	25661	waypoint	item	other	100	-2874.33	743.77	10381.38	-	1.47	ambiguous	3	1526	(100) Natlan - Teleport Waypoint
+453	25662	waypoint	item	other	101	-3110.59	494.54	10274.52	-	3.99	ambiguous	3	1374	(101) Natlan - Teleport Waypoint
+454	25663	waypoint	item	other	102	-3021.98	310.88	10170.45	82562	3.87	sure	3	1371	(102) Natlan - Teleport Waypoint
+455	25664	waypoint	item	other	103	-3274.67	200.27	9918.15	82563	1.36	sure	3	1437	(103) Natlan - Teleport Waypoint
+456	25665	waypoint	item	other	104	-3319.81	213.85	10368.60	82564	1.35	sure	3	1542	(104) Natlan - Teleport Waypoint
+457	25666	other	item	other	105	-3379.34	202.90	10548.65	82577	3.71	sure	-	-	(105) Natlan - Domain
+458	25667	waypoint	item	other	106	-3754.02	201.47	11013.71	82576	7.15	sure	3	1448	(106) Natlan - Teleport Waypoint
+459	25668	waypoint	item	other	107	-3638.70	220.78	11958.78	85349	2.39	sure	3	1518	(107) Natlan - Teleport Waypoint
+460	25669	waypoint	item	other	108	-333.47	201.36	13619.18	-	29.19	none	3	1644	(108) Natlan - Teleport Waypoint
+461	25670	statue	item	other	109	-160.41	200.62	13597.27	-	34.05	none	3	1376	(109) Natlan - Statue Of The Seven
+462	25671	waypoint	item	other	110	380.91	248.99	13615.02	-	-	none	3	1600	(110) Natlan - Teleport Waypoint
+463	25672	waypoint	item	other	111	386.79	210.70	13756.29	-	-	none	3	1592	(111) Natlan - Teleport Waypoint
+464	25673	waypoint	item	other	112	323.68	235.10	13916.20	-	-	none	3	1594	(112) Natlan - Teleport Waypoint
+465	25674	waypoint	item	other	113	465.99	222.10	13974.37	-	-	none	3	1593	(113) Natlan - Teleport Waypoint
+466	25675	waypoint	item	other	114	424.04	201.19	14151.00	-	-	none	3	1595	(114) Natlan - Teleport Waypoint
+467	25676	waypoint	item	other	115	630.70	223.75	14164.01	-	-	none	3	1603	(115) Natlan - Teleport Waypoint
+468	25677	waypoint	item	other	116	619.66	213.79	14290.01	-	-	none	3	1643	(116) Natlan - Teleport Waypoint
+469	25678	waypoint	item	other	117	556.34	258.80	14651.49	-	-	none	3	1606	(117) Natlan - Teleport Waypoint
+470	25679	waypoint	item	other	118	727.41	269.12	14731.41	-	-	none	3	1645	(118) Natlan - Teleport Waypoint
+471	25680	waypoint	item	other	119	995.88	297.64	14641.57	-	-	none	3	1605	(119) Natlan - Teleport Waypoint
+472	25681	waypoint	item	other	120	792.39	214.81	14431.60	-	-	none	3	1604	(120) Natlan - Teleport Waypoint
+473	25682	waypoint	item	other	121	802.66	200.48	14221.92	-	-	none	3	1602	(121) Natlan - Teleport Waypoint
+474	25683	waypoint	item	other	122	764.90	222.18	14115.87	-	-	none	3	1596	(122) Natlan - Teleport Waypoint
+475	25684	waypoint	item	other	123	673.42	243.46	13941.04	-	-	none	3	1597	(123) Natlan - Teleport Waypoint
+476	25685	waypoint	item	other	124	845.82	307.80	13729.84	-	-	none	3	1598	(124) Natlan - Teleport Waypoint
+477	25686	waypoint	item	other	125	1127.26	203.67	14051.33	-	-	none	3	1611	(125) Natlan - Teleport Waypoint
+478	25687	waypoint	item	other	126	1416.65	66.42	14228.32	-	-	none	3	1607	(126) Natlan - Teleport Waypoint
+479	25688	waypoint	item	other	127	1444.77	128.85	13984.12	-	-	none	3	1609	(127) Natlan - Teleport Waypoint
+480	25689	waypoint	item	other	128	1531.22	94.47	13920.74	-	11.78	ambiguous	3	1610	(128) Natlan - Teleport Waypoint
+481	26469	statue	item	other	1	1732.64	226.68	9494.40	88128	6.24	sure	3	1516	(1) Nod-Krai - Statue Of The Seven
+482	26470	waypoint	item	other	2	1661.16	228.23	9452.67	88142	1.22	sure	3	1730	(2) Nod-Krai - Teleport Waypoint
+483	26471	waypoint	item	other	3	1628.78	305.12	9528.17	88143	4.71	sure	3	1682	(3) Nod-Krai - Teleport Waypoint
+484	26472	waypoint	item	other	4	1729.87	206.69	9657.22	88144	2.49	sure	3	1736	(4) Nod-Krai - Teleport Waypoint
+485	26473	waypoint	item	other	5	1808.96	256.53	9728.88	88145	2.52	sure	3	1726	(5) Nod-Krai - Teleport Waypoint
+486	26474	waypoint	item	other	6	1718.08	261.32	9874.26	88140	3.43	sure	3	1727	(6) Nod-Krai - Teleport Waypoint
+487	26475	waypoint	item	other	7	1537.67	204.41	10021.23	88139	2.13	sure	3	1719	(7) Nod-Krai - Teleport Waypoint
+488	26476	other	item	other	8	1831.17	204.23	9970.39	88122	2.07	sure	-	-	(8) Nod-Krai - Domain
+489	26477	waypoint	item	other	9	1913.19	201.29	9744.95	88146	1.10	sure	3	1728	(9) Nod-Krai - Teleport Waypoint
+490	26478	waypoint	item	other	10	2133.17	232.32	9558.62	88149	2.45	sure	3	1729	(10) Nod-Krai - Teleport Waypoint
+491	26479	waypoint	item	other	11	1856.89	239.00	9357.33	88147	2.56	sure	3	1579	(11) Nod-Krai - Teleport Waypoint
+492	26480	waypoint	item	other	12	1902.38	253.68	9220.39	88148	2.08	sure	3	1735	(12) Nod-Krai - Teleport Waypoint
+493	26481	waypoint	item	other	13	2109.06	306.18	9354.05	88150	2.20	sure	3	1731	(13) Nod-Krai - Teleport Waypoint
+494	26482	waypoint	item	other	14	2238.67	267.93	9230.30	88151	1.97	sure	3	1581	(14) Nod-Krai - Teleport Waypoint
+495	26483	waypoint	item	other	15	2348.68	212.67	9251.81	88153	2.11	sure	3	1583	(15) Nod-Krai - Teleport Waypoint
+496	26484	waypoint	item	other	16	2299.40	275.29	9095.38	88152	1.60	sure	3	1732	(16) Nod-Krai - Teleport Waypoint
+497	26485	waypoint	item	other	17	2208.51	204.41	8838.59	88154	1.80	sure	3	1585	(17) Nod-Krai - Teleport Waypoint
+498	26486	waypoint	item	other	18	2504.95	326.53	8953.67	88155	1.45	sure	3	1733	(18) Nod-Krai - Teleport Waypoint
+499	26487	waypoint	item	other	19	2521.88	340.75	9212.00	88156	2.71	sure	3	1584	(19) Nod-Krai - Teleport Waypoint
+500	26488	waypoint	item	other	20	2478.90	195.95	9266.25	-	4.66	ambiguous	3	1580	(20) Nod-Krai - Teleport Waypoint
+501	26489	waypoint	item	other	21	2847.05	225.77	9187.06	88157	2.58	sure	3	1582	(21) Nod-Krai - Teleport Waypoint
+502	26490	waypoint	item	other	22	2278.11	201.29	10792.88	88137	2.78	sure	3	1572	(22) Nod-Krai - Teleport Waypoint
+503	26491	waypoint	item	other	23	2055.37	303.68	10755.82	88136	1.54	sure	3	1547	(23) Nod-Krai - Teleport Waypoint
+504	26492	waypoint	item	other	24	1919.61	235.72	10526.79	88131	0.62	sure	3	1546	(24) Nod-Krai - Teleport Waypoint
+505	26493	waypoint	item	other	25	1855.70	238.10	10386.16	88132	2.75	sure	3	1545	(25) Nod-Krai - Teleport Waypoint
+506	26494	statue	item	other	26	1652.17	221.82	10407.90	88127	5.26	sure	3	1517	(26) Nod-Krai - Statue Of The Seven
+507	26495	waypoint	item	other	27	1783.49	205.47	10551.94	88130	5.40	sure	3	1549	(27) Nod-Krai - Teleport Waypoint
+508	26496	waypoint	item	other	28	1795.24	200.93	10782.96	88133	1.71	sure	3	1725	(28) Nod-Krai - Teleport Waypoint
+509	26497	other	item	other	29	1939.09	210.68	10824.89	88121	4.99	sure	-	-	(29) Nod-Krai - Domain
+510	26498	waypoint	item	other	30	1693.07	202.15	10959.92	88134	2.16	sure	3	1548	(30) Nod-Krai - Teleport Waypoint
+511	26499	waypoint	item	other	31	1589.74	227.45	11061.97	88135	3.75	sure	3	1724	(31) Nod-Krai - Teleport Waypoint
+512	26500	waypoint	item	other	32	2828.83	201.62	9900.29	88160	1.33	sure	3	1558	(32) Nod-Krai - Teleport Waypoint
+513	26501	waypoint	item	other	33	3026.12	203.81	9822.15	88161	0.27	sure	3	1557	(33) Nod-Krai - Teleport Waypoint
+514	26502	waypoint	item	other	34	3130.61	203.76	9703.78	88163	0.93	sure	3	1556	(34) Nod-Krai - Teleport Waypoint
+515	26503	waypoint	item	other	35	3091.04	205.41	9551.82	88164	1.40	sure	3	1555	(35) Nod-Krai - Teleport Waypoint
+516	26504	statue	item	other	36	3044.10	207.33	9428.23	88129	4.61	sure	3	1515	(36) Nod-Krai - Statue Of The Seven
+517	26505	other	item	other	37	3151.96	205.87	9378.86	88123	4.88	sure	-	-	(37) Nod-Krai - Domain
+518	26506	waypoint	item	other	38	3305.00	203.13	9203.21	88165	2.98	sure	3	1734	(38) Nod-Krai - Teleport Waypoint
+519	26507	waypoint	item	other	39	3545.18	200.69	9309.33	88166	1.41	sure	3	1568	(39) Nod-Krai - Teleport Waypoint
+520	26508	waypoint	item	other	40	3353.03	103.30	9480.27	-	7.24	ambiguous	3	1866	(40) Nod-Krai - Teleport Waypoint
+521	26509	waypoint	item	other	41	3397.98	231.27	9594.87	88167	2.13	sure	3	1562	(41) Nod-Krai - Teleport Waypoint
+522	26510	waypoint	item	other	42	3287.03	379.75	9735.68	-	3.29	ambiguous	3	1578	(42) Nod-Krai - Teleport Waypoint
+523	26511	waypoint	item	other	43	3207.02	351.33	9843.06	-	3.04	ambiguous	3	1588	(43) Nod-Krai - Teleport Waypoint
+524	26512	waypoint	item	other	44	3133.45	357.44	9912.04	-	1.53	ambiguous	3	1587	(44) Nod-Krai - Teleport Waypoint
+525	26513	waypoint	item	other	45	3231.86	377.78	9930.68	-	2.31	ambiguous	3	1589	(45) Nod-Krai - Teleport Waypoint
+526	26514	waypoint	item	other	46	3346.46	409.00	9952.10	-	1.35	ambiguous	3	1590	(46) Nod-Krai - Teleport Waypoint
+527	26515	waypoint	item	other	47	3594.45	236.89	9873.61	88168	1.14	sure	3	1563	(47) Nod-Krai - Teleport Waypoint
+528	26516	waypoint	item	other	48	3322.57	93.42	10202.88	-	2.97	ambiguous	3	1561	(48) Nod-Krai - Teleport Waypoint
+529	26517	waypoint	item	other	49	3279.68	153.18	10179.49	-	2.63	ambiguous	3	1560	(49) Nod-Krai - Teleport Waypoint
+530	26518	waypoint	item	other	50	3139.41	203.28	10107.67	88162	0.92	sure	3	1559	(50) Nod-Krai - Teleport Waypoint
+531	26519	statue	item	other	51	4974.97	220.00	9635.44	92864	4.28	sure	3	1613	(51) Nod-Krai - Statue Of The Seven
+532	26520	waypoint	item	other	52	5155.55	237.40	9553.35	92868	0.58	sure	3	1831	(52) Nod-Krai - Teleport Waypoint
+533	26521	waypoint	item	other	53	5232.69	342.14	9453.70	92869	0.37	sure	3	1666	(53) Nod-Krai - Teleport Waypoint
+534	26522	waypoint	item	other	54	5440.89	201.61	9353.14	92872	3.94	sure	3	1803	(54) Nod-Krai - Teleport Waypoint
+535	26523	waypoint	item	other	55	5522.35	212.66	9496.73	92873	2.00	sure	3	1669	(55) Nod-Krai - Teleport Waypoint
+536	26524	waypoint	item	other	56	5420.58	233.84	9550.49	92871	2.04	sure	3	1668	(56) Nod-Krai - Teleport Waypoint
+537	26525	waypoint	item	other	57	5321.48	243.42	9564.04	92870	1.97	sure	3	1667	(57) Nod-Krai - Teleport Waypoint
+538	26526	waypoint	item	other	58	5445.85	252.62	9723.49	92875	0.39	sure	3	1670	(58) Nod-Krai - Teleport Waypoint
+539	26527	waypoint	item	other	59	5271.16	200.44	9847.87	92874	1.97	sure	3	1829	(59) Nod-Krai - Teleport Waypoint
+540	26528	waypoint	item	other	60	5549.20	232.51	9771.44	92876	0.37	sure	3	1956	(60) Nod-Krai - Teleport Waypoint
+541	26529	statue	item	other	61	5566.91	246.89	9665.48	92865	3.93	sure	3	1614	(61) Nod-Krai - Statue Of The Seven
+542	26530	waypoint	item	other	62	5677.15	278.47	9702.03	92877	1.32	sure	3	1873	(62) Nod-Krai - Teleport Waypoint
+543	26531	waypoint	item	other	63	5696.50	198.82	9666.94	-	5.40	ambiguous	3	1707	(63) Nod-Krai - Teleport Waypoint
+544	26532	waypoint	item	other	64	5733.61	220.43	9512.47	92879	2.22	sure	3	1679	(64) Nod-Krai - Teleport Waypoint
+545	26533	waypoint	item	other	65	5864.61	260.49	9541.25	92880	11.93	sure	3	1673	(65) Nod-Krai - Teleport Waypoint
+546	26534	waypoint	item	other	66	5812.15	270.01	9777.16	-	16.83	none	3	1675	(66) Nod-Krai - Teleport Waypoint
+547	26535	waypoint	item	other	67	5719.70	223.01	9927.65	92883	3.68	sure	3	1957	(67) Nod-Krai - Teleport Waypoint
+548	26536	waypoint	item	other	68	5481.17	200.45	10030.89	92881	3.12	sure	3	1830	(68) Nod-Krai - Teleport Waypoint
+549	26537	waypoint	item	other	69	5630.48	211.53	10057.62	92882	1.41	sure	3	1671	(69) Nod-Krai - Teleport Waypoint
+550	26538	waypoint	item	other	70	5759.29	200.52	10274.92	92884	1.59	sure	3	1672	(70) Nod-Krai - Teleport Waypoint
+551	26539	waypoint	item	other	71	5912.10	241.54	9904.37	92885	12.06	sure	3	1680	(71) Nod-Krai - Teleport Waypoint
+552	26540	other	item	other	72	5942.93	201.21	10043.75	92859	7.36	sure	-	-	(72) Nod-Krai - Domain
+553	26541	waypoint	item	other	73	6352.80	224.52	10288.98	92891	1.68	sure	3	1676	(73) Nod-Krai - Teleport Waypoint
+554	26542	waypoint	item	other	74	6342.59	241.20	10102.29	92890	0.74	sure	3	1678	(74) Nod-Krai - Teleport Waypoint
+555	26543	waypoint	item	other	75	6217.43	229.00	9965.12	92888	10.92	sure	3	1677	(75) Nod-Krai - Teleport Waypoint
+556	26544	statue	item	other	76	6079.89	223.61	9870.17	92866	8.83	sure	3	1615	(76) Nod-Krai - Statue Of The Seven
+557	26545	waypoint	item	other	77	6215.93	294.66	9782.35	-	15.08	none	3	1953	(77) Nod-Krai - Teleport Waypoint
+558	26546	waypoint	item	other	78	6261.65	200.42	9549.16	92887	13.93	sure	3	1674	(78) Nod-Krai - Teleport Waypoint
+559	26547	waypoint	item	other	79	6381.46	-254.55	9902.63	-	4.29	ambiguous	3	1742	(79) Nod-Krai - Teleport Waypoint
+560	26548	statue	item	other	80	5503.70	200.76	8956.67	99223	2.20	sure	3	1752	(80) Nod-Krai - Statue Of The Seven
+561	27537	waypoint	item	other	1	7501.18	268.98	7981.06	100647	2.17	sure	3	2185	(1) Snezhnaya - Teleport Waypoint
+562	27538	waypoint	item	other	2	7608.67	208.88	7843.44	-	-	none	-	-	(2) Snezhnaya - Teleport Waypoint
+563	27539	waypoint	item	other	3	7722.26	217.20	7668.70	100648	2.16	sure	3	2198	(3) Snezhnaya - Teleport Waypoint
+564	27540	waypoint	item	other	4	7972.85	198.07	8112.30	100651	0.40	sure	3	2121	(4) Snezhnaya - Teleport Waypoint
+565	27541	waypoint	item	other	5	8160.03	210.04	8245.60	100652	5.55	sure	3	2071	(5) Snezhnaya - Teleport Waypoint
+566	27542	waypoint	item	other	6	8702.26	125.07	8822.51	-	2.35	ambiguous	3	1918	(6) Snezhnaya - Teleport Waypoint
+567	27543	waypoint	item	other	7	8757.70	134.53	8633.03	100688	1.45	sure	3	1917	(7) Snezhnaya - Teleport Waypoint
+568	27544	waypoint	item	other	8	8785.99	87.56	8497.62	-	3.17	ambiguous	3	1916	(8) Snezhnaya - Teleport Waypoint
+569	27545	waypoint	item	other	9	8900.81	77.78	8410.44	100687	3.80	sure	3	2150	(9) Snezhnaya - Teleport Waypoint
+570	27546	waypoint	item	other	10	9029.28	60.63	8509.70	100686	2.95	sure	3	1970	(10) Snezhnaya - Teleport Waypoint
+571	27547	waypoint	item	other	11	9115.68	13.99	8408.89	-	3.76	ambiguous	3	1915	(11) Snezhnaya - Teleport Waypoint
+572	27548	waypoint	item	other	12	9124.75	123.91	8236.59	100685	1.22	sure	3	1914	(12) Snezhnaya - Teleport Waypoint
+573	27549	waypoint	item	other	13	9285.55	196.21	7896.06	-	-	none	-	-	(13) Snezhnaya - Teleport Waypoint
+574	27550	waypoint	item	other	14	9465.41	251.83	7658.55	100667	2.23	sure	3	2064	(14) Snezhnaya - Teleport Waypoint
+575	27551	waypoint	item	other	15	9658.20	215.77	7575.47	100668	0.65	sure	3	2204	(15) Snezhnaya - Teleport Waypoint
+576	27552	waypoint	item	other	16	9217.00	203.85	7553.11	100666	0.57	sure	3	2081	(16) Snezhnaya - Teleport Waypoint
+577	27553	waypoint	item	other	17	8955.17	184.88	7795.23	100665	1.79	sure	3	2205	(17) Snezhnaya - Teleport Waypoint
+578	27554	waypoint	item	other	18	8917.67	175.14	7469.87	-	-	none	-	-	(18) Snezhnaya - Teleport Waypoint
+579	27555	waypoint	item	other	19	8686.83	73.08	7328.78	100663	2.09	sure	3	2174	(19) Snezhnaya - Teleport Waypoint
+580	27556	waypoint	item	other	20	8544.41	95.30	7556.56	100662	1.98	sure	3	2136	(20) Snezhnaya - Teleport Waypoint
+581	27557	waypoint	item	other	21	8525.99	219.66	7816.05	100661	1.95	sure	3	2128	(21) Snezhnaya - Teleport Waypoint
+582	27558	waypoint	item	other	22	8337.77	197.19	7395.19	100696	3.39	sure	3	2228	(22) Snezhnaya - Teleport Waypoint
+583	27559	waypoint	item	other	23	7960.40	197.85	7462.03	100649	3.08	sure	3	2135	(23) Snezhnaya - Teleport Waypoint
+584	27560	waypoint	item	other	24	7901.68	198.83	7143.76	100650	0.37	sure	3	2134	(24) Snezhnaya - Teleport Waypoint
+585	27561	waypoint	item	other	25	7767.25	200.32	6646.25	100653	4.51	sure	3	2122	(25) Snezhnaya - Teleport Waypoint
+586	27562	waypoint	item	other	26	8138.59	467.47	6720.12	100657	4.98	sure	3	1930	(26) Snezhnaya - Teleport Waypoint
+587	27563	waypoint	item	other	27	7965.02	1184.26	6232.67	-	3.59	ambiguous	3	1934	(27) Snezhnaya - Teleport Waypoint
+588	27564	waypoint	item	other	28	8186.62	651.32	6106.31	100654	2.73	sure	3	1933	(28) Snezhnaya - Teleport Waypoint
+589	27565	waypoint	item	other	29	8255.48	505.59	6115.79	100703	3.74	sure	3	2140	(29) Snezhnaya - Teleport Waypoint
+590	12762	waypoint	item	other	30	8235.66	511.26	6177.00	-	2.87	ambiguous	3	2138	(30) Snezhnaya - Teleport Waypoint
+591	27566	waypoint	item	other	31	8242.90	531.15	6214.10	-	1.41	ambiguous	3	1932	(31) Snezhnaya - Teleport Waypoint
+592	27567	waypoint	item	other	32	8323.17	525.15	6220.14	100655	3.92	sure	3	2141	(32) Snezhnaya - Teleport Waypoint
+593	27568	waypoint	item	other	33	8339.65	487.57	6252.81	-	2.29	ambiguous	3	2139	(33) Snezhnaya - Teleport Waypoint
+594	27569	waypoint	item	other	34	8379.87	496.77	6326.05	100656	2.03	sure	3	1931	(34) Snezhnaya - Teleport Waypoint
+595	27570	waypoint	item	other	35	8670.74	245.45	6083.42	100697	0.47	sure	3	2219	(35) Snezhnaya - Teleport Waypoint
+596	27571	waypoint	item	other	36	8677.14	263.00	6544.27	100659	0.53	sure	3	1927	(36) Snezhnaya - Teleport Waypoint
+597	27572	waypoint	item	other	37	8323.34	370.05	6654.49	-	-	none	-	-	(37) Snezhnaya - Teleport Waypoint
+598	27573	waypoint	item	other	38	8387.61	312.13	6893.04	-	-	none	-	-	(38) Snezhnaya - Teleport Waypoint
+599	27574	waypoint	item	other	39	8522.29	324.80	6798.99	100658	2.19	sure	3	2137	(39) Snezhnaya - Teleport Waypoint
+600	27575	waypoint	item	other	40	8727.00	247.25	6941.67	100660	1.80	sure	3	2152	(40) Snezhnaya - Teleport Waypoint
+601	27576	waypoint	item	other	41	8962.77	72.32	7133.90	100664	2.22	sure	3	2164	(41) Snezhnaya - Teleport Waypoint
+602	27577	waypoint	item	other	42	9053.46	83.98	6926.48	-	-	none	-	-	(42) Snezhnaya - Teleport Waypoint
+603	27578	waypoint	item	other	43	9313.49	71.89	7156.16	100669	2.64	sure	3	2130	(43) Snezhnaya - Teleport Waypoint
+604	27579	waypoint	item	other	44	9290.96	281.87	6914.93	-	2.89	ambiguous	3	1963	(44) Snezhnaya - Teleport Waypoint
+605	27580	waypoint	item	other	45	9530.22	289.24	6938.53	100672	3.43	sure	3	2014	(45) Snezhnaya - Teleport Waypoint
+606	27581	waypoint	item	other	46	9666.26	310.36	6862.36	100673	2.62	sure	3	2147	(46) Snezhnaya - Teleport Waypoint
+607	27582	waypoint	item	other	47	10074.82	201.94	6914.85	100677	2.17	sure	3	2187	(47) Snezhnaya - Teleport Waypoint
+608	27583	waypoint	item	other	48	10006.29	243.69	6777.36	-	3.58	ambiguous	3	1997	(48) Snezhnaya - Teleport Waypoint
+609	27584	waypoint	item	other	49	10012.23	390.56	6482.02	100678	1.05	sure	3	1969	(49) Snezhnaya - Teleport Waypoint
+610	27585	waypoint	item	other	50	9914.68	411.79	6683.07	100676	0.88	sure	3	2145	(50) Snezhnaya - Teleport Waypoint
+611	27586	waypoint	item	other	51	9623.62	397.48	6693.08	100674	3.03	sure	3	2144	(51) Snezhnaya - Teleport Waypoint
+612	14534	waypoint	item	other	52	9481.59	381.16	6754.24	-	-	none	-	-	(52) Snezhnaya - Teleport Waypoint
+613	27587	waypoint	item	other	53	9569.65	291.14	6673.61	-	3.16	ambiguous	3	2146	(53) Snezhnaya - Teleport Waypoint
+614	27588	waypoint	item	other	54	9571.78	395.45	6573.72	100675	3.54	sure	3	2148	(54) Snezhnaya - Teleport Waypoint
+615	27589	waypoint	item	other	55	9360.16	377.51	6517.74	100671	2.73	sure	3	2015	(55) Snezhnaya - Teleport Waypoint
+616	27590	waypoint	item	other	56	9378.11	390.63	5980.00	100679	3.43	sure	3	2004	(56) Snezhnaya - Teleport Waypoint
+617	27591	waypoint	item	other	57	9401.02	378.28	5868.64	100680	0.53	sure	3	1785	(57) Snezhnaya - Teleport Waypoint
+618	27592	waypoint	item	other	58	9720.26	379.26	5701.41	-	-	none	-	-	(58) Snezhnaya - Teleport Waypoint
+619	27593	waypoint	item	other	59	10078.02	429.49	5539.52	100681	2.13	sure	3	1939	(59) Snezhnaya - Teleport Waypoint
+620	27594	waypoint	item	other	60	10383.07	564.75	5528.07	-	4.03	ambiguous	3	1833	(60) Snezhnaya - Teleport Waypoint
+621	27595	waypoint	item	other	61	10496.44	525.52	5534.42	-	5.02	ambiguous	3	2225	(61) Snezhnaya - Teleport Waypoint
+622	27596	waypoint	item	other	62	10425.78	644.37	5398.51	-	0.89	ambiguous	3	1834	(62) Snezhnaya - Teleport Waypoint
+623	27597	waypoint	item	other	63	10316.08	770.04	5478.20	-	3.94	ambiguous	3	1835	(63) Snezhnaya - Teleport Waypoint
+624	27598	waypoint	item	other	64	7654.10	208.30	6276.74	105872	2.09	sure	3	2262	(64) Snezhnaya - Teleport Waypoint
+625	27599	waypoint	item	other	65	10214.03	175.51	3921.08	106194	5.12	sure	3	2232	(65) Snezhnaya - Teleport Waypoint
+626	27600	waypoint	item	other	66	10093.34	163.64	3818.84	-	-	none	-	-	(66) Snezhnaya - Teleport Waypoint
+627	27601	waypoint	item	other	67	10028.21	175.86	4016.36	106193	4.20	sure	3	2233	(67) Snezhnaya - Teleport Waypoint
+628	13141	waypoint	item	other	68	9819.27	207.92	3939.53	106191	4.49	sure	3	2059	(68) Snezhnaya - Teleport Waypoint
+629	27602	waypoint	item	other	69	9844.10	190.86	3745.29	106192	2.43	sure	3	2320	(69) Snezhnaya - Teleport Waypoint
+630	13185	waypoint	item	other	70	9637.15	141.23	3530.26	106202	3.07	sure	3	2202	(70) Snezhnaya - Teleport Waypoint
+631	27603	waypoint	item	other	71	9606.97	28.37	3138.02	-	1.99	ambiguous	3	2203	(71) Snezhnaya - Teleport Waypoint
+632	27604	waypoint	item	other	72	9617.27	71.63	2941.94	107298	7.85	sure	3	2391	(72) Snezhnaya - Teleport Waypoint
+633	27605	waypoint	item	other	73	9415.40	240.04	3055.82	106210	2.62	sure	3	2151	(73) Snezhnaya - Teleport Waypoint
+634	27606	waypoint	item	other	74	9415.18	176.76	2923.99	106211	0.38	sure	3	1991	(74) Snezhnaya - Teleport Waypoint
+635	27607	waypoint	item	other	75	9454.55	254.54	2761.71	-	1.90	ambiguous	-	-	(75) Snezhnaya - Teleport Waypoint
+636	27608	waypoint	item	other	76	9385.12	326.40	2594.24	106214	0.89	sure	3	2261	(76) Snezhnaya - Teleport Waypoint
+637	27609	waypoint	item	other	77	9358.43	405.31	2556.94	106215	0.44	sure	3	1993	(77) Snezhnaya - Teleport Waypoint
+638	27610	waypoint	item	other	78	9321.72	420.69	2267.47	-	3.77	ambiguous	3	1994	(78) Snezhnaya - Teleport Waypoint
+639	27611	waypoint	item	other	79	9355.76	473.73	1996.55	-	2.50	ambiguous	3	2044	(79) Snezhnaya - Teleport Waypoint
+640	27612	waypoint	item	other	80	9318.96	711.04	2030.95	106219	2.04	sure	3	2206	(80) Snezhnaya - Teleport Waypoint
+641	27613	waypoint	item	other	81	9242.10	462.12	2430.36	106216	2.48	sure	3	2157	(81) Snezhnaya - Teleport Waypoint
+642	27614	waypoint	item	other	82	8724.57	205.90	3102.12	106208	2.50	sure	3	2352	(82) Snezhnaya - Teleport Waypoint
+643	27615	waypoint	item	other	83	8853.37	212.39	3201.04	106207	1.82	sure	3	2024	(83) Snezhnaya - Teleport Waypoint
+644	27616	waypoint	item	other	84	8791.23	225.19	3393.66	106206	3.10	sure	3	2023	(84) Snezhnaya - Teleport Waypoint
+645	27617	waypoint	item	other	85	8893.04	209.25	3408.13	106205	4.32	sure	3	2022	(85) Snezhnaya - Teleport Waypoint
+646	27618	waypoint	item	other	86	9039.51	212.08	3463.58	106204	1.22	sure	3	2021	(86) Snezhnaya - Teleport Waypoint
+647	27619	waypoint	item	other	87	8919.83	122.98	3702.89	-	0.96	ambiguous	3	2353	(87) Snezhnaya - Teleport Waypoint
+648	27620	waypoint	item	other	88	9282.43	-286.07	3769.28	-	2.69	ambiguous	3	2354	(88) Snezhnaya - Teleport Waypoint
+649	27621	waypoint	item	other	89	9547.84	-254.62	3643.41	-	3.29	ambiguous	3	2360	(89) Snezhnaya - Teleport Waypoint
+650	27622	waypoint	item	other	90	9522.21	-681.13	3916.66	-	1.70	ambiguous	3	2319	(90) Snezhnaya - Teleport Waypoint
+651	27623	waypoint	item	other	91	10008.62	-541.92	3722.42	-	1.87	ambiguous	3	2278	(91) Snezhnaya - Teleport Waypoint
+652	27624	waypoint	item	other	92	9959.35	-514.14	3868.32	-	0.81	ambiguous	3	2211	(92) Snezhnaya - Teleport Waypoint
+653	27625	waypoint	item	other	93	9885.61	-497.94	3991.34	-	2.21	ambiguous	3	2210	(93) Snezhnaya - Teleport Waypoint
+654	27626	waypoint	item	other	94	9829.80	-440.44	4245.58	-	3.16	ambiguous	3	2209	(94) Snezhnaya - Teleport Waypoint
+655	27627	waypoint	item	other	95	9924.30	-321.34	4227.77	-	1.67	ambiguous	3	2239	(95) Snezhnaya - Teleport Waypoint
+656	27628	waypoint	item	other	96	10023.19	-308.96	4538.89	-	3.40	ambiguous	3	2237	(96) Snezhnaya - Teleport Waypoint
+657	27629	waypoint	item	other	97	9889.57	-328.69	4444.28	-	-	none	-	-	(97) Snezhnaya - Teleport Waypoint
+658	27630	waypoint	item	other	98	9609.00	-324.03	4338.10	-	1.98	ambiguous	3	2197	(98) Snezhnaya - Teleport Waypoint
+659	27631	waypoint	item	other	99	9509.20	224.08	4393.71	106183	3.78	sure	3	2230	(99) Snezhnaya - Teleport Waypoint

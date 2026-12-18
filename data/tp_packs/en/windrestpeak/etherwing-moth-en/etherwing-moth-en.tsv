@@ -1,0 +1,29 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Etherwing Moth (en) / Etherwing Moth (en); from pxtk08/Electro-Cat-App-Data Data/Etherwing Moth (en).zip (zip sha256 b49617d5b7fd841dad47225d71ac47b9bd1d74806d7a4d6ac7fb1de77b976f7e); format: README.md
+0	29342	specialty	item	-	1	3028.91	221.81	-205.52	-	-	none	-	-	(1) Etherwing Moth
+1	29343	specialty	item	-	2	3008.85	228.59	-206.85	-	-	none	-	-	(2) Etherwing Moth
+2	29344	specialty	item	-	3	3029.49	219.91	-226.08	-	-	none	-	-	(3) Etherwing Moth
+3	29345	specialty	item	-	4	3054.54	214.84	-215.77	-	-	none	-	-	(4) Etherwing Moth
+4	29346	specialty	item	-	5	3040.66	218.69	-192.47	-	-	none	-	-	(5) Etherwing Moth
+5	29347	specialty	item	-	6	3062.47	219.92	-190.60	-	-	none	-	-	(6) Etherwing Moth
+6	29348	specialty	item	-	7	3069.54	223.25	-176.66	-	-	none	-	-	(7) Etherwing Moth
+7	29349	specialty	item	-	8	3087.60	221.05	-171.99	-	-	none	-	-	(8) Etherwing Moth
+8	29350	specialty	item	-	9	3121.22	214.20	-172.53	-	-	none	-	-	(9) Etherwing Moth
+9	29351	specialty	item	-	10	3132.16	211.77	-193.00	-	-	none	-	-	(10) Etherwing Moth
+10	29352	specialty	item	-	11	3143.17	220.14	-143.63	-	-	none	-	-	(11) Etherwing Moth
+11	29353	specialty	item	-	12,13	3150.61	223.00	-126.33	-	-	none	-	-	(12,13) Etherwing Moth
+12	29354	specialty	item	-	14	3304.83	235.96	-80.07	-	-	none	-	-	(14) Etherwing Moth
+13	29355	specialty	item	-	15	3307.69	234.99	-73.23	-	-	none	-	-	(15) Etherwing Moth
+14	29356	specialty	item	-	16	3309.48	234.24	-68.80	-	-	none	-	-	(16) Etherwing Moth
+15	29357	specialty	item	-	17	3395.86	228.58	-56.64	-	-	none	-	-	(17) Etherwing Moth
+16	29358	specialty	item	-	18	3395.60	227.58	-60.08	-	-	none	-	-	(18) Etherwing Moth
+17	29359	specialty	item	-	19	3596.70	243.89	-513.13	-	-	none	-	-	(19) Etherwing Moth
+18	29360	specialty	item	-	20	3595.87	244.40	-517.13	-	-	none	-	-	(20) Etherwing Moth
+19	29361	specialty	item	-	21	3599.33	244.31	-516.54	-	-	none	-	-	(21) Etherwing Moth
+20	29362	specialty	item	-	22	3786.19	315.01	-331.97	-	-	none	-	-	(22) Etherwing Moth
+21	29363	specialty	item	-	23	3790.44	315.97	-330.42	-	-	none	-	-	(23) Etherwing Moth
+22	29364	specialty	item	-	24	3794.85	376.50	-360.62	-	-	none	-	-	(24) Etherwing Moth
+23	29365	specialty	item	-	25	3794.37	376.35	-364.93	-	-	none	-	-	(25) Etherwing Moth
+24	29366	specialty	item	-	26	3830.10	412.97	-470.61	-	-	none	-	-	(26) Etherwing Moth
+25	29367	specialty	item	-	27	3833.59	414.33	-471.72	-	-	none	-	-	(27) Etherwing Moth
+26	29368	specialty	item	-	28,29	3844.87	419.00	-486.00	-	-	none	-	-	(28,29) Etherwing Moth

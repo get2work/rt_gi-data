@@ -1,0 +1,406 @@
+order	point_id	kind	step	hint	objectives	x	y	z	pin_id	match_m	confidence	scene_id	scene_point_id	name
+# Full Natlan Unsplit Ver / Full Natlan Quest File; from pxtk08/Electro-Cat-App-Data Data/Full Natlan Unsplit Ver.zip (zip sha256 7545ce68dfaa4d369f60c1b60c32f0adc96af8736834c18a86d5db2c4155035f); format: README.md
+0	8767	other	action	-	1	-1393.05	199.16	7750.73	-	-	none	-	-	1. Continue With Natlan
+1	8768	other	action	-	2	-1394.93	199.23	7752.43	-	-	none	-	-	2. Too Lazy =)))
+2	8769	other	action	-	3	-1421.54	65.49	8261.55	-	-	none	-	-	3. Talk To NPC
+3	8770	other	action	other	4	-1339.77	67.12	8358.81	-	-	none	-	-	4. Interact - Follow The Quest For This Part
+4	8771	other	action	boom	5	-1417.75	52.23	8648.51	-	-	none	-	-	5. Booom
+5	8772	other	action	-	6	-1477.57	10.08	8719.95	-	-	none	-	-	6. Interact
+6	8773	other	action	-	7	-1638.69	42.82	8680.83	-	-	none	-	-	7. Teleport Here To Trigger Quest
+7	8774	other	action	-	8	-1654.50	35.09	8684.23	-	-	none	-	-	8. Indwell Saurian
+8	8775	other	action	-	9	-1657.47	31.69	8701.27	-	-	none	-	-	9. Saurian Breaks All The Blocks Around
+9	8776	other	action	-	10	-1656.68	31.77	8697.38	-	-	none	-	-	10. Investigate
+10	8777	other	action	-	11	-1659.10	30.77	8707.14	-	-	none	-	-	11. Investigate
+11	8778	other	action	-	12	-1659.29	-34.38	8703.90	-	-	none	-	-	12. Teleport Here To Trigger Quest
+12	8779	other	action	-	13	-1754.69	-24.70	8642.88	-	-	none	-	-	13. Teleport Here To Trigger Quest
+13	8780	other	action	-	14	-1707.03	-1.73	8663.15	-	-	none	-	-	14. Interact
+14	8781	other	action	other	15	-1783.55	-4.45	8619.51	-	-	none	-	-	15. Stand Here - Detonate All The Phlogiston Spikes Here
+15	8782	other	action	-	16	-1780.78	-25.55	8632.63	-	-	none	-	-	16. Interact
+16	8783	other	action	-	17	-1754.10	-27.15	8643.80	-	-	none	-	-	17. Interact
+17	8784	other	action	-	18	-1690.87	45.77	8694.00	-	-	none	-	-	18. Investigate
+18	8785	other	action	-	19	-1681.80	46.84	8694.91	-	-	none	-	-	19. Stand Here
+19	8786	other	action	-	20	-1635.60	42.29	8678.32	-	-	none	-	-	20. Stand Here
+20	8787	other	action	other	21	-1537.80	23.16	8669.50	-	-	none	-	-	21. Interact - Follow The Quest For This Part
+21	8788	other	action	-	22	-1579.87	72.95	8429.29	-	-	none	-	-	22. Teleport Here To Trigger Quest
+22	8789	other	action	-	23	-1423.44	10.29	8441.52	-	-	none	-	-	23. Stand Here & Kill The Enemies
+23	8790	other	action	wiii	24	-1425.11	7.06	8448.28	-	-	none	-	-	24. Wiiii
+24	8791	other	action	-	25	-1386.95	-175.85	8464.18	-	-	none	-	-	25. Interact
+25	8792	other	action	-	26	-1368.22	-197.11	8490.71	-	-	none	-	-	26. Teleport Here To Trigger Quest
+26	8793	waypoint	item	-	27	-1355.30	-197.67	8491.28	-	2.65	ambiguous	3	1337	27. Unlock Teleport Waypoint
+27	8794	other	action	-	28	-1287.75	-204.33	8625.16	-	-	none	-	-	28. Interact
+28	8795	other	action	other	29	-1308.39	-204.45	8593.80	-	-	none	-	-	29. Break This - Interact
+29	8796	other	action	other	30	-1352.48	-194.13	8562.63	-	-	none	-	-	30. Break This - Interact
+30	8797	other	action	other	31	-1338.57	-185.58	8534.48	-	-	none	-	-	31. Break This - Interact
+31	8798	other	action	-	32	-1336.51	-212.23	8549.09	-	-	none	-	-	32. Stand Here & Kill The Enemies
+32	8799	other	action	-	33	-1345.90	-212.17	8556.93	-	-	none	-	-	33. Stand Here & Kill The Enemies
+33	8800	other	action	-	34	-1336.78	-212.22	8554.06	-	-	none	-	-	34. Stand Here & Kill The Enemies
+34	8801	other	action	-	35	-1333.38	-210.38	8552.12	-	-	none	-	-	35. Interact
+35	8802	other	action	-	36	-1333.50	-195.38	8552.15	-	-	none	-	-	36. Interact
+36	8803	other	action	-	37	-1337.35	-194.93	8556.01	-	-	none	-	-	37. Stand Here
+37	8804	other	action	-	38	-1344.62	-188.99	8593.53	-	-	none	-	-	38. Stand Here
+38	8805	other	action	-	39	-1364.13	-182.22	8607.27	-	-	none	-	-	39. Stand Here
+39	8806	other	action	-	40	-1346.66	-199.24	8636.51	-	-	none	-	-	40. Break This
+40	8807	other	action	-	41	-1307.90	-203.06	8615.90	-	-	none	-	-	41. Interact
+41	8808	other	action	-	42	-1293.70	-204.43	8615.13	-	-	none	-	-	42. Stand Here & Kill The Enemies
+42	8809	other	action	-	43	-1309.44	-204.34	8598.70	-	-	none	-	-	43. Teleport Here To Trigger Quest
+43	8810	other	action	-	44	-2747.89	119.80	8629.03	-	-	none	-	-	44. Talk To NPC
+44	8811	other	action	-	45	-2800.12	119.31	8621.86	-	-	none	-	-	45. Stand Here & Kill The Enemies
+45	8812	other	action	-	46	-2799.58	107.01	8537.26	-	-	none	-	-	46. Teleport Here To Trigger Quest
+46	8813	other	action	-	47	-2701.80	41.01	8612.10	-	-	none	-	-	47. Teleport Here To Trigger Quest
+47	8814	other	action	-	48	-2706.93	39.74	8571.42	-	-	none	-	-	48. Unveiling Script 1
+48	8815	other	action	-	49	-2716.71	40.39	8585.71	-	-	none	-	-	49. Indwell Saurian Then Charge Into The Unveiling Script
+49	8816	other	action	-	50	-2698.93	42.31	8604.65	-	-	none	-	-	50. Interact
+50	8817	other	action	-	51	-2736.71	42.55	8666.92	-	-	none	-	-	51. Teleport Here To Trigger Quest
+51	8818	other	action	-	52	-2779.64	32.92	8657.04	-	-	none	-	-	52. Teleport Here To Trigger Quest
+52	8819	other	action	-	53	-2779.99	33.52	8651.20	-	-	none	-	-	53. Interact
+53	8820	other	action	-	54	-2775.83	52.58	8681.67	-	-	none	-	-	54. Interact
+54	8821	other	action	-	55	-2813.03	13.60	8633.45	-	-	none	-	-	55. Teleport Here To Trigger Quest
+55	8822	other	action	-	56	-2791.27	32.47	8672.17	-	-	none	-	-	56. Unveiling Script 1
+56	8823	other	action	-	57	-2828.55	23.32	8579.48	-	-	none	-	-	57. Unveiling Script 2
+57	8824	other	action	-	58	-2836.22	13.23	8627.96	-	-	none	-	-	58. Indwell Saurian
+58	8825	other	action	-	59	-2815.90	14.81	8640.95	-	-	none	-	-	59. Interact
+59	8826	other	action	other	60	-2853.35	13.05	8614.69	-	-	none	-	-	60. Indwell Saurian - Must Follow The Quest
+60	8827	other	action	-	61	-2695.19	230.43	8560.12	-	-	none	-	-	61. Teleport Here To Trigger Quest
+61	8828	other	action	-	62	-3018.40	380.35	8548.38	-	-	none	-	-	62. Teleport Here To Trigger Quest
+62	8829	other	action	-	63	-3003.35	390.02	8423.47	-	-	none	-	-	63. Teleport Here To Trigger Quest
+63	8830	other	action	-	64	-2984.80	390.27	8427.28	-	-	none	-	-	64. Interact
+64	8831	other	action	-	65	-2824.56	419.02	8345.96	-	-	none	-	-	65. Teleport Here To Trigger Quest
+65	8832	other	action	-	66	-2783.81	427.24	8364.27	-	-	none	-	-	66. Interact
+66	8833	other	action	-	67	-2742.06	428.49	8408.42	-	-	none	-	-	67. Teleport Here To Trigger Quest
+67	8834	other	action	other	68	-2739.91	429.86	8410.69	-	-	none	-	-	68. Interact - Follow The Quest For This Part
+68	8835	other	action	-	69	-2698.68	411.20	8544.44	-	-	none	-	-	69. Teleport Here To Trigger Quest
+69	8836	other	action	-	70	-1849.79	119.26	8719.55	-	-	none	-	-	70. Talk To NPC
+70	8837	other	action	other	71	-1861.99	118.43	8710.41	-	-	none	-	-	71. Advance Time By 2 Days - Wait For The Quest To Appear
+71	8838	other	action	-	72	-1367.73	150.75	7630.57	-	-	none	-	-	72. Teleport Here To Trigger Quest
+72	8839	other	action	-	73	-1379.92	155.88	7611.17	-	-	none	-	-	73. Teleport Here To Trigger Quest
+73	8840	other	action	other	74	-1388.27	71.68	8069.33	-	-	none	-	-	74. Stand Here & Kill The Enemies - Interact
+74	8841	other	action	-	75	-1392.60	71.77	8072.16	-	-	none	-	-	75. Control The Character And Saurian To Solve The Puzzle
+75	8842	other	action	wiii	76	-1341.13	59.39	7988.14	-	-	none	-	-	76. Wiiii
+76	8843	other	action	-	77	-1358.54	-72.65	8055.06	-	-	none	-	-	77. Teleport Here To Trigger Quest
+77	8844	other	action	other	78	-1361.58	-72.21	8056.61	-	-	none	-	-	78. Interact - Switch To Saurian
+78	8845	other	action	-	79	-1394.07	-73.31	8064.73	-	-	none	-	-	79. Turn Left
+79	8846	other	action	other	80	-1396.63	-71.75	8024.73	-	-	none	-	-	80. Break This - Switch To Character
+80	8847	other	action	other	81	-1399.51	-71.68	8021.32	-	-	none	-	-	81. Activate Monument - Switch To Saurian - Saurian Reaches Finish
+81	8848	other	action	-	82	-1393.69	-62.91	8077.14	-	-	none	-	-	82. Switch To Character
+82	8849	other	action	-	83	-1395.74	-62.97	8048.52	-	-	none	-	-	83. Character Reaches The Finish
+83	8850	other	action	-	84	-1447.90	-62.39	8069.79	-	-	none	-	-	84. Stand Here
+84	8851	other	action	-	85	-1523.53	-74.80	8022.60	-	-	none	-	-	85. Teleport Here To Trigger Quest
+85	8852	other	action	-	86	-1542.62	-70.62	8022.48	-	-	none	-	-	86. Control The Character And Saurian To Solve The Puzzle
+86	8853	other	action	-	87	-1509.07	-71.99	8082.64	-	-	none	-	-	87. Turn Right
+87	8854	other	action	-	88	-1519.11	-69.82	8152.37	-	-	none	-	-	88. Break This
+88	8855	other	action	-	89	-1524.30	-70.34	8154.02	-	-	none	-	-	89. Break All The Blocks Around
+89	8856	other	action	-	90	-1553.90	-76.89	8137.38	-	-	none	-	-	90. Follow This Path
+90	8857	other	action	-	91	-1581.01	-80.47	8090.64	-	-	none	-	-	91. Go Forward
+91	8858	other	action	other	92	-1616.75	-70.57	8109.32	-	-	none	-	-	92. Break All The Blocks Around - Continue
+92	8859	other	action	-	93	-1583.54	-81.40	8118.99	-	-	none	-	-	93. Switch To Character
+93	8860	other	action	-	94	-1540.58	-77.71	7976.35	-	-	none	-	-	94. Break This
+94	8861	other	action	-	95	-1491.84	-76.58	7937.96	-	-	none	-	-	95. Interact
+95	8862	other	action	-	96	-1550.27	-77.07	7963.81	-	-	none	-	-	96. Interact
+96	8863	other	action	-	97	-1602.88	-70.92	7953.94	-	-	none	-	-	97. Stand Here
+97	8864	other	action	-	98	-1621.32	-62.45	7964.06	-	-	none	-	-	98. Interact
+98	8865	other	action	other	99	-1641.83	-57.59	7964.27	-	-	none	-	-	99. Stand Here - Switch To Saurian
+99	8866	other	action	-	100	-1585.10	-53.55	8118.59	-	-	none	-	-	100. Continue
+100	8867	other	action	other	101	-1687.92	-24.69	8081.27	-	-	none	-	-	101. Saurian Reaches The Finish - Switch To Character
+101	8868	other	action	-	102	-1696.29	-40.10	7964.01	-	-	none	-	-	102. Character Reaches The Finish
+102	8869	other	action	-	103	-1679.96	-41.15	8003.84	-	-	none	-	-	103. Control The Character And Saurian To Solve The Puzzle
+103	8870	other	action	-	104	-1479.89	-136.58	8023.17	-	-	none	-	-	104. Enter
+104	8871	other	action	-	105	-1410.18	-293.83	7584.26	-	-	none	-	-	105. Stand Here & Kill The Enemies
+105	8872	other	action	-	106	-1398.93	-293.78	7599.73	-	-	none	-	-	106. Interact
+106	8873	other	action	-	107	-1395.03	-755.85	8050.81	-	-	none	-	-	107. Teleport Here To Trigger Quest
+107	8874	other	action	-	108	-1391.10	71.72	8071.35	-	-	none	-	-	108. Talk To NPC
+108	8875	other	action	-	109	-2216.67	254.79	8506.48	-	-	none	-	-	109. Pick Up
+109	8876	other	action	-	110	-1785.68	22.96	8163.84	-	-	none	-	-	110. Talk To NPC
+110	8877	other	action	-	111	-1877.16	-81.12	8020.62	-	-	none	-	-	111. Teleport Here To Trigger Quest
+111	8878	other	action	-	112	-1765.85	-124.47	7926.20	-	-	none	-	-	112. Teleport Here To Trigger Quest
+112	8879	other	action	-	113	-1811.87	-139.52	7848.16	-	-	none	-	-	113. Teleport Here To Trigger Quest
+113	8880	other	action	other	114	-1764.51	-140.42	7880.24	-	-	none	-	-	114. Indwell Saurian - Follow The Quest For This Part
+114	8881	other	action	other	115	-1857.39	-149.47	7838.96	-	-	none	-	-	115. Indwell Saurian - Follow The Quest For This Part
+115	8882	other	action	-	116	-1865.00	-150.13	7831.70	-	-	none	-	-	116. Pull This
+116	8883	other	action	-	117	-1880.26	-150.23	7827.79	-	-	none	-	-	117. Pull This
+117	8884	other	action	-	118	-1914.04	-150.02	7874.06	-	-	none	-	-	118. Pick Up
+118	8885	other	action	-	119	-1938.21	-141.10	7872.46	-	-	none	-	-	119. Interact
+119	8886	other	action	other	120	-1938.99	-141.11	7868.25	-	-	none	-	-	120. Break This - Turn Left
+120	8887	other	action	-	121	-1897.05	-149.89	7875.42	-	-	none	-	-	121. Interact
+121	8888	other	action	other	122	-1988.20	-129.00	7815.33	-	-	none	-	-	122. Stand Here - Break That
+122	8889	other	action	-	123	-1931.05	-130.50	7895.16	-	-	none	-	-	123. Teleport Here To Trigger Quest
+123	8890	other	action	-	124	-1973.89	-159.16	7997.18	-	-	none	-	-	124. Teleport Here To Trigger Quest
+124	8891	other	action	-	125	-1903.44	-212.77	8052.64	-	-	none	-	-	125. Teleport Here To Trigger Quest
+125	8892	other	action	other	126	-1702.76	-210.82	7988.89	-	-	none	-	-	126. Indwell Saurian - Break That
+126	8893	other	action	-	127	-1955.36	-131.58	7975.36	-	-	none	-	-	127. Teleport Here To Trigger Quest
+127	8894	other	action	-	128	-1945.76	52.87	8993.18	-	-	none	-	-	128. Interact
+128	8895	other	action	-	129	-1776.53	17.14	8997.24	-	-	none	-	-	129. Teleport Here To Trigger Quest
+129	8896	other	action	-	130	-1912.59	60.39	8998.91	-	-	none	-	-	130. Talk To NPC
+130	8897	other	action	-	131	-1760.02	146.63	8595.50	-	-	none	-	-	131. Talk To NPC
+131	8898	other	action	other	132	-1780.41	149.27	8617.20	-	-	none	-	-	132. Indwell Saurian - Follow The Quest For This Part
+132	8899	other	action	-	133	-1771.40	146.94	8612.31	-	-	none	-	-	133. Talk To NPC
+133	8900	other	action	-	134	-1751.54	143.83	8618.38	-	-	none	-	-	134. Talk To NPC
+134	8901	other	action	other	135	-1759.80	145.04	8627.15	-	-	none	-	-	135. Indwell Saurian - Follow The Quest For This Part
+135	8902	other	action	-	136	-1757.39	144.79	8628.75	-	-	none	-	-	136. Talk To NPC
+136	8903	other	action	-	137	-2344.93	204.30	8680.25	-	-	none	-	-	137. Talk To NPC
+137	8904	other	action	other	138	-2344.46	202.64	8686.50	-	-	none	-	-	138. Indwell Saurian - Follow The Quest For This Part
+138	8905	other	action	-	139	-2343.25	204.51	8678.19	-	-	none	-	-	139. Talk To NPC
+139	8896	other	action	-	140	-1912.59	60.39	8998.91	-	-	none	-	-	140. Talk To NPC
+140	8906	other	action	-	141	-1914.85	60.39	8995.82	-	-	none	-	-	141. Advance Time By 2 Days
+141	8907	other	action	-	142	-1770.79	146.90	8611.12	-	-	none	-	-	142. Teleport Here To Trigger Quest
+142	8908	other	action	-	143	-1770.83	146.75	8608.87	-	-	none	-	-	143. Talk To NPC
+143	8908	other	action	-	144	-1770.83	146.75	8608.87	-	-	none	-	-	144. Talk To NPC
+144	8909	other	action	-	145	-1811.44	14.40	8867.86	-	-	none	-	-	145. Teleport Here To Trigger Quest
+145	8910	other	action	-	146	-1966.75	64.98	9067.49	-	-	none	-	-	146. Talk To NPC
+146	8911	other	action	-	147	-620.76	300.06	9760.44	-	-	none	-	-	147. Stand Here
+147	8912	other	action	-	148	-619.80	307.55	9752.52	-	-	none	-	-	148. Interact
+148	8913	other	action	-	149	-482.81	266.17	9817.59	-	-	none	-	-	149. Teleport Here To Trigger Quest
+149	8914	other	action	-	150	-411.03	269.62	9878.25	-	-	none	-	-	150. Interact
+150	8915	other	action	-	151	-392.24	280.94	9891.45	-	-	none	-	-	151. Stand Here
+151	8916	other	action	-	152	-383.13	280.92	9878.52	-	-	none	-	-	152. Teleport Here To Trigger Quest
+152	8917	other	action	-	153	-377.17	280.94	9877.42	-	-	none	-	-	153. Indwell Saurian
+153	8918	other	action	-	154	-392.65	285.48	9880.70	-	-	none	-	-	154. Hold Left Click
+154	8919	other	action	-	155	-390.31	281.52	9878.75	-	-	none	-	-	155. Interact
+155	8920	other	action	-	156	-392.44	269.53	9889.75	-	-	none	-	-	156. Interact
+156	8921	other	action	-	157	-385.77	257.31	9886.65	-	-	none	-	-	157. Indwell Saurian
+157	8922	other	action	-	158	-379.51	260.53	9886.54	-	-	none	-	-	158. Hold Left Click
+158	8923	other	action	-	159	-400.01	257.47	9877.57	-	-	none	-	-	159. Place Here
+159	8924	other	action	-	160	-405.56	257.79	9878.61	-	-	none	-	-	160. Stand Here
+160	8925	other	action	-	161	-428.04	240.71	9907.31	-	-	none	-	-	161. Hold Left Click
+161	8926	other	action	-	162	-420.06	237.30	9898.71	-	-	none	-	-	162. Place Here
+162	8927	other	action	-	163	-408.57	239.90	9888.26	-	-	none	-	-	163. Interact
+163	8928	other	action	-	164	-442.10	237.80	9899.29	-	-	none	-	-	164. Teleport Here To Trigger Quest
+164	8929	other	action	-	165	-405.53	269.58	9880.14	-	-	none	-	-	165. Interact
+165	8930	other	action	-	166	-442.61	266.30	9878.26	-	-	none	-	-	166. Stand Here
+166	8931	other	action	-	167	-449.99	266.23	9879.84	-	-	none	-	-	167. Pick Up
+167	8932	other	action	-	168	-387.32	273.36	9824.42	-	-	none	-	-	168. Stand Here
+168	8933	other	action	-	169	-388.91	273.37	9823.26	-	-	none	-	-	169. Pick Up
+169	8934	other	action	-	170	-336.85	291.52	9911.21	-	-	none	-	-	170. Stand Here
+170	8935	other	action	-	171	-337.20	291.58	9904.04	-	-	none	-	-	171. Pick Up
+171	8936	other	action	-	172	-264.43	289.30	9911.60	-	-	none	-	-	172. Stand Here & Kill The Enemies
+172	8937	other	action	-	173	-137.54	452.98	10019.14	-	-	none	-	-	173. Teleport Here To Trigger Quest
+173	8938	other	action	-	174	-143.28	454.91	10033.77	-	-	none	-	-	174. Investigate
+174	8937	other	action	-	175	-137.54	452.98	10019.14	-	-	none	-	-	175. Teleport Here To Trigger Quest
+175	8939	other	action	-	176	-144.50	454.40	10033.61	-	-	none	-	-	176. Interact
+176	8940	other	action	-	177	-146.20	342.72	10022.06	-	-	none	-	-	177. Teleport Here To Trigger Quest
+177	8941	other	action	-	178	-148.00	347.02	9995.92	-	-	none	-	-	178. Pick Up
+178	8942	other	action	-	179	-140.02	346.94	10002.66	-	-	none	-	-	179. Pick Up
+179	8943	other	action	-	180	-156.07	342.74	10022.50	-	-	none	-	-	180. Interact
+180	8944	other	action	-	181	-164.47	342.94	10025.88	-	-	none	-	-	181. Teleport Here To Trigger Quest
+181	8945	other	action	-	182	-168.62	337.90	10057.89	-	-	none	-	-	182. Interact
+182	8946	other	action	-	183	-120.17	339.08	10106.40	-	-	none	-	-	183. Take Out
+183	8947	other	action	-	184	-126.18	326.95	10097.80	-	-	none	-	-	184. Take Out
+184	8948	other	action	-	185	-129.27	327.04	10096.64	-	-	none	-	-	185. Interact
+185	8949	other	action	-	186	-126.25	338.80	10096.35	-	-	none	-	-	186. Interact x2
+186	8950	other	action	-	187	-95.96	332.91	10060.93	-	-	none	-	-	187. Pick Up
+187	8951	other	action	-	188	-107.03	334.30	10046.55	-	-	none	-	-	188. Interact
+188	8952	other	action	-	189	-110.88	322.41	10030.52	-	-	none	-	-	189. Interact
+189	8953	other	action	-	190	-114.12	322.69	10024.25	-	-	none	-	-	190. Pick Up
+190	8954	other	action	-	191	-111.66	334.27	10045.86	-	-	none	-	-	191. Pick Up
+191	8955	other	action	-	192	-145.48	341.84	10030.40	-	-	none	-	-	192. Interact
+192	8956	other	action	-	193	-157.24	342.82	10023.30	-	-	none	-	-	193. Take Out
+193	8957	other	action	-	194	-129.63	333.13	10045.86	-	-	none	-	-	194. Interact x2
+194	8958	other	action	-	195	-137.23	303.34	10060.01	-	-	none	-	-	195. Stand Here & Kill The Enemies
+195	8959	waypoint	item	-	196	-162.64	302.76	10032.86	-	1.76	ambiguous	3	1316	196. Unlock Teleport Waypoint
+196	8937	other	action	-	197	-137.54	452.98	10019.14	-	-	none	-	-	197. Teleport Here To Trigger Quest
+197	8960	other	action	-	198	-216.88	648.76	10068.26	-	-	none	-	-	198. Teleport Here To Trigger Quest
+198	8961	other	action	-	199	79.08	794.82	9710.68	-	-	none	-	-	199. Teleport Here To Trigger Quest
+199	8962	other	action	-	200	80.60	795.20	9707.18	-	-	none	-	-	200. Interact
+200	8963	other	action	-	201	-180.26	1221.10	10033.18	-	-	none	-	-	201. Teleport Here To Trigger Quest
+201	8964	other	action	-	202	-169.03	1220.89	10041.37	-	-	none	-	-	202. Interact
+202	8965	other	action	-	203	-168.56	1220.79	10045.93	-	-	none	-	-	203. Interact
+203	8966	other	action	-	204	-147.18	1220.77	10073.74	-	-	none	-	-	204. Teleport Here To Trigger Quest
+204	8967	other	action	-	205	-110.29	1230.36	10046.71	-	-	none	-	-	205. Stand Here
+205	8968	other	action	-	206	-108.09	1237.66	10036.33	-	-	none	-	-	206. Stand Here
+206	8969	other	action	-	207	-130.10	1239.88	10025.36	-	-	none	-	-	207. Interact
+207	8970	other	action	-	208	-108.62	1251.69	10022.42	-	-	none	-	-	208. Stand Here & Kill The Enemies
+208	8971	other	action	-	209	-92.85	1260.69	10035.15	-	-	none	-	-	209. Interact
+209	8972	other	action	-	210	-109.51	1239.91	10025.21	-	-	none	-	-	210. Interact
+210	8973	other	action	-	211	-106.02	1239.94	10026.15	-	-	none	-	-	211. Interact x2
+211	8974	other	action	-	212	-141.42	1230.74	10070.95	-	-	none	-	-	212. Stand Here
+212	8975	other	action	-	213	-139.58	1230.71	10078.15	-	-	none	-	-	213. Interact
+213	8976	other	action	-	214	-109.24	1231.11	10110.49	-	-	none	-	-	214. Stand Here
+214	8977	other	action	-	215	-100.97	1232.49	10122.52	-	-	none	-	-	215. Stand Here
+215	8978	other	action	-	216	-167.13	1237.88	10149.36	-	-	none	-	-	216. Interact
+216	8978	other	action	-	217	-167.13	1237.88	10149.36	-	-	none	-	-	217. Interact
+217	8979	other	action	-	218	-167.13	1249.06	10149.36	-	-	none	-	-	218. Interact
+218	8980	other	action	-	219	-173.01	1250.82	10101.70	-	-	none	-	-	219. Stand Here
+219	8981	other	action	-	220	-176.12	1250.79	10099.73	-	-	none	-	-	220. Interact
+220	8982	other	action	-	221	-171.96	1250.80	10099.78	-	-	none	-	-	221. Interact
+221	8983	other	action	-	222	-144.99	1250.71	10077.27	-	-	none	-	-	222. Stand Here
+222	8984	other	action	-	223	-100.92	1260.72	10120.07	-	-	none	-	-	223. Stand Here
+223	8985	other	action	-	224	-98.02	1260.71	10123.48	-	-	none	-	-	224. Interact
+224	8986	other	action	-	225	-111.88	1258.17	10111.12	-	-	none	-	-	225. Interact
+225	8987	other	action	-	226	-115.33	1250.88	10104.93	-	-	none	-	-	226. Interact
+226	8988	other	action	-	227	-94.91	1260.76	10125.39	-	-	none	-	-	227. Interact
+227	8989	other	action	-	228	-140.62	1258.24	10075.49	-	-	none	-	-	228. Stand Here
+228	8990	other	action	-	229	-142.26	1258.81	10073.13	-	-	none	-	-	229. Interact
+229	8991	other	action	-	230	258.15	-592.56	10575.63	-	-	none	-	-	230. Teleport Here To Trigger Quest
+230	8992	waypoint	item	-	231	465.29	-609.33	10611.90	-	1.59	ambiguous	3	1363	231. Unlock Teleport Waypoint
+231	8993	other	action	-	232	632.63	-618.79	10731.73	-	-	none	-	-	232. Teleport Here To Trigger Quest
+232	8994	other	action	-	233	704.22	-628.03	10815.33	-	-	none	-	-	233. Stand Here & Kill The Enemies
+233	8995	other	action	-	234	703.12	-627.92	10812.75	-	-	none	-	-	234. Pick Up
+234	8996	other	action	-	235	-109.25	1237.71	10037.27	-	-	none	-	-	235. Teleport Here To Trigger Quest
+235	8997	other	action	-	236	-376.24	256.81	9796.67	-	-	none	-	-	236. Interact
+236	8998	waypoint	item	-	237	-379.59	255.80	9814.71	80036	3.21	sure	3	1268	237. Unlock Teleport Waypoint
+237	8999	other	action	-	238	-1478.74	200.41	10419.36	-	-	none	-	-	238. Teleport Here To Trigger Quest
+238	9000	other	action	other	239	-1477.06	219.60	10456.40	-	-	none	-	-	239. Indwell Saurian - Hold Left Click
+239	9001	other	action	-	240	-1732.93	316.41	10632.08	-	-	none	-	-	240. Indwell Saurian
+240	9002	other	action	-	241	-1709.57	311.87	10622.13	-	-	none	-	-	241. Hold Left Click
+241	9003	other	action	-	242	-1459.89	203.80	10799.11	-	-	none	-	-	242. Hold Left Click
+242	9004	other	action	-	243	-1505.99	200.74	10816.63	-	-	none	-	-	243. Indwell Saurian
+243	9005	other	action	-	244	-1402.55	182.86	10749.81	-	-	none	-	-	244. Stand Here And Look Down At The Floor
+244	9006	other	action	-	245	-1412.91	149.37	10767.49	-	-	none	-	-	245. Indwell Saurian
+245	9007	other	action	-	246	-1398.37	154.32	10769.14	-	-	none	-	-	246. 1. Hold Left Click
+246	9008	other	action	-	247	-1414.94	149.36	10756.70	-	-	none	-	-	247. 1.Place Here
+247	9009	other	action	-	248	-1421.82	153.61	10741.67	-	-	none	-	-	248. 2. Hold Left Click
+248	9010	other	action	-	249	-1394.11	149.79	10739.07	-	-	none	-	-	249. 2. Stand Here
+249	9011	other	action	-	250	-1397.95	149.76	10737.96	-	-	none	-	-	250. 2. Place Here
+250	9012	other	action	-	251	-1374.73	154.27	10719.98	-	-	none	-	-	251. 2. Hold Left Click
+251	9013	other	action	-	252	-1403.07	149.69	10753.82	-	-	none	-	-	252. 2. Place Here
+252	9014	other	action	-	253	-1421.65	154.35	10741.77	-	-	none	-	-	253. 3. Hold Left Click
+253	9015	other	action	-	254	-1412.33	149.72	10745.06	-	-	none	-	-	254. 3. Place Here
+254	9016	other	action	other	255	-1413.19	126.44	10748.20	-	-	none	-	-	255. Indwell Saurian - Hold Left Click
+255	9017	waypoint	item	-	256	-1381.78	200.24	10732.37	79482	5.88	sure	3	1325	256. Unlock Teleport Waypoint
+256	9018	other	action	other	257	-1351.58	275.93	10401.21	-	-	none	-	-	257. Stand Here - Follow NPC
+257	9019	other	action	-	258	-1354.27	276.89	10394.53	-	-	none	-	-	258. Indwell Saurian
+258	9020	other	action	-	259	-1359.35	274.79	10394.21	-	-	none	-	-	259. Hold Left Click
+259	9021	other	action	-	260	-1346.04	266.38	10395.76	-	-	none	-	-	260. Place Here
+260	9022	other	action	-	261	-1350.85	264.37	10400.66	-	-	none	-	-	261. Hold Left Click
+261	9023	other	action	-	262	-1457.49	200.05	10450.83	-	-	none	-	-	262. Teleport Here To Trigger Quest
+262	9024	other	action	-	263	-2611.27	-668.63	8548.62	-	-	none	-	-	263. Teleport Here To Trigger Quest
+263	9025	other	action	-	264	-2692.80	286.83	10160.00	-	-	none	-	-	264. Talk To NPC
+264	9026	other	action	-	265	-2723.24	280.41	10543.71	-	-	none	-	-	265. Interact
+265	9027	chest	action	other	266	-2765.02	278.84	10438.31	-	-	none	-	-	266. Interact - Stand Here & Kill The Enemies
+266	9028	other	action	-	267	-2709.17	281.80	10552.28	-	-	none	-	-	267. Talk To NPC
+267	9029	other	action	-	268	-298.31	202.20	13575.99	-	-	none	-	-	268. Teleport Here To Trigger Quest
+268	9030	other	action	-	269	10.01	205.33	13761.32	-	-	none	-	-	269. Teleport Here To Trigger Quest
+269	9031	other	action	-	270	19.88	205.33	13762.78	-	-	none	-	-	270. Talk To NPC
+270	9032	other	action	-	271	181.19	200.42	13770.72	-	-	none	-	-	271. Teleport Here To Trigger Quest
+271	9033	other	action	-	272	380.45	210.54	13742.75	-	-	none	-	-	272. Teleport Here To Trigger Quest
+272	9034	other	action	-	273	419.14	206.79	13916.66	-	-	none	-	-	273. Teleport Here To Trigger Quest
+273	9035	other	action	-	274	769.40	221.99	14108.38	-	-	none	-	-	274. Teleport Here To Trigger Quest
+274	9036	other	action	-	275	789.96	232.66	14090.77	-	-	none	-	-	275. Interact
+275	9037	other	action	-	276	751.85	267.33	13779.33	-	-	none	-	-	276. Teleport Here To Trigger Quest
+276	9038	other	action	-	277	903.61	319.29	13723.75	-	-	none	-	-	277. Interact
+277	9039	other	action	-	278	812.72	203.01	14241.99	-	-	none	-	-	278. Teleport Here To Trigger Quest
+278	9040	other	action	-	279	866.09	200.98	14324.58	-	-	none	-	-	279. Teleport Here To Trigger Quest
+279	9041	other	action	-	280	864.68	200.97	14321.29	-	-	none	-	-	280. Interact
+280	9042	other	action	-	281	901.49	200.12	14281.66	-	-	none	-	-	281. Teleport Here To Trigger Quest
+281	9043	other	action	-	282	920.43	201.64	14291.96	-	-	none	-	-	282. Interact
+282	9044	other	action	-	283	921.88	200.76	14286.11	-	-	none	-	-	283. 3 Slots Here, 2 Stands To Place, Put Right One On Right, ...
+283	9045	other	action	-	284	922.00	201.34	14291.21	-	-	none	-	-	284. Interact
+284	9046	other	action	-	285	601.66	200.02	14652.84	-	-	none	-	-	285. Teleport Here To Trigger Quest
+285	9047	other	action	-	286	613.93	200.01	14646.35	-	-	none	-	-	286. Interact
+286	9048	other	action	-	287	612.04	200.00	14646.91	-	-	none	-	-	287. Talk To NPC
+287	9049	other	action	-	288	791.34	217.86	14418.44	-	-	none	-	-	288. Teleport Here To Trigger Quest
+288	9050	other	action	-	289	1182.24	195.88	14026.17	-	-	none	-	-	289. Teleport Here To Trigger Quest
+289	9051	other	action	-	290	1265.81	134.52	13967.72	-	-	none	-	-	290. Teleport Here To Trigger Quest
+290	9052	other	action	-	291	1271.17	136.00	13965.63	-	-	none	-	-	291. Interact
+291	9053	other	action	-	292	1448.52	128.14	13977.83	-	-	none	-	-	292. Teleport Here To Trigger Quest
+292	9054	other	action	-	293	1451.19	127.57	13975.57	-	-	none	-	-	293. Interact
+293	9055	other	action	-	294	1444.36	128.21	13981.00	-	-	none	-	-	294. Interact
+294	9056	other	action	other	295	1536.35	94.50	13934.86	-	-	none	-	-	295. Stand Here & Kill The Enemies - Interact
+295	9057	other	action	-	296	1528.18	94.84	13932.50	-	-	none	-	-	296. Interact
+296	9058	other	action	-	297	1518.45	92.50	13931.58	-	-	none	-	-	297. Interact
+297	9059	other	action	-	298	1513.88	87.70	13956.10	-	-	none	-	-	298. Interact
+298	9060	other	action	-	299	1506.82	93.51	13965.42	-	-	none	-	-	299. Stand Here
+299	9061	other	action	-	300	1497.91	99.42	13955.93	-	-	none	-	-	300. Stand Here
+300	9062	other	action	-	301	1503.64	104.79	13944.53	-	-	none	-	-	301. Stand Here
+301	9063	other	action	-	302	1508.60	105.16	13938.53	-	-	none	-	-	302. Stand Here
+302	9064	other	action	-	303	1523.07	88.04	13945.36	-	-	none	-	-	303. Interact
+303	9065	other	action	-	304	1528.72	88.02	13949.55	-	-	none	-	-	304. Stand Here
+304	9066	other	action	-	305	1535.91	93.61	13949.66	-	-	none	-	-	305. Stand Here
+305	9067	other	action	-	306	1555.36	116.10	13911.42	-	-	none	-	-	306. Teleport Here To Trigger Quest
+306	9068	other	action	-	307	1580.71	120.18	13921.23	-	-	none	-	-	307. Investigate
+307	9069	other	action	-	308	1566.69	116.73	13919.83	-	-	none	-	-	308. Stand Here & Kill The Enemies
+308	9070	other	action	-	309	1536.79	95.97	13976.46	-	-	none	-	-	309. Interact
+309	9071	other	action	-	310	1402.77	73.78	14214.94	-	-	none	-	-	310. Teleport Here To Trigger Quest
+310	9072	other	action	-	311	1365.06	88.71	14066.95	-	-	none	-	-	311. Interact
+311	9036	other	action	-	312	789.96	232.66	14090.77	-	-	none	-	-	312. Interact
+312	9073	other	action	-	313	1253.26	200.18	14982.10	-	-	none	-	-	313. Teleport Here To Trigger Quest
+313	9074	waypoint	item	-	314	1344.79	210.03	15033.50	-	-	none	3	1646	314. Unlock Teleport Waypoint
+314	9075	other	action	-	315	1453.91	206.43	15136.03	-	-	none	-	-	315. Teleport Here To Trigger Quest
+315	9076	waypoint	item	-	316	1420.83	200.21	15191.53	-	-	none	3	1647	316. Unlock Teleport Waypoint
+316	9077	other	action	-	317	1422.78	210.52	15034.15	-	-	none	-	-	317. Teleport Here To Trigger Quest
+317	9078	other	action	-	318	1538.55	199.77	15128.20	-	-	none	-	-	318. Teleport Here To Trigger Quest
+318	9079	other	action	-	319	1541.63	198.72	15137.17	-	-	none	-	-	319. Teleport Here To Trigger Quest
+319	9080	other	action	-	320	1548.76	196.55	15149.69	-	-	none	-	-	320. Teleport Here To Trigger Quest
+320	9081	other	action	-	321	1550.85	193.06	15163.45	-	-	none	-	-	321. Teleport Here To Trigger Quest
+321	9082	other	action	-	322	1542.89	188.00	15172.99	-	-	none	-	-	322. Teleport Here To Trigger Quest
+322	9083	other	action	-	323	1531.78	182.82	15182.77	-	-	none	-	-	323. Teleport Here To Trigger Quest
+323	9084	other	action	-	324	1526.83	182.32	15189.83	-	-	none	-	-	324. Teleport Here To Trigger Quest
+324	9085	other	action	-	325	1525.02	182.59	15188.37	-	-	none	-	-	325. Interact
+325	9086	other	action	-	326	1527.09	182.51	15192.47	-	-	none	-	-	326. Use Saurian To Solve Puzzle
+326	9087	other	action	-	327	1606.21	237.03	15037.46	-	-	none	-	-	327. Teleport Here To Trigger Quest
+327	9088	waypoint	item	-	328	1604.55	236.07	15050.54	-	-	none	3	1649	328. Unlock Teleport Waypoint
+328	9089	other	action	-	329	1619.27	230.77	15025.11	-	-	none	-	-	329. Teleport Here To Trigger Quest
+329	9090	other	action	-	330	1602.32	229.39	15037.93	-	-	none	-	-	330. Interact
+330	9091	other	action	-	331	1610.15	228.87	15042.91	-	-	none	-	-	331. Interact
+331	9092	other	action	-	332	1610.37	229.56	15043.64	-	-	none	-	-	332. Interact
+332	9093	other	action	-	333	1610.32	229.32	15044.79	-	-	none	-	-	333. Interact
+333	9094	other	action	-	334	1674.07	242.16	15123.15	-	-	none	-	-	334. Teleport Here To Trigger Quest
+334	9095	waypoint	item	-	335	1634.49	242.04	15202.93	-	-	none	3	1650	335. Unlock Teleport Waypoint
+335	9096	other	action	-	336	1637.59	242.06	15204.71	-	-	none	-	-	336. Set Time To 9 AM The Next Day
+336	9097	other	action	-	337	383.25	210.22	13743.34	-	-	none	-	-	337. Teleport Here To Trigger Quest
+337	9098	other	action	-	338	654.82	229.87	14390.94	-	-	none	-	-	338. Teleport Here To Trigger Quest
+338	9099	other	action	-	339	662.07	229.61	14402.03	-	-	none	-	-	339. Enter
+339	9100	other	action	-	340	1465.75	206.28	15146.25	-	-	none	-	-	340. Teleport Here To Trigger Quest
+340	9101	other	action	-	341	1303.52	200.52	15181.50	-	-	none	-	-	341. Adjust Time To 2 Days Later
+341	9102	other	action	-	342	527.49	213.14	14050.35	-	-	none	-	-	342. Talk To NPC
+342	9103	other	action	-	343	572.24	213.47	14046.78	-	-	none	-	-	343. Indwell Asha
+343	9104	other	action	-	344	563.92	208.26	14056.30	-	-	none	-	-	344. 1
+344	9105	other	action	-	345	568.26	225.37	14061.92	-	-	none	-	-	345. 2
+345	9106	other	action	-	346	573.60	213.62	14045.76	-	-	none	-	-	346. If Asha Is Still Here, Indwell It To Make It Disappear
+346	9107	other	action	-	347	571.59	213.62	14044.97	-	-	none	-	-	347. Then Paint This Blue
+347	9108	other	action	-	348	566.80	207.61	14045.43	-	-	none	-	-	348. 3
+348	9036	other	action	-	349	789.96	232.66	14090.77	-	-	none	-	-	349. Interact
+349	9109	other	action	-	350	773.05	221.99	14100.03	-	-	none	-	-	350. Indwell Asha
+350	9110	other	action	-	351	782.40	227.10	14097.03	-	-	none	-	-	351. Paint Yellow
+351	9111	other	action	-	352	785.68	237.50	14091.53	-	-	none	-	-	352. Paint Orange
+352	9112	other	action	-	353	785.26	229.91	14101.89	-	-	none	-	-	353. Paint Red
+353	9113	other	action	other	354	765.16	231.49	14087.50	-	-	none	-	-	354. Paint Green - Also Watch Both Sides Of The House Corner
+354	9114	other	action	-	355	760.80	226.48	14092.96	-	-	none	-	-	355. Paint Blue
+355	9115	other	action	-	356	982.05	297.65	14630.00	-	-	none	-	-	356. Teleport Here To Trigger Quest
+356	9116	other	action	-	357	407.21	218.68	13952.80	-	-	none	-	-	357. Paint Red
+357	9117	other	action	-	358	429.77	217.95	13940.70	-	-	none	-	-	358. Teleport Here To Trigger Quest
+358	9118	other	action	-	359	435.95	217.54	13941.98	-	-	none	-	-	359. Teleport Here To Trigger Quest
+359	9119	other	action	-	360	399.30	216.76	13940.82	-	-	none	-	-	360. Adjust Time To 9 AM The Next Day
+360	9120	other	action	-	361	413.86	216.75	13954.85	-	-	none	-	-	361. Teleport Here To Trigger Quest
+361	9121	other	action	-	362	424.79	217.19	13958.85	-	-	none	-	-	362. Teleport Here To Trigger Quest
+362	9122	other	action	-	363	492.50	200.90	14336.12	-	-	none	-	-	363. Teleport Here To Trigger Quest
+363	9123	other	action	-	364	517.18	203.15	14326.28	-	-	none	-	-	364. Investigate
+364	9124	other	action	-	365	503.95	201.47	14321.87	-	-	none	-	-	365. Investigate
+365	9125	other	action	-	366	511.86	203.89	14315.25	-	-	none	-	-	366. Investigate
+366	9126	other	action	-	367	515.02	203.24	14319.37	-	-	none	-	-	367. Talk To NPC
+367	9127	other	action	-	368	490.93	200.94	14336.24	-	-	none	-	-	368. Talk To NPC
+368	9128	other	action	-	369	485.00	200.68	14338.88	-	-	none	-	-	369. Stand Here & Kill The Enemies
+369	9129	other	action	-	370	472.24	200.17	14333.63	-	-	none	-	-	370. Adjust Time To 9 AM 2 Days Later
+370	9130	other	action	-	371	405.89	216.75	13946.15	-	-	none	-	-	371. Teleport Here To Trigger Quest
+371	9131	other	action	-	372	404.61	216.88	13945.93	-	-	none	-	-	372. Talk To NPC
+372	9132	chest	item	-	373	390.67	216.84	13939.63	-	-	none	-	-	373. Chest
+373	9133	chest	item	-	374	417.99	217.63	13959.86	-	-	none	-	-	374. Chest
+374	9134	chest	item	-	375	404.59	216.84	13947.68	-	-	none	-	-	375. Chest
+375	9135	other	action	-	376	688.99	267.24	14778.40	-	-	none	-	-	376. Interact
+376	9136	other	action	-	377	758.61	240.74	14736.53	-	-	none	-	-	377. Interact
+377	9137	other	action	-	378	966.09	295.64	14628.36	-	-	none	-	-	378. Interact
+378	9138	other	action	-	379	759.09	240.80	14740.33	-	-	none	-	-	379. Interact
+379	9139	other	action	-	380	754.29	240.76	14739.52	-	-	none	-	-	380. Set Time To 8-12h The Next Day
+380	9140	other	action	-	381	376.37	210.54	13740.62	-	-	none	-	-	381. Interact
+381	9141	other	action	-	382	680.70	267.52	14773.69	-	-	none	-	-	382. Stand Here
+382	9142	other	action	-	383	689.19	265.58	14765.33	-	-	none	-	-	383. 1
+383	9143	other	action	-	384	716.63	267.87	14742.78	-	-	none	-	-	384. 2
+384	9144	other	action	-	385	732.37	267.45	14769.11	-	-	none	-	-	385. 3
+385	9145	other	action	-	386	676.65	266.29	14763.58	-	-	none	-	-	386. Asha
+386	9146	other	action	-	387	718.12	266.56	14778.48	-	-	none	-	-	387. Stand Here
+387	9147	other	action	-	388	719.24	264.27	14795.63	-	-	none	-	-	388. Stand Here & Kill The Enemies
+388	9148	other	action	-	389	756.60	240.71	14739.44	-	-	none	-	-	389. Stand Here
+389	9149	other	action	-	390	762.11	241.67	14737.67	-	-	none	-	-	390. Investigate
+390	9150	other	action	-	391	750.56	240.88	14744.73	-	-	none	-	-	391. Investigate
+391	9151	other	action	-	392	751.91	242.18	14745.53	-	-	none	-	-	392. Investigate
+392	9152	other	action	-	393	761.55	240.74	14733.99	-	-	none	-	-	393. Interact
+393	9153	other	action	-	394	728.43	239.62	14747.08	-	-	none	-	-	394. Stand Here
+394	9154	other	action	-	395	674.34	233.59	14772.83	-	-	none	-	-	395. Stand Here
+395	9155	other	action	-	396	533.56	118.61	14741.06	-	-	none	-	-	396. Stand Here
+396	9156	other	action	-	397	533.85	118.68	14748.66	-	-	none	-	-	397. Interact
+397	9157	chest	item	-	398	487.20	-521.31	14791.34	-	-	none	-	-	398. (UC) Chest
+398	9158	chest	item	-	399	459.93	-521.38	14823.08	-	-	none	-	-	399. (UC) Chest
+399	9159	other	action	-	400	382.37	-520.25	14826.66	-	-	none	-	-	400. Interact
+400	9160	other	action	-	401	315.73	-513.37	14843.18	-	-	none	-	-	401. Stand Here
+401	9161	other	action	-	402	-643.09	-550.68	14636.10	-	-	none	-	-	402. Stand Here
+402	9162	other	action	-	403	-638.30	-530.96	14745.62	-	-	none	-	-	403. Stand Here
+403	9163	other	action	-	404	-546.79	-538.90	14853.48	-	-	none	-	-	404. Use Hit Multiplier To Hit Faster
